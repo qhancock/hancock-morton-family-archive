@@ -1,0 +1,230 @@
+{
+ "person": {
+  "@context": "http://schema.org",
+  "@type": "Person",
+  "ageAtDeath": 56,
+  "alternateName": "Lajos Jusztus",
+  "birthDate": "+1889-09-12",
+  "birthPlace": {
+   "@type": "Place",
+   "address": "Hőgyész, Tolna, Hungary",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 46.4923,
+    "longitude": 18.4242
+   }
+  },
+  "children": [
+   {
+    "@type": "Person",
+    "age": 82,
+    "birthDate": "+1913-08-14",
+    "deathDate": "+1995-08-30",
+    "gender": "Male",
+    "identifier": "L1LP-WRB",
+    "lifespan": "1913–1995",
+    "name": "George Justus",
+    "otherParentId": "GSFG-BCL",
+    "url": "https://ancestors.familysearch.org/en/L1LP-WRB/george-justus-1913-1995",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 88,
+    "birthDate": "+1915-03-19",
+    "deathDate": "+2003-11-21",
+    "gender": "Male",
+    "identifier": "L1LP-6Y2",
+    "lifespan": "1915–2003",
+    "name": "Ferenc Justus",
+    "otherParentId": "GSFG-BCL",
+    "url": "https://ancestors.familysearch.org/en/L1LP-6Y2/ferenc-justus-1915-2003",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 58,
+    "birthDate": "+1918-02-10",
+    "deathDate": "+1976-07-28",
+    "gender": "Male",
+    "identifier": "L1LP-WTM",
+    "lifespan": "1918–1976",
+    "name": "Josef Justus",
+    "otherParentId": "GSFG-BCL",
+    "url": "https://ancestors.familysearch.org/en/L1LP-WTM/josef-justus-1918-1976",
+    "published": true
+   },
+   {
+    "@type": "Person",
+    "age": 93,
+    "birthDate": "+1920-03-01",
+    "deathDate": "+2013-06-10",
+    "gender": "Male",
+    "identifier": "L1LP-D5F",
+    "lifespan": "1920–2013",
+    "name": "Janos Justus",
+    "otherParentId": "GSFG-BCL",
+    "url": "https://ancestors.familysearch.org/en/L1LP-D5F/janos-justus-1920-2013",
+    "published": true
+   }
+  ],
+  "datePublished": "2026-12-15",
+  "deathDate": "+1944",
+  "events": [
+   {
+    "date": "12 September 1889",
+    "name": "Birth",
+    "place": "Hőgyész, Tolna, Hungary",
+    "sources": "1",
+    "year": "1889"
+   },
+   {
+    "age": "23",
+    "date": "14 August 1913",
+    "id": "L1LP-WRB",
+    "name": "Birth of Child",
+    "place": "Hőgyész, Tolna, Hungary",
+    "sources": "0",
+    "year": "1913"
+   },
+   {
+    "age": "25",
+    "date": "19 March 1915",
+    "id": "L1LP-6Y2",
+    "name": "Birth of Child",
+    "place": "Hőgyész, Tolna, Hungary",
+    "sources": "0",
+    "year": "1915"
+   },
+   {
+    "age": "28",
+    "date": "10 February 1918",
+    "id": "L1LP-WTM",
+    "name": "Birth of Child",
+    "place": "Pécs, Baranya, Hungary",
+    "sources": "0",
+    "year": "1918"
+   },
+   {
+    "age": "30",
+    "date": "1 de março de 1920",
+    "id": "L1LP-D5F",
+    "name": "Birth of Child",
+    "place": "Pécsi járás, Baranya, Hungria",
+    "sources": "0",
+    "year": "1920"
+   },
+   {
+    "age": "56",
+    "date": "about 1944",
+    "name": "Death",
+    "sources": "0",
+    "year": "1944"
+   }
+  ],
+  "fullLifespan": "12 September 1889–about 1944",
+  "gender": "Male",
+  "genderSources": 6,
+  "identifier": "L1LP-74H",
+  "lifespan": "1889–1944",
+  "memories": 0,
+  "name": "Lajos Justus",
+  "nameForms": [
+   {
+    "fullText": "Lajos Justus",
+    "lang": "und",
+    "order": "EUROTYPIC",
+    "parts": [
+     {
+      "type": "http://gedcomx.org/Given",
+      "value": "Lajos"
+     },
+     {
+      "type": "http://gedcomx.org/Surname",
+      "value": "Justus"
+     }
+    ]
+   }
+  ],
+  "nameSources": 6,
+  "parent": [
+   {
+    "@type": "Person",
+    "gender": "Male",
+    "identifier": "GGP4-SLG",
+    "lifespan": "–Male",
+    "name": "Móricz Jusztusz",
+    "url": "https://ancestors.familysearch.org/en/GGP4-SLG/m%C3%B3ricz-jusztusz-",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "gender": "Female",
+    "identifier": "GGP4-9SX",
+    "lifespan": "–Female",
+    "name": "Nina Guthmann",
+    "url": "https://ancestors.familysearch.org/en/GGP4-9SX/nina-guthmann-",
+    "published": false
+   }
+  ],
+  "photos": 0,
+  "sibling": [
+   {
+    "@type": "Person",
+    "age": 56,
+    "birthDate": "+1889-09-12",
+    "deathDate": "A+1944",
+    "gender": "Male",
+    "identifier": "L1LP-74H",
+    "lifespan": "1889–1944",
+    "name": "Lajos Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-74H/lajos-justus-1889-1944",
+    "published": true
+   }
+  ],
+  "sourceList": [
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-74H/images/i/0/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6YBD-6YV9",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-74H/images/t/0/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "7ZV7-W2S",
+    "title": "Jusztus Lajos, \"Hungary, Civil Registration, 1895-1980\""
+   },
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-74H/images/i/1/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6VBM-J5DL",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-74H/images/t/1/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "QK2Y-ZN5",
+    "title": "Jusztusz Lajos, \"Hungary Civil Registration, 1895-1980\""
+   },
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-74H/images/i/2/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6VB9-58QG",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-74H/images/t/2/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "QK2Y-C5B",
+    "title": "Jusztusz Lajos, \"Hungary Civil Registration, 1895-1980\""
+   }
+  ],
+  "sources": 6,
+  "spouse": [
+   {
+    "@type": "Person",
+    "age": 55,
+    "birthDate": "+1889-05-01",
+    "deathDate": "A+1944-07",
+    "gender": "Female",
+    "identifier": "GSFG-BCL",
+    "lifespan": "1889–1944",
+    "name": "Frederika Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/GSFG-BCL/frederika-friedenthal-1889-1944",
+    "published": false
+   }
+  ],
+  "stories": 0,
+  "url": "https://ancestors.familysearch.org/en/L1LP-74H/lajos-justus-1889-1944"
+ },
+ "version": "1.2"
+}

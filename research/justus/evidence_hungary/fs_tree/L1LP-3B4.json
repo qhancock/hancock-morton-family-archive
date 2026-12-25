@@ -1,0 +1,447 @@
+{
+ "person": {
+  "@context": "http://schema.org",
+  "@type": "Person",
+  "ageAtDeath": 80,
+  "alternateName": "Friedenthal",
+  "birthDate": "+1840",
+  "birthPlace": {
+   "@type": "Place",
+   "address": "Hőgyész, Tolna, Hungría",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 46.4923,
+    "longitude": 18.4242
+   }
+  },
+  "children": [
+   {
+    "@type": "Person",
+    "age": 56,
+    "birthDate": "+1871",
+    "deathDate": "+1927-01-07",
+    "gender": "Female",
+    "identifier": "G1CL-33S",
+    "lifespan": "1871–1927",
+    "name": "Adolfine Rubin",
+    "otherParentId": "L1LG-2D8",
+    "url": "https://ancestors.familysearch.org/en/G1CL-33S/adolfine-rubin-1871-1927",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "birthDate": "+1881-03-11",
+    "gender": "Male",
+    "identifier": "L1LG-KRR",
+    "lifespan": "1881–Male",
+    "name": "Herman Ermanno Friedenthal",
+    "otherParentId": "L1LG-VHY",
+    "url": "https://ancestors.familysearch.org/en/L1LG-KRR/herman-ermanno-friedenthal-1881",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "birthDate": "A+1882",
+    "gender": "Female",
+    "identifier": "L1LG-52F",
+    "lifespan": "1882–Female",
+    "name": "Helen Friedenthal",
+    "otherParentId": "L1LG-VHY",
+    "url": "https://ancestors.familysearch.org/en/L1LG-52F/helen-friedenthal-1882",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 32,
+    "birthDate": "+1887",
+    "deathDate": "+1919-07/+1919-09",
+    "gender": "Female",
+    "identifier": "L1LP-36S",
+    "lifespan": "1887–1919",
+    "name": "Helena Friedenthal",
+    "otherParentId": "L1LG-VHY",
+    "url": "https://ancestors.familysearch.org/en/L1LP-36S/helena-friedenthal-1887-1919",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 75,
+    "birthDate": "+1888-08-22",
+    "deathDate": "+1964-02-10",
+    "gender": "Male",
+    "identifier": "L1LG-B9M",
+    "lifespan": "1888–1964",
+    "name": "Gabor Friedenthal Bano",
+    "otherParentId": "L1LG-VHY",
+    "url": "https://ancestors.familysearch.org/en/L1LG-B9M/gabor-friedenthal-bano-1888-1964",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 55,
+    "birthDate": "+1889-05-01",
+    "deathDate": "A+1944-07",
+    "gender": "Female",
+    "identifier": "GSFG-BCL",
+    "lifespan": "1889–1944",
+    "name": "Frederika Friedenthal",
+    "otherParentId": "L1LG-VHY",
+    "url": "https://ancestors.familysearch.org/en/GSFG-BCL/frederika-friedenthal-1889-1944",
+    "published": true
+   }
+  ],
+  "datePublished": "2026-12-25",
+  "deathDate": "+1920",
+  "deathPlace": {
+   "@type": "Place",
+   "address": "Kecskemét, Bács-Kiskun, Hungary",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 46.907838,
+    "longitude": 19.692057
+   }
+  },
+  "events": [
+   {
+    "date": "1840",
+    "name": "Birth",
+    "place": "Hőgyész, Tolna, Hungría",
+    "sources": "0",
+    "year": "1840"
+   },
+   {
+    "age": "14",
+    "date": "19 de febrero de 1854",
+    "id": "L1LP-9WD",
+    "name": "Death of Parent",
+    "place": "Hőgyész, Tolna, Hungría",
+    "sources": "0",
+    "year": "1854"
+   },
+   {
+    "age": "19",
+    "date": "24 JUL 1859",
+    "id": "L1LP-W2V",
+    "name": "Death of Parent",
+    "place": "Hőgyész, Tolna, Hungría",
+    "sources": "0",
+    "year": "1859"
+   },
+   {
+    "age": "28",
+    "date": "31 MAR 1868",
+    "id": "L1LG-2D8",
+    "name": "Marriage",
+    "place": "Hőgyész, Tolna, Hungría",
+    "sources": "0",
+    "type": "Spousal",
+    "year": "1868"
+   },
+   {
+    "age": "31",
+    "date": "1871",
+    "id": "G1CL-33S",
+    "name": "Birth of Child",
+    "place": "Bonyhád, Bonyhadi járás, Tolna, Magyarország",
+    "sources": "0",
+    "year": "1871"
+   },
+   {
+    "age": "40",
+    "date": "23 MAY 1880",
+    "id": "L1LG-VHY",
+    "name": "Marriage",
+    "place": "Hőgyész, Tolna, Hungría",
+    "sources": "0",
+    "type": "Spousal",
+    "year": "1880"
+   },
+   {
+    "age": "43",
+    "date": "ABT 1882",
+    "id": "L1LG-52F",
+    "name": "Birth of Child",
+    "place": "Hungary",
+    "sources": "0",
+    "year": "1882"
+   },
+   {
+    "age": "41",
+    "date": "1881. március 11.",
+    "id": "L1LG-KRR",
+    "name": "Birth of Child",
+    "place": "Bátaszék, Tolna, Magyarország",
+    "sources": "0",
+    "year": "1881"
+   },
+   {
+    "age": "47",
+    "date": "1887",
+    "id": "L1LP-36S",
+    "name": "Birth of Child",
+    "place": "Mucsi, Tolna, Hungary",
+    "sources": "0",
+    "year": "1887"
+   },
+   {
+    "age": "48",
+    "date": "22 AUG 1888",
+    "id": "L1LG-B9M",
+    "name": "Birth of Child",
+    "place": "Hungría",
+    "sources": "0",
+    "year": "1888"
+   },
+   {
+    "age": "49",
+    "date": "1 May 1889",
+    "id": "GSFG-BCL",
+    "name": "Birth of Child",
+    "place": "Mucsi, Tolna, Hungary",
+    "sources": "0",
+    "year": "1889"
+   },
+   {
+    "age": "73",
+    "date": "1913",
+    "id": "L1LG-VHY",
+    "name": "Death of Spouse",
+    "place": "Kecskemet, Hungary",
+    "sources": "0",
+    "year": "1913"
+   },
+   {
+    "age": "79",
+    "date": "BET JUL 1919 AND SEP 1919",
+    "id": "L1LP-36S",
+    "name": "Death of Child",
+    "place": "Preston, Lancashire, England",
+    "sources": "0",
+    "year": "1919"
+   },
+   {
+    "age": "80",
+    "date": "1920",
+    "name": "Death",
+    "place": "Kecskemét, Bács-Kiskun, Hungary",
+    "sources": "0",
+    "year": "1920"
+   }
+  ],
+  "fullLifespan": "1840–1920",
+  "gender": "Female",
+  "genderSources": 2,
+  "identifier": "L1LP-3B4",
+  "lifespan": "1840–1920",
+  "memories": 0,
+  "name": "Verona Goitein",
+  "nameForms": [
+   {
+    "fullText": "Verona Goitein",
+    "lang": "und",
+    "order": "EUROTYPIC",
+    "parts": [
+     {
+      "type": "http://gedcomx.org/Given",
+      "value": "Verona"
+     },
+     {
+      "type": "http://gedcomx.org/Surname",
+      "value": "Goitein"
+     }
+    ]
+   }
+  ],
+  "nameSources": 3,
+  "parent": [
+   {
+    "@type": "Person",
+    "age": 59,
+    "birthDate": "+1800",
+    "deathDate": "+1859-07-24",
+    "gender": "Male",
+    "identifier": "L1LP-W2V",
+    "lifespan": "1800–1859",
+    "name": "Herman Goitein",
+    "url": "https://ancestors.familysearch.org/en/L1LP-W2V/herman-goitein-1800-1859",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 42,
+    "birthDate": "+1812",
+    "deathDate": "+1854-02-19",
+    "gender": "Female",
+    "identifier": "L1LP-9WD",
+    "lifespan": "1812–1854",
+    "name": "Sarolta Teller",
+    "url": "https://ancestors.familysearch.org/en/L1LP-9WD/sarolta-teller-1812-1854",
+    "published": false
+   }
+  ],
+  "photos": 0,
+  "sibling": [
+   {
+    "@type": "Person",
+    "birthDate": "+1826",
+    "gender": "Male",
+    "identifier": "GSS5-GL8",
+    "lifespan": "1826–Male",
+    "name": "Salomon Goitein",
+    "url": "https://ancestors.familysearch.org/en/GSS5-GL8/salomon-goitein-1826",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 65,
+    "birthDate": "+1837",
+    "deathDate": "+1902-09-25",
+    "gender": "Male",
+    "identifier": "L1LG-193",
+    "lifespan": "1837–1902",
+    "name": "Eliyahu Menahem Goitein",
+    "url": "https://ancestors.familysearch.org/en/L1LG-193/eliyahu-menahem-goitein-1837-1902",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 80,
+    "birthDate": "+1840",
+    "deathDate": "+1920",
+    "gender": "Female",
+    "identifier": "L1LP-3B4",
+    "lifespan": "1840–1920",
+    "name": "Verona Goitein",
+    "url": "https://ancestors.familysearch.org/en/L1LP-3B4/verona-goitein-1840-1920",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 76,
+    "birthDate": "+1841",
+    "deathDate": "+1917",
+    "gender": "Female",
+    "identifier": "L1LP-7VM",
+    "lifespan": "1841–1917",
+    "name": "Amalia Malka Goitein",
+    "url": "https://ancestors.familysearch.org/en/L1LP-7VM/amalia-malka-goitein-1841-1917",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 77,
+    "birthDate": "+1843-08-22",
+    "deathDate": "+1921-08-06",
+    "gender": "Male",
+    "identifier": "L1LG-K4Y",
+    "lifespan": "1843–1921",
+    "name": "Benedek Goitein",
+    "url": "https://ancestors.familysearch.org/en/L1LG-K4Y/benedek-goitein-1843-1921",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 34,
+    "birthDate": "+1848-10-03",
+    "deathDate": "+1883-04-25",
+    "gender": "Male",
+    "identifier": "9WH8-KVW",
+    "lifespan": "1848–1883",
+    "name": "Dr. Gabor Goitein",
+    "portrait": {
+     "@type": "ImageObject",
+     "url": "https://tree-portraits-pgp.familysearchcdn.org/ik12e/thumb64.jpg"
+    },
+    "url": "https://ancestors.familysearch.org/en/9WH8-KVW/dr.-gabor-goitein-1848-1883",
+    "published": true
+   },
+   {
+    "@type": "Person",
+    "age": 5,
+    "birthDate": "+1853-09-19",
+    "deathDate": "+1859-02-24",
+    "gender": "Male",
+    "identifier": "L1LG-6PN",
+    "lifespan": "1853–1859",
+    "name": "Ahron Goitein",
+    "url": "https://ancestors.familysearch.org/en/L1LG-6PN/ahron-goitein-1853-1859",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "gender": "Female",
+    "identifier": "L1LG-6RS",
+    "lifespan": "–Female",
+    "name": "Bluma Goitein",
+    "url": "https://ancestors.familysearch.org/en/L1LG-6RS/bluma-goitein-",
+    "published": false
+   }
+  ],
+  "sourceList": [
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-3B4/images/i/0/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6JSZ-WBD4",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-3B4/images/t/0/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "QKL1-2WG",
+    "title": "Goitein Friedenthal Verona, \"Hungary Civil Registration, 1895-1980\""
+   },
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-3B4/images/i/1/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6VBM-J564",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-3B4/images/t/1/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "QK2Y-84H",
+    "title": "Goitein Vssona, \"Hungary Civil Registration, 1895-1980\""
+   },
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-3B4/images/i/2/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6XSF-5QV1",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-3B4/images/t/2/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "3BBY-KQS",
+    "title": "Goitein Veronika in entry for Rubin Adolfin, \"Hungary Civil Registration, 1895-1980\""
+   }
+  ],
+  "sources": 4,
+  "spouse": [
+   {
+    "@type": "Person",
+    "age": 77,
+    "birthDate": "+1836",
+    "deathDate": "+1913",
+    "gender": "Male",
+    "identifier": "L1LG-VHY",
+    "lifespan": "1836–1913",
+    "marriage": {
+     "date": "23 MAY 1880",
+     "place": "Hőgyész, Tolna, Hungría",
+     "year": "1880"
+    },
+    "name": "Rafael Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/L1LG-VHY/rafael-friedenthal-1836-1913",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 45,
+    "birthDate": "+1834",
+    "deathDate": "/+1880",
+    "gender": "Male",
+    "identifier": "L1LG-2D8",
+    "lifespan": "1834–1880",
+    "marriage": {
+     "date": "31 MAR 1868",
+     "place": "Hőgyész, Tolna, Hungría",
+     "year": "1868"
+    },
+    "name": "Adolf Rubin",
+    "url": "https://ancestors.familysearch.org/en/L1LG-2D8/adolf-rubin-1834-1880",
+    "published": false
+   }
+  ],
+  "stories": 0,
+  "url": "https://ancestors.familysearch.org/en/L1LP-3B4/verona-goitein-1840-1920"
+ },
+ "version": "1.2"
+}

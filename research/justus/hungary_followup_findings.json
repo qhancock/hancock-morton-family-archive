@@ -1,0 +1,2936 @@
+{
+ "corrections": {
+  "added": "2026-12-25",
+  "by": "archive integration (lead-verified against the original register images)",
+  "items": [
+   {
+    "issue": "George/György Jusztus birth entry number",
+    "report_said": "Hőgyész civil birth register 1913, entry no. 45",
+    "corrected": "Hőgyész civil birth register 1913, entry no. 94; registered 20 August 1913, born 14 August 1913",
+    "where": "H2, P_GEORGE, section 3.1 and related fields",
+    "evidence": "Original register image: research/justus/evidence_america/HU_civil_birth_1913_Gyorgy_Jusztus_Hogyesz_entry94_full.jpg (crop ..._entry94_crop.jpg); America follow-up A5, ark 6VB9-58Q2"
+   },
+   {
+    "issue": "Lajos Jusztus and Friderika Friedenthal marriage entry number and year",
+    "report_said": "Hőgyész Jewish marriage register 1911, entry no. 84, 3 November 1911",
+    "corrected": "Hőgyész marriage register 1912, entry no. 34, 3 November 1912",
+    "where": "H3, P_LAJOS/P_FRIDA/R3, section 3.2 and related fields",
+    "evidence": "Original register image: research/justus/evidence_america/HU_civil_marriage_1912_Lajos_Jusztus_Friderika_Friedenthal_Hogyesz_entry34_full.jpg (crop HU_civil_marriage_1912_entry34_crop.jpg); America follow-up A6, ark 6VBM-J5DL"
+   }
+  ],
+  "note": "Underlying evidence images and crops are preserved, including crop file names using the old e45/e84 labels. Use entry 94 (1913) and entry 34 (1912) in the archive. All other findings stand."
+ },
+ "project": "Justus / Friedenthal (Hungary) follow-up research",
+ "researched_on": "2026-12-25",
+ "companion_markdown": "research/justus/hungary_followup.md",
+ "scope": "Public sources only; no logins, purchases, CAPTCHA/anti-bot bypass or living-person contact. Only research/justus was modified. Evidence saved in research/justus/evidence_hungary/.",
+ "confidence_guide": {
+  "high": "An original civil/jewish register image was read directly, or a named institutional record (Yad Vashem etc.) directly says so; for Yad Vashem this means high confidence that the record says it, not that it is a contemporaneous civil fact.",
+  "medium": "A record or reliable source gives the fact but a reading, identification or link involves inference.",
+  "low": "A shared tree, web snippet or unverified same-name match; a research lead only.",
+  "unresolved": "Reviewed evidence does not settle the question."
+ },
+ "sources": [
+  {
+   "id": "H1",
+   "title": "FamilySearch public collaborative tree JSON (published persons endpoint)",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/L1LP-74H",
+   "type": "User-maintained tree (raw JSON); profiles L1LP-74H, GSFG-BCL, L1LP-WRB, L1LP-6Y2, L1LP-WTM, L1LP-D5F, GGP4-SLG, GGP4-9SX, L1LP-3B4, GZ8R-VBW, L1LG-KRR retrieved",
+   "notes": "Lists events, relatives and attached sources (titles, ark IDs, image links). Snapshots in evidence_hungary/fs_tree/."
+  },
+  {
+   "id": "H2",
+   "title": "Hungary Civil Registration, 1895-1980: Jusztusz György (ark 6VB9-58Q2); same page image attached as 6VB9-58QG (Jusztus/Jusztusz Lajos) and 6VB9-58QR (Friedenthal Friderika)",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-WRB/images/i/1/image.jpg",
+   "type": "Original civil birth register image, Hőgyész 1913, entry 45, p. 16",
+   "local_file": "fs_sources/L1LP-WRB_src1.jpg",
+   "notes": "Also ark 6VB9-58QG, 6VB9-58QR; title from H1 sourceList. Ark record pages themselves returned 403/404 to scripts."
+  },
+  {
+   "id": "H3",
+   "title": "Hungary Civil Registration, 1895-1980: Jusztusz Lajos (ark 6VBM-J5DL), Friedenthal Friderika (6VBM-J567), Jusztusz Móricz (6VBM-J5DT), Guthmann Nina (6VBM-J56M), Goitein Vssona (6VBM-J564)",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-74H/images/i/1/image.jpg",
+   "type": "Original Jewish marriage register image ('Házassági anyakönyv'), Hőgyész 1911, entry 84, pp. 180-181",
+   "local_file": "fs_sources/L1LP-74H_src1.jpg"
+  },
+  {
+   "id": "H4",
+   "title": "Hungary Civil Registration, 1895-1980: Jusztus Lajos (ark 6YBD-6YV9), Friedenthal Frida (6YBD-6YVS), Jusztusz Ferenc (6YBD-6YVM)",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-74H/images/i/0/image.jpg",
+   "type": "Original civil marriage register image, Budapest 1940, entry 1644",
+   "local_file": "fs_sources/L1LP-74H_src0.jpg"
+  },
+  {
+   "id": "H5",
+   "title": "Hungary Civil Registration, 1895-1980: Goitein Friedenthal Verona (ark 6JSZ-WBD4)",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-3B4/images/i/0/image.jpg",
+   "type": "Original civil death register image, Kecskemét 1913, entry 1028, p. 272",
+   "local_file": "fs_sources/L1LP-3B4_src0.jpg"
+  },
+  {
+   "id": "H6",
+   "title": "Source image for FamilySearch profile L1LG-VHY (Rafael Friedenthal)",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LG-VHY/images/i/2/image.jpg",
+   "type": "Original civil marriage register image, Kecskemét 1902, entry 344",
+   "local_file": "fs_sources/L1LG-VHY_src2.jpg",
+   "notes": "Profile JSON is 404 (unpublished); image retrieved via published-tree image endpoint. Mapping to Rafael Friedenthal inferred from tree attachment and from content."
+  },
+  {
+   "id": "H7",
+   "title": "Hungary Civil Registration, 1895-1980: Goitein Veronika in entry for Rubin Adolfin (ark 6XSF-5QV1)",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-3B4/images/i/2/image.jpg",
+   "type": "Original civil death register image, Budapest 1927, entry 90",
+   "local_file": "fs_sources/L1LP-3B4_src2.jpg",
+   "notes": "Same image attached to profile L1LG-2D8 (Adolf Rubin)."
+  },
+  {
+   "id": "H8",
+   "title": "Source image for FamilySearch profiles L1LP-9WD (Sarolta Teller) and L1LP-W2V (Herman Goitein)",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-9WD/images/i/1/image.jpg",
+   "type": "Original civil death register image, Budapest 1921, entry 1202, p. 203",
+   "local_file": "fs_sources/L1LP-9WD_src1.jpg"
+  },
+  {
+   "id": "H9",
+   "title": "Source image for FamilySearch profile L1LG-B9M (Gabor Friedenthal Bano)",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LG-B9M/images/i/2/image.jpg",
+   "type": "U.S. passenger list image, s.s. Queen Elizabeth, Southampton 20 Sep 1956, arriving New York 25 Sep 1956",
+   "local_file": "fs_sources/L1LG-B9M_src2.jpg"
+  },
+  {
+   "id": "H10",
+   "title": "Hungary Civil Registration, 1895-1980: Jusztusz József (ark 6JB9-C8MY)",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-WTM/images/i/0/image.jpg",
+   "type": "Original civil birth register image, Pécs 1918, entry 124, p. 24",
+   "local_file": "fs_sources/L1LP-WTM_src0.jpg"
+  },
+  {
+   "id": "H11",
+   "title": "Source image for FamilySearch profile GSS5-GL8 (Salomon Goitein), index 0",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GSS5-GL8/images/i/0/image.jpg",
+   "type": "Original 'Házasulási anyakönyv' page, évszám 1882, p. 125, entry 2 (Goitein Ignácz, father Goitein Salamon)",
+   "local_file": "fs_sources/GSS5-GL8_probe0.jpg",
+   "notes": "Place heading not verified; bride's details not read reliably."
+  },
+  {
+   "id": "H12",
+   "title": "Source image for FamilySearch profile GSS5-GL8 (Salomon Goitein), index 1",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GSS5-GL8/images/i/1/image.jpg",
+   "type": "Original civil death register image, Budapest 1945, entry 780 (Goitein Farkas)",
+   "local_file": "fs_sources/GSS5-GL8_probe1.jpg"
+  },
+  {
+   "id": "Y1",
+   "title": "Yad Vashem, Lajos Justus, Page of Testimony, item 1235279 (same as dossier S1)",
+   "url": "https://collections.yadvashem.org/en/names/1235279",
+   "type": "Page of Testimony by son Janos Justus"
+  },
+  {
+   "id": "Y2",
+   "title": "Yad Vashem, Friderica Justus née Fridenthal, Page of Testimony, item 1724006 (same as dossier S2)",
+   "url": "https://collections.yadvashem.org/en/names/1724006",
+   "type": "Page of Testimony by son Janos Justus"
+  },
+  {
+   "id": "Y3",
+   "title": "Yad Vashem, Lajos Jusztusz, monument list, item 9330971 (same as dossier S5)",
+   "url": "https://collections.yadvashem.org/en/names/9330971",
+   "type": "Photographs of the main monument to the Jews of Hungary who perished, 1941-1945"
+  },
+  {
+   "id": "Y4",
+   "title": "Yad Vashem, Frida Jusztusz née Friedenthal, item 9330972",
+   "url": "https://collections.yadvashem.org/en/names/9330972",
+   "type": "Monument-list entry (same collection as Y3)"
+  },
+  {
+   "id": "Y5",
+   "title": "Yad Vashem, Janos Iustus (alive postwar), item 15931682; displayed URL /en/names/16855450",
+   "url": "https://collections.yadvashem.org/en/names/16855450",
+   "type": "Page of Testimony entry; parent Lajos and Friderica; post-war location Brazil"
+  },
+  {
+   "id": "Y6",
+   "title": "Yad Vashem, Ferentz Jusztusz, item 5287725 (Record 1 of /en/names/10264669)",
+   "url": "https://collections.yadvashem.org/en/names/10264669",
+   "type": "Nevek - Victims of Hungarian Labour Battalions (Beate Klarsfeld Foundation and Yad Vashem, 1992)"
+  },
+  {
+   "id": "Y7",
+   "title": "Yad Vashem, Ferencz Jusztusz, item 7491654 (Record 2 of /en/names/10264669)",
+   "url": "https://collections.yadvashem.org/en/names/10264669",
+   "type": "DEGOB card file of survivors who returned to Hungary, 1945-1946"
+  },
+  {
+   "id": "Y8",
+   "title": "Yad Vashem, Photograph of Jusztusz, Ferentz, item 14069703 (Record 3 of /en/names/10264669)",
+   "url": "https://collections.yadvashem.org/en/names/10264669",
+   "type": "Hall of Names photos; archival signature 15000/14069703; digital file p244656"
+  },
+  {
+   "id": "Y9",
+   "title": "Yad Vashem, Rachel Jusztusz, item 13427062",
+   "url": "https://collections.yadvashem.org/en/names/13427062",
+   "type": "Page of Testimony by Erika Ben Mordechay Ben Mordekhai (acquaintance)"
+  },
+  {
+   "id": "Y10",
+   "title": "Yad Vashem, Erzsébet Beila Jusztusz née Weiss, item 13427094",
+   "url": "https://collections.yadvashem.org/en/names/13427094",
+   "type": "Page of Testimony by Chana Hana Vais Weiss (acquaintance)"
+  },
+  {
+   "id": "Y11",
+   "title": "Yad Vashem, Imre Yaakov Jusztusz, item 13427064",
+   "url": "https://collections.yadvashem.org/en/names/13427064",
+   "type": "Page of Testimony by Erika Ben Mordechay"
+  },
+  {
+   "id": "Y12",
+   "title": "Yad Vashem, Mária Miriam Jusztusz, item 13427065",
+   "url": "https://collections.yadvashem.org/en/names/13427065",
+   "type": "Page of Testimony by Erika Ben Mordechay"
+  },
+  {
+   "id": "Y13",
+   "title": "Yad Vashem, Judit Jusztusz, item 13427066",
+   "url": "https://collections.yadvashem.org/en/names/13427066",
+   "type": "Page of Testimony by Erika Ben Mordechay"
+  },
+  {
+   "id": "Y14",
+   "title": "Yad Vashem, Imre Jusztusz, item 5287727",
+   "url": "https://collections.yadvashem.org/en/names/5287727",
+   "type": "Nevek Hungarian labour battalion victim list"
+  },
+  {
+   "id": "Y15",
+   "title": "Yad Vashem, György Jusztusz (b. 1929), item 13427061",
+   "url": "https://collections.yadvashem.org/en/names/13427061",
+   "type": "Page of Testimony by Erika Ben Mordechay"
+  },
+  {
+   "id": "Y16",
+   "title": "Yad Vashem, Edit Jusztusz, item 13427063",
+   "url": "https://collections.yadvashem.org/en/names/13427063",
+   "type": "Page of Testimony by Erika Ben Mordechay"
+  },
+  {
+   "id": "Y17",
+   "title": "Yad Vashem, Bela Jusztusz (survived), item 7491639",
+   "url": "https://collections.yadvashem.org/en/names/7491639",
+   "type": "DEGOB card file of survivors who returned to Hungary, 1945-1946"
+  },
+  {
+   "id": "Y18",
+   "title": "Yad Vashem, Bella Jusztusz, item 15828635; displayed URL /en/names/15829220",
+   "url": "https://collections.yadvashem.org/en/names/15829220",
+   "type": "Stutthof transport list of 14 Aug 1944 (List of persecuted persons)"
+  },
+  {
+   "id": "Y19",
+   "title": "Yad Vashem, Terezia Jusztusz, item 15919091; displayed URL /en/names/16756116",
+   "url": "https://collections.yadvashem.org/en/names/16756116",
+   "type": "Stutthof transport list of 14 Aug 1944"
+  },
+  {
+   "id": "Y20",
+   "title": "Yad Vashem, Zsuzsanna Jusztusz, item 15919087; displayed URL /en/names/16756113",
+   "url": "https://collections.yadvashem.org/en/names/16756113",
+   "type": "Stutthof transport list of 14 Aug 1944"
+  },
+  {
+   "id": "Y21",
+   "title": "Yad Vashem, Sándor Jusztusz (survived), item 11104971",
+   "url": "https://collections.yadvashem.org/en/names/11104971",
+   "type": "List of survivors"
+  },
+  {
+   "id": "Y22",
+   "title": "Yad Vashem, Jenő Jusztusz (survived), item 11103460",
+   "url": "https://collections.yadvashem.org/en/names/11103460",
+   "type": "List of survivors; population-census questionnaire, Budapest VII, Murányi u. 31/12"
+  },
+  {
+   "id": "Y23",
+   "title": "Yad Vashem, Gyozo Viktor Jusztusz/Justus, item 1235278; displayed URL /en/names/13574168",
+   "url": "https://collections.yadvashem.org/en/names/13574168",
+   "type": "Page of Testimony submitted by Elisabet Justus"
+  },
+  {
+   "id": "Y24",
+   "title": "Yad Vashem, Margit Friedenthal née Gerofi, item 5790333; displayed URL /en/names/13513381",
+   "url": "https://collections.yadvashem.org/en/names/13513381",
+   "type": "List of murdered Jews from Hungary (Holocaust Documentation Center, Budapest)"
+  },
+  {
+   "id": "Y25",
+   "title": "Yad Vashem, Karoly Friedenthal (survived), item 7271023",
+   "url": "https://collections.yadvashem.org/en/names/7271023",
+   "type": "List of survivors"
+  },
+  {
+   "id": "Y26",
+   "title": "Yad Vashem, Gyula Weisz, item 1229999; displayed URL /en/names/13926972",
+   "url": "https://collections.yadvashem.org/en/names/13926972",
+   "type": "Page of Testimony submitted by daughter Lidia Justus"
+  },
+  {
+   "id": "Y27",
+   "title": "Yad Vashem, Iren Stern née Schvarcz, item 1260324",
+   "url": "https://collections.yadvashem.org/en/names/1260324",
+   "type": "Page of Testimony submitted by niece Lidia Justus"
+  },
+  {
+   "id": "Y28",
+   "title": "Yad Vashem search result only: Agnes Friedenthal, b. 1934, Hőgyész, murdered, Multiple Sources",
+   "url": "https://collections.yadvashem.org/en/names/search-results-names?page=1&gn_last_name=Friedenthal&gnt_last_name=yvSynonym&gn_place=H%C5%91gy%C3%A9sz&gnt_place=yvSynonym",
+   "type": "Search-list entry; item page not opened"
+  },
+  {
+   "id": "C1",
+   "title": "Zsidó hitközségek (Magyar Zsidó Lexikon data), Hőgyész anyahitközség",
+   "url": "https://real-eod.mtak.hu/19147/1/01_019_1.pdf",
+   "type": "Reference work (1929 data)",
+   "notes": "Hőgyész: orthodox, 284 souls, president Gottlieb Lajos, registrar rabbi Goitein Salamon; district towns include Mucsi."
+  },
+  {
+   "id": "C2",
+   "title": "Magyarországi zsidó anyakönyvek (repertory), anyakönyvi kerületek list",
+   "url": "https://real-eod.mtak.hu/19164/1/768_671.pdf",
+   "type": "Reference work",
+   "notes": "District 165 Hőgyész (Tolna), president Engelmann Ármin, registrar 'Goiten E. M.'"
+  },
+  {
+   "id": "C3",
+   "title": "MILEV (Hungarian Jewish Museum and Archives) register inventory, 2012-03-22",
+   "url": "http://www.milev.hu/uploads/1/1/0/6/11063810/mzsl_anyakonyvek_2012_03_22.pdf",
+   "type": "Archive inventory",
+   "notes": "Hőgyész, Tolna: births 1841-1895, marriages 1842-1895, deaths 1842-1895, mixed 1851-1894; 'Hőgyészi kerület'."
+  },
+  {
+   "id": "C4",
+   "title": "Randolph L. Braham, A IV. zóna: Dél-Magyarország a Dunától keletre",
+   "url": "https://mek.oszk.hu/11500/11506/html/4.brahamkotet2.htm",
+   "type": "Historical monograph (online edition)",
+   "notes": "Hőgyész ghetto for Simontornya district; Harc name lists in MNL Tolna rolls 166-168, 171; deportation via Kaposvár; 4,790 Tolna Jews arrived Auschwitz 9 July 1944."
+  },
+  {
+   "id": "C5",
+   "title": "German Wikipedia 'Goitein (Familie)'; Czech Wikipedia 'Cvi Hirš Goitain'; JewishEncyclopedia 'Goitein, Baruch (Benedit)'",
+   "url": "https://de.wikipedia.org/wiki/Goitein_(Familie)",
+   "type": "Encyclopedia",
+   "notes": "Zvi Hirsch (Hermann) Goitein (1805-1860), rabbi of Hőgyész, wife Szoli Teller (1815-1895)."
+  },
+  {
+   "id": "C6",
+   "title": "UOL 'Pai de Roberto Justus morre aos 92 anos' (11 Jun 2013); O Globo 'Os Justus' (2 Sep 2024); Wikipedia 'Roberto Justus'",
+   "url": "https://celebridades.uol.com.br/noticias/redacao/2013/06/11/pai-de-roberto-justus-morre-aos-92-anos.htm",
+   "type": "Press/biography",
+   "notes": "Janos ('Jano') Justus (1920-2013), engineer/entrepreneur, came from Hungary to Brazil after WWII; wife Lídia (1920-2005); buried Cemitério Israelita do Butantã, São Paulo."
+  },
+  {
+   "id": "C7",
+   "title": "Geni profile snippet, Lajos Justus (Jusztusz) (1889-1944)",
+   "url": "https://www.geni.com/people/Lajos-Justus/6000000044210406682",
+   "type": "User tree; search-result snippet only (page not readable)",
+   "notes": "'Birthdate: September 20, 1889. Birthplace: Hőgyész, Tolna, Hungary.'"
+  },
+  {
+   "id": "C8",
+   "title": "Online-OFB Hőgyész family report for János JUSTUS (ID I39988), search-result snippet only",
+   "url": "https://www.online-ofb.de/famreport.php?ID=I39988&lang=dk&ofb=hoegyesz",
+   "type": "User-compiled local family book; not read directly (Anubis proof-of-work gate)",
+   "notes": "Snippet: 'Fader: Lajos JUSTUS ✶ 20.09.1889 in Hőgyész, Tolnau, Ungarn † 1944 in Auschwitz, Polen, György JUSTUS'."
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "A1",
+   "file": "evidence_hungary/fs_sources/L1LP-WRB_src1.jpg",
+   "description": "Hőgyész civil birth register 1913, p. 16, entries 40-45 (spread); entry 45 = György Jusztusz",
+   "source_ids": [
+    "H2"
+   ],
+   "ark": "6VB9-58Q2",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-WRB/images/i/1/image.jpg",
+   "same_image_as": [
+    "L1LP-74H_src2.jpg",
+    "GSFG-BCL_src2.jpg"
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "evidence_hungary/fs_sources/L1LP-74H_src1.jpg",
+   "description": "Hőgyész Jewish marriage register 1911, pp. 180-181, entries 84-86; entry 84 = Lajos Jusztusz & Friderika Friedenthal",
+   "source_ids": [
+    "H3"
+   ],
+   "ark": "6VBM-J5DL",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-74H/images/i/1/image.jpg",
+   "same_image_as": [
+    "GSFG-BCL_src1.jpg",
+    "GGP4-SLG_src0.jpg",
+    "GGP4-9SX_src0.jpg",
+    "L1LP-3B4_src1.jpg"
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "evidence_hungary/fs_sources/L1LP-74H_src0.jpg",
+   "description": "Budapest civil marriage register 1940, entries 1643-1645; entry 1644 = Ferenc Jusztusz & Etelka Billitzer",
+   "source_ids": [
+    "H4"
+   ],
+   "ark": "6YBD-6YV9",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-74H/images/i/0/image.jpg",
+   "same_image_as": [
+    "GSFG-BCL_src0.jpg",
+    "L1LP-6Y2_src0.jpg"
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "evidence_hungary/fs_sources/L1LP-WTM_src0.jpg",
+   "description": "Pécs civil birth register 1918, p. 24, entries 121-126; entry 124 = József Jusztusz",
+   "source_ids": [
+    "H10"
+   ],
+   "ark": "6JB9-C8MY",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-WTM/images/i/0/image.jpg"
+  },
+  {
+   "id": "A5",
+   "file": "evidence_hungary/fs_sources/L1LP-3B4_src0.jpg",
+   "description": "Kecskemét civil death register 1913, p. 272, entries 1027-1029; entry 1028 = Rafael Friedenthal",
+   "source_ids": [
+    "H5"
+   ],
+   "ark": "6JSZ-WBD4",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-3B4/images/i/0/image.jpg"
+  },
+  {
+   "id": "A6",
+   "file": "evidence_hungary/fs_sources/L1LG-VHY_src2.jpg",
+   "description": "Kecskemét civil marriage register 1902, entry 344 = Ignác Friedenthal & Matilda Berger",
+   "source_ids": [
+    "H6"
+   ],
+   "ark": null,
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LG-VHY/images/i/2/image.jpg"
+  },
+  {
+   "id": "A7",
+   "file": "evidence_hungary/fs_sources/L1LP-3B4_src2.jpg",
+   "description": "Budapest civil death register 1927, entry 90 = Taubmann Zoltánné née Adolfine Rubin",
+   "source_ids": [
+    "H7"
+   ],
+   "ark": "6XSF-5QV1",
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-3B4/images/i/2/image.jpg"
+  },
+  {
+   "id": "A8",
+   "file": "evidence_hungary/fs_sources/L1LP-9WD_src1.jpg",
+   "description": "Budapest civil death register 1921, p. 203, entry 1202 = Benedek Goitein",
+   "source_ids": [
+    "H8"
+   ],
+   "ark": null,
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-9WD/images/i/1/image.jpg",
+   "same_image_as": [
+    "L1LP-W2V_src1.jpg"
+   ]
+  },
+  {
+   "id": "A9",
+   "file": "evidence_hungary/fs_sources/L1LG-B9M_src2.jpg",
+   "description": "U.S. passenger list, Queen Elizabeth, arrived New York 25 Sep 1956; line 11 Bano Gabor; line 12 Bano Gruner A.",
+   "source_ids": [
+    "H9"
+   ],
+   "ark": null,
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LG-B9M/images/i/2/image.jpg"
+  },
+  {
+   "id": "A10",
+   "file": "evidence_hungary/fs_sources/GSS5-GL8_probe0.jpg",
+   "description": "'Házasulási anyakönyv' 1882, p. 125; entry 2 Goitein Ignácz (father Goitein Salamon)",
+   "source_ids": [
+    "H11"
+   ],
+   "ark": null,
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GSS5-GL8/images/i/0/image.jpg"
+  },
+  {
+   "id": "A11",
+   "file": "evidence_hungary/fs_sources/GSS5-GL8_probe1.jpg",
+   "description": "Budapest civil death register 1945, p. 130, entry 780 = Goitein Farkas",
+   "source_ids": [
+    "H12"
+   ],
+   "ark": null,
+   "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GSS5-GL8/images/i/1/image.jpg"
+  },
+  {
+   "id": "A12",
+   "file": "evidence_hungary/crops/",
+   "description": "25 readable full-resolution crops of the entries above (named 1913_birth_Hogyesz_e45_*, 1911_marriage_Hogyesz_e84_*, 1940_marriage_Budapest_e1644_*, 1918_birth_Pecs_e124_*, 1913_death_Kecskemet_e1028_*, 1902_marriage_Kecskemet_e344_*, 1927_death_BudapestDamjanich_e90_*, 1921_death_Budapest_e1202_*)",
+   "source_ids": [
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6",
+    "H7",
+    "H8",
+    "H10"
+   ]
+  },
+  {
+   "id": "A13",
+   "file": "evidence_hungary/fs_tree/",
+   "description": "Raw JSON snapshots of public FamilySearch profiles plus _graph_summary.json",
+   "source_ids": [
+    "H1"
+   ]
+  },
+  {
+   "id": "A14",
+   "file": "evidence_hungary/fs_sources/_manifest.json",
+   "description": "Download manifest (URL, ark title, bytes) of all FamilySearch source images",
+   "source_ids": [
+    "H1"
+   ]
+  }
+ ],
+ "proposed_people": [
+  {
+   "id": "P_GEORGE",
+   "name": "György (George Robert) Justus / Jusztusz",
+   "name_variants": [
+    "Jusztusz György",
+    "George Justus",
+    "George R. Justus",
+    "George Robert Justus"
+   ],
+   "gender": "male",
+   "birth": {
+    "date": "1913-08-14",
+    "date_registered": "1913-08-20",
+    "place": "Hőgyész, Tolna, Hungary",
+    "religion": "izr. (Israelite)",
+    "evidence": "Hőgyész civil birth register 1913 entry 45"
+   },
+   "death": {
+    "date": "1995-08-30",
+    "place": "Federal Way, King, Washington, USA",
+    "confidence": "medium (obituary/biography and tree; not re-verified in this pass)"
+   },
+   "parents": [
+    "P_LAJOS",
+    "P_FRIDA"
+   ],
+   "siblings": [
+    "P_FERENC",
+    "P_JOSZEF",
+    "P_JANOS"
+   ],
+   "spouses": [
+    "Madeleine (Magda) Schönberger (per dossier S6, S8; not re-examined here)"
+   ],
+   "confidence": "high (birth and parentage); parentage now PROVED by original birth entry, not merely probable",
+   "evidence": [
+    {
+     "source_id": "H2",
+     "quote": "Folyó szám 45.; bejegyzés ideje: 1913. aug. 20.; születés ideje: 1913. aug. 14.; gyermek: György, fiú, izr.; szülők: Jusztusz Lajos, bérkocsis; Friedenthal Friderika; lakhely Hőgyész; életkor 23 / 22",
+     "note": "Original register image read in crops; father signed as declarant."
+    },
+    {
+     "source_id": "H1",
+     "quote": "George Justus, 1913-08-14 to 1995-08-30, birth Hőgyész; profile L1LP-WRB",
+     "note": "Tree also lists the 1913 birth entry (6VB9-58Q2) as George's source."
+    }
+   ]
+  },
+  {
+   "id": "P_LAJOS",
+   "name": "Lajos Jusztusz / Justus",
+   "name_variants": [
+    "Jusztus Lajos",
+    "Jusztusz Lajos",
+    "Lajos Justus",
+    "Louis Justus (SS-5 transcript, dossier S7)"
+   ],
+   "gender": "male",
+   "birth": {
+    "date": "1889-09-20",
+    "alt_date": "1889-09-12",
+    "place": "Hőgyész, Tolna, Hungary",
+    "confidence": "medium-high for 20 September (1911 marriage entry; OFB and Geni snippets); 12 September per Yad Vashem and FamilySearch tree; birth register not yet seen"
+   },
+   "death": {
+    "date": "1944 (exact date not stated)",
+    "place": "Auschwitz, Poland",
+    "confidence": "high for the testimony's report"
+   },
+   "occupations": [
+    {
+     "value": "bérkocsis (cabman/coachman)",
+     "date": "1911, 1913",
+     "source_ids": [
+      "H3",
+      "H2"
+     ]
+    },
+    {
+     "value": "gőzmalmi főügyelő (?) (steam-mill supervisor?)",
+     "date": "1918",
+     "source_ids": [
+      "H10"
+     ],
+     "confidence": "medium (reading uncertain)"
+    }
+   ],
+   "residences": [
+    {
+     "place": "Hőgyész",
+     "date": "1889-1913",
+     "source_ids": [
+      "H2",
+      "H3"
+     ]
+    },
+    {
+     "place": "Pécs, pécsváradi országút 54",
+     "date": "1918",
+     "source_ids": [
+      "H10"
+     ]
+    },
+    {
+     "place": "Budapest IV, Rákóczi út 40 (as witness; see caveat)",
+     "date": "1940",
+     "source_ids": [
+      "H4"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "place": "Harc, Tolna",
+     "date": "before and during WWII (1944)",
+     "source_ids": [
+      "Y1",
+      "Y2"
+     ]
+    }
+   ],
+   "parents": [
+    "P_MORICZ",
+    "P_NINA"
+   ],
+   "spouses": [
+    "P_FRIDA"
+   ],
+   "children": [
+    "P_GEORGE",
+    "P_FERENC",
+    "P_JOSZEF",
+    "P_JANOS"
+   ],
+   "confidence": "high for identity and for parents (1911 marriage entry)",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "Jusztusz Lajos, bérkocsis, izr., szül. 1889. szept. 20., lak. Hőgyész; szülei: Jusztusz Móricz, Guthmann Nina",
+     "note": "Hőgyész 1911 marriage entry 84."
+    },
+    {
+     "source_id": "Y1",
+     "quote": "Lajos Justus was born in Hőgyész, Hungary, 1889 to Mor and Regina. He was married to Friderica. ... lived in Harc ... murdered in the Shoah. Place of death: Auschwitz, Poland.",
+     "note": "Page of Testimony, submitter Janos Justus, son; DOB field 12/09/1889; age 55."
+    },
+    {
+     "source_id": "C8",
+     "quote": "Fader: Lajos JUSTUS ✶ 20.09.1889 in Hőgyész, Tolnau, Ungarn † 1944 in Auschwitz, Polen",
+     "note": "Search-result snippet of online-ofb.de Hőgyész; not read directly."
+    }
+   ]
+  },
+  {
+   "id": "P_FRIDA",
+   "name": "Friderika 'Frida' Friedenthal (Mrs Lajos Jusztusz)",
+   "name_variants": [
+    "Friedenthal Friderika",
+    "Friedenthal Frida",
+    "Frederika Friedenthal",
+    "Friderica Justus née Fridenthal/Fridental",
+    "Frida Jusztusz"
+   ],
+   "gender": "female",
+   "birth": {
+    "date": "1889-05-03",
+    "alt_date": "1889-05-01",
+    "place": "Mucsi, Tolna, Hungary (per Yad Vashem and tree; not stated in marriage entry)",
+    "confidence": "medium (3 May from 1911 marriage entry; 1 May from Yad Vashem and tree)"
+   },
+   "death": {
+    "date": "1944 (Yad Vashem: death 08/07/1944 in Hőgyész-cluster testimony; monument entry says 1944 only)",
+    "place": "Auschwitz, Poland",
+    "confidence": "high for the testimony's report"
+   },
+   "occupations": [
+    {
+     "value": "háztartásbeli (housewife) per tree; not read in an original record"
+    }
+   ],
+   "residences": [
+    {
+     "place": "Hőgyész",
+     "date": "1911-1913",
+     "source_ids": [
+      "H3",
+      "H2"
+     ]
+    },
+    {
+     "place": "Pécs, pécsváradi országút 54",
+     "date": "1918",
+     "source_ids": [
+      "H10"
+     ]
+    },
+    {
+     "place": "Harc, Tolna",
+     "date": "before and during WWII",
+     "source_ids": [
+      "Y1",
+      "Y2"
+     ]
+    }
+   ],
+   "parents": [
+    "P_RAFAEL",
+    "P_VERONA"
+   ],
+   "spouses": [
+    "P_LAJOS"
+   ],
+   "children": [
+    "P_GEORGE",
+    "P_FERENC",
+    "P_JOSZEF",
+    "P_JANOS"
+   ],
+   "siblings_probable": [
+    "P_IGNAC",
+    "P_ADOLFINE",
+    "P_GABOR"
+   ],
+   "confidence": "high for parentage and marriage; high for the testimony's report of her death",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "Friedenthal Friderika, izr., szül. 1889. máj. 3., lak. Hőgyész; szülei: Friedenthal Rafael, Goitein Verona. Aláírás: Friedenthal Frida.",
+     "note": "Hőgyész 1911 marriage entry 84."
+    },
+    {
+     "source_id": "Y2",
+     "quote": "Friderica Justus nee Fridenthal was born in Mucsi, Hungary, 1889. She was married to Lajos. ... lived in Harc ... murdered in the Shoah. Place of death: Auschwitz, Poland.",
+     "note": "DOB field 01/05/1889; age 55; submitter Janos Justus, son."
+    },
+    {
+     "source_id": "Y4",
+     "quote": "Frida Jusztusz nee Friedenthal was born, 1893. ... Spouse's First Name Lajos ... Date of Death 1944 ... Source Collection: Photographs of the main monument to the Jews of Hungary who perished, 1941-1945",
+     "note": "Birth year 1893 conflicts with other sources."
+    }
+   ]
+  },
+  {
+   "id": "P_FERENC",
+   "name": "Ferenc Jusztusz / Justus",
+   "name_variants": [
+    "Jusztusz Ferenc",
+    "Jusztus Ferenc",
+    "Ferentz Jusztusz",
+    "Ferencz Jusztusz"
+   ],
+   "gender": "male",
+   "birth": {
+    "date": "1915-03-19",
+    "place": "Hőgyész, Tolna, Hungary",
+    "confidence": "high (Yad Vashem mother's name; 1940 marriage entry gives exact date/place; tree)"
+   },
+   "death": {
+    "date": "2003-11-21",
+    "place": "Budapest, Hungary",
+    "confidence": "low-medium (FamilySearch tree only in this pass; 2003 death not independently verified)"
+   },
+   "occupations": [
+    {
+     "value": "építési rajzoló (construction draftsman)",
+     "date": "1940",
+     "source_ids": [
+      "H4"
+     ]
+    },
+    {
+     "value": "builder",
+     "date": "1945-46",
+     "source_ids": [
+      "Y7"
+     ]
+    },
+    {
+     "value": "forced labour serviceman, Unit 101/52 TMSZ",
+     "date": "1944",
+     "source_ids": [
+      "Y6"
+     ]
+    }
+   ],
+   "spouses": [
+    "Etelka Billitzer (b. 1916-08-02 Debrecen; m. 1940-12-17 Budapest)"
+   ],
+   "parents": [
+    "P_LAJOS",
+    "P_FRIDA"
+   ],
+   "confidence": "high for birth, marriage and parentage; high for survival per DEGOB card; survival vs 'missing' conflict noted",
+   "evidence": [
+    {
+     "source_id": "H4",
+     "quote": "Jusztusz Ferenc, építési rajzoló, izr., szül. Hőgyész (Tolna m.) 1915. marc. 19., lak. Budapest IV. Rákóczi út 60.; szülei: Jusztusz Lajos, Friedenthal Frida",
+     "note": "Budapest 1940 civil marriage entry 1644."
+    },
+    {
+     "source_id": "Y6",
+     "quote": "Date of Birth 19/03/1915; Place of Birth Hőgyész, Hungary; Mother's First Name Frida; Mother's Maiden Name Friedenthal; ... Unit: 101/52 TMSZ; ... Status According to Source missing",
+     "note": "Item 5287725."
+    },
+    {
+     "source_id": "Y7",
+     "quote": "Jusztusz Ferencz, Date of Birth 1915, Place of Birth Hőgyész, Hungary, Mother's First Name Frida, Profession Builder, Status survived",
+     "note": "Item 7491654, DEGOB survivor card file."
+    }
+   ]
+  },
+  {
+   "id": "P_JOSZEF",
+   "name": "József Jusztusz / Justus",
+   "name_variants": [
+    "Jusztusz József",
+    "Josef Justus"
+   ],
+   "gender": "male",
+   "birth": {
+    "date": "1918-02-10",
+    "place": "Pécs, Baranya, Hungary",
+    "address": "Pécs, pécsváradi országút 54",
+    "confidence": "high (original birth entry 124)"
+   },
+   "death": {
+    "date": "1976-07-28",
+    "place": "Haifa, Israel",
+    "confidence": "low-medium (FamilySearch tree only)"
+   },
+   "spouses": [
+    "Erzsébet (b. 1920-01-30, d. 1988-08-25; m. 1938-11-13 Budapest; per tree only)"
+   ],
+   "parents": [
+    "P_LAJOS",
+    "P_FRIDA"
+   ],
+   "confidence": "high for birth and parentage",
+   "evidence": [
+    {
+     "source_id": "H10",
+     "quote": "Folyó szám 124.; bejegyzés 1918. febr. 27.; születés 1918. febr. 10.; gyermek József, fiú, izr.; szülők Jusztusz Lajos (gőzmalmi főügyelő?), Friedenthal Friderika; Pécs, pécsváradi országút 54.; életkor 28 / 28",
+     "note": "Pécs civil birth register 1918 entry 124."
+    }
+   ]
+  },
+  {
+   "id": "P_JANOS",
+   "name": "János (Janos, 'Jano') Justus",
+   "name_variants": [
+    "Jusztusz János",
+    "Janos Iustus",
+    "Jano Justus"
+   ],
+   "gender": "male",
+   "birth": {
+    "date": "1920-03-01",
+    "place": "Pécs (Pécsi járás), Baranya, Hungary",
+    "confidence": "medium (FamilySearch tree; Yad Vashem does not give date/place; public biographies say Hungary; not found in an original register in this pass)"
+   },
+   "death": {
+    "date": "2013-06-10",
+    "place": "São Paulo, Brazil",
+    "burial": "Cemitério Israelita do Butantã, São Paulo",
+    "confidence": "high (press, tree)"
+   },
+   "occupations": [
+    {
+     "value": "civil engineer / construction entrepreneur in São Paulo (press)"
+    }
+   ],
+   "spouses": [
+    "Lídia Weisz (b. 1920-05-17 Eger, d. 2005-05-27 São Paulo)"
+   ],
+   "parents": [
+    "P_LAJOS",
+    "P_FRIDA"
+   ],
+   "confidence": "high for parentage and survival; medium for exact birth date/place",
+   "evidence": [
+    {
+     "source_id": "Y1",
+     "quote": "Submitter Name Janos Justus; Relationship to Victim Son",
+     "note": "Submitted Pages of Testimony for both parents."
+    },
+    {
+     "source_id": "Y5",
+     "quote": "Janos Iustus ... Father's First Name Lajos ... Mother's First Name Friderica ... Permanent Place of Residence Harc, Tolna, Hungary ... Post War Location Brazil ... Status According to Source alive post war",
+     "note": "Item 15931682."
+    },
+    {
+     "source_id": "C6",
+     "quote": "Jano faleceu dentro de sua casa no bairro do Morumbi, em São Paulo ... O velório começou ... no Cemitério Israelita do Butantã ... Jano veio da Hungria para o Brasil com a mulher, Lídia, após a Segunda Guerra Mundial.",
+     "note": "UOL, 11 Jun 2013."
+    }
+   ]
+  },
+  {
+   "id": "P_MORICZ",
+   "name": "Móricz Jusztusz",
+   "name_variants": [
+    "Mor (per Yad Vashem testimony)",
+    "Móricz Jusztusz (tree)"
+   ],
+   "gender": "male",
+   "parents": [],
+   "spouses": [
+    "P_NINA"
+   ],
+   "children": [
+    "P_LAJOS"
+   ],
+   "confidence": "high that he is named as Lajos's father in Lajos's 1911 marriage entry; dates, parents and other children unknown",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "szüleinek családi és utóneve: Jusztusz Móricz, Guthmann Nina",
+     "note": "Hőgyész 1911 marriage entry 84."
+    },
+    {
+     "source_id": "Y1",
+     "quote": "Father's First Name Mor",
+     "note": "Conflict; see conflicts."
+    }
+   ]
+  },
+  {
+   "id": "P_NINA",
+   "name": "Nina Guthmann",
+   "name_variants": [
+    "Guthmann Nina"
+   ],
+   "gender": "female",
+   "parents": [],
+   "spouses": [
+    "P_MORICZ"
+   ],
+   "children": [
+    "P_LAJOS"
+   ],
+   "confidence": "high that she is named as Lajos's mother in his 1911 marriage entry; own family unknown",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "szüleinek családi és utóneve: Jusztusz Móricz, Guthmann Nina",
+     "note": "Hőgyész 1911 marriage entry 84."
+    }
+   ]
+  },
+  {
+   "id": "P_RAFAEL",
+   "name": "Rafael Friedenthal",
+   "name_variants": [
+    "Friedenthal Rafael"
+   ],
+   "gender": "male",
+   "birth": {
+    "date": "about 1836",
+    "place": "unknown (Hőgyész per OFB/tree not verified)",
+    "basis": "age 77 at death 15 Nov 1913"
+   },
+   "death": {
+    "date": "1913-11-15",
+    "date_registered": "1913-11-16",
+    "place": "Kecskemét, Bács-Kiskun, Hungary",
+    "address": "Kecskemét V. Kurucz körút (?) 9.",
+    "confidence": "high"
+   },
+   "occupations": [
+    {
+     "value": "szatócs (grocer)",
+     "place": "Mucsi",
+     "date": "1902",
+     "source_ids": [
+      "H6"
+     ]
+    },
+    {
+     "value": "kereskedő (merchant), 'v. ö.' (retired/former)",
+     "place": "Kecskemét",
+     "date": "1911-1913",
+     "source_ids": [
+      "H5",
+      "H3"
+     ]
+    }
+   ],
+   "parents": [
+    "P_LAJOS_FRIEDENTHAL",
+    "P_ROZA_MANDEL"
+   ],
+   "spouses": [
+    "P_NATALIA",
+    "P_VERONA"
+   ],
+   "children": [
+    "P_FRIDA",
+    "P_IGNAC",
+    "P_GABOR (probable; per tree and 1956 passenger list)"
+   ],
+   "confidence": "high for death, wife and parents; medium for identity as father of Ignác; tree-only for children list beyond Friderika/Gabor",
+   "evidence": [
+    {
+     "source_id": "H5",
+     "quote": "Friedenthal Rafael, v. ö. kereskedő ..., Kecskemét ...; izr.; 77 éves; felesége: Goitein Verona; szülei: néhai Friedenthal Lajos, néhai Mandel Róza",
+     "note": "Kecskemét 1913 death entry 1028."
+    },
+    {
+     "source_id": "H3",
+     "quote": "szülei: Friedenthal Rafael, Goitein Verona",
+     "note": "Names him as Friderika's father in her 1911 marriage entry."
+    },
+    {
+     "source_id": "H6",
+     "quote": "szülője: Friedenthal Rafael, szatócs, Mucsi, Tolna megye",
+     "note": "Names him as father of Ignác in Ignác's 1902 Kecskemét marriage entry."
+    }
+   ]
+  },
+  {
+   "id": "P_VERONA",
+   "name": "Verona (Veronika) Goitein (Mrs Rafael Friedenthal)",
+   "name_variants": [
+    "Goitein Verona",
+    "Goitein Veronika",
+    "Friedenthal Verona"
+   ],
+   "gender": "female",
+   "birth": {
+    "date": "about 1840",
+    "place": "Hőgyész, Tolna, Hungary",
+    "confidence": "low-medium (FamilySearch tree only)"
+   },
+   "death": {
+    "date": "1920",
+    "place": "Kecskemét, Bács-Kiskun, Hungary",
+    "confidence": "low-medium (FamilySearch tree only; age 79 in tree; not seen in a register here)"
+   },
+   "parents": [
+    "P_HERMANN_GOITEIN (probable to high)"
+   ],
+   "parents_named": "Hermann (Zvi Hirsch / Ármin) Goitein and Sarolta/Szoli Teller (per tree; corroborated indirectly by her brother Benedek's 1921 death entry naming his parents 'Goitein Ármin' and 'Teller Sarolta')",
+   "spouses": [
+    "P_ADOLF_RUBIN",
+    "P_RAFAEL"
+   ],
+   "children": [
+    "P_ADOLFINE",
+    "P_FRIDA",
+    "P_GABOR (probable)"
+   ],
+   "confidence": "high that she was wife of Rafael and mother of Friderika (1911 marriage entry; 1913 death entry of Rafael); medium-high for being daughter of Hermann Goitein and Sarolta Teller; tree claims of earlier Rubin marriage corroborated by Adolfine's 1927 death entry",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "szülei: Friedenthal Rafael, Goitein Verona",
+     "note": "1911 marriage entry 84."
+    },
+    {
+     "source_id": "H5",
+     "quote": "felesége: Goitein Verona",
+     "note": "Kecskemét 1913 death entry 1028."
+    },
+    {
+     "source_id": "H7",
+     "quote": "néhai Rubin Adolf, néhai Goitein Veronika",
+     "note": "Parents named in 1927 Budapest death entry 90 of Adolfine (Rubin) Taubmann."
+    },
+    {
+     "source_id": "H8",
+     "quote": "néhai Goitein Ármin, néhai Teller Sarolta",
+     "note": "Parents named in 1921 Budapest death entry 1202 of Benedek Goitein."
+    }
+   ]
+  },
+  {
+   "id": "P_HERMANN_GOITEIN",
+   "name": "Hermann (Zvi Hirsch, Ármin) Goitein, rabbi of Hőgyész",
+   "name_variants": [
+    "Zvi Hirsch Goitein",
+    "Hirsch (Hermann) Goitein",
+    "Goitein Ármin"
+   ],
+   "gender": "male",
+   "birth": {
+    "date": "1805",
+    "place": "Hőgyész",
+    "confidence": "medium-high (Wikipedia/JewishEncyclopedia; tree says 1800)"
+   },
+   "death": {
+    "date": "1859-07-24 or 1860",
+    "place": "Hőgyész",
+    "confidence": "medium (sources differ: 1859 vs 1860; tree says 1859)"
+   },
+   "occupations": [
+    {
+     "value": "rabbi of Hőgyész (from 1841/42)"
+    }
+   ],
+   "parents": [
+    "Baruch Bendit Goitein (rabbi of Hőgyész, c. 1770-1839/1842; per encyclopedia)"
+   ],
+   "spouses": [
+    "P_SAROLTA_TELLER"
+   ],
+   "children_probable": [
+    "Verona Goitein (P_VERONA)",
+    "Elijahu Menahem Goitein (1837-1902, successor as rabbi)",
+    "Gabor Goitein (1848-1883, rabbi in Karlsruhe)",
+    "Benedek Goitein (1843?-1921, watchmaker)",
+    "others (tree lists Salomon b. 1826, Amalia 1841-1917, Ahron, Bluma)"
+   ],
+   "confidence": "medium-high (documented historical figure; direct fatherhood of Verona rests on tree plus indirect naming evidence)",
+   "evidence": [
+    {
+     "source_id": "C5",
+     "quote": "Zvi Hirsch (Hermann) Goitein (1805-1860) ... verheiratet mit Szoli Teller (1815-1895)",
+     "note": "German Wikipedia Goitein (Familie)."
+    },
+    {
+     "source_id": "H8",
+     "quote": "néhai Goitein Ármin, néhai Teller Sarolta",
+     "note": "Parents named in Benedek Goitein's 1921 death entry."
+    }
+   ]
+  },
+  {
+   "id": "P_SAROLTA_TELLER",
+   "name": "Sarolta (Szoli) Teller (Mrs Hermann Goitein)",
+   "name_variants": [
+    "Teller Sarolta",
+    "Szoli Teller"
+   ],
+   "gender": "female",
+   "birth": {
+    "date": "1815 (Wikipedia) or 1812 (tree)",
+    "place": "unknown"
+   },
+   "death": {
+    "date": "1895 (Wikipedia) or 1854 (tree)",
+    "place": "unknown"
+   },
+   "spouses": [
+    "P_HERMANN_GOITEIN"
+   ],
+   "confidence": "medium (conflicting dates)",
+   "evidence": [
+    {
+     "source_id": "C5",
+     "quote": "verheiratet mit Szoli Teller (1815-1895)"
+    },
+    {
+     "source_id": "H8",
+     "quote": "néhai Teller Sarolta"
+    }
+   ]
+  },
+  {
+   "id": "P_LAJOS_FRIEDENTHAL",
+   "name": "Lajos Friedenthal",
+   "gender": "male",
+   "death": {
+    "place": "unknown",
+    "date": "before 1913"
+   },
+   "children": [
+    "P_RAFAEL"
+   ],
+   "confidence": "high that he is named as Rafael's father in Rafael's 1913 death entry; nothing else known",
+   "evidence": [
+    {
+     "source_id": "H5",
+     "quote": "néhai Friedenthal Lajos"
+    }
+   ]
+  },
+  {
+   "id": "P_ROZA_MANDEL",
+   "name": "Róza Mandel (Mrs Lajos Friedenthal)",
+   "gender": "female",
+   "death": {
+    "date": "before 1913"
+   },
+   "children": [
+    "P_RAFAEL"
+   ],
+   "confidence": "high that she is named as Rafael's mother in his 1913 death entry; nothing else known",
+   "evidence": [
+    {
+     "source_id": "H5",
+     "quote": "néhai Mandel Róza"
+    }
+   ]
+  },
+  {
+   "id": "P_NATALIA",
+   "name": "Natália Braun (Mrs Rafael Friedenthal, first wife)",
+   "name_variants": [
+    "Braun Natália",
+    "written possibly 'Natolin'"
+   ],
+   "gender": "female",
+   "death": {
+    "date": "before 1902"
+   },
+   "spouses": [
+    "P_RAFAEL"
+   ],
+   "children": [
+    "P_IGNAC"
+   ],
+   "confidence": "medium-high (named as the late wife of Rafael Friedenthal in Ignác's 1902 marriage entry; first name reading uncertain)",
+   "evidence": [
+    {
+     "source_id": "H6",
+     "quote": "néhai Friedenthal Rafaelné született Braun Natália (?)"
+    }
+   ]
+  },
+  {
+   "id": "P_IGNAC",
+   "name": "Ignác Friedenthal",
+   "gender": "male",
+   "birth": {
+    "date": "1875-07-25",
+    "place": "Bátaszék, Tolna, Hungary",
+    "confidence": "high"
+   },
+   "occupation": "szatócs (grocer), Kecskemét (1902)",
+   "residence": "Kecskemét, Szolnoki hegy (?) 111. (1902)",
+   "spouses": [
+    "Matilda Berger (b. 1880-10-09 Bánfalva (?), Békés m.; parents Sámuel Berger and …)"
+   ],
+   "parents": [
+    "P_RAFAEL",
+    "P_NATALIA"
+   ],
+   "confidence": "high for his own details; medium-high that he is Frederika's half-brother (probable identification of his father Rafael with Frederika's father)",
+   "evidence": [
+    {
+     "source_id": "H6",
+     "quote": "Friedenthal Ignác, szatócs, izr., szül. Bátaszék, Tolna megye, 1875. évi július hó 25.; atyja Friedenthal Rafael, szatócs, Mucsi; anyja néhai Friedenthal Rafaelné született Braun Natália (?)",
+     "note": "Kecskemét 1902 marriage entry 344."
+    }
+   ]
+  },
+  {
+   "id": "P_ADOLFINE",
+   "name": "Adolfine Rubin (Mrs Zoltán Taubmann)",
+   "name_variants": [
+    "Rubin Adolfin",
+    "Taubmann Zoltánné",
+    "Adolfine Rubin"
+   ],
+   "gender": "female",
+   "birth": {
+    "date": "about 1871",
+    "place": "Kecskemét (per entry; tree says Bonyhád)",
+    "confidence": "medium-low"
+   },
+   "death": {
+    "date": "1927-01-07",
+    "place": "Budapest (register: Budapest VI district)",
+    "confidence": "high"
+   },
+   "spouses": [
+    "Zoltán Taubmann"
+   ],
+   "parents": [
+    "P_ADOLF_RUBIN",
+    "P_VERONA"
+   ],
+   "confidence": "high for death and parents; high that she is Frederika's maternal half-sister",
+   "evidence": [
+    {
+     "source_id": "H7",
+     "quote": "Taubmann Zoltánné, Rubin Adolfin, ... 56 éves, izr.; férje Taubmann Zoltán; szülei néhai Rubin Adolf, néhai Goitein Veronika",
+     "note": "Budapest 1927 death entry 90."
+    }
+   ]
+  },
+  {
+   "id": "P_ADOLF_RUBIN",
+   "name": "Adolf Rubin",
+   "gender": "male",
+   "birth": {
+    "date": "about 1834 (tree)",
+    "confidence": "low"
+   },
+   "death": {
+    "date": "by 1880 (tree says 1880)",
+    "confidence": "medium"
+   },
+   "spouses": [
+    "P_VERONA"
+   ],
+   "children": [
+    "P_ADOLFINE"
+   ],
+   "confidence": "medium-high (named as Adolfine's father in 1927; as Verona's first husband via tree and Adolfine's Rubin surname)",
+   "evidence": [
+    {
+     "source_id": "H7",
+     "quote": "néhai Rubin Adolf",
+     "note": "Father of Adolfine; mother Goitein Veronika."
+    },
+    {
+     "source_id": "H1",
+     "quote": "Adolf Rubin 1834-1880; marriage 31 Mar 1868 Hőgyész to Verona Goitein; daughter Adolfine Rubin 1871-1927",
+     "note": "Tree only for the marriage."
+    }
+   ]
+  },
+  {
+   "id": "P_BENEDEK",
+   "name": "Benedek Goitein",
+   "gender": "male",
+   "birth": {
+    "date": "1843-08-22 (tree)",
+    "confidence": "low"
+   },
+   "death": {
+    "date": "1921-08-06",
+    "place": "Budapest",
+    "confidence": "high"
+   },
+   "occupation": "órasműves (watchmaker/clockmaker)",
+   "residence": "Budapest VII, Murányi u. 30 (1921)",
+   "spouses": [
+    "Netti Goitein"
+   ],
+   "parents": [
+    "P_HERMANN_GOITEIN",
+    "P_SAROLTA_TELLER"
+   ],
+   "confidence": "high for death and parents' names; medium-high for being Verona's brother",
+   "evidence": [
+    {
+     "source_id": "H8",
+     "quote": "Goitein Benedek, órasműves, izr., Budapest VII. Murányi u. 30.; 73 éves; felesége Goitein Netti; szülei néhai Goitein Ármin, néhai Teller Sarolta",
+     "note": "Budapest 1921 death entry 1202; age 73 conflicts with tree birth year 1843."
+    }
+   ]
+  },
+  {
+   "id": "P_GABOR",
+   "name": "Gábor Friedenthal Bano",
+   "name_variants": [
+    "Bano Gabor",
+    "Gabor Friedenthal Bano"
+   ],
+   "gender": "male",
+   "birth": {
+    "date": "1888-08-22 (tree)",
+    "place": "Hungary (passenger list: 'HUNGARY')",
+    "confidence": "medium-low (date tree only; birth country on 1956 list)"
+   },
+   "arrival": "1956-09-25 New York, s.s. Queen Elizabeth from Southampton (20 Sep 1956); address 540 Park Avenue, New York 21, N.Y.; travelled with 'Bano Gruner A.'",
+   "parents": [
+    "P_RAFAEL",
+    "P_VERONA"
+   ],
+   "confidence": "medium (tree says son of Rafael and Verona; 1956 passenger list proves a 'Bano Gabor' born Hungary, identity only probable)",
+   "evidence": [
+    {
+     "source_id": "H9",
+     "quote": "BANO GABOR / 540 PARK AVENUE, NEW YORK 21, N.Y. / 523991 / HUNGARY; BANO GRUNER A. / ADDRESS AS ABOVE / 523339 / HUNGARY",
+     "note": "Line 11-12 of Queen Elizabeth passenger list."
+    },
+    {
+     "source_id": "H1",
+     "quote": "Gabor Friedenthal Bano, 1888-1964, child of Rafael Friedenthal and Verona Goitein",
+     "note": "Tree only (unpublished profile L1LG-B9M)."
+    }
+   ]
+  },
+  {
+   "id": "P_ELIZABETH_M_FRIEDENTHAL",
+   "name": "Children of Rafael and Verona per tree (not individually checked)",
+   "value": [
+    "Herman Ermanno Friedenthal (b. 1881-03-11 Bátaszék per tree)",
+    "Helen Friedenthal (b. c. 1882 per tree)",
+    "Helena Friedenthal (1887-1919, Preston, England per tree)",
+    "Gabor Friedenthal Bano (b. 1888-08-22 per tree; see P_GABOR)"
+   ],
+   "confidence": "low (tree only, except Gabor's 1956 arrival)",
+   "evidence": [
+    {
+     "source_id": "H1",
+     "quote": "sibling list on profile GSFG-BCL"
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "R1",
+   "type": "parent-child",
+   "from": "P_LAJOS",
+   "to": "P_GEORGE",
+   "confidence": "high (proved)",
+   "evidence": [
+    {
+     "source_id": "H2",
+     "quote": "szülők: Jusztusz Lajos, Friedenthal Friderika"
+    },
+    {
+     "source_id": "H4",
+     "quote": "Jusztus Lajos as father of Ferenc"
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "parent-child",
+   "from": "P_FRIDA",
+   "to": "P_GEORGE",
+   "confidence": "high (proved)",
+   "evidence": [
+    {
+     "source_id": "H2",
+     "quote": "szülők: Jusztusz Lajos, Friedenthal Friderika"
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "type": "spouses",
+   "from": "P_LAJOS",
+   "to": "P_FRIDA",
+   "confidence": "high (proved)",
+   "date": "1911-11-03",
+   "place": "Hőgyész",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "Hőgyész 1911. nov. 3.; Jusztusz Lajos és Friedenthal Friderika"
+    }
+   ]
+  },
+  {
+   "id": "R4",
+   "type": "parent-child",
+   "from": "P_LAJOS",
+   "to": "P_FERENC",
+   "confidence": "high (proved)",
+   "evidence": [
+    {
+     "source_id": "H4",
+     "quote": "Jusztusz Ferenc szülei: Jusztusz Lajos, Friedenthal Frida"
+    },
+    {
+     "source_id": "Y6",
+     "quote": "Ferentz Jusztusz b. 19/03/1915 Hőgyész; mother Frida, maiden name Friedenthal"
+    }
+   ]
+  },
+  {
+   "id": "R5",
+   "type": "parent-child",
+   "from": "P_FRIDA",
+   "to": "P_FERENC",
+   "confidence": "high (proved)",
+   "evidence": [
+    {
+     "source_id": "H4",
+     "quote": "szülei: Jusztusz Lajos, Friedenthal Frida"
+    },
+    {
+     "source_id": "Y6",
+     "quote": "Mother's Maiden Name Friedenthal"
+    }
+   ]
+  },
+  {
+   "id": "R6",
+   "type": "parent-child",
+   "from": "P_LAJOS",
+   "to": "P_JOSZEF",
+   "confidence": "high (proved)",
+   "evidence": [
+    {
+     "source_id": "H10",
+     "quote": "szülők: Jusztusz Lajos, Friedenthal Friderika"
+    }
+   ]
+  },
+  {
+   "id": "R7",
+   "type": "parent-child",
+   "from": "P_FRIDA",
+   "to": "P_JOSZEF",
+   "confidence": "high (proved)",
+   "evidence": [
+    {
+     "source_id": "H10",
+     "quote": "szülők: Jusztusz Lajos, Friedenthal Friderika"
+    }
+   ]
+  },
+  {
+   "id": "R8",
+   "type": "parent-child",
+   "from": "P_LAJOS",
+   "to": "P_JANOS",
+   "confidence": "high (Yad Vashem testimony of father and son; both Pages of Testimony submitted by Janos as son)",
+   "evidence": [
+    {
+     "source_id": "Y1",
+     "quote": "Submitter Name Janos Justus; Relationship to Victim Son"
+    },
+    {
+     "source_id": "Y5",
+     "quote": "Father's First Name Lajos; Mother's First Name Friderica"
+    }
+   ]
+  },
+  {
+   "id": "R9",
+   "type": "parent-child",
+   "from": "P_FRIDA",
+   "to": "P_JANOS",
+   "confidence": "high (same)",
+   "evidence": [
+    {
+     "source_id": "Y2",
+     "quote": "Submitter Name Janos Justus; Relationship to Victim Son"
+    }
+   ]
+  },
+  {
+   "id": "R10",
+   "type": "parent-child",
+   "from": "P_MORICZ",
+   "to": "P_LAJOS",
+   "confidence": "high (named in Lajos's own marriage entry)",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "Jusztusz Móricz"
+    }
+   ]
+  },
+  {
+   "id": "R11",
+   "type": "parent-child",
+   "from": "P_NINA",
+   "to": "P_LAJOS",
+   "confidence": "high (same)",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "Guthmann Nina"
+    }
+   ]
+  },
+  {
+   "id": "R12",
+   "type": "spouses",
+   "from": "P_MORICZ",
+   "to": "P_NINA",
+   "confidence": "medium-high (named together as Lajos's parents; marriage itself not seen)",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "Jusztusz Móricz, Guthmann Nina"
+    }
+   ]
+  },
+  {
+   "id": "R13",
+   "type": "parent-child",
+   "from": "P_RAFAEL",
+   "to": "P_FRIDA",
+   "confidence": "high (proved)",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "Friedenthal Rafael"
+    }
+   ]
+  },
+  {
+   "id": "R14",
+   "type": "parent-child",
+   "from": "P_VERONA",
+   "to": "P_FRIDA",
+   "confidence": "high (proved)",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "Goitein Verona"
+    }
+   ]
+  },
+  {
+   "id": "R15",
+   "type": "spouses",
+   "from": "P_RAFAEL",
+   "to": "P_VERONA",
+   "confidence": "high (named as spouses in 1913 death entry and as parents in 1911 marriage entry; marriage record itself not yet seen)",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "Friedenthal Rafael, Goitein Verona"
+    },
+    {
+     "source_id": "H5",
+     "quote": "felesége: Goitein Verona"
+    }
+   ]
+  },
+  {
+   "id": "R16",
+   "type": "parent-child",
+   "from": "P_LAJOS_FRIEDENTHAL",
+   "to": "P_RAFAEL",
+   "confidence": "high (named in Rafael's death entry)",
+   "evidence": [
+    {
+     "source_id": "H5",
+     "quote": "néhai Friedenthal Lajos"
+    }
+   ]
+  },
+  {
+   "id": "R17",
+   "type": "parent-child",
+   "from": "P_ROZA_MANDEL",
+   "to": "P_RAFAEL",
+   "confidence": "high (named in Rafael's death entry)",
+   "evidence": [
+    {
+     "source_id": "H5",
+     "quote": "néhai Mandel Róza"
+    }
+   ]
+  },
+  {
+   "id": "R18",
+   "type": "spouses",
+   "from": "P_LAJOS_FRIEDENTHAL",
+   "to": "P_ROZA_MANDEL",
+   "confidence": "medium-high (named together as Rafael's parents)",
+   "evidence": [
+    {
+     "source_id": "H5",
+     "quote": "néhai Friedenthal Lajos, néhai Mandel Róza"
+    }
+   ]
+  },
+  {
+   "id": "R19",
+   "type": "parent-child",
+   "from": "P_HERMANN_GOITEIN",
+   "to": "P_VERONA",
+   "confidence": "medium-high (tree; supported indirectly by Goitein-Teller naming in brother Benedek's death entry and by Goitein family historiography; no record naming Verona as their daughter seen yet)",
+   "evidence": [
+    {
+     "source_id": "H1",
+     "quote": "Verona Goitein 1840-1920, parents Herman Goitein and Sarolta Teller"
+    },
+    {
+     "source_id": "H8",
+     "quote": "néhai Goitein Ármin, néhai Teller Sarolta"
+    },
+    {
+     "source_id": "C5",
+     "quote": "Zvi Hirsch (Hermann) Goitein ... Szoli Teller"
+    }
+   ]
+  },
+  {
+   "id": "R20",
+   "type": "parent-child",
+   "from": "P_HERMANN_GOITEIN",
+   "to": "P_BENEDEK",
+   "confidence": "high (death entry names parents Goitein Ármin and Teller Sarolta; date 6 Aug 1921 matches tree)",
+   "evidence": [
+    {
+     "source_id": "H8",
+     "quote": "néhai Goitein Ármin, néhai Teller Sarolta"
+    }
+   ]
+  },
+  {
+   "id": "R21",
+   "type": "spouses",
+   "from": "P_HERMANN_GOITEIN",
+   "to": "P_SAROLTA_TELLER",
+   "confidence": "medium-high (Wikipedia and tree; death entry of son)",
+   "evidence": [
+    {
+     "source_id": "C5",
+     "quote": "verheiratet mit Szoli Teller"
+    },
+    {
+     "source_id": "H8",
+     "quote": "Goitein Ármin, Teller Sarolta"
+    }
+   ]
+  },
+  {
+   "id": "R22",
+   "type": "spouses",
+   "from": "P_RAFAEL",
+   "to": "P_NATALIA",
+   "confidence": "medium-high (Ignác's 1902 marriage entry identifies his mother as Rafael's late wife née Braun; marriage date not seen)",
+   "evidence": [
+    {
+     "source_id": "H6",
+     "quote": "néhai Friedenthal Rafaelné született Braun Natália (?)"
+    }
+   ]
+  },
+  {
+   "id": "R23",
+   "type": "parent-child",
+   "from": "P_RAFAEL",
+   "to": "P_IGNAC",
+   "confidence": "medium-high (probable; father named Rafael Friedenthal, szatócs, Mucsi in Ignác's 1902 marriage entry)",
+   "evidence": [
+    {
+     "source_id": "H6",
+     "quote": "atyja: Friedenthal Rafael, szatócs, Mucsi, Tolna megye"
+    }
+   ]
+  },
+  {
+   "id": "R24",
+   "type": "parent-child",
+   "from": "P_NATALIA",
+   "to": "P_IGNAC",
+   "confidence": "medium-high (same record)",
+   "evidence": [
+    {
+     "source_id": "H6",
+     "quote": "néhai Friedenthal Rafaelné született Braun Natália (?)"
+    }
+   ]
+  },
+  {
+   "id": "R25",
+   "type": "spouses",
+   "from": "P_VERONA",
+   "to": "P_ADOLF_RUBIN",
+   "confidence": "medium-high (daughter Adolfine's 1927 death entry names parents Adolf Rubin and Veronika Goitein; tree gives marriage 31 Mar 1868 Hőgyész, not seen)",
+   "evidence": [
+    {
+     "source_id": "H7",
+     "quote": "néhai Rubin Adolf, néhai Goitein Veronika"
+    },
+    {
+     "source_id": "H1",
+     "quote": "Adolf Rubin and Verona Goitein, marriage 31 MAR 1868 Hőgyész"
+    }
+   ]
+  },
+  {
+   "id": "R26",
+   "type": "parent-child",
+   "from": "P_ADOLF_RUBIN",
+   "to": "P_ADOLFINE",
+   "confidence": "high (named in her death entry)",
+   "evidence": [
+    {
+     "source_id": "H7",
+     "quote": "néhai Rubin Adolf"
+    }
+   ]
+  },
+  {
+   "id": "R27",
+   "type": "parent-child",
+   "from": "P_VERONA",
+   "to": "P_ADOLFINE",
+   "confidence": "high (named in her death entry)",
+   "evidence": [
+    {
+     "source_id": "H7",
+     "quote": "néhai Goitein Veronika"
+    }
+   ]
+  },
+  {
+   "id": "R28",
+   "type": "spouses",
+   "from": "P_ADOLFINE",
+   "to": "Zoltán Taubmann",
+   "confidence": "high (her death entry names her Taubmann Zoltánné and husband Taubmann Zoltán)",
+   "evidence": [
+    {
+     "source_id": "H7",
+     "quote": "Taubmann Zoltánné ... férje Taubmann Zoltán"
+    }
+   ]
+  },
+  {
+   "id": "R29",
+   "type": "parent-child",
+   "from": "P_RAFAEL",
+   "to": "P_GABOR",
+   "confidence": "medium (tree; 1956 passenger list of 'Bano Gabor' born Hungary)",
+   "evidence": [
+    {
+     "source_id": "H1",
+     "quote": "Gabor Friedenthal Bano 1888-1964, child of Rafael Friedenthal and Verona Goitein"
+    },
+    {
+     "source_id": "H9",
+     "quote": "BANO GABOR ... 523991 ... HUNGARY"
+    }
+   ]
+  },
+  {
+   "id": "R30",
+   "type": "parent-child",
+   "from": "P_VERONA",
+   "to": "P_GABOR",
+   "confidence": "medium (same)",
+   "evidence": [
+    {
+     "source_id": "H1",
+     "quote": "Gabor Friedenthal Bano 1888-1964, child of Rafael Friedenthal and Verona Goitein"
+    }
+   ]
+  },
+  {
+   "id": "R31",
+   "type": "parent-child",
+   "from": "P_VERONA",
+   "to": "P_BENEDEK",
+   "confidence": "medium-high (inferred: same parents' names; tree sibling link)",
+   "evidence": [
+    {
+     "source_id": "H8",
+     "quote": "szülei: néhai Goitein Ármin, néhai Teller Sarolta"
+    },
+    {
+     "source_id": "H1",
+     "quote": "Benedek Goitein 1843-1921 listed as child of Herman Goitein and Sarolta Teller; sibling of Verona"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "subject": "George Robert Justus",
+   "predicate": "birth and parentage (original civil entry)",
+   "value": {
+    "date": "1913-08-14",
+    "registered": "1913-08-20",
+    "entry": "Hőgyész civil birth register 1913 no. 45",
+    "name": "György",
+    "sex": "male",
+    "religion": "izr.",
+    "father": "Jusztusz Lajos, bérkocsis, age 23",
+    "mother": "Friedenthal Friderika, age 22",
+    "residence": "Hőgyész",
+    "declarant": "Jusztusz Lajos p.h. (father)",
+    "registrar": "Nogel János p.h."
+   },
+   "confidence": "high",
+   "evidence": [
+    {
+     "source_id": "H2"
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "subject": "Lajos Jusztusz and Friderika Friedenthal",
+   "predicate": "marriage",
+   "value": {
+    "date": "1911-11-03",
+    "place": "Hőgyész",
+    "entry": "Hőgyész Jewish marriage register 1911 no. 84",
+    "groom": "Jusztusz Lajos, bérkocsis, izr., b. 20 Sep 1889, of Hőgyész",
+    "groom_parents": [
+     "Jusztusz Móricz",
+     "Guthmann Nina"
+    ],
+    "bride": "Friedenthal Friderika, izr., b. 3 May 1889, of Hőgyész",
+    "bride_parents": [
+     "Friedenthal Rafael",
+     "Goitein Verona"
+    ],
+    "bride_signature": "Friedenthal Frida",
+    "witnesses": [
+     "Sarankó Gáspár (?) of Hőgyész",
+     "Friedmann Mór of Hőgyész"
+    ]
+   },
+   "confidence": "high",
+   "evidence": [
+    {
+     "source_id": "H3"
+    }
+   ]
+  },
+  {
+   "id": "F3",
+   "subject": "Lajos Justus",
+   "predicate": "parents (resolves conflict)",
+   "value": [
+    "Móricz Jusztusz",
+    "Nina Guthmann"
+   ],
+   "confidence": "high (per his own 1911 marriage entry)",
+   "evidence": [
+    {
+     "source_id": "H3",
+     "quote": "Jusztusz Móricz, Guthmann Nina"
+    }
+   ],
+   "notes": "Yad Vashem testimony says Mor and Regina; treated as conflicting memory. See conflicts."
+  },
+  {
+   "id": "F4",
+   "subject": "Lajos Justus",
+   "predicate": "birth date",
+   "value": {
+    "per_marriage_entry": "1889-09-20",
+    "per_yad_vashem": "1889-09-12",
+    "per_tree": "1889-09-12",
+    "per_ofb_snippet": "1889-09-20"
+   },
+   "confidence": "medium-high for 20 September; unresolved until birth register seen",
+   "evidence": [
+    {
+     "source_id": "H3"
+    },
+    {
+     "source_id": "Y1"
+    },
+    {
+     "source_id": "C8"
+    }
+   ]
+  },
+  {
+   "id": "F5",
+   "subject": "Friderika Friedenthal",
+   "predicate": "birth date",
+   "value": {
+    "per_marriage_entry": "1889-05-03",
+    "per_yad_vashem": "1889-05-01",
+    "per_tree": "1889-05-01"
+   },
+   "confidence": "unresolved (conflict of two days)",
+   "evidence": [
+    {
+     "source_id": "H3"
+    },
+    {
+     "source_id": "Y2"
+    }
+   ]
+  },
+  {
+   "id": "F6",
+   "subject": "Rafael Friedenthal",
+   "predicate": "death and parents",
+   "value": {
+    "died": "1913-11-15",
+    "registered": "1913-11-16",
+    "place": "Kecskemét",
+    "entry": "Kecskemét civil death register 1913 no. 1028",
+    "age": 77,
+    "religion": "izr.",
+    "occupation": "v. ö. kereskedő (retired merchant)",
+    "wife": "Goitein Verona",
+    "parents": [
+     "néhai Friedenthal Lajos",
+     "néhai Mandel Róza"
+    ]
+   },
+   "confidence": "high",
+   "evidence": [
+    {
+     "source_id": "H5"
+    }
+   ]
+  },
+  {
+   "id": "F7",
+   "subject": "Ignác Friedenthal",
+   "predicate": "birth, parentage, marriage, occupation",
+   "value": {
+    "born": "1875-07-25 Bátaszék",
+    "occupation": "szatócs (grocer)",
+    "married": "1902-11-04 Kecskemét (entry 344)",
+    "bride": "Berger Matilda, b. 1880-10-09 Bánfalva (?)",
+    "parents": [
+     "Friedenthal Rafael, szatócs of Mucsi",
+     "néhai Friedenthal Rafaelné née Braun Natália (?)"
+    ]
+   },
+   "confidence": "high for the entry; medium-high for being half-brother of Friderika",
+   "evidence": [
+    {
+     "source_id": "H6"
+    }
+   ]
+  },
+  {
+   "id": "F8",
+   "subject": "Adolfine Rubin (Taubmann Zoltánné)",
+   "predicate": "death, parents, spouse",
+   "value": {
+    "died": "1927-01-07",
+    "place": "Budapest",
+    "entry": "Budapest civil death register 1927 no. 90",
+    "age": 56,
+    "religion": "izr.",
+    "husband": "Taubmann Zoltán",
+    "parents": [
+     "néhai Rubin Adolf",
+     "néhai Goitein Veronika"
+    ]
+   },
+   "confidence": "high",
+   "evidence": [
+    {
+     "source_id": "H7"
+    }
+   ]
+  },
+  {
+   "id": "F9",
+   "subject": "Benedek Goitein",
+   "predicate": "death, parents, occupation",
+   "value": {
+    "died": "1921-08-06",
+    "place": "Budapest",
+    "entry": "Budapest civil death register 1921 no. 1202",
+    "occupation": "órasműves (watchmaker)",
+    "address": "Budapest VII, Murányi u. 30",
+    "age": 73,
+    "wife": "Goitein Netti",
+    "parents": [
+     "néhai Goitein Ármin",
+     "néhai Teller Sarolta"
+    ]
+   },
+   "confidence": "high for entry; medium-high for brother of Verona",
+   "evidence": [
+    {
+     "source_id": "H8"
+    }
+   ]
+  },
+  {
+   "id": "F10",
+   "subject": "Ferenc Jusztusz",
+   "predicate": "marriage and parentage",
+   "value": {
+    "date": "1940-12-17",
+    "place": "Budapest",
+    "entry": "Budapest civil marriage register 1940 no. 1644",
+    "groom": "Jusztusz Ferenc, építési rajzoló, izr., b. Hőgyész 1915-03-19, of Budapest IV Rákóczi út 60",
+    "groom_parents": [
+     "Jusztusz Lajos",
+     "Friedenthal Frida"
+    ],
+    "bride": "Billitzer Etelka, izr., b. Debrecen 1916-08-02",
+    "bride_parents": [
+     "Billitzer Jónás (?)",
+     "Krausz Julianna"
+    ],
+    "witnesses": [
+     "Jusztusz Lajos, Budapest IV Rákóczi út 40",
+     "Billitzer Dezső"
+    ]
+   },
+   "confidence": "high for names/dates; medium for addresses and second witness signature",
+   "evidence": [
+    {
+     "source_id": "H4"
+    }
+   ]
+  },
+  {
+   "id": "F11",
+   "subject": "József Jusztusz",
+   "predicate": "birth and parentage",
+   "value": {
+    "born": "1918-02-10",
+    "registered": "1918-02-27",
+    "place": "Pécs, pécsváradi országút 54",
+    "entry": "Pécs civil birth register 1918 no. 124",
+    "parents": "Jusztusz Lajos (gőzmalmi főügyelő?), Friedenthal Friderika",
+    "ages": "28 / 28"
+   },
+   "confidence": "high (occupation word medium)",
+   "evidence": [
+    {
+     "source_id": "H10"
+    }
+   ]
+  },
+  {
+   "id": "F12",
+   "subject": "Ferenc Jusztusz",
+   "predicate": "wartime labour service and survival",
+   "value": {
+    "unit": "101/52 TMSZ",
+    "status_nevek": "missing",
+    "status_degob": "survived as builder",
+    "mother": "Frida née Friedenthal",
+    "photo_record": "Yad Vashem Hall of Names photo 14069703"
+   },
+   "confidence": "high for record contents; conflict missing vs survived",
+   "evidence": [
+    {
+     "source_id": "Y6"
+    },
+    {
+     "source_id": "Y7"
+    },
+    {
+     "source_id": "Y8"
+    }
+   ]
+  },
+  {
+   "id": "F13",
+   "subject": "Janos Justus",
+   "predicate": "survival and post-war location",
+   "value": {
+    "residence_prewar": "Harc, Tolna",
+    "parents": [
+     "Lajos",
+     "Friderica"
+    ],
+    "status": "alive post war",
+    "post_war_location": "Brazil",
+    "death": "2013-06-10 São Paulo (press/tree)"
+   },
+   "confidence": "high",
+   "evidence": [
+    {
+     "source_id": "Y5"
+    },
+    {
+     "source_id": "C6"
+    }
+   ]
+  },
+  {
+   "id": "F14",
+   "subject": "Gabor Friedenthal Bano",
+   "predicate": "arrival in New York",
+   "value": {
+    "date": "1956-09-25",
+    "port": "New York",
+    "ship": "Queen Elizabeth",
+    "embarked": "Southampton 1956-09-20",
+    "line": "11, Bano Gabor, 540 Park Avenue, New York 21, N.Y., passport 523991, born HUNGARY",
+    "companion": "line 12 Bano Gruner A., same address, passport 523339, born HUNGARY"
+   },
+   "confidence": "high for the list; medium for identity",
+   "evidence": [
+    {
+     "source_id": "H9"
+    }
+   ]
+  },
+  {
+   "id": "F15",
+   "subject": "Hőgyész Jewish community",
+   "predicate": "institutional context",
+   "value": {
+    "status_1929": "orthodox anyahitközség, 284 souls",
+    "registrar_rabbi": "Goitein Salamon",
+    "1885-86_registration_district": "no. 165 Hőgyész, registrar 'Goiten E. M.'",
+    "district_towns_incl": "Mucsi, Csibrák, Dúzs, Kalaznó, Kéty, Medina, Mirga, Felső-Nána, Kis-Tormás, Varsád",
+    "pre-1895_registers": "births 1841-1895, marriages 1842-1895, deaths 1842-1895 (MILEV inventory)"
+   },
+   "confidence": "high (printed reference works/inventory)",
+   "evidence": [
+    {
+     "source_id": "C1"
+    },
+    {
+     "source_id": "C2"
+    },
+    {
+     "source_id": "C3"
+    }
+   ]
+  },
+  {
+   "id": "F16",
+   "subject": "Tolna county Jews, 1944",
+   "predicate": "ghetto and deportation",
+   "value": {
+    "ghettos": "eight centres incl. Hőgyész (for the Simontornya district)",
+    "Harc": "among smaller Jewish communities listed in MNL Tolna rolls 166-168, 171",
+    "deportation": "early July 1944 via Kaposvár entrainment centre to Auschwitz",
+    "arrival_at_Auschwitz": "4,790 Tolna Jews on 9 July 1944"
+   },
+   "confidence": "high (Braham)",
+   "evidence": [
+    {
+     "source_id": "C4"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "E1",
+   "type": "birth",
+   "date": "1913-08-14",
+   "place": "Hőgyész, Tolna, Hungary",
+   "people": [
+    "P_GEORGE"
+   ],
+   "details": "entry 45, registered 1913-08-20; parents Jusztusz Lajos (bérkocsis, 23) and Friedenthal Friderika (22); declarant father",
+   "source_ids": [
+    "H2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "E2",
+   "type": "marriage",
+   "date": "1911-11-03",
+   "place": "Hőgyész, Tolna, Hungary",
+   "people": [
+    "P_LAJOS",
+    "P_FRIDA"
+   ],
+   "details": "entry 84; groom Jusztusz Lajos (b. 20 Sep 1889), parents Jusztusz Móricz and Guthmann Nina; bride Friedenthal Friderika (b. 3 May 1889), parents Friedenthal Rafael and Goitein Verona",
+   "source_ids": [
+    "H3"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "E3",
+   "type": "birth",
+   "date": "1915-03-19",
+   "place": "Hőgyész, Tolna, Hungary",
+   "people": [
+    "P_FERENC"
+   ],
+   "details": "date and place from his 1940 marriage entry and Yad Vashem labour-battalion record; original 1915 birth entry not yet seen",
+   "source_ids": [
+    "H4",
+    "Y6"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "E4",
+   "type": "marriage",
+   "date": "1940-12-17",
+   "place": "Budapest",
+   "people": [
+    "P_FERENC",
+    "Etelka Billitzer"
+   ],
+   "details": "entry 1644; parents Jusztusz Lajos and Friedenthal Frida; witnesses Jusztusz Lajos (Rákóczi út 40) and Billitzer Dezső",
+   "source_ids": [
+    "H4"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "E5",
+   "type": "birth",
+   "date": "1918-02-10",
+   "place": "Pécs, pécsváradi országút 54",
+   "people": [
+    "P_JOSZEF"
+   ],
+   "details": "entry 124; parents Jusztusz Lajos and Friedenthal Friderika, both 28",
+   "source_ids": [
+    "H10"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "E6",
+   "type": "birth",
+   "date": "1920-03-01",
+   "place": "Pécs (Pécsi járás), Hungary",
+   "people": [
+    "P_JANOS"
+   ],
+   "details": "FamilySearch tree and press; not in an original register reviewed here",
+   "source_ids": [
+    "H1",
+    "C6"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "E7",
+   "type": "death",
+   "date": "1913-11-15",
+   "place": "Kecskemét",
+   "people": [
+    "P_RAFAEL"
+   ],
+   "details": "entry 1028; age 77; wife Goitein Verona; parents néhai Friedenthal Lajos and néhai Mandel Róza",
+   "source_ids": [
+    "H5"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "E8",
+   "type": "marriage",
+   "date": "1902-11-04",
+   "place": "Kecskemét",
+   "people": [
+    "P_IGNAC",
+    "Matilda Berger"
+   ],
+   "details": "entry 344; groom b. 1875-07-25 Bátaszék, grocer; father Friedenthal Rafael (szatócs, Mucsi); mother late née Braun Natália",
+   "source_ids": [
+    "H6"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "E9",
+   "type": "death",
+   "date": "1927-01-07",
+   "place": "Budapest",
+   "people": [
+    "P_ADOLFINE"
+   ],
+   "details": "entry 90; Taubmann Zoltánné née Rubin Adolfin, 56; parents néhai Rubin Adolf and néhai Goitein Veronika",
+   "source_ids": [
+    "H7"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "E10",
+   "type": "death",
+   "date": "1921-08-06",
+   "place": "Budapest",
+   "people": [
+    "P_BENEDEK"
+   ],
+   "details": "entry 1202; watchmaker, 73; wife Netti; parents néhai Goitein Ármin and néhai Teller Sarolta",
+   "source_ids": [
+    "H8"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "E11",
+   "type": "arrival",
+   "date": "1956-09-25",
+   "place": "New York, USA",
+   "people": [
+    "P_GABOR"
+   ],
+   "details": "s.s. Queen Elizabeth from Southampton; 'Bano Gabor' and 'Bano Gruner A.'",
+   "source_ids": [
+    "H9"
+   ],
+   "confidence": "high (list); medium (identity)"
+  },
+  {
+   "id": "E12",
+   "type": "death",
+   "date": "2013-06-10",
+   "place": "São Paulo, Brazil",
+   "people": [
+    "P_JANOS"
+   ],
+   "details": "buried Cemitério Israelita do Butantã; press reports",
+   "source_ids": [
+    "C6"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "E13",
+   "type": "deportation",
+   "date": "1944-07",
+   "place": "Hőgyész ghetto area / Kaposvár / Auschwitz",
+   "people": [
+    "P_LAJOS",
+    "P_FRIDA"
+   ],
+   "details": "Tolna county Jews concentrated in ghettos incl. Hőgyész (Simontornya district); deported early July 1944 via Kaposvár; transport arrived Auschwitz 9 July 1944; Lajos and Friderica of Harc recorded as murdered at Auschwitz (Yad Vashem); Hőgyész-cluster Pages of Testimony give death date 08/07/1944",
+   "source_ids": [
+    "C4",
+    "Y1",
+    "Y2"
+   ],
+   "confidence": "high for context and testimony; exact date/transport for Lajos and Friderica not documented in a name list yet"
+  },
+  {
+   "id": "E14",
+   "type": "death",
+   "date": "1944 (08/07/1944 per Hőgyész-cluster Pages of Testimony)",
+   "place": "Auschwitz",
+   "people": [
+    "P_LAJOS",
+    "P_FRIDA"
+   ],
+   "details": "Pages of Testimony by son Janos Justus; monument list entries 9330971/9330972",
+   "source_ids": [
+    "Y1",
+    "Y2",
+    "Y3",
+    "Y4"
+   ],
+   "confidence": "high for the testimony"
+  }
+ ],
+ "conflicts": [
+  {
+   "issue": "Lajos Justus birth date",
+   "accounts": [
+    {
+     "source_id": "H3",
+     "value": "1889-09-20 (marriage entry: 'szül. 1889. szept. 20.')"
+    },
+    {
+     "source_id": "Y1",
+     "value": "12/09/1889"
+    },
+    {
+     "source_id": "H1",
+     "value": "1889-09-12"
+    },
+    {
+     "source_id": "C8",
+     "value": "20.09.1889"
+    },
+    {
+     "source_id": "C7",
+     "value": "September 20, 1889"
+    }
+   ],
+   "status": "unresolved; 20 September better supported; decide from Hőgyész Jewish birth register 1889"
+  },
+  {
+   "issue": "Friderika Friedenthal birth date",
+   "accounts": [
+    {
+     "source_id": "H3",
+     "value": "1889-05-03 ('máj. 3.')"
+    },
+    {
+     "source_id": "Y2",
+     "value": "01/05/1889"
+    },
+    {
+     "source_id": "H1",
+     "value": "1889-05-01"
+    }
+   ],
+   "status": "unresolved; decide from birth register (Mucsi/Hőgyész district)"
+  },
+  {
+   "issue": "Frida Jusztusz birth year on monument list",
+   "accounts": [
+    {
+     "source_id": "Y4",
+     "value": "1893"
+    },
+    {
+     "source_id": "Y2",
+     "value": "1889"
+    },
+    {
+     "source_id": "H3",
+     "value": "1889"
+    }
+   ],
+   "status": "monument-list error probable; not treated as a real alternative"
+  },
+  {
+   "issue": "Parents of Lajos Justus",
+   "accounts": [
+    {
+     "source_id": "H3",
+     "value": "Jusztusz Móricz and Guthmann Nina (1911 marriage entry)"
+    },
+    {
+     "source_id": "Y1",
+     "value": "Mor and Regina (son's 1955 testimony)"
+    },
+    {
+     "source_id": "H1",
+     "value": "Móricz Jusztusz and Nina Guthmann"
+    }
+   ],
+   "status": "resolved in favour of Móricz Jusztusz and Nina Guthmann (contemporaneous record); 'Regina' unexplained, not merged"
+  },
+  {
+   "issue": "Ferenc Jusztusz fate",
+   "accounts": [
+    {
+     "source_id": "Y6",
+     "value": "missing (labour battalion list)"
+    },
+    {
+     "source_id": "Y7",
+     "value": "survived (DEGOB returned-survivors card)"
+    },
+    {
+     "source_id": "H1",
+     "value": "died 2003-11-21 Budapest"
+    }
+   ],
+   "status": "can be reconciled sequentially; 2003 death unverified here"
+  },
+  {
+   "issue": "Ferenc's 1940 marriage witness named Jusztusz Lajos vs signature apparently 'Jusztusz János'",
+   "accounts": [
+    {
+     "source_id": "H4",
+     "value": "column 7: Jusztusz Lajos, Budapest IV. Rákóczi út 40.; signature reads 'Jusztusz János p.k.'"
+    }
+   ],
+   "status": "unresolved; witness identification as Lajos is probable, signature not a clean match"
+  },
+  {
+   "issue": "Ignác Friedenthal's mother's given name",
+   "accounts": [
+    {
+     "source_id": "H6",
+     "value": "written as 'Natolin'/'Natália' Braun"
+    }
+   ],
+   "status": "probable Natália; reading uncertain"
+  },
+  {
+   "issue": "Dates of Hermann Goitein and Sarolta/Szoli Teller",
+   "accounts": [
+    {
+     "source_id": "H1",
+     "value": "Herman 1800-1859; Sarolta 1812-1854"
+    },
+    {
+     "source_id": "C5",
+     "value": "Zvi Hirsch (Hermann) 1805-1860; Szoli Teller 1815-1895"
+    },
+    {
+     "source_id": "C5b (Czech Wikipedia)",
+     "value": "Zvi Hirsch 1805-1859-07-24"
+    }
+   ],
+   "status": "unresolved; names consistent"
+  },
+  {
+   "issue": "Benedek Goitein age at death vs tree birth year",
+   "accounts": [
+    {
+     "source_id": "H8",
+     "value": "73 éves in 1921 (b. c. 1848)"
+    },
+    {
+     "source_id": "H1",
+     "value": "b. 1843-08-22"
+    }
+   ],
+   "status": "unresolved; identity still supported by exact death date and parents' names"
+  },
+  {
+   "issue": "Friderika's siblings",
+   "accounts": [
+    {
+     "source_id": "H1",
+     "value": "Herman Ermanno 1881, Helen c. 1882, Helena 1887-1919, Gabor 1888, Frederika 1889"
+    },
+    {
+     "source_id": "H9",
+     "value": "Bano Gabor arriving New York 1956"
+    }
+   ],
+   "status": "Gabor probable; others tree-only"
+  },
+  {
+   "issue": "Relationship of Hőgyész Jusztusz cluster and Károly/Margit/Agnes Friedenthal to the direct line",
+   "accounts": [
+    {
+     "source_id": "Y9-Y23",
+     "value": "Hőgyész Jusztusz households"
+    },
+    {
+     "source_id": "Y24,Y25,Y28",
+     "value": "Hőgyész Friedenthal household"
+    }
+   ],
+   "status": "not linked; probably related by surname/town, no record names a connecting person"
+  }
+ ],
+ "open_questions": [
+  "What does the Hőgyész Jewish birth register 1889 say for Lajos Jusztusz (20 vs 12 September; parents' ages, places, father's occupation)?",
+  "What does the birth register say for Frida Friedenthal in May 1889 (1 vs 3 May; place Mucsi?; Rafael's occupation and residence then)?",
+  "When and where did Móricz Jusztusz and Nina Guthmann marry, live and die, and who were their parents and other children (Lajos's siblings)?",
+  "Who were Rafael Friedenthal's and Verona Goitein's other children, and can Rafael's first marriage to Natália Braun and Verona's first marriage to Adolf Rubin be documented from the Hőgyész registers?",
+  "Can a record be found that names Verona Goitein explicitly as daughter of Hermann Goitein and Sarolta Teller (e.g. her birth entry c. 1840, or her death entry Kecskemét 1920)?",
+  "Where exactly did Lajos and Friderica live in Harc, and are they named on the 1944 Harc/Hőgyész ghetto list or the Kaposvár–Auschwitz transport list?",
+  "What do the Hebrew Pages of Testimony (Lajos, Friderica, Janos) say, who submitted the Janos 'alive postwar' page, and what address was given?",
+  "Do the Hőgyész Jusztusz households (Miksa & Erzsébet Beila, Hermann & Rachel, Teréz née Kohn, Béla son of Berta, Sándor of Budapest) connect to Móricz and Nina?",
+  "Is Károly Friedenthal of Hőgyész/Szekszárd related to Rafael's family (e.g. through Rafael's brothers)?",
+  "What is the 1950 handwritten note on Ferenc's 1940 Budapest marriage entry about, and what does the witness signature really say?",
+  "What is in the online-ofb.de Hőgyész family reports (ID I39988 onward) for JUSTUS, FRIEDENTHAL, GUTHMANN and GOITEIN, and which sources does the OFB cite?",
+  "Do George's Washington naturalization record and original SS-5 name his parents (independent of the 1913 birth entry)?"
+ ],
+ "unlinked_candidates": [
+  {
+   "group": "Hőgyész Jusztusz households (probably related; no proof)",
+   "members": [
+    {
+     "name": "Rachel Jusztusz",
+     "details": "b. 1877, widow of Hermann, Hőgyész, d. Auschwitz 08/07/1944",
+     "source_ids": [
+      "Y9"
+     ]
+    },
+    {
+     "name": "Miksa Jusztusz",
+     "details": "husband of Erzsébet Beila née Weiss (b. 1893); no own record seen",
+     "source_ids": [
+      "Y10"
+     ]
+    },
+    {
+     "name": "Erzsébet Beila Jusztusz née Weiss",
+     "details": "b. 1893, husband Miksa, Hőgyész ghetto, d. Auschwitz 08/07/1944",
+     "source_ids": [
+      "Y10"
+     ]
+    },
+    {
+     "name": "Teréz Jusztusz née Kohn",
+     "details": "mother of Imre Yaakov (b. 1902) and Imre (b. 1910); no own record seen",
+     "source_ids": [
+      "Y11",
+      "Y14"
+     ]
+    },
+    {
+     "name": "Imre Yaakov Jusztusz",
+     "details": "b. 1902 Hőgyész, wife Mária Miriam, disappeared in Boldyrevka, USSR",
+     "source_ids": [
+      "Y11"
+     ]
+    },
+    {
+     "name": "Mária Miriam Jusztusz",
+     "details": "b. 1905, d. Auschwitz 08/07/1944",
+     "source_ids": [
+      "Y12"
+     ]
+    },
+    {
+     "name": "Judit Jusztusz",
+     "details": "b. 1930, d. Auschwitz 08/07/1944",
+     "source_ids": [
+      "Y13"
+     ]
+    },
+    {
+     "name": "Imre Jusztusz",
+     "details": "b. 1910 Hőgyész, labour battalion (109/13 TMSZ), missing at Boldyrevka",
+     "source_ids": [
+      "Y14"
+     ]
+    },
+    {
+     "name": "Béla Jusztusz",
+     "details": "b. 1899 Hőgyész, mother Berta, tailor, survived, returned to Hőgyész; likely father of Edit and György",
+     "source_ids": [
+      "Y17",
+      "Y15",
+      "Y16"
+     ]
+    },
+    {
+     "name": "Beila Jusztusz",
+     "details": "mother of Edit (1931) and György (1929) per their Pages of Testimony; a 'Beila Jusztusz' b. 1908 Hőgyész appears as murdered PoT",
+     "source_ids": [
+      "Y15",
+      "Y16"
+     ]
+    },
+    {
+     "name": "György Jusztusz",
+     "details": "b. 1929 Hőgyész, son of Béla and Beila, d. Mauthausen 31/03/1945",
+     "source_ids": [
+      "Y15"
+     ]
+    },
+    {
+     "name": "Edit Jusztusz",
+     "details": "b. 1931 Hőgyész, daughter of Béla and Beila, d. Auschwitz 08/07/1944",
+     "source_ids": [
+      "Y16"
+     ]
+    },
+    {
+     "name": "Bella Jusztusz",
+     "details": "b. 13/01/1901, on 14 Aug 1944 Auschwitz-Stutthof transport",
+     "source_ids": [
+      "Y18"
+     ]
+    },
+    {
+     "name": "Terezia Jusztusz",
+     "details": "b. 11/04/1924 Hőgyész, on 14 Aug 1944 Auschwitz-Stutthof transport",
+     "source_ids": [
+      "Y19"
+     ]
+    },
+    {
+     "name": "Zsuzsanna Jusztusz",
+     "details": "b. 25/10/1922 Hőgyész, on 14 Aug 1944 Auschwitz-Stutthof transport",
+     "source_ids": [
+      "Y20"
+     ]
+    },
+    {
+     "name": "Sándor Jusztusz",
+     "details": "b. 22/02/1897, waiter, Budapest VII Garay u. 21/41, survived",
+     "source_ids": [
+      "Y21"
+     ]
+    },
+    {
+     "name": "Jenő Jusztusz",
+     "details": "b. 31/08/1900, rubber repairer, Budapest VII Murányi u. 31/12, survived",
+     "source_ids": [
+      "Y22"
+     ]
+    },
+    {
+     "name": "Győző Viktor Justus/Jusztusz",
+     "details": "b. 27/02/1928 Budapest, son of Sándor and Elisabet, dental technician, d. Mauthausen 1944",
+     "source_ids": [
+      "Y23"
+     ]
+    },
+    {
+     "name": "Tibor Jusztusz",
+     "details": "b. 1917 Budapest, Hungarian labour battalion victim (search list only)",
+     "source_ids": []
+    },
+    {
+     "name": "László Jusztusz",
+     "details": "b. 1903 Dombóvár, Hungarian labour battalion victim (search list only)",
+     "source_ids": []
+    },
+    {
+     "name": "György Jusztusz",
+     "details": "b. 1919 Pécs, Hungarian labour battalion victim (search list only)",
+     "source_ids": []
+    }
+   ],
+   "reason_not_linked": "No reviewed record names Lajos, Móricz or Nina as their kin; links must come from the Hőgyész registers or OFB."
+  },
+  {
+   "group": "Hőgyész/Szekszárd Friedenthal household (same surname and town; no proof)",
+   "members": [
+    {
+     "name": "Károly Friedenthal",
+     "details": "b. 1901 Kereki, mother Gizella, married, lived Szekszárd, survived",
+     "source_ids": [
+      "Y25"
+     ]
+    },
+    {
+     "name": "Margit Friedenthal née Gerofi",
+     "details": "b. 23/06/1900 Szekszárd, parents Lipót Gerofi and Janka née Weisz, husband Károly, lived Hőgyész, d. Auschwitz 07/07/1944",
+     "source_ids": [
+      "Y24"
+     ]
+    },
+    {
+     "name": "Agnes Friedenthal",
+     "details": "b. 1934 Hőgyész, murdered (search list only)",
+     "source_ids": [
+      "Y28"
+     ]
+    }
+   ],
+   "reason_not_linked": "Károly's birthplace Kereki and mother Gizella do not match Rafael's known children; relationship unknown."
+  },
+  {
+   "group": "Other same-surname or collateral names",
+   "members": [
+    {
+     "name": "György Justus/Jusztusz (1898-1944), composer, Budapest",
+     "details": "Yad Vashem PoT 'György Justus, 1898, Budapest, murdered'; Magyar Zsidó Lexikon 'Jusztusz György, zeneszerző, Budapest, 1898'",
+     "source_ids": [],
+     "note": "Not George (b. 1913); relation unknown."
+    },
+    {
+     "name": "Frida Fridental (b. 1885, Dombóvár, murdered, PoT); Jozsef Fodor Friedental (b. 21/03/1889, Kistarcsa, murdered); Izsak Friedenthal (b. 1893, Bonyhád); Aharon Shmuel Friedenthal (Bonyhád)",
+     "details": "Appeared in Yad Vashem 'Friedenthal' + Tolna search; not opened",
+     "source_ids": [],
+     "note": "Unrelated or unproved."
+    },
+    {
+     "name": "Goitein Ignácz (b. c. 1852; father Goitein Salamon) and Goitein Farkas (c. 1859-1945; parents Salamon Goitein and Netti Fischer)",
+     "details": "1882 marriage page and 1945 Budapest death entry attached to tree's Salomon Goitein (b. 1826)",
+     "source_ids": [
+      "H11",
+      "H12"
+     ],
+     "note": "Collateral Goitein line, probably nephew/grand-nephew of Verona; not needed for direct line."
+    },
+    {
+     "name": "Lidia Justus (née Weisz) Pages of Testimony submitters",
+     "details": "Submitted PoT for father Gyula Weisz and aunt Iren Stern; consistent with her being Janos's wife",
+     "source_ids": [
+      "Y26",
+      "Y27"
+     ],
+     "note": "Not a new person; corroborates Janos–Lidia marriage."
+    }
+   ]
+  }
+ ],
+ "search_log": [
+  {
+   "source": "FamilySearch public tree JSON",
+   "query": "profiles L1LP-74H, GSFG-BCL, L1LP-WRB, L1LP-6Y2, L1LP-WTM, L1LP-D5F, GGP4-SLG, GGP4-9SX, L1LP-3B4, GZ8R-VBW, L1LG-KRR",
+   "result": "positive; relationships, events, attached source image URLs and ark IDs",
+   "negatives": "404 for unpublished profiles L1LG-VHY, L1LG-52F, L1LP-36S, L1LG-B9M, GSFG-BTH"
+  },
+  {
+   "source": "FamilySearch published source images",
+   "query": "downloaded all attached images for the profiles; probed indices 0-3 for 16 related profiles",
+   "result": "positive: 11 distinct register images (see artifacts)",
+   "negatives": "403: George Washington naturalization (6ZRF-S1XC), Brazil civil records (6X8S-MTFX, WHTS-HSPZ, 6X8S-MTFK, KC6T-X3B); 404 for other probes (L1LP-7VM, 9WH8-KVW, L1LG-193, L1LG-K4Y, L1LG-6PN, L1LG-6RS, L1LG-KRR, L1LP-36S, L1LG-52F, GSFG-BTH)"
+  },
+  {
+   "source": "FamilySearch ark record pages",
+   "query": "familysearch.org/ark:/61903/1:1:6VB9-58Q2, 6YBD-6YV9",
+   "result": "negative (404/403 to scripted requests); index fields therefore taken from sourceList titles only"
+  },
+  {
+   "source": "Yad Vashem Collections",
+   "query": "last name Justus (YV synonym), pages 1-4 (113 results)",
+   "result": "positive: direct family items 1235279, 1724006, 16855450, 10264669, 9330971, 9330972; Hőgyész Jusztusz cluster; survivors"
+  },
+  {
+   "source": "Yad Vashem Collections",
+   "query": "place Harc (24 results, 8 shown)",
+   "result": "only Lajos, Friderica, Janos plus non-family Harc residents (Chaim Krojtaru, Imre(?) surname unknown, Lipót Levi Klein, Mosze Moszkowic, Pál Steiner)"
+  },
+  {
+   "source": "Yad Vashem Collections",
+   "query": "last name Friedenthal + place Tolna / Hőgyész / Kecskemét",
+   "result": "Tolna: Margit and Agnes Friedenthal (Hőgyész), Károly Friedenthal (survivor, Szekszárd); others Bonyhád/Dombóvár unlinked; Kecskemét: Nelli, 'first name unknown', Simon Friedenthal — not opened"
+  },
+  {
+   "source": "Yad Vashem Collections",
+   "query": "last name Goitein (238 results, page 1 reviewed)",
+   "result": "not linked; many Hungary Goiteins (Pécs, Szeged, Kecskemét, Kispest)"
+  },
+  {
+   "source": "Yad Vashem Collections",
+   "query": "last name Guthmann + place Tolna (75 results, page 1)",
+   "result": "negative for Hőgyész; names in Fadd, Decs, Bonyhád, Szekszárd"
+  },
+  {
+   "source": "Yad Vashem Collections",
+   "query": "'Results Regarding Data Submitters' tab for Justus",
+   "result": "5 items: Friderica Justus, Gyula Weisz, Iren Stern, Lajos Justus, Győző Viktor Jusztusz; submitters Lidia Justus (daughter/niece) and Elisabet Justus"
+  },
+  {
+   "source": "JewishGen Hungary Database",
+   "query": "POST /databases/searchjson.php surname Justus phonetic, region 00hungary",
+   "result": "negative: NOT_LOGGED_IN (login required); no account created"
+  },
+  {
+   "source": "Hungaricana MILEV_Anyakonyvek",
+   "query": "collection and view pages",
+   "result": "negative: 502/503/504/timeouts on 25 Dec 2026; retried several times"
+  },
+  {
+   "source": "MILEV register inventory PDF",
+   "query": "downloaded and searched for Tolna towns",
+   "result": "positive: Hőgyész births 1841-1895, marriages 1842-1895, deaths 1842-1895, mixed 1851-1894"
+  },
+  {
+   "source": "online-ofb.de Hőgyész",
+   "query": "direct GET",
+   "result": "negative: Anubis proof-of-work challenge page (not bypassed); another agent's browser session was open on famreport ID I39988; snippets via search engine only"
+  },
+  {
+   "source": "Geni",
+   "query": "Lajos Justus profile 6000000044210406682",
+   "result": "negative: page body empty via browser/fetch; search snippet only (birthdate 20 Sep 1889)"
+  },
+  {
+   "source": "MACSE",
+   "query": "macse.hu home",
+   "result": "negative: JavaScript cookie gate; not pursued; search-indexed MACSE page points to MNL/FamilySearch"
+  },
+  {
+   "source": "Web search",
+   "query": "various (see markdown section 7)",
+   "result": "positive: Braham chapter, MILEV PDF, Magyar Zsidó Lexikon data, German Wikipedia Goitein family, Brazilian press on Janos Justus; negative: no web page names Móricz Jusztusz, Nina Guthmann or Lajos's siblings"
+  },
+  {
+   "source": "Find a Grave / Arolsen / 1941 census / 1944 name lists",
+   "query": "not queried in this pass",
+   "result": "not done; listed in next steps"
+  }
+ ],
+ "next_steps_prioritized": [
+  "Hőgyész Jewish registers (MILEV/Hungaricana MILEV_Anyakonyvek when available, or FamilySearch Hungary Jewish Vital Records Index): Lajos birth Sep 1889; Frida birth May 1889; Rafael & Verona marriage 23 May 1880; Rafael & Natália Braun marriage; Adolf Rubin & Verona marriage 31 Mar 1868; Rafael birth c. 1836; Verona birth c. 1840; deaths of Móricz Jusztusz and Nina Guthmann (civil registers after 1895); siblings of Lajos.",
+  "Coordinate with the sibling browser session already on online-ofb.de Hőgyész (famreport ID I39988 = János JUSTUS) to capture the FULL Justus/Friedenthal/Guthmann/Goitein family reports and source list; the OFB snippet already shows Lajos ✶ 20.09.1889 Hőgyész † 1944 Auschwitz.",
+  "MNL Tolna County Archives / Hungaricana / HDKE: Harc Jewish residents' name lists (Braham cites rolls 166-168, 171), Hőgyész ghetto list, Kaposvár-Auschwitz transport list (early July 1944).",
+  "Yad Vashem: view/download the scanned Pages of Testimony images (1235279, 1724006, 15931682/16855450) for submitter details/address and Hebrew wording; open 'Beila Jusztusz 1908' PoT and Agnes Friedenthal item.",
+  "FamilySearch (logged-in catalog): Hőgyész civil deaths 1895-1915 for Móricz and Nina; the 1950 note on Budapest marriage entry 1644; Budapest/Pécs records for the 1920s-1940s.",
+  "Cemeteries/memorials: Kecskemét Jewish cemetery (Rafael 1913, Verona 1920), Hőgyész Jewish cemetery, Gabor Bano (New York) death/naturalization, Janos & Lidia Justus at Cemitério Israelita do Butantã.",
+  "US side (other researcher): George's Washington naturalization record (6ZRF-S1XC) and original SS-5 as an independent check of parents' names.",
+  "Do not merge Hőgyész Jusztusz cluster or Károly/Margit/Agnes Friedenthal until a connecting record names the link."
+ ]
+}

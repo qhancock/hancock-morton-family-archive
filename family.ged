@@ -116,12 +116,15 @@
 1 FAMS @F2@
 1 FAMS @F2@
 1 FAMS @F2@
-1 FAMS @F76@
+1 FAMS @F83@
 1 SOUR X05
 1 SOUR X06
 1 SOUR X11
 1 SOUR X22
 1 SOUR X24
+1 SOUR X89
+1 SOUR X90
+1 SOUR X92
 0 @12@ INDI
 1 NAME Peter George /Justus/
 1 SEX M
@@ -129,19 +132,33 @@
 1 SOUR X05
 1 SOUR X08
 1 SOUR X16
+1 SOUR X89
+1 SOUR X90
+1 SOUR X104
+1 SOUR X105
+1 SOUR X106
 0 @13@ INDI
 1 NAME Robert /Justus/
 1 SEX M
-1 NOTE Son of Madeleine and George Justus; brother of Marta and Peter; physician.
+1 NOTE Son of Madeleine and George Justus; brother of Marta and Peter; physician in Okanogan County, Washington.
 1 SOUR X05
 1 SOUR X06
+1 SOUR X90
+1 SOUR X104
 0 @14@ INDI
+1 NAME Roberto Luiz /Justus/
+1 SEX M
+1 NOTE Brazilian businessman and television presenter, born at São Paulo on 30 April 1955; publicly described as the son of Janos and Lídia Justus, Hungarian Jewish immigrants. If the Janos of São Paulo is Lajos and Friderika’s son, he is George’s nephew — a probable, not proved, link.
+1 SOUR X100
+1 SOUR X101
+1 SOUR X99
+0 @15@ INDI
 1 NAME Hannah /Morton/
 1 SEX F
 1 NOTE Youngest daughter of Dr. David G. Morton and Goldie Jakubowitz Morton; married Bill Martin; living as of September 2026.
 1 SOUR X31
 1 SOUR X18
-0 @15@ INDI
+0 @16@ INDI
 1 NAME Marian E. /Morton/
 1 SEX F
 1 BIRT
@@ -152,7 +169,7 @@
 1 NOTE Daughter of Dr. David G. Morton and Goldie Jakubowitz Morton; ten years old in the 1950 census; died of breast cancer in 1978.
 1 SOUR X31
 1 SOUR X18
-0 @16@ INDI
+0 @17@ INDI
 1 NAME Paul J /Boyer/
 1 SEX M
 1 BIRT
@@ -168,7 +185,7 @@
 1 SOUR S14
 1 SOUR S15
 1 SOUR S13
-0 @17@ INDI
+0 @18@ INDI
 1 NAME Mary Catherine /Nunnold/
 1 SEX F
 1 BIRT
@@ -183,7 +200,7 @@
 1 SOUR S14
 1 SOUR S08
 1 SOUR S09
-0 @18@ INDI
+0 @19@ INDI
 1 NAME Sidney A. /Hancock/
 1 SEX M
 1 BIRT
@@ -199,7 +216,7 @@
 1 SOUR X03
 1 SOUR X34
 1 SOUR X36
-0 @19@ INDI
+0 @20@ INDI
 1 NAME Violet May /Lipscombe/
 1 SEX F
 1 BIRT
@@ -219,35 +236,126 @@
 1 SOUR X58
 1 SOUR X62
 1 SOUR X68
-0 @20@ INDI
+0 @21@ INDI
 1 NAME Andrew Harry /Foldi/
 1 SEX M
 1 DEAT
 2 DATE 2007
 1 NOTE Opera singer and educator; husband of Marta Justus from 1977; stepfather of Gregory and Christopher Hancock.
-1 FAMS @F76@
+1 FAMS @F83@
 1 SOUR X05
 1 SOUR X24
-0 @21@ INDI
+0 @22@ INDI
+1 NAME Etelka /Billitzer/
+1 SEX F
+1 BIRT
+2 DATE 1916-08-02
+2 PLAC Debrecen, Hungary
+1 NOTE Born at Debrecen on 2 August 1916; married Ferenc Jusztus at Budapest on 17 December 1940; named in his Yad Vashem labour-battalion record as the wife of Ferencz Jusztusz.
+1 FAMS @F84@
+1 SOUR X111
+1 SOUR X119
+0 @23@ INDI
+1 NAME Ferenc /Justus/
+1 SEX M
+1 BIRT
+2 DATE 1915-03-19
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 2003-11-21
+2 PLAC Budapest, Hungary
+1 NOTE Construction draftsman (építési rajzoló); son of Lajos Jusztus and Frida Friedenthal; married Etelka Billitzer in Budapest in 1940; labour-battalion serviceman listed missing, then recorded as a DEGOB survivor; said to have died in Budapest in 2003.
+1 FAMS @F84@
+1 SOUR X111
+1 SOUR X119
+1 SOUR X102
+1 SOUR X96
+1 SOUR X97
+0 @24@ INDI
 1 NAME George Robert /Justus/
 1 SEX M
 1 BIRT
 2 DATE 1913-08-14
-2 PLAC Hőgyész, Hungary
+2 PLAC Hőgyész, Tolna, Hungary
 1 DEAT
 2 DATE 1995-08-30
 2 PLAC Federal Way, Washington
-1 NOTE Hungarian-born builder and entrepreneur; husband of Madeleine; founder of Justus Cedar Homes; father of Peter and Robert.
+1 NOTE Hungarian-born builder and entrepreneur; born at Hőgyész in 1913 to Lajos Justus, a cabman, and Friderika Friedenthal; reached New York in 1948 and Seattle by 1949; C.E.O. of Justus Solid Cedar Homes and Spring Valley Montessori School; husband of Madeleine.
 1 FAMS @F7@
 1 FAMS @F7@
 1 FAMS @F7@
-1 SOUR X05
-1 SOUR X06
-1 SOUR X08
-1 SOUR X10
-1 SOUR X16
-1 SOUR X22
-0 @22@ INDI
+1 SOUR X93
+1 SOUR X94
+1 SOUR X95
+1 SOUR X90
+1 SOUR X91
+1 SOUR X89
+1 SOUR X131
+1 SOUR X104
+0 @25@ INDI
+1 NAME György /Jusztusz/
+1 SEX M
+1 BIRT
+2 DATE 1929
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 1945-03-31
+2 PLAC Mauthausen concentration camp
+1 NOTE Son of Miksa Jusztusz and Erzsébet (Beila) Weiß per the Hőgyész family book; born at Hőgyész in 1929 and died at Mauthausen on 31 March 1945; George Justus’s first cousin. A Yad Vashem record names his parents as Béla and Beila — a conflict kept.
+1 SOUR X122
+1 SOUR X97
+0 @26@ INDI
+1 NAME János /Justus/
+1 SEX M
+1 BIRT
+2 DATE 1920-03-01
+2 PLAC Pécs, Baranya, Hungary
+1 DEAT
+2 DATE 2013-06-10
+2 PLAC São Paulo, Brazil
+1 NOTE Son of Lajos Justus and Friderica Friedenthal; Holocaust survivor who went to Brazil; civil engineer and construction entrepreneur in São Paulo; husband of Lídia Weiß; probably the father of Roberto Justus; died at São Paulo on 10 June 2013.
+1 FAMS @F8@
+1 FAMS @F8@
+1 SOUR X118
+1 SOUR X14
+1 SOUR X15
+1 SOUR X96
+1 SOUR X99
+1 SOUR X100
+1 SOUR X101
+1 SOUR X97
+0 @27@ INDI
+1 NAME József /Justus/
+1 SEX M
+1 BIRT
+2 DATE 1918-02-10
+2 PLAC Pécs, Baranya, Hungary
+1 DEAT
+2 DATE 1976-07-28
+2 PLAC Haifa, Israel
+1 NOTE Born at Pécs on 10 February 1918, the son of Jusztusz Lajos and Friedenthal Friderika; married Erzsébet in Budapest in 1938; said to have died and been buried at Haifa, Israel, on 28 July 1976.
+1 SOUR X95
+1 SOUR X102
+1 SOUR X96
+1 SOUR X97
+0 @28@ INDI
+1 NAME Lídia /Weiß/
+1 SEX F
+1 BIRT
+2 DATE 1920-05-17
+2 PLAC Eger, Heves, Hungary
+1 DEAT
+2 DATE 2005-05-27
+2 PLAC São Paulo, Brazil
+1 NOTE Born at Eger on 17 May 1920; wife of János “Jano” Justus; mother of Roberto Justus per public press and books; died at São Paulo on 27 May 2005; submitted Yad Vashem Pages of Testimony for her father Gyula Weisz and her aunt Iren Stern.
+1 FAMS @F8@
+1 FAMS @F8@
+1 SOUR X99
+1 SOUR X96
+1 SOUR X100
+1 SOUR X101
+1 SOUR X123
+0 @29@ INDI
 1 NAME Madeleine Joan /Justus/
 1 SEX F
 1 BIRT
@@ -255,8 +363,8 @@
 2 PLAC Nagyvárad / Oradea
 1 DEAT
 2 DATE 2016-05-03
-2 PLAC Bellevue, Washington
-1 NOTE Born Magda Schönberger in Oradea; Holocaust survivor; Montessori educator; founder of Spring Valley Montessori School; mother of Marta, Peter and Robert.
+2 PLAC Federal Way, Washington
+1 NOTE Born Magda Schönberger in Oradea; Holocaust survivor; Montessori educator; founder of Spring Valley Montessori School; wife of George Robert Justus; mother of Marta, Peter and Robert.
 1 FAMS @F7@
 1 FAMS @F7@
 1 FAMS @F7@
@@ -268,7 +376,31 @@
 1 SOUR X12
 1 SOUR X13
 1 SOUR X22
-0 @23@ INDI
+0 @30@ INDI
+1 NAME Terezia /Jusztusz/
+1 SEX F
+1 BIRT
+2 DATE 1924-04-11
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 1944
+2 PLAC Stutthof concentration camp
+1 NOTE Daughter of Miksa Jusztusz and Erzsébet (Beila) Weiß; deported from Auschwitz to Stutthof on 14 August 1944 and murdered there; George Justus’s first cousin.
+1 SOUR X122
+1 SOUR X97
+0 @31@ INDI
+1 NAME Zsuzsanna /Jusztusz/
+1 SEX F
+1 BIRT
+2 DATE 1922-10-25
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 1944
+2 PLAC Stutthof concentration camp
+1 NOTE Daughter of Miksa Jusztusz and Erzsébet (Beila) Weiß; deported from Auschwitz to Stutthof on 14 August 1944 and murdered there; George Justus’s first cousin.
+1 SOUR X122
+1 SOUR X97
+0 @32@ INDI
 1 NAME Alfred /Jacobs/
 1 SEX M
 1 BIRT
@@ -278,7 +410,7 @@
 1 NOTE Brother of Goldie Jakubowitz Morton; child of Abraham Jakubowitz and Dora Zyslja Birencholc.
 1 SOUR X32
 1 SOUR X33
-0 @24@ INDI
+0 @33@ INDI
 1 NAME Arthur A. /Gould/
 1 SEX M
 1 BIRT
@@ -291,7 +423,7 @@
 1 SOUR X38
 1 SOUR X75
 1 SOUR X85
-0 @25@ INDI
+0 @34@ INDI
 1 NAME Carl /Goldstein/
 1 SEX M
 1 BIRT
@@ -305,7 +437,7 @@
 1 SOUR X38
 1 SOUR X75
 1 SOUR X85
-0 @26@ INDI
+0 @35@ INDI
 1 NAME David G. /Morton/
 1 SEX M
 1 BIRT
@@ -327,7 +459,7 @@
 1 SOUR X38
 1 SOUR X75
 1 SOUR X77
-0 @27@ INDI
+0 @36@ INDI
 1 NAME Goldie /Jakubowitz Morton/
 1 SEX F
 1 BIRT
@@ -349,7 +481,7 @@
 1 SOUR X81
 1 SOUR X84
 1 SOUR X85
-0 @28@ INDI
+0 @37@ INDI
 1 NAME Herman /Goldstein/
 1 SEX M
 1 BIRT
@@ -364,7 +496,7 @@
 1 SOUR X38
 1 SOUR X75
 1 SOUR X85
-0 @29@ INDI
+0 @38@ INDI
 1 NAME Jonas /Goldstein/
 1 SEX M
 1 BIRT
@@ -378,7 +510,7 @@
 1 SOUR X38
 1 SOUR X75
 1 SOUR X85
-0 @30@ INDI
+0 @39@ INDI
 1 NAME Mollie /Jacobs Gelberg/
 1 SEX F
 1 BIRT
@@ -388,7 +520,7 @@
 1 NOTE Sister of Goldie Jakubowitz Morton; child of Abraham Jakubowitz and Dora Zyslja Birencholc. Used the name Jacobs; married name Gelberg.
 1 SOUR X32
 1 SOUR X33
-0 @31@ INDI
+0 @40@ INDI
 1 NAME Morris A. /Morton/
 1 SEX M
 1 BIRT
@@ -403,7 +535,7 @@
 1 SOUR X38
 1 SOUR X75
 1 SOUR X85
-0 @32@ INDI
+0 @41@ INDI
 1 NAME Rose Sarah /Goldstein Jacobs/
 1 SEX F
 1 BIRT
@@ -418,7 +550,7 @@
 1 SOUR X38
 1 SOUR X75
 1 SOUR X85
-0 @33@ INDI
+0 @42@ INDI
 1 NAME Rose /Jacobs Jakubowitz Mankoff/
 1 SEX F
 1 BIRT
@@ -428,7 +560,7 @@
 1 NOTE Sister of Goldie Jakubowitz Morton; child of Abraham Jakubowitz and Dora Zyslja Birencholc. Married name Mankoff.
 1 SOUR X32
 1 SOUR X33
-0 @34@ INDI
+0 @43@ INDI
 1 NAME Samuel /Jacobs/
 1 SEX M
 1 BIRT
@@ -438,7 +570,7 @@
 1 NOTE Brother of Goldie Jakubowitz Morton; child of Abraham Jakubowitz and Dora Zyslja Birencholc.
 1 SOUR X32
 1 SOUR X33
-0 @35@ INDI
+0 @44@ INDI
 1 NAME Sarah /Jakubowitz Davis/
 1 SEX F
 1 BIRT
@@ -448,7 +580,7 @@
 1 NOTE Sister of Goldie Jakubowitz Morton; child of Abraham Jakubowitz and Dora Zyslja Birencholc. Married name Davis.
 1 SOUR X32
 1 SOUR X33
-0 @36@ INDI
+0 @45@ INDI
 1 NAME Seymour J. /Morton/
 1 SEX M
 1 BIRT
@@ -463,7 +595,7 @@
 1 SOUR X38
 1 SOUR X75
 1 SOUR X85
-0 @37@ INDI
+0 @46@ INDI
 1 NAME Charles Abner /Boyer/
 1 SEX M
 1 BIRT
@@ -473,13 +605,13 @@
 2 DATE 1933-06-26
 2 PLAC Toledo, Lucas Co., Ohio
 1 NOTE Orphaned; placed 12 Oct 1875 in St
-1 FAMS @F8@
-1 FAMS @F8@
+1 FAMS @F9@
+1 FAMS @F9@
 1 SOUR S04
 1 SOUR S15
 1 SOUR S16
 1 SOUR S22
-0 @38@ INDI
+0 @47@ INDI
 1 NAME Catherine Elizabeth /Fogerty/
 1 SEX F
 1 BIRT
@@ -489,11 +621,11 @@
 2 DATE 1952-06-10
 2 PLAC Toledo, Lucas Co., Ohio
 1 NOTE Parents Michael J
-1 FAMS @F8@
-1 FAMS @F8@
+1 FAMS @F9@
+1 FAMS @F9@
 1 SOUR S05
 1 SOUR S16
-0 @39@ INDI
+0 @48@ INDI
 1 NAME Henry B /Nunnold/
 1 SEX M
 1 BIRT
@@ -503,11 +635,11 @@
 2 DATE 1952-09-09
 2 PLAC Lucas Co., Ohio
 1 NOTE m
-1 FAMS @F9@
-1 FAMS @F9@
+1 FAMS @F10@
+1 FAMS @F10@
 1 SOUR S08
 1 SOUR S09
-0 @40@ INDI
+0 @49@ INDI
 1 NAME Mary Catherine /Marshall/
 1 SEX F
 1 BIRT
@@ -517,14 +649,14 @@
 2 DATE 1961-02-27
 2 PLAC Toledo, Lucas Co., Ohio
 1 NOTE NEW FINDING: father identified as Christian Marshall/Marsal (b
-1 FAMS @F9@
-1 FAMS @F9@
+1 FAMS @F10@
+1 FAMS @F10@
 1 SOUR S09
 1 SOUR S08
 1 SOUR S59
 1 SOUR S61
 1 SOUR S62
-0 @41@ INDI
+0 @50@ INDI
 1 NAME Charles Bromes /Lipscombe/
 1 SEX M
 1 BIRT
@@ -534,10 +666,10 @@
 2 DATE 1953-03-02
 2 PLAC Seattle, Washington
 1 NOTE Sewing-machine mechanic born in London on 30 August 1869, son of Frederick George Lipscomb and Mary Ann Wild Law; married Sarah Ann Burgess in Bethnal Green in 1890; brought his family to Portland, Maine, in 1907 and settled in Seattle; died there on 2 March 1953.
-1 FAMS @F11@
-1 FAMS @F11@
-1 FAMS @F11@
-1 FAMS @F11@
+1 FAMS @F12@
+1 FAMS @F12@
+1 FAMS @F12@
+1 FAMS @F12@
 1 SOUR X02
 1 SOUR X57
 1 SOUR X60
@@ -546,7 +678,7 @@
 1 SOUR X63
 1 SOUR X67
 1 SOUR X68
-0 @42@ INDI
+0 @51@ INDI
 1 NAME Charles /Hancock/
 1 SEX M
 1 BIRT
@@ -560,7 +692,7 @@
 1 SOUR X42
 1 SOUR X54
 1 SOUR X55
-0 @43@ INDI
+0 @52@ INDI
 1 NAME Clara B. /Ahnfeldt/
 1 SEX F
 1 BIRT
@@ -570,8 +702,8 @@
 2 DATE 1930-01-24
 2 PLAC Seattle, Washington
 1 NOTE Swedish-born mother of Sidney A. Hancock; called Clarabell Ahnsefeldt on his death certificate; married John A. Hancock in Butte in 1898, H. C. Steinbock in Helena in 1909, and remarried Steinbock in Bellingham in 1918; died in Seattle in 1930. Probably the Clara Elise born in Riseberga parish, Skåne, in 1876.
-1 FAMS @F10@
-1 FAMS @F10@
+1 FAMS @F11@
+1 FAMS @F11@
 1 SOUR X01
 1 SOUR X34
 1 SOUR X36
@@ -580,7 +712,7 @@
 1 SOUR X49
 1 SOUR X50
 1 SOUR X51
-0 @44@ INDI
+0 @53@ INDI
 1 NAME Florence Maud /Lipscombe/
 1 SEX F
 1 BIRT
@@ -591,7 +723,7 @@
 1 SOUR X62
 1 SOUR X68
 1 SOUR X74
-0 @45@ INDI
+0 @54@ INDI
 1 NAME John A. /Hancock/
 1 SEX M
 1 BIRT
@@ -601,8 +733,8 @@
 2 DATE 1909-01-16
 2 PLAC Helena, Lewis and Clark County, Montana
 1 NOTE Miner; born in Nova Scotia about 1858–1862 (headstone: 14 December 1860), probably a son of Thomas Tyley Hancock and Maria Catherine Salsman of Wolfville/Greenwich, Kings County; murdered in Helena, Montana on 16 January 1909 after being lured by a decoy note; buried at Forestvale Cemetery.
-1 FAMS @F10@
-1 FAMS @F10@
+1 FAMS @F11@
+1 FAMS @F11@
 1 SOUR X01
 1 SOUR X39
 1 SOUR X40
@@ -611,7 +743,7 @@
 1 SOUR X43
 1 SOUR X44
 1 SOUR X45
-0 @46@ INDI
+0 @55@ INDI
 1 NAME Martha /Hancock/
 1 SEX F
 1 BIRT
@@ -625,7 +757,7 @@
 1 SOUR X42
 1 SOUR X54
 1 SOUR X55
-0 @47@ INDI
+0 @56@ INDI
 1 NAME Sarah Ann /Burgess/
 1 SEX F
 1 BIRT
@@ -635,10 +767,10 @@
 2 DATE 1945-08-22
 2 PLAC Seattle, Washington
 1 NOTE Born in Bristol on 22 August 1870, daughter of William Burgess and Edith Short; married Charles Bromes Lipscombe in Bethnal Green in 1890; emigrated with her family to Portland, Maine, in 1907 and settled in Seattle; died there on her 75th birthday, 22 August 1945.
-1 FAMS @F11@
-1 FAMS @F11@
-1 FAMS @F11@
-1 FAMS @F11@
+1 FAMS @F12@
+1 FAMS @F12@
+1 FAMS @F12@
+1 FAMS @F12@
 1 SOUR X02
 1 SOUR X59
 1 SOUR X60
@@ -647,7 +779,7 @@
 1 SOUR X66
 1 SOUR X68
 1 SOUR X70
-0 @48@ INDI
+0 @57@ INDI
 1 NAME Sarah /Hancock/
 1 SEX F
 1 BIRT
@@ -661,7 +793,7 @@
 1 SOUR X42
 1 SOUR X54
 1 SOUR X55
-0 @49@ INDI
+0 @58@ INDI
 1 NAME Sidney /Hancock/
 1 SEX M
 1 BIRT
@@ -675,7 +807,7 @@
 1 SOUR X42
 1 SOUR X54
 1 SOUR X55
-0 @50@ INDI
+0 @59@ INDI
 1 NAME Thomas /Hancock/
 1 SEX M
 1 BIRT
@@ -688,7 +820,7 @@
 1 SOUR X42
 1 SOUR X54
 1 SOUR X55
-0 @51@ INDI
+0 @60@ INDI
 1 NAME Winifred Geraldine /Lipscombe/
 1 SEX F
 1 BIRT
@@ -702,13 +834,110 @@
 1 SOUR X68
 1 SOUR X70
 1 SOUR X73
-0 @52@ INDI
+0 @61@ INDI
+1 NAME Adolf /Jusztusz/
+1 SEX M
+1 BIRT
+2 DATE 1893-01-26
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE Deceased (date unknown)
+1 NOTE Lajos Justus’s brother, born at Hőgyész on 26 January 1893; his later life and death are not recorded beyond “deceased” in the Hőgyész family book.
+1 SOUR X97
+0 @62@ INDI
+1 NAME Adolfine /Rubin/
+1 SEX F
+1 BIRT
+2 DATE c. 1871 (age 56 at death; tree: 1871)
+2 PLAC Kecskemét (per death entry; tree says Bonyhád)
+1 DEAT
+2 DATE 1927-01-07
+2 PLAC Budapest, Hungary
+1 NOTE Daughter of Adolf Rubin and Verona Goitein; wife of Zoltán Taubmann; Friderika Friedenthal’s maternal half-sister; died in Budapest on 7 January 1927.
+1 SOUR X114
+1 SOUR X110
+1 SOUR X98
+0 @63@ INDI
+1 NAME Armin /Jusztusz/
+1 SEX M
+1 BIRT
+2 DATE 1888-06-16
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE Deceased (date unknown)
+1 NOTE Lajos Justus’s brother, born at Hőgyész on 16 June 1888; his later life and death are not recorded beyond “deceased” in the Hőgyész family book.
+1 SOUR X97
+0 @64@ INDI
+1 NAME Berta (Blanka) /Justus/
+1 SEX F
+1 BIRT
+2 DATE 1885-09-29
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 1944-08-15
+2 PLAC Auschwitz, Poland
+1 NOTE Lajos Justus’s sister; born at Hőgyész in 1885, married Ludwig (Lajos) Fürst in 1907, lived at Nagykónyi; murdered at Auschwitz on 15 August 1944.
+1 SOUR X108
+1 SOUR X97
+1 SOUR X96
+0 @65@ INDI
+1 NAME Erzsébet (Beila) /Weiss/
+1 SEX F
+1 BIRT
+2 DATE 1893
+2 PLAC Hőgyész (per Yad Vashem)
+1 DEAT
+2 DATE 1944-07-08
+2 PLAC Auschwitz, Poland
+1 NOTE Wife of Miksa Jusztusz and mother of Zsuzsanna, Terezia and György; lived in the Hőgyész ghetto; murdered at Auschwitz on 8 July 1944.
+1 FAMS @F14@
+1 FAMS @F14@
+1 FAMS @F14@
+1 FAMS @F14@
+1 SOUR X122
+1 SOUR X97
+1 SOUR X127
+0 @66@ INDI
+1 NAME Etel /Justus/
+1 SEX F
+1 BIRT
+2 DATE 1884-04-02
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 1942-12-02
+2 PLAC Hőgyész, Tolna, Hungary
+1 NOTE Lajos Justus’s eldest sister; born at Hőgyész in 1884, married Josef Ungar in 1902, died at Hőgyész in 1942.
+1 SOUR X97
+0 @67@ INDI
 1 NAME Fredi /Schonberger/
 1 SEX M
 1 NOTE A brother of Madeleine who, family photographs show, lived in Brazil; otherwise unidentified in records.
 1 SOUR X07
 1 SOUR X22
-0 @53@ INDI
+0 @68@ INDI
+1 NAME Friderica /Friedenthal/
+1 SEX F
+1 BIRT
+2 DATE 1889-05-03
+2 PLAC Mucsi, Tolna, Hungary
+1 DEAT
+2 DATE 1944
+2 PLAC Auschwitz, Poland
+1 NOTE Daughter of Rafael Friedenthal and Verona Goitein; wife of Lajos Justus; mother of George, Ferenc, József and János; lived at Harc and was deported and murdered at Auschwitz in 1944.
+1 FAMS @F13@
+1 FAMS @F13@
+1 FAMS @F13@
+1 FAMS @F13@
+1 FAMS @F13@
+1 SOUR X94
+1 SOUR X93
+1 SOUR X95
+1 SOUR X111
+1 SOUR X14
+1 SOUR X15
+1 SOUR X120
+1 SOUR X112
+0 @69@ INDI
 1 NAME Gabriella Ela /Schonberger/
 1 SEX F
 1 BIRT
@@ -721,38 +950,149 @@
 1 SOUR X11
 1 SOUR X22
 1 SOUR X26
-0 @54@ INDI
+0 @70@ INDI
+1 NAME Ignác /Friedenthal/
+1 SEX M
+1 BIRT
+2 DATE 1875-07-25
+2 PLAC Bátaszék, Tolna, Hungary
+1 NOTE Grocer (szatócs) at Kecskemét; born at Bátaszék in 1875 to Rafael Friedenthal and Natália Braun; probably Friderika Friedenthal’s paternal half-brother.
+1 SOUR X113
+1 SOUR X112
+1 SOUR X94
+1 SOUR X98
+0 @71@ INDI
+1 NAME Imre /Jusztusz/
+1 SEX M
+1 BIRT
+2 DATE 1902-08-09
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE Died in Boldyrevka, Russia (date not sta
+2 PLAC Boldyrevka, Russia
+1 NOTE Lajos Justus’s youngest brother, born at Hőgyész on 9 August 1902; died in Boldyrevka, Russia, on the Soviet forced-labour front, according to the Hőgyész family book.
+1 SOUR X97
+1 SOUR X108
+1 SOUR X98
+0 @72@ INDI
 1 NAME Janka /Schonberger/
 1 SEX F
 1 NOTE Wife of Jenő Schonberger of Oradea; mother of Madeleine and Gabriella; murdered in the Shoah.
-1 FAMS @F13@
-1 FAMS @F13@
-1 FAMS @F13@
-1 FAMS @F13@
+1 FAMS @F15@
+1 FAMS @F15@
+1 FAMS @F15@
+1 FAMS @F15@
 1 SOUR X12
 1 SOUR X13
 1 SOUR X26
 1 SOUR X11
-0 @55@ INDI
+0 @73@ INDI
 1 NAME Jenő /Schonberger/
 1 SEX M
 1 NOTE Oradea merchant; husband of Janka née Berger; father of Madeleine and Gabriella; murdered in the Shoah.
-1 FAMS @F13@
-1 FAMS @F13@
-1 FAMS @F13@
-1 FAMS @F13@
+1 FAMS @F15@
+1 FAMS @F15@
+1 FAMS @F15@
+1 FAMS @F15@
 1 SOUR X11
 1 SOUR X12
 1 SOUR X13
 1 SOUR X26
 1 SOUR X22
-0 @56@ INDI
+0 @74@ INDI
+1 NAME Josef /Jusztusz/
+1 SEX M
+1 BIRT
+2 DATE 1895-09-16
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 1916-07-16
+2 PLAC Hodonín (Hodonin), Moravia
+1 NOTE Lajos Justus’s brother, born at Hőgyész on 16 September 1895; died at Hodonín, Moravia, on 16 July 1916 during the First World War, according to the Hőgyész family book.
+1 SOUR X97
+0 @75@ INDI
+1 NAME Lajos /Justus/
+1 SEX M
+1 BIRT
+2 DATE 1889-09-20
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 1944
+2 PLAC Auschwitz, Poland
+1 NOTE Cabman (bérkocsis) at Hőgyész and steam-mill supervisor (?) at Pécs; husband of Friderika Friedenthal; father of George, Ferenc, József and János; lived at Harc and was deported and murdered at Auschwitz in 1944.
+1 FAMS @F13@
+1 FAMS @F13@
+1 FAMS @F13@
+1 FAMS @F13@
+1 FAMS @F13@
+1 SOUR X94
+1 SOUR X93
+1 SOUR X95
+1 SOUR X111
+1 SOUR X14
+1 SOUR X15
+1 SOUR X120
+1 SOUR X97
+0 @76@ INDI
+1 NAME Miksa /Jusztusz/
+1 SEX M
+1 BIRT
+2 DATE 1894-04-24
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE Deceased (date unknown)
+1 NOTE Lajos Justus’s brother; textile merchant at Hőgyész; his wife Erzsébet (Beila) Weiß and children Zsuzsanna, Terézia and György were murdered in 1944–45; he also married Margit Linksz; his own fate is recorded only as “deceased.”
+1 FAMS @F14@
+1 FAMS @F14@
+1 FAMS @F14@
+1 FAMS @F14@
+1 SOUR X97
+1 SOUR X122
+1 SOUR X121
+0 @77@ INDI
+1 NAME Paula /Justus/
+1 SEX F
+1 BIRT
+2 DATE 1898-06-14
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 1944-08-15
+2 PLAC Auschwitz, Poland
+1 NOTE Lajos Justus’s youngest sister; born at Hőgyész in 1898, married Simon Fürst in 1919, lived at Dombóvár; murdered at Auschwitz on 15 August 1944.
+1 SOUR X108
+1 SOUR X97
+1 SOUR X96
+0 @78@ INDI
+1 NAME Salamon /Jusztusz/
+1 SEX M
+1 BIRT
+2 DATE 1897-02-22
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE Deceased (date unknown)
+1 NOTE Lajos Justus’s brother, born at Hőgyész on 22 February 1897; his later life and death are not recorded beyond “deceased” in the Hőgyész family book.
+1 SOUR X97
+1 SOUR X121
+0 @79@ INDI
+1 NAME Charlotte (Sarolta) /Justus/
+1 SEX F
+1 BIRT
+2 DATE 1887-01-09
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 1944
+2 PLAC Auschwitz, Poland
+1 NOTE Lajos Justus’s sister; born at Hőgyész in 1887, married Josef (Eugenio) Deutsch in 1909, lived at Hőgyész; murdered at Auschwitz.
+1 SOUR X108
+1 SOUR X97
+1 SOUR X96
+0 @80@ INDI
 1 NAME Tibor /Stern/
 1 SEX M
 1 NOTE Husband of Gabriella Schonberger Stern; Holocaust survivor; submitted her Page of Testimony in 1999.
 1 SOUR X11
 1 SOUR X29
-0 @57@ INDI
+0 @81@ INDI
 1 NAME Abraham /Jakubowitz/
 1 SEX M
 1 BIRT
@@ -762,13 +1102,13 @@
 2 DATE 1948-08-22
 2 PLAC Detroit, Michigan
 1 NOTE Born in Niedośpielin, Poland, in 1878, son of Mordechai David and Rose Jakubowitz; married Dora Zyslja Birencholc at Szczekociny in 1900 (act 12); father of Goldie Jakubowitz Morton and five other children; probably the brother of Hannah Goldstein; died in Detroit on 22 August 1948.
-1 FAMS @F14@
-1 FAMS @F14@
-1 FAMS @F14@
-1 FAMS @F14@
-1 FAMS @F14@
-1 FAMS @F14@
-1 FAMS @F14@
+1 FAMS @F16@
+1 FAMS @F16@
+1 FAMS @F16@
+1 FAMS @F16@
+1 FAMS @F16@
+1 FAMS @F16@
+1 FAMS @F16@
 1 SOUR X33
 1 SOUR X38
 1 SOUR X75
@@ -777,7 +1117,7 @@
 1 SOUR X85
 1 SOUR X86
 1 SOUR X88
-0 @58@ INDI
+0 @82@ INDI
 1 NAME Dora Zyslja /Birencholc Jakubowitz/
 1 SEX F
 1 BIRT
@@ -787,20 +1127,20 @@
 2 DATE 1964-08-12
 2 PLAC Detroit, Michigan
 1 NOTE Born Dwojra Zyslja Birencholc in Szczekociny on 29 May 1876 (JRI-Poland birth act 50), daughter of Yisrael Baruch Birencholc; married Abraham Jakubowitz at Szczekociny in 1900; mother of six, including Goldie Jakubowitz Morton; died in Detroit on 12 August 1964.
-1 FAMS @F14@
-1 FAMS @F14@
-1 FAMS @F14@
-1 FAMS @F14@
-1 FAMS @F14@
-1 FAMS @F14@
-1 FAMS @F14@
+1 FAMS @F16@
+1 FAMS @F16@
+1 FAMS @F16@
+1 FAMS @F16@
+1 FAMS @F16@
+1 FAMS @F16@
+1 FAMS @F16@
 1 SOUR X33
 1 SOUR X38
 1 SOUR X84
 1 SOUR X85
 1 SOUR X86
 1 SOUR X88
-0 @59@ INDI
+0 @83@ INDI
 1 NAME Hannah /Jacobs Goldstein/
 1 SEX F
 1 BIRT
@@ -810,15 +1150,15 @@
 2 DATE 1940-05-19
 2 PLAC Detroit, Michigan
 1 NOTE Born Chana Jakubowicz on 10 July 1883 in Kraszewice, Poland, daughter of Mordechai David and Rose Jakubowicz; emigrated with her children on the S.S. Finland in 1921; wife of Israel Goldstein; mother of eight; probably the sister of Abraham Jakubowitz; died in Detroit on 19 May 1940.
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
 1 SOUR X32
 1 SOUR X33
 1 SOUR X37
@@ -827,7 +1167,7 @@
 1 SOUR X76
 1 SOUR X78
 1 SOUR X80
-0 @60@ INDI
+0 @84@ INDI
 1 NAME Israel /Goldstein/
 1 SEX M
 1 BIRT
@@ -837,15 +1177,15 @@
 2 DATE 1943-09-14
 2 PLAC Detroit, Michigan
 1 NOTE Born Israel Goldsztaejn in Piotrków Trybunalski on 10 September 1873, son of Moshe Aaron and Sarah Goldstein; married Hannah Jakubowicz in 1901; raised eight children in the Częstochowa area, three of whom became Morton and one Gould; died in Detroit on 14 September 1943.
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
-1 FAMS @F15@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
+1 FAMS @F17@
 1 SOUR X32
 1 SOUR X33
 1 SOUR X37
@@ -854,7 +1194,7 @@
 1 SOUR X80
 1 SOUR X83
 1 SOUR X85
-0 @61@ INDI
+0 @85@ INDI
 1 NAME Charles /Boyer/
 1 SEX M
 1 BIRT
@@ -864,12 +1204,12 @@
 2 DATE 1887-09-15
 2 PLAC Vincennes, Knox Co., Indiana
 1 NOTE m
-1 FAMS @F16@
-1 FAMS @F16@
+1 FAMS @F18@
+1 FAMS @F18@
 1 SOUR S06
 1 SOUR S17
 1 SOUR S15
-0 @62@ INDI
+0 @86@ INDI
 1 NAME Frances Louise /Robineau/
 1 SEX F
 1 BIRT
@@ -879,11 +1219,11 @@
 2 DATE 1874-12-17
 2 PLAC Vincennes, Knox Co., Indiana (presumed)
 1 NOTE Widow of Louis Rassicot (m
-1 FAMS @F16@
-1 FAMS @F16@
+1 FAMS @F18@
+1 FAMS @F18@
 1 SOUR S07
 1 SOUR S15
-0 @63@ INDI
+0 @87@ INDI
 1 NAME Michael John /Fogerty/
 1 SEX M
 1 BIRT
@@ -893,11 +1233,11 @@
 2 DATE 1932-02-05
 2 PLAC Vincennes, Knox Co., Indiana
 1 NOTE Civil War U.S
-1 FAMS @F17@
-1 FAMS @F17@
+1 FAMS @F19@
+1 FAMS @F19@
 1 SOUR S16
 1 SOUR S05
-0 @64@ INDI
+0 @88@ INDI
 1 NAME Elizabeth /O'Connell/
 1 SEX F
 1 BIRT
@@ -907,11 +1247,11 @@
 2 DATE 1924-08-31
 2 PLAC Vincennes, Knox Co., Indiana
 1 NOTE Parents born Ireland (not named).
-1 FAMS @F17@
-1 FAMS @F17@
+1 FAMS @F19@
+1 FAMS @F19@
 1 SOUR S16
 1 SOUR S05
-0 @65@ INDI
+0 @89@ INDI
 1 NAME Henry /Nunnold/
 1 SEX M
 1 BIRT
@@ -921,11 +1261,11 @@
 2 DATE 1896-05-27
 2 PLAC Rochester, Monroe Co., New York
 1 NOTE Father not identified
-1 FAMS @F18@
-1 FAMS @F18@
+1 FAMS @F20@
+1 FAMS @F20@
 1 SOUR S10
 1 SOUR S08
-0 @66@ INDI
+0 @90@ INDI
 1 NAME Mary A /Schneider/
 1 SEX F
 1 BIRT
@@ -933,11 +1273,11 @@
 1 DEAT
 2 DATE 1932
 1 NOTE Parents not identified.
-1 FAMS @F18@
-1 FAMS @F18@
+1 FAMS @F20@
+1 FAMS @F20@
 1 SOUR S10
 1 SOUR S08
-0 @67@ INDI
+0 @91@ INDI
 1 NAME Christian /Marshall/
 1 SEX M
 1 BIRT
@@ -947,15 +1287,15 @@
 2 DATE 1899-11-16
 2 PLAC 16 Nov 1899 (Find-a-Grave/WikiTree say Wingen, Alsace
 1 NOTE Alsace-born cooper of Waterloo village, Seneca Co., NY; surname Marsal in Alsace, Marshall in America
-1 FAMS @F19@
-1 FAMS @F19@
+1 FAMS @F21@
+1 FAMS @F21@
 1 SOUR S59
 1 SOUR S60
 1 SOUR S61
 1 SOUR S62
 1 SOUR S64
 1 SOUR S65
-0 @68@ INDI
+0 @92@ INDI
 1 NAME Catherine /Mackin/
 1 SEX F
 1 BIRT
@@ -965,40 +1305,40 @@
 2 DATE 1914-05-23
 2 PLAC Waterloo, Seneca Co., New York
 1 NOTE Siblings per Find a Grave: Bridget Mackin Maher (1830-1901), Ellen Mackin Buckner (b
-1 FAMS @F19@
-1 FAMS @F19@
+1 FAMS @F21@
+1 FAMS @F21@
 1 SOUR S11
 1 SOUR S62
 1 SOUR S61
-0 @69@ INDI
+0 @93@ INDI
 1 NAME Carl /Ahnfeldt/
 1 SEX M
 1 BIRT
 2 DATE Sweden (per marriage records)
 2 PLAC Sweden
 1 NOTE Swedish-born father named by Clara in her 1898, 1909 and 1918 marriage records as Carl Ahnfeldt; no Swedish record of him has been found, and his dates and parents are unknown.
-1 FAMS @F22@
-1 FAMS @F22@
+1 FAMS @F24@
+1 FAMS @F24@
 1 SOUR X36
 1 SOUR X47
 1 SOUR X48
 1 SOUR X49
 1 SOUR X53
-0 @70@ INDI
+0 @94@ INDI
 1 NAME Anna /Andersson (Anderson)/
 1 SEX F
 1 BIRT
 2 DATE 1836
 2 PLAC Sweden (probably Skåne)
 1 NOTE Swedish mother of Clara B. Ahnfeldt, named as Anna Anderson on Clara’s marriage records; probably Anna Andersson, a maid aged 40 from Barkåkra, mother of the illegitimate Clara Elise born 17 February 1876 in Riseberga. The derivative “Anna Lindquist” is unsupported.
-1 FAMS @F22@
-1 FAMS @F22@
+1 FAMS @F24@
+1 FAMS @F24@
 1 SOUR X36
 1 SOUR X47
 1 SOUR X48
 1 SOUR X49
 1 SOUR X53
-0 @71@ INDI
+0 @95@ INDI
 1 NAME Edith /Short/
 1 SEX F
 1 BIRT
@@ -1007,11 +1347,11 @@
 1 DEAT
 2 DATE after 1901
 1 NOTE Bristol-born wife of William Burgess and mother of Sarah Ann Burgess; named on Sarah’s 1945 death certificate and matched to the 1871 Clifton marriage of William Dawe Burgess and Edith Short.
-1 FAMS @F23@
-1 FAMS @F23@
+1 FAMS @F25@
+1 FAMS @F25@
 1 SOUR X66
 1 SOUR X72
-0 @72@ INDI
+0 @96@ INDI
 1 NAME Frederick George /Lipscomb/
 1 SEX M
 1 BIRT
@@ -1020,14 +1360,14 @@
 1 DEAT
 2 DATE after 1891
 1 NOTE Son of John and Mary Ann Lipscomb of Shoreditch; married Mary Ann Wild Law at St Luke, Finsbury, on 28 October 1860; father of Charles Bromes Lipscomb (b. 1869).
-1 FAMS @F20@
-1 FAMS @F20@
+1 FAMS @F22@
+1 FAMS @F22@
 1 SOUR X57
 1 SOUR X63
 1 SOUR X64
 1 SOUR X65
 1 SOUR X71
-0 @73@ INDI
+0 @97@ INDI
 1 NAME Maria Catherine /Salsman/
 1 SEX F
 1 BIRT
@@ -1037,18 +1377,18 @@
 2 DATE 1894
 2 PLAC Kings County, Nova Scotia
 1 NOTE Wife of Thomas Tyley Hancock of Wolfville, Kings County, Nova Scotia; mother of eight children, probably including John A. Hancock.
-1 FAMS @F21@
-1 FAMS @F21@
-1 FAMS @F21@
-1 FAMS @F21@
-1 FAMS @F21@
-1 FAMS @F21@
-1 FAMS @F21@
+1 FAMS @F23@
+1 FAMS @F23@
+1 FAMS @F23@
+1 FAMS @F23@
+1 FAMS @F23@
+1 FAMS @F23@
+1 FAMS @F23@
 1 SOUR X41
 1 SOUR X42
 1 SOUR X54
 1 SOUR X55
-0 @74@ INDI
+0 @98@ INDI
 1 NAME Mary Ann Wild /Law/
 1 SEX F
 1 BIRT
@@ -1057,14 +1397,14 @@
 1 DEAT
 2 DATE after 1891
 1 NOTE Daughter of Charles Law; married Frederick George Lipscomb at St Luke, Finsbury, in 1860; mother of Charles Bromes Lipscomb (b. 1869).
-1 FAMS @F20@
-1 FAMS @F20@
+1 FAMS @F22@
+1 FAMS @F22@
 1 SOUR X57
 1 SOUR X63
 1 SOUR X64
 1 SOUR X65
 1 SOUR X71
-0 @75@ INDI
+0 @99@ INDI
 1 NAME Thomas Tyley /Hancock/
 1 SEX M
 1 BIRT
@@ -1074,18 +1414,18 @@
 2 DATE 1869-05-21
 2 PLAC Wolfville, Kings County, Nova Scotia
 1 NOTE Sea captain, ship owner and Justice of the Peace of Wolfville, Kings County, Nova Scotia; married Maria Catherine Salsman in Halifax in 1837; probably the father of John A. Hancock, the Montana miner murdered in 1909.
-1 FAMS @F21@
-1 FAMS @F21@
-1 FAMS @F21@
-1 FAMS @F21@
-1 FAMS @F21@
-1 FAMS @F21@
-1 FAMS @F21@
+1 FAMS @F23@
+1 FAMS @F23@
+1 FAMS @F23@
+1 FAMS @F23@
+1 FAMS @F23@
+1 FAMS @F23@
+1 FAMS @F23@
 1 SOUR X41
 1 SOUR X42
 1 SOUR X54
 1 SOUR X55
-0 @76@ INDI
+0 @100@ INDI
 1 NAME William /Burgess/
 1 SEX M
 1 BIRT
@@ -1094,87 +1434,182 @@
 1 DEAT
 2 DATE after 1901
 1 NOTE Bristol-born husband of Edith Short and father of Sarah Ann Burgess; recorded as William Henry Burgess on Sarah’s 1890 marriage index and probably the William Dawe Burgess who married Edith Short at Clifton in 1871. The full name is unresolved.
-1 FAMS @F23@
-1 FAMS @F23@
+1 FAMS @F25@
+1 FAMS @F25@
 1 SOUR X66
 1 SOUR X72
-0 @77@ INDI
-1 NAME Friderica /Friedenthal/
-1 SEX F
-1 BIRT
-2 DATE 1889-05-01
-2 PLAC Mucsi, Hungary
-1 DEAT
-2 DATE 1944
-2 PLAC Auschwitz
-1 NOTE Wife of Lajos Justus; murdered at Auschwitz in 1944.
-1 FAMS @F12@
-1 FAMS @F12@
-1 SOUR X14
-1 SOUR X15
-1 SOUR X16
-1 SOUR X23
-0 @78@ INDI
-1 NAME Lajos /Justus/
+0 @101@ INDI
+1 NAME Adolf /Rubin/
 1 SEX M
 1 BIRT
-2 DATE 1889-09-12
+2 DATE c. 1834 (tree only)
+2 PLAC Unknown
+1 DEAT
+2 DATE By 1880 (tree only)
+2 PLAC Unknown
+1 NOTE First husband of Verona Goitein and father of Adolfine Rubin Taubmann; named as Adolfine’s deceased father in her 1927 Budapest death entry.
+1 FAMS @F27@
+1 FAMS @F27@
+1 SOUR X114
+1 SOUR X110
+1 SOUR X98
+0 @102@ INDI
+1 NAME Móricz (Moritz) /Jusztusz/
+1 SEX M
+1 BIRT
+2 DATE 1858-01-13
 2 PLAC Hőgyész, Tolna, Hungary
 1 DEAT
-2 DATE 1944
-2 PLAC Auschwitz
-1 NOTE Hungarian Jewish father of George Justus; murdered at Auschwitz in 1944; remembered in testimony by his son Janos.
-1 FAMS @F12@
-1 FAMS @F12@
+2 DATE 1929-03-24
+2 PLAC Hőgyész, Tolna, Hungary
+1 NOTE Hőgyész small trader and coach proprietor; husband of Nina Guthmann; named as Lajos’s father in the 1912 marriage entry; father of eleven children by the Hőgyész family book.
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 SOUR X94
+1 SOUR X97
+1 SOUR X96
+1 SOUR X108
 1 SOUR X14
-1 SOUR X15
-1 SOUR X16
 1 SOUR X23
-0 @79@ INDI
+0 @103@ INDI
+1 NAME Natália /Braun/
+1 SEX F
+1 DEAT
+2 DATE Before 1902
+2 PLAC Unknown
+1 NOTE First wife of Rafael Friedenthal and mother of Ignác Friedenthal; deceased before Ignác’s marriage at Kecskemét in 1902.
+1 FAMS @F29@
+1 FAMS @F29@
+1 SOUR X113
+1 SOUR X112
+1 SOUR X98
+1 SOUR X110
+0 @104@ INDI
+1 NAME Nina /Guthmann/
+1 SEX F
+1 BIRT
+2 DATE 1856-03-29
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 1935-07-16
+2 PLAC Hőgyész, Tolna, Hungary
+1 NOTE Wife of Móricz Jusztusz; named as Lajos’s mother in the 1912 marriage entry; mother of eleven children by the Hőgyész family book.
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 FAMS @F26@
+1 SOUR X94
+1 SOUR X97
+1 SOUR X96
+1 SOUR X108
+1 SOUR X14
+1 SOUR X23
+1 SOUR X130
+0 @105@ INDI
+1 NAME Rafael /Friedenthal/
+1 SEX M
+1 BIRT
+2 DATE 1836
+2 PLAC Bonyhád, Tolna, Hungary (per OFB)
+1 DEAT
+2 DATE 1913-11-15
+2 PLAC Kecskemét, Bács-Kiskun, Hungary
+1 NOTE Grocer at Mucsi and retired merchant at Kecskemét; father of Friderika Friedenthal and (probably) of Ignác Friedenthal; husband of Natália Braun and then of Verona Goitein; died at Kecskemét on 15 November 1913.
+1 FAMS @F28@
+1 FAMS @F29@
+1 FAMS @F28@
+1 FAMS @F29@
+1 SOUR X112
+1 SOUR X113
+1 SOUR X94
+1 SOUR X98
+1 SOUR X110
+1 SOUR X116
+0 @106@ INDI
+1 NAME Verona /Goitein/
+1 SEX F
+1 BIRT
+2 DATE c. 1840 (tree) or 5 February 1846 (OFB)
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 1920
+2 PLAC Kecskemét, Bács-Kiskun, Hungary
+1 NOTE Daughter of the Hőgyész rabbi Hermann (Zvi Hirsch) Goitein and Sarolta Teller; first wife of Adolf Rubin and mother of Adolfine; second wife of Rafael Friedenthal and mother of Friderika Friedenthal.
+1 FAMS @F28@
+1 FAMS @F27@
+1 FAMS @F27@
+1 FAMS @F28@
+1 SOUR X94
+1 SOUR X112
+1 SOUR X114
+1 SOUR X115
+1 SOUR X103
+1 SOUR X110
+1 SOUR X98
+1 SOUR X128
+0 @107@ INDI
 1 NAME Mordechai David /Jakubowicz/
 1 SEX M
 1 NOTE Father named on the gravestones of both Hannah Goldstein (Chana bat Mordechai David) and Abraham Jakubowitz (Avraham ben R’ Mordechai David), and as David or Morris in the Michigan death indexes; husband of Rose. Dates unknown.
-1 FAMS @F24@
-1 FAMS @F24@
-1 FAMS @F24@
+1 FAMS @F30@
+1 FAMS @F30@
+1 FAMS @F30@
 1 SOUR X83
 1 SOUR X84
 1 SOUR X85
-0 @80@ INDI
+0 @108@ INDI
 1 NAME Moshe Aaron /Goldstein/
 1 SEX M
 1 NOTE Father of Israel Goldstein (Goldsztaejn), named on Israel’s gravestone as Moshe Aaron (Yisrael bar Moshe Aharon) and in the Michigan death index as Moses Aaron; husband of Sarah. Dates and parents unknown.
-1 FAMS @F25@
-1 FAMS @F25@
+1 FAMS @F31@
+1 FAMS @F31@
 1 SOUR X83
 1 SOUR X85
 1 SOUR X86
-0 @81@ INDI
+0 @109@ INDI
 1 NAME Rose /Jakubowicz/
 1 SEX F
 1 NOTE Wife of Mordechai David Jakubowicz and mother of Hannah Goldstein and Abraham Jakubowitz, named as Rose in both Michigan death index entries. Maiden name and dates unknown.
-1 FAMS @F24@
-1 FAMS @F24@
-1 FAMS @F24@
+1 FAMS @F30@
+1 FAMS @F30@
+1 FAMS @F30@
 1 SOUR X83
 1 SOUR X84
 1 SOUR X85
-0 @82@ INDI
+0 @110@ INDI
 1 NAME Sarah /Goldstein/
 1 SEX F
 1 NOTE Mother of Israel Goldstein (Goldsztaejn), named as Sarah in the Michigan death index; wife of Moshe Aaron Goldstein. Maiden name and dates unknown.
-1 FAMS @F25@
-1 FAMS @F25@
+1 FAMS @F31@
+1 FAMS @F31@
 1 SOUR X83
 1 SOUR X85
-0 @83@ INDI
+0 @111@ INDI
 1 NAME Yisrael Baruch /Birencholc/
 1 SEX M
 1 NOTE Father of Dora Zyslja Birencholc, named on her gravestone as Yisrael Baruch (Dvora Zisl bat R’ Yisrael Baruch). Dates, wife and parents unknown.
 1 SOUR X85
 1 SOUR X86
 1 SOUR X88
-0 @84@ INDI
+0 @112@ INDI
 1 NAME Gabriel /Boyer/
 1 SEX M
 1 BIRT
@@ -1184,13 +1619,13 @@
 2 DATE 1841-11-30
 2 PLAC Vincennes, Knox Co., Indiana
 1 NOTE m
-1 FAMS @F26@
-1 FAMS @F26@
+1 FAMS @F32@
+1 FAMS @F32@
 1 SOUR S18
 1 SOUR S20
 1 SOUR S06
 1 SOUR S30
-0 @85@ INDI
+0 @113@ INDI
 1 NAME Archange /Metay/
 1 SEX F
 1 BIRT
@@ -1200,28 +1635,28 @@
 2 DATE before 1851-03-12
 2 PLAC Knox Co., Indiana
 1 NOTE Daughter of Joseph Metay and Marie Charlotte Lafeuillade; their origins not found.
-1 FAMS @F26@
-1 FAMS @F26@
+1 FAMS @F32@
+1 FAMS @F32@
 1 SOUR S19
-0 @86@ INDI
+0 @114@ INDI
 1 NAME John Robineau / /Robino/
 1 SEX M
 1 BIRT
 2 DATE Unknown
 1 NOTE Only named in descendant Haberman memorial bio; origins not documented.
-1 FAMS @F27@
-1 FAMS @F27@
+1 FAMS @F33@
+1 FAMS @F33@
 1 SOUR S07
-0 @87@ INDI
+0 @115@ INDI
 1 NAME Felicite /Lacoste/
 1 SEX F
 1 BIRT
 2 DATE Unknown
 1 NOTE "Languedoc" may be a dit name or prior marriage; unresolved.
-1 FAMS @F27@
-1 FAMS @F27@
+1 FAMS @F33@
+1 FAMS @F33@
 1 SOUR S07
-0 @88@ INDI
+0 @116@ INDI
 1 NAME Anna Maria /Nunnold/
 1 SEX F
 1 BIRT
@@ -1230,7 +1665,7 @@
 2 DATE 1896
 1 NOTE Listed as mother of Henry Nunnold (1841-1896); relationship to the Hornbach/Pfalz Nunnolds unproven.
 1 SOUR S10
-0 @89@ INDI
+0 @117@ INDI
 1 NAME François Charles /Marsal/
 1 SEX M
 1 BIRT
@@ -1238,72 +1673,128 @@
 1 DEAT
 2 DATE 1887-09-02
 1 NOTE Father of Christian Marshall/Marsal; parents not found in sources consulted.
-1 FAMS @F28@
-1 FAMS @F28@
+1 FAMS @F34@
+1 FAMS @F34@
 1 SOUR S59
 1 SOUR S60
 1 SOUR S63
-0 @90@ INDI
+0 @118@ INDI
 1 NAME Françoise /Schantz/
 1 SEX F
 1 BIRT
 2 DATE 1810-01-28
 1 NOTE m
-1 FAMS @F28@
-1 FAMS @F28@
+1 FAMS @F34@
+1 FAMS @F34@
 1 SOUR S63
 1 SOUR S59
 1 SOUR S60
-0 @91@ INDI
+0 @119@ INDI
 1 NAME Mr /Mackin/
 1 SEX M
 1 BIRT
 2 DATE Unknown
 1 NOTE Father of Catherine Mackin; not named in any record found.
 1 SOUR S11
-0 @92@ INDI
+0 @120@ INDI
 1 NAME Charles /Law/
 1 SEX M
 1 NOTE Father of Mary Ann Wild Law, named in the index of her 1860 marriage to Frederick George Lipscomb at St Luke, Finsbury. Otherwise unidentified.
 1 SOUR X65
-0 @93@ INDI
+0 @121@ INDI
 1 NAME John /Lipscomb/
 1 SEX M
 1 BIRT
 2 DATE 1808
 2 PLAC Norton, Middlesex, England
 1 NOTE Shoreditch resident, born about 1808 at Norton, Middlesex; married Mary Ann (born about 1807 at Spitalfields); father of Frederick George Lipscomb.
-1 FAMS @F29@
-1 FAMS @F29@
+1 FAMS @F35@
+1 FAMS @F35@
 1 SOUR X64
 1 SOUR X65
-0 @94@ INDI
+0 @122@ INDI
 1 NAME Mary Ann /Lipscombe/
 1 SEX F
 1 BIRT
 2 DATE 1807
 2 PLAC Spitalfields, London, England
 1 NOTE Born about 1807 at Spitalfields; wife of John Lipscomb of Shoreditch and mother of Frederick George Lipscomb. Maiden name unknown.
-1 FAMS @F29@
-1 FAMS @F29@
+1 FAMS @F35@
+1 FAMS @F35@
 1 SOUR X64
-0 @95@ INDI
-1 NAME Móricz /Jusztusz/
+0 @123@ INDI
+1 NAME Benedek /Goitein/
 1 SEX M
-1 NOTE Named as Lajos Justus’s father in a public FamilySearch tree; Janos Justus’s testimony instead gives “Mor and Regina,” so the parents remain uncertain.
-1 FAMS @F30@
-1 FAMS @F30@
-1 SOUR X14
-1 SOUR X23
-0 @96@ INDI
-1 NAME Nina /Guthmann/
+1 BIRT
+2 DATE 22 August 1843 (tree) or c. 1848 (age 73
+2 PLAC Hőgyész, Tolna, Hungary (per tree)
+1 DEAT
+2 DATE 1921-08-06
+2 PLAC Budapest, Hungary
+1 NOTE Watchmaker (órasműves) in Budapest; son of Rabbi Hermann (Ármin) Goitein and Sarolta Teller; probably a brother of Verona Goitein Friedenthal.
+1 SOUR X115
+1 SOUR X128
+1 SOUR X110
+1 SOUR X98
+0 @124@ INDI
+1 NAME Hermann (Zvi Hirsch) /Goitein/
+1 SEX M
+1 BIRT
+2 DATE 1805
+2 PLAC Hőgyész, Tolna, Hungary
+1 DEAT
+2 DATE 24 July 1859 or 1860
+2 PLAC Hőgyész, Tolna, Hungary
+1 NOTE Rabbi of Hőgyész from 1841/42; son of Baruch Bendit Goitein; husband of Sarolta (Szoli) Teller; father of Benedek Goitein and, probably, of Verona Goitein Friedenthal.
+1 FAMS @F37@
+1 FAMS @F37@
+1 FAMS @F37@
+1 SOUR X128
+1 SOUR X115
+1 SOUR X124
+1 SOUR X125
+1 SOUR X126
+1 SOUR X110
+1 SOUR X98
+0 @125@ INDI
+1 NAME Lajos /Friedenthal/
+1 SEX M
+1 DEAT
+2 DATE Before 1913
+2 PLAC Unknown
+1 NOTE Father of Rafael Friedenthal; named as already deceased in Rafael’s 1913 Kecskemét death entry. Nothing else is known of him.
+1 FAMS @F36@
+1 FAMS @F36@
+1 SOUR X112
+1 SOUR X98
+0 @126@ INDI
+1 NAME Róza /Mandel/
 1 SEX F
-1 NOTE Named as mother of Lajos Justus in a public FamilySearch tree; conflicts with “Regina” in Janos Justus’s testimony.
-1 FAMS @F30@
-1 FAMS @F30@
-1 SOUR X14
-1 SOUR X23
-0 @97@ INDI
+1 DEAT
+2 DATE Before 1913
+2 PLAC Unknown
+1 NOTE Mother of Rafael Friedenthal; named as already deceased in Rafael’s 1913 Kecskemét death entry. Nothing else is known of her.
+1 FAMS @F36@
+1 FAMS @F36@
+1 SOUR X112
+1 SOUR X98
+0 @127@ INDI
+1 NAME Sarolta (Szoli) /Teller/
+1 SEX F
+1 BIRT
+2 DATE 1815
+2 PLAC Unknown
+1 DEAT
+2 DATE 1895
+2 PLAC Unknown
+1 NOTE Wife of Rabbi Hermann (Zvi Hirsch) Goitein of Hőgyész; mother of Benedek Goitein and, probably, of Verona Goitein Friedenthal. Her dates conflict across sources.
+1 FAMS @F37@
+1 FAMS @F37@
+1 FAMS @F37@
+1 SOUR X128
+1 SOUR X115
+1 SOUR X110
+0 @128@ INDI
 1 NAME Joseph /Metay/
 1 SEX M
 1 BIRT
@@ -1311,10 +1802,10 @@
 1 DEAT
 2 DATE 1809
 1 NOTE Parents and origin not found; m
-1 FAMS @F32@
-1 FAMS @F32@
+1 FAMS @F39@
+1 FAMS @F39@
 1 SOUR S19
-0 @98@ INDI
+0 @129@ INDI
 1 NAME Marie Charlotte /Lafeuillade/
 1 SEX F
 1 BIRT
@@ -1322,10 +1813,10 @@
 1 DEAT
 2 DATE 1809
 1 NOTE Parents and origin not found.
-1 FAMS @F32@
-1 FAMS @F32@
+1 FAMS @F39@
+1 FAMS @F39@
 1 SOUR S19
-0 @99@ INDI
+0 @130@ INDI
 1 NAME Francois /Boyer/
 1 SEX M
 1 BIRT
@@ -1335,11 +1826,11 @@
 2 DATE 1806
 2 PLAC Vincennes, Knox Co., Indiana
 1 NOTE m
-1 FAMS @F31@
-1 FAMS @F31@
+1 FAMS @F38@
+1 FAMS @F38@
 1 SOUR S20
 1 SOUR S30
-0 @100@ INDI
+0 @131@ INDI
 1 NAME Barbe Catherine /Seguin/
 1 SEX F
 1 BIRT
@@ -1349,21 +1840,21 @@
 2 DATE 1808-12-17
 2 PLAC Vincennes
 1 NOTE Also recorded as "Seguin or Laderoute".
-1 FAMS @F31@
-1 FAMS @F31@
+1 FAMS @F38@
+1 FAMS @F38@
 1 SOUR S48
 1 SOUR S18
 1 SOUR S30
-0 @101@ INDI
+0 @132@ INDI
 1 NAME Jean-Georges Frédéric /Schantz/
 1 SEX M
 1 BIRT
 2 DATE Unknown
 1 NOTE m
-1 FAMS @F33@
-1 FAMS @F33@
+1 FAMS @F40@
+1 FAMS @F40@
 1 SOUR S63
-0 @102@ INDI
+0 @133@ INDI
 1 NAME Marguerite /Dentzel/
 1 SEX F
 1 BIRT
@@ -1371,10 +1862,21 @@
 1 DEAT
 2 DATE 1853-03-28
 1 NOTE Daughter of Christian Dentzel and Françoise Éléonore Helbling.
-1 FAMS @F33@
-1 FAMS @F33@
+1 FAMS @F40@
+1 FAMS @F40@
 1 SOUR S63
-0 @103@ INDI
+0 @134@ INDI
+1 NAME Baruch Bendit /Goitein/
+1 SEX M
+1 BIRT
+2 DATE c. 1770
+2 PLAC Hőgyész (per encyclopedia)
+1 DEAT
+2 DATE 1839
+2 PLAC Hőgyész (per encyclopedia)
+1 NOTE Rabbi of Hőgyész, c. 1770–1839/42; father of Zvi Hirsch (Hermann) Goitein, according to the JewishEncyclopedia and the Goitein family literature.
+1 SOUR X128
+0 @135@ INDI
 1 NAME Louis-Hector /Boyer/
 1 SEX M
 1 BIRT
@@ -1384,12 +1886,12 @@
 2 DATE 1786-08-08
 2 PLAC Vincennes, Northwest Territory
 1 NOTE DAR Patriot Ancestor A004154; signer of Vincennes Oath of Allegiance 1778; m
-1 FAMS @F34@
-1 FAMS @F34@
+1 FAMS @F41@
+1 FAMS @F41@
 1 SOUR S30
 1 SOUR S20
 1 SOUR S33
-0 @104@ INDI
+0 @136@ INDI
 1 NAME Marie Anne /Gauder/
 1 SEX F
 1 BIRT
@@ -1399,13 +1901,13 @@
 2 DATE 1792-05-31
 2 PLAC Vincennes
 1 NOTE Daughter of François Émery dit Coderre (Gauder/Godere) and Agnès Richard dit LaFleur.
-1 FAMS @F34@
-1 FAMS @F34@
+1 FAMS @F41@
+1 FAMS @F41@
 1 SOUR S21
 1 SOUR S30
 1 SOUR S49
 1 SOUR S51
-0 @105@ INDI
+0 @137@ INDI
 1 NAME Alexis Seguin dit /Laderoute/
 1 SEX M
 1 BIRT
@@ -1415,41 +1917,41 @@
 2 DATE c. 1778-12-15 (uncertain)
 2 PLAC reportedly Virginia / Vincennes area
 1 NOTE DAR Patriot A207743; signer of Vincennes Oath of Allegiance 20 Jul 1778; m
-1 FAMS @F35@
-1 FAMS @F35@
+1 FAMS @F42@
+1 FAMS @F42@
 1 SOUR S47
 1 SOUR S48
-0 @106@ INDI
+0 @138@ INDI
 1 NAME Agathe /Campeau/
 1 SEX F
 1 BIRT
 2 DATE Unknown
 1 NOTE m
-1 FAMS @F35@
-1 FAMS @F35@
+1 FAMS @F42@
+1 FAMS @F42@
 1 SOUR S47
 1 SOUR S66
 1 SOUR S67
 1 SOUR S48
-0 @107@ INDI
+0 @139@ INDI
 1 NAME Christian /Dentzel/
 1 SEX M
 1 BIRT
 2 DATE Unknown
 1 NOTE Father of Marguerite Dentzel; only source consulted is the ott.fr Dentzel tree.
-1 FAMS @F36@
-1 FAMS @F36@
+1 FAMS @F43@
+1 FAMS @F43@
 1 SOUR S63
-0 @108@ INDI
+0 @140@ INDI
 1 NAME Françoise Éléonore /Helbling/
 1 SEX F
 1 BIRT
 2 DATE Unknown
 1 NOTE Mother of Marguerite Dentzel; one community tree only.
-1 FAMS @F36@
-1 FAMS @F36@
+1 FAMS @F43@
+1 FAMS @F43@
 1 SOUR S63
-0 @109@ INDI
+0 @141@ INDI
 1 NAME Jean Étienne /Boyer/
 1 SEX M
 1 BIRT
@@ -1459,12 +1961,12 @@
 2 DATE 1750-04-21
 2 PLAC Lachine (buried 22 Apr 1750)
 1 NOTE Married Barbe Lamoureux c.1706/1707 at Ste-Anne-de-Bellevue (no marriage act or contract survives); buried Lachine.
-1 FAMS @F37@
-1 FAMS @F37@
+1 FAMS @F44@
+1 FAMS @F44@
 1 SOUR S31
 1 SOUR S32
 1 SOUR S30
-0 @110@ INDI
+0 @142@ INDI
 1 NAME Barbe /Lamoureux/
 1 SEX F
 1 BIRT
@@ -1474,12 +1976,12 @@
 2 DATE c. 1770-05-21
 2 PLAC Lachine (date uncertain)
 1 NOTE Godmother at her baptism was her grandmother Barbe Poisson
-1 FAMS @F37@
-1 FAMS @F37@
+1 FAMS @F44@
+1 FAMS @F44@
 1 SOUR S32
 1 SOUR S40
 1 SOUR S30
-0 @111@ INDI
+0 @143@ INDI
 1 NAME François Émery dit /Coderre/
 1 SEX M
 1 BIRT
@@ -1489,13 +1991,13 @@
 2 DATE c. 1752-1754
 2 PLAC Illinois country (Ouiatenon/Vincennes)
 1 NOTE Identity as son of Antoine Émery dit Coderre rests on 1720 & 1721 western engagement contracts ("François Émery dit Coderre of Contrecoeur") and absence of any other Emery dit Coderre family there
-1 FAMS @F38@
-1 FAMS @F38@
+1 FAMS @F45@
+1 FAMS @F45@
 1 SOUR S50
 1 SOUR S49
 1 SOUR S51
 1 SOUR S21
-0 @112@ INDI
+0 @144@ INDI
 1 NAME Agnès Richard dit /LaFleur/
 1 SEX F
 1 BIRT
@@ -1505,12 +2007,12 @@
 2 DATE before 1778-07-24
 2 PLAC Post Vincennes, Illinois Territory
 1 NOTE Daughter of Jean-Baptiste Richard dit LaFleur and Marie-Anne You (Miami/Wea descent through her mother)
-1 FAMS @F38@
-1 FAMS @F38@
+1 FAMS @F45@
+1 FAMS @F45@
 1 SOUR S51
 1 SOUR S49
 1 SOUR S52
-0 @113@ INDI
+0 @145@ INDI
 1 NAME Joseph /Seguin/
 1 SEX M
 1 BIRT
@@ -1520,10 +2022,10 @@
 2 DATE 1753-04-29
 2 PLAC place not stated in source (Boucherville)
 1 NOTE Parents and dates from WikiTree Seguin-521 family block; not independently checked against PRDH.
-1 FAMS @F39@
-1 FAMS @F39@
+1 FAMS @F46@
+1 FAMS @F46@
 1 SOUR S47
-0 @114@ INDI
+0 @146@ INDI
 1 NAME Marie Françoise /Sauvage/
 1 SEX F
 1 BIRT
@@ -1533,10 +2035,10 @@
 2 DATE 1792-07-31
 2 PLAC Champlain, Province of Quebec
 1 NOTE WikiTree Seguin-521 family block only.
-1 FAMS @F39@
-1 FAMS @F39@
+1 FAMS @F46@
+1 FAMS @F46@
 1 SOUR S47
-0 @115@ INDI
+0 @147@ INDI
 1 NAME Nicolas /Campeau/
 1 SEX M
 1 BIRT
@@ -1546,11 +2048,11 @@
 2 DATE 1756
 2 PLAC Detroit
 1 NOTE b
-1 FAMS @F40@
-1 FAMS @F40@
+1 FAMS @F47@
+1 FAMS @F47@
 1 SOUR S49
 1 SOUR S66
-0 @116@ INDI
+0 @148@ INDI
 1 NAME Agathe Casse dit /St-Aubin/
 1 SEX F
 1 BIRT
@@ -1558,11 +2060,11 @@
 1 DEAT
 2 DATE c. 1808 (per WikiTree Goder-31)
 1 NOTE Wife of Nicolas Campeau, mother of Agathe Campeau (m
-1 FAMS @F40@
-1 FAMS @F40@
+1 FAMS @F47@
+1 FAMS @F47@
 1 SOUR S49
 1 SOUR S66
-0 @117@ INDI
+0 @149@ INDI
 1 NAME Étienne Boyer dit /Lafontaine/
 1 SEX M
 1 BIRT
@@ -1572,12 +2074,12 @@
 2 DATE 1700-10-03
 2 PLAC Hôtel-Dieu de Québec (buried same day)
 1 NOTE Carignan-Salières soldier (compagnie La Fouille; arrived Québec 12 Sep 1665 on Saint-Sébastien/Le Justice); m
-1 FAMS @F41@
-1 FAMS @F41@
+1 FAMS @F48@
+1 FAMS @F48@
 1 SOUR S33
 1 SOUR S34
 1 SOUR S30
-0 @118@ INDI
+0 @150@ INDI
 1 NAME Marie dite Thérèse /Viel/
 1 SEX F
 1 BIRT
@@ -1587,11 +2089,11 @@
 2 DATE after 1710-07-28
 2 PLAC Canada (date/place unknown)
 1 NOTE Fille du Roi; arrived Québec 30 Jul 1671 on Le Prince-Maurice; signed "Marie Vyel".
-1 FAMS @F41@
-1 FAMS @F41@
+1 FAMS @F48@
+1 FAMS @F48@
 1 SOUR S34
 1 SOUR S33
-0 @119@ INDI
+0 @151@ INDI
 1 NAME Pierre Lamoureux dit /Saint-Germain/
 1 SEX M
 1 BIRT
@@ -1600,11 +2102,11 @@
 1 DEAT
 2 DATE 1709-09-25
 1 NOTE Carignan-Salières soldier (compagnie La Fouille); m1 Marguerite Pigarouiche (PNE); m2 Barbe Celle 2 Oct 1684, Montréal (widow of Louis Charbonnier).
-1 FAMS @F42@
-1 FAMS @F42@
+1 FAMS @F49@
+1 FAMS @F49@
 1 SOUR S39
 1 SOUR S40
-0 @120@ INDI
+0 @152@ INDI
 1 NAME Barbe Celle dite /Duclos/
 1 SEX F
 1 BIRT
@@ -1613,11 +2115,11 @@
 1 DEAT
 2 DATE 1733-09-21
 1 NOTE m1 Louis Charbonnier dit Lafleur 25 Nov 1680; m2 Pierre Lamoureux 2 Oct 1684.
-1 FAMS @F42@
-1 FAMS @F42@
+1 FAMS @F49@
+1 FAMS @F49@
 1 SOUR S40
 1 SOUR S39
-0 @121@ INDI
+0 @153@ INDI
 1 NAME Antoine Émery dit /Coderre/
 1 SEX M
 1 BIRT
@@ -1627,13 +2129,13 @@
 2 DATE c. 1715 (before Apr 1715; buried Contrec
 2 PLAC /bur. Contrecœur, Canada
 1 NOTE Carignan-Salières soldier, compagnie de Contrecœur (arrived 19 Aug 1665 on La Paix); m1 Marie Devault (contract 13 Apr 1674); m2 Marie-Anne Favreau 5 Jun 1688, Boucherville.
-1 FAMS @F43@
-1 FAMS @F43@
+1 FAMS @F50@
+1 FAMS @F50@
 1 SOUR S56
 1 SOUR S57
 1 SOUR S58
 1 SOUR S50
-0 @122@ INDI
+0 @154@ INDI
 1 NAME Marie-Anne /Favreau/
 1 SEX F
 1 BIRT
@@ -1642,12 +2144,12 @@
 1 DEAT
 2 DATE 1737-04-03
 1 NOTE Daughter of Pierre Favreau dit Deslauriers and Marie Benoît; m
-1 FAMS @F43@
-1 FAMS @F43@
+1 FAMS @F50@
+1 FAMS @F50@
 1 SOUR S56
 1 SOUR S57
 1 SOUR S50
-0 @123@ INDI
+0 @155@ INDI
 1 NAME Jean-Baptiste Richard dit /LaFleur/
 1 SEX M
 1 BIRT
@@ -1657,13 +2159,13 @@
 2 DATE after 1731-12-10 (c. 1735)
 2 PLAC Illinois country (probably)
 1 NOTE Interpreter and blacksmith; among the men who built Fort Ouiatenon 1717; m
-1 FAMS @F44@
-1 FAMS @F44@
+1 FAMS @F51@
+1 FAMS @F51@
 1 SOUR S53
 1 SOUR S52
 1 SOUR S54
 1 SOUR S55
-0 @124@ INDI
+0 @156@ INDI
 1 NAME Marie-Anne /You/
 1 SEX F
 1 BIRT
@@ -1673,12 +2175,12 @@
 2 DATE c. 1779-07-12
 2 PLAC place unknown (Illinois country)
 1 NOTE Daughter of Pierre You de La Découverte and Élisabeth, a Miami/Wea woman; mother of Agnès Richard at Pointe-aux-Trembles 1719.
-1 FAMS @F44@
-1 FAMS @F44@
+1 FAMS @F51@
+1 FAMS @F51@
 1 SOUR S55
 1 SOUR S54
 1 SOUR S53
-0 @125@ INDI
+0 @157@ INDI
 1 NAME François /Séguin/
 1 SEX M
 1 BIRT
@@ -1688,10 +2190,10 @@
 2 DATE c. 1701
 2 PLAC Canada
 1 NOTE WikiTree family block only (PRDH-derived, not independently checked).
-1 FAMS @F45@
-1 FAMS @F45@
+1 FAMS @F52@
+1 FAMS @F52@
 1 SOUR S47
-0 @126@ INDI
+0 @158@ INDI
 1 NAME Jeanne /Petit/
 1 SEX F
 1 BIRT
@@ -1701,10 +2203,10 @@
 2 DATE 1733-03-29
 2 PLAC Canada
 1 NOTE WikiTree family block only.
-1 FAMS @F45@
-1 FAMS @F45@
+1 FAMS @F52@
+1 FAMS @F52@
 1 SOUR S47
-0 @127@ INDI
+0 @159@ INDI
 1 NAME Jacques /Sauvage/
 1 SEX M
 1 BIRT
@@ -1714,10 +2216,10 @@
 2 DATE c. 1724
 2 PLAC Canada
 1 NOTE WikiTree family block only.
-1 FAMS @F46@
-1 FAMS @F46@
+1 FAMS @F53@
+1 FAMS @F53@
 1 SOUR S47
-0 @128@ INDI
+0 @160@ INDI
 1 NAME Marie Catherine /Jean/
 1 SEX F
 1 BIRT
@@ -1727,29 +2229,29 @@
 2 DATE 1767
 2 PLAC Canada
 1 NOTE WikiTree family block only.
-1 FAMS @F46@
-1 FAMS @F46@
+1 FAMS @F53@
+1 FAMS @F53@
 1 SOUR S47
-0 @129@ INDI
+0 @161@ INDI
 1 NAME Jacques /Campeau/
 1 SEX M
 1 BIRT
 2 DATE 1677
 2 PLAC Montréal
 1 NOTE Legends of Le Detroit transcription: "Jacques born in 1677 and married in 1699 to Cecile Catin"; father of Nicolas Campeau (b
-1 FAMS @F47@
-1 FAMS @F47@
+1 FAMS @F54@
+1 FAMS @F54@
 1 SOUR S66
-0 @130@ INDI
+0 @162@ INDI
 1 NAME Cécile /Catin/
 1 SEX F
 1 BIRT
 2 DATE Unknown
 1 NOTE Wife of Jacques Campeau.
-1 FAMS @F47@
-1 FAMS @F47@
+1 FAMS @F54@
+1 FAMS @F54@
 1 SOUR S66
-0 @131@ INDI
+0 @163@ INDI
 1 NAME Claude Le /Bouvier/
 1 SEX M
 1 BIRT
@@ -1758,11 +2260,11 @@
 1 DEAT
 2 DATE 1637-11-20
 1 NOTE Merchant butcher ("boucher") of Fontaine-Milon; named (deceased) in son Étienne's 1671 marriage contract; Fichier Origine 16005.
-1 FAMS @F48@
-1 FAMS @F48@
+1 FAMS @F55@
+1 FAMS @F55@
 1 SOUR S35
 1 SOUR S33
-0 @132@ INDI
+0 @164@ INDI
 1 NAME Sébastienne /Raveneau/
 1 SEX F
 1 BIRT
@@ -1771,11 +2273,11 @@
 1 DEAT
 2 DATE 1639-11-09
 1 NOTE Living at Fontaine-Milon when named in son Étienne's 1671 marriage contract; Fichier Origine 16005.
-1 FAMS @F48@
-1 FAMS @F48@
+1 FAMS @F55@
+1 FAMS @F55@
 1 SOUR S36
 1 SOUR S35
-0 @133@ INDI
+0 @165@ INDI
 1 NAME Charles /Viel/
 1 SEX M
 1 BIRT
@@ -1785,11 +2287,11 @@
 2 DATE after 1671
 2 PLAC Rouen
 1 NOTE Merchant druggist ("marchand droguiste") of Rouen; promised 300 livres dowry to daughter Thérèse, June 1671; m
-1 FAMS @F49@
-1 FAMS @F49@
+1 FAMS @F56@
+1 FAMS @F56@
 1 SOUR S37
 1 SOUR S34
-0 @134@ INDI
+0 @166@ INDI
 1 NAME Marguerite /Lechevalier/
 1 SEX F
 1 BIRT
@@ -1799,11 +2301,11 @@
 2 DATE after 1671
 2 PLAC Rouen
 1 NOTE Named in daughter Thérèse's 1671 marriage contract as of Saint-Candé-le-Vieil.
-1 FAMS @F49@
-1 FAMS @F49@
+1 FAMS @F56@
+1 FAMS @F56@
 1 SOUR S38
 1 SOUR S37
-0 @135@ INDI
+0 @167@ INDI
 1 NAME Jean Gabriel /Lamoureux/
 1 SEX M
 1 BIRT
@@ -1813,11 +2315,11 @@
 2 DATE 1686-01-21
 2 PLAC place not stated
 1 NOTE Living at Confolens, Poitou in 1685; parents of Pierre Lamoureux (named in Pierre's 1684 marriage act and 1685 contract)
-1 FAMS @F50@
-1 FAMS @F50@
+1 FAMS @F57@
+1 FAMS @F57@
 1 SOUR S41
 1 SOUR S42
-0 @136@ INDI
+0 @168@ INDI
 1 NAME Marie Madeleine de /Vienne/
 1 SEX F
 1 BIRT
@@ -1825,11 +2327,11 @@
 1 DEAT
 2 DATE 1712-03-13
 1 NOTE Named in son Pierre's 1684 marriage act (as Marie Madeleine de Vienne) and 1685 contract (as Marie de Vienne).
-1 FAMS @F50@
-1 FAMS @F50@
+1 FAMS @F57@
+1 FAMS @F57@
 1 SOUR S42
 1 SOUR S41
-0 @137@ INDI
+0 @169@ INDI
 1 NAME Gabriel Celles de Sailly dit /Duclos/
 1 SEX M
 1 BIRT
@@ -1838,11 +2340,11 @@
 1 DEAT
 2 DATE 1671-11-15
 1 NOTE Sieur de Sailly; lawyer/écuyer; civil and criminal judge at Montréal; m
-1 FAMS @F51@
-1 FAMS @F51@
+1 FAMS @F58@
+1 FAMS @F58@
 1 SOUR S43
 1 SOUR S40
-0 @138@ INDI
+0 @170@ INDI
 1 NAME Barbe /Poisson/
 1 SEX F
 1 BIRT
@@ -1851,11 +2353,11 @@
 1 DEAT
 2 DATE 1711-01-07
 1 NOTE m1 Léonard Lucas dit Barbot 12 Oct 1648, Montréal; m2 Gabriel Celle 19 Nov 1651; Fichier Origine 243353.
-1 FAMS @F51@
-1 FAMS @F51@
+1 FAMS @F58@
+1 FAMS @F58@
 1 SOUR S44
 1 SOUR S43
-0 @139@ INDI
+0 @171@ INDI
 1 NAME Mégny /Émery/
 1 SEX M
 1 BIRT
@@ -1863,21 +2365,21 @@
 1 DEAT
 2 DATE before 1674-04
 1 NOTE Named in son Antoine's 1643 baptism (Thony, son of Meimy Eymery and Marguerite Pascaut); Fichier Origine 241455.
-1 FAMS @F52@
-1 FAMS @F52@
+1 FAMS @F59@
+1 FAMS @F59@
 1 SOUR S56
 1 SOUR S57
-0 @140@ INDI
+0 @172@ INDI
 1 NAME Marguerite /Pascaud/
 1 SEX F
 1 BIRT
 2 DATE c. 1605
 1 NOTE Named in son Antoine's 1643 baptism; her father's name is unknown (WikiTree shows "Unknown Pascaud").
-1 FAMS @F52@
-1 FAMS @F52@
+1 FAMS @F59@
+1 FAMS @F59@
 1 SOUR S56
 1 SOUR S57
-0 @141@ INDI
+0 @173@ INDI
 1 NAME Pierre Favreau dit /Deslauriers/
 1 SEX M
 1 BIRT
@@ -1885,11 +2387,11 @@
 1 DEAT
 2 DATE 1708-05-26
 1 NOTE Carignan-Salières comrade of Antoine Émery; father of Marie-Anne Favreau.
-1 FAMS @F53@
-1 FAMS @F53@
+1 FAMS @F60@
+1 FAMS @F60@
 1 SOUR S56
 1 SOUR S57
-0 @142@ INDI
+0 @174@ INDI
 1 NAME Marie /Benoît/
 1 SEX F
 1 BIRT
@@ -1897,11 +2399,11 @@
 1 DEAT
 2 DATE 1733-12-11
 1 NOTE Wife of Pierre Favreau, mother of Marie-Anne Favreau.
-1 FAMS @F53@
-1 FAMS @F53@
+1 FAMS @F60@
+1 FAMS @F60@
 1 SOUR S56
 1 SOUR S57
-0 @143@ INDI
+0 @175@ INDI
 1 NAME Guillaume Richard dit /Lafleur/
 1 SEX M
 1 BIRT
@@ -1910,11 +2412,11 @@
 1 DEAT
 2 DATE 1690-07-02
 1 NOTE Carignan-Salières soldier; lieutenant of Montreal garrison; m
-1 FAMS @F54@
-1 FAMS @F54@
+1 FAMS @F61@
+1 FAMS @F61@
 1 SOUR S54
 1 SOUR S53
-0 @144@ INDI
+0 @176@ INDI
 1 NAME Agnès Tessier dite /Lavigne/
 1 SEX F
 1 BIRT
@@ -1922,12 +2424,12 @@
 1 DEAT
 2 DATE 1733-01-24
 1 NOTE m
-1 FAMS @F54@
-1 FAMS @F54@
+1 FAMS @F61@
+1 FAMS @F61@
 1 SOUR S54
 1 SOUR S53
 1 SOUR S49
-0 @145@ INDI
+0 @177@ INDI
 1 NAME Pierre You de La /Découverte/
 1 SEX M
 1 BIRT
@@ -1937,11 +2439,11 @@
 2 DATE 1718-08-28
 2 PLAC place uncertain (Montréal or France)
 1 NOTE Fur trader, associate of La Salle on the 1682 Mississippi expedition; partner of Élisabeth, a Miami/Wea woman; later married Madeleine Just 1697.
-1 FAMS @F55@
-1 FAMS @F55@
+1 FAMS @F62@
+1 FAMS @F62@
 1 SOUR S55
 1 SOUR S54
-0 @146@ INDI
+0 @178@ INDI
 1 NAME Élisabeth //
 1 SEX F
 1 BIRT
@@ -1949,11 +2451,11 @@
 1 DEAT
 2 DATE before 1697-04
 1 NOTE Indigenous (Miami/Wea) partner of Pierre You; mother of Marie-Anne You
-1 FAMS @F55@
-1 FAMS @F55@
+1 FAMS @F62@
+1 FAMS @F62@
 1 SOUR S55
 1 SOUR S54
-0 @147@ INDI
+0 @179@ INDI
 1 NAME Laurent /Séguin/
 1 SEX M
 1 BIRT
@@ -1961,10 +2463,10 @@
 1 DEAT
 2 DATE 1706-11-22
 1 NOTE WikiTree Seguin-521 family block only.
-1 FAMS @F56@
-1 FAMS @F56@
+1 FAMS @F63@
+1 FAMS @F63@
 1 SOUR S47
-0 @148@ INDI
+0 @180@ INDI
 1 NAME Marie /Massieu/
 1 SEX F
 1 BIRT
@@ -1972,10 +2474,10 @@
 1 DEAT
 2 DATE 1672-10-25
 1 NOTE WikiTree family block only.
-1 FAMS @F56@
-1 FAMS @F56@
+1 FAMS @F63@
+1 FAMS @F63@
 1 SOUR S47
-0 @149@ INDI
+0 @181@ INDI
 1 NAME Jean /Petit/
 1 SEX M
 1 BIRT
@@ -1983,10 +2485,10 @@
 1 DEAT
 2 DATE 1673
 1 NOTE WikiTree family block only.
-1 FAMS @F57@
-1 FAMS @F57@
+1 FAMS @F64@
+1 FAMS @F64@
 1 SOUR S47
-0 @150@ INDI
+0 @182@ INDI
 1 NAME Jeanne /Gaudreau/
 1 SEX F
 1 BIRT
@@ -1994,28 +2496,28 @@
 1 DEAT
 2 DATE after 1672
 1 NOTE WikiTree family block only.
-1 FAMS @F57@
-1 FAMS @F57@
+1 FAMS @F64@
+1 FAMS @F64@
 1 SOUR S47
-0 @151@ INDI
+0 @183@ INDI
 1 NAME Jacques /Sauvage/
 1 SEX M
 1 BIRT
 2 DATE 1615
 1 NOTE WikiTree family block only.
-1 FAMS @F58@
-1 FAMS @F58@
+1 FAMS @F65@
+1 FAMS @F65@
 1 SOUR S47
-0 @152@ INDI
+0 @184@ INDI
 1 NAME Marie /Fageau/
 1 SEX F
 1 BIRT
 2 DATE c. 1618
 1 NOTE WikiTree family block only.
-1 FAMS @F58@
-1 FAMS @F58@
+1 FAMS @F65@
+1 FAMS @F65@
 1 SOUR S47
-0 @153@ INDI
+0 @185@ INDI
 1 NAME Vivien /Jean/
 1 SEX M
 1 BIRT
@@ -2025,10 +2527,10 @@
 2 DATE before 1703-08-06
 2 PLAC Canada
 1 NOTE WikiTree family block only.
-1 FAMS @F59@
-1 FAMS @F59@
+1 FAMS @F66@
+1 FAMS @F66@
 1 SOUR S47
-0 @154@ INDI
+0 @186@ INDI
 1 NAME Catherine /Gateau/
 1 SEX F
 1 BIRT
@@ -2038,48 +2540,48 @@
 2 DATE 1726-04-21
 2 PLAC Canada
 1 NOTE WikiTree family block only.
-1 FAMS @F59@
-1 FAMS @F59@
+1 FAMS @F66@
+1 FAMS @F66@
 1 SOUR S47
-0 @155@ INDI
+0 @187@ INDI
 1 NAME Étienne /Campeau/
 1 SEX M
 1 BIRT
 2 DATE Unknown
 1 NOTE Per Legends of Le Detroit transcription: first Campeau in Canada, m
-1 FAMS @F60@
-1 FAMS @F60@
+1 FAMS @F67@
+1 FAMS @F67@
 1 SOUR S66
-0 @156@ INDI
+0 @188@ INDI
 1 NAME Catherine /Paulo/
 1 SEX F
 1 BIRT
 2 DATE Unknown
 1 NOTE Wife of Étienne Campeau (m
-1 FAMS @F60@
-1 FAMS @F60@
+1 FAMS @F67@
+1 FAMS @F67@
 1 SOUR S66
-0 @157@ INDI
+0 @189@ INDI
 1 NAME Gilles /Raveneau/
 1 SEX M
 1 BIRT
 2 DATE Unknown
 1 NOTE Named in Fichier Origine 16005 (via son's file) as father of Sébastienne, Gilles (b
-1 FAMS @F61@
-1 FAMS @F61@
+1 FAMS @F68@
+1 FAMS @F68@
 1 SOUR S35
 1 SOUR S36
-0 @158@ INDI
+0 @190@ INDI
 1 NAME Marguerite /Françoys/
 1 SEX F
 1 BIRT
 2 DATE Unknown
 1 NOTE Named in Fichier Origine 16005.
-1 FAMS @F61@
-1 FAMS @F61@
+1 FAMS @F68@
+1 FAMS @F68@
 1 SOUR S35
 1 SOUR S36
-0 @159@ INDI
+0 @191@ INDI
 1 NAME Jean /Scelles/
 1 SEX M
 1 BIRT
@@ -2087,20 +2589,20 @@
 1 DEAT
 2 DATE 1671-12-15
 1 NOTE Named as father in Fichier Origine 370013 (Gabriel's file)
-1 FAMS @F62@
-1 FAMS @F62@
+1 FAMS @F69@
+1 FAMS @F69@
 1 SOUR S43
 1 SOUR S36
-0 @160@ INDI
+0 @192@ INDI
 1 NAME Colette /Pagnot/
 1 SEX F
 1 BIRT
 2 DATE c. 1595
 1 NOTE Named in Fichier Origine 370013; called "Colette Roquer ou Roquet" in 1651 marriage record; Fichier Origine gives "Colette Pagnot".
-1 FAMS @F62@
-1 FAMS @F62@
+1 FAMS @F69@
+1 FAMS @F69@
 1 SOUR S43
-0 @161@ INDI
+0 @193@ INDI
 1 NAME Jean /Poisson/
 1 SEX M
 1 BIRT
@@ -2109,11 +2611,11 @@
 1 DEAT
 2 DATE 1650-06-22
 1 NOTE Served Samuel de Champlain (named in Champlain's will 17 Nov 1635); m
-1 FAMS @F63@
-1 FAMS @F63@
+1 FAMS @F70@
+1 FAMS @F70@
 1 SOUR S45
 1 SOUR S44
-0 @162@ INDI
+0 @194@ INDI
 1 NAME Barbe /Broust/
 1 SEX F
 1 BIRT
@@ -2122,36 +2624,36 @@
 1 DEAT
 2 DATE 1654-09-09
 1 NOTE Married 23 Apr 1611, Mortagne; her parentage is "not known with certainty" (marriage non-filiative); PREFEN suggests Jacques (Provost/Broust) & Jeanne Souefve (LOW confidence).
-1 FAMS @F63@
-1 FAMS @F63@
+1 FAMS @F70@
+1 FAMS @F70@
 1 SOUR S46
 1 SOUR S45
-0 @163@ INDI
+0 @195@ INDI
 1 NAME Unknown /Pascaud/
 1 SEX M
 1 BIRT
 2 DATE c. 1580
 1 NOTE Placeholder from WikiTree Goder-31 family block (father of Marguerite Pascaud); given name unknown.
 1 SOUR S49
-0 @164@ INDI
+0 @196@ INDI
 1 NAME Martin /Favreau/
 1 SEX M
 1 BIRT
 2 DATE c. 1610
 1 NOTE WikiTree Goder-31 family block only.
-1 FAMS @F64@
-1 FAMS @F64@
+1 FAMS @F71@
+1 FAMS @F71@
 1 SOUR S49
-0 @165@ INDI
+0 @197@ INDI
 1 NAME Marguerite /Lecours/
 1 SEX F
 1 BIRT
 2 DATE c. 1615
 1 NOTE WikiTree Goder-31 family block only.
-1 FAMS @F64@
-1 FAMS @F64@
+1 FAMS @F71@
+1 FAMS @F71@
 1 SOUR S49
-0 @166@ INDI
+0 @198@ INDI
 1 NAME Jean /Richard/
 1 SEX M
 1 BIRT
@@ -2159,21 +2661,21 @@
 1 DEAT
 2 DATE before 1675 (floruit 1641)
 1 NOTE Seedsman ("laborer/seed merchant") of Saint-Léger, named as father of Guillaume in the Dictionary of Canadian Biography.
-1 FAMS @F65@
-1 FAMS @F65@
+1 FAMS @F72@
+1 FAMS @F72@
 1 SOUR S54
 1 SOUR S49
-0 @167@ INDI
+0 @199@ INDI
 1 NAME Anne /Meusnier/
 1 SEX F
 1 BIRT
 2 DATE c. 1621
 1 NOTE Named as mother of Guillaume in the Dictionary of Canadian Biography.
-1 FAMS @F65@
-1 FAMS @F65@
+1 FAMS @F72@
+1 FAMS @F72@
 1 SOUR S54
 1 SOUR S49
-0 @168@ INDI
+0 @200@ INDI
 1 NAME Urbain Tessier dit /Lavigne/
 1 SEX M
 1 BIRT
@@ -2181,10 +2683,10 @@
 1 DEAT
 2 DATE 1689-03-21
 1 NOTE WikiTree Goder-31 family block only (well-known Montréal pioneer; direct record check pending).
-1 FAMS @F66@
-1 FAMS @F66@
+1 FAMS @F73@
+1 FAMS @F73@
 1 SOUR S49
-0 @169@ INDI
+0 @201@ INDI
 1 NAME Marie /Archambault/
 1 SEX F
 1 BIRT
@@ -2192,10 +2694,10 @@
 1 DEAT
 2 DATE 1719-08-16
 1 NOTE WikiTree Goder-31 family block only.
-1 FAMS @F66@
-1 FAMS @F66@
+1 FAMS @F73@
+1 FAMS @F73@
 1 SOUR S49
-0 @170@ INDI
+0 @202@ INDI
 1 NAME Pierre /Séguin/
 1 SEX M
 1 BIRT
@@ -2203,10 +2705,10 @@
 1 DEAT
 2 DATE c. 1638-02-06
 1 NOTE WikiTree Seguin-521 family block only.
-1 FAMS @F67@
-1 FAMS @F67@
+1 FAMS @F74@
+1 FAMS @F74@
 1 SOUR S47
-0 @171@ INDI
+0 @203@ INDI
 1 NAME Françoise /Demeslier/
 1 SEX F
 1 BIRT
@@ -2214,28 +2716,28 @@
 1 DEAT
 2 DATE c. 1650
 1 NOTE WikiTree family block only.
-1 FAMS @F67@
-1 FAMS @F67@
+1 FAMS @F74@
+1 FAMS @F74@
 1 SOUR S47
-0 @172@ INDI
+0 @204@ INDI
 1 NAME Adrien /Massieu/
 1 SEX M
 1 BIRT
 2 DATE 1595
 1 NOTE WikiTree family block only.
-1 FAMS @F68@
-1 FAMS @F68@
+1 FAMS @F75@
+1 FAMS @F75@
 1 SOUR S47
-0 @173@ INDI
+0 @205@ INDI
 1 NAME Louise /Landry/
 1 SEX F
 1 BIRT
 2 DATE c. 1600
 1 NOTE WikiTree family block only.
-1 FAMS @F68@
-1 FAMS @F68@
+1 FAMS @F75@
+1 FAMS @F75@
 1 SOUR S47
-0 @174@ INDI
+0 @206@ INDI
 1 NAME Claude /Sauvage/
 1 SEX M
 1 BIRT
@@ -2243,10 +2745,10 @@
 1 DEAT
 2 DATE before 1638-11-29
 1 NOTE WikiTree family block only.
-1 FAMS @F69@
-1 FAMS @F69@
+1 FAMS @F76@
+1 FAMS @F76@
 1 SOUR S47
-0 @175@ INDI
+0 @207@ INDI
 1 NAME Thomasse /Groult/
 1 SEX F
 1 BIRT
@@ -2254,10 +2756,10 @@
 1 DEAT
 2 DATE after 1638-11-29
 1 NOTE WikiTree family block only.
-1 FAMS @F69@
-1 FAMS @F69@
+1 FAMS @F76@
+1 FAMS @F76@
 1 SOUR S47
-0 @176@ INDI
+0 @208@ INDI
 1 NAME Allot /Sajot/
 1 SEX M
 1 BIRT
@@ -2265,10 +2767,10 @@
 1 DEAT
 2 DATE before 1638-11-29
 1 NOTE WikiTree family block only.
-1 FAMS @F70@
-1 FAMS @F70@
+1 FAMS @F77@
+1 FAMS @F77@
 1 SOUR S47
-0 @177@ INDI
+0 @209@ INDI
 1 NAME Jeanne /Dubourg/
 1 SEX F
 1 BIRT
@@ -2276,10 +2778,10 @@
 1 DEAT
 2 DATE after 1638-11-29
 1 NOTE WikiTree family block only.
-1 FAMS @F70@
-1 FAMS @F70@
+1 FAMS @F77@
+1 FAMS @F77@
 1 SOUR S47
-0 @178@ INDI
+0 @210@ INDI
 1 NAME Vivien /Jean/
 1 SEX M
 1 BIRT
@@ -2287,10 +2789,10 @@
 1 DEAT
 2 DATE before 1664-04-04
 1 NOTE WikiTree family block only.
-1 FAMS @F71@
-1 FAMS @F71@
+1 FAMS @F78@
+1 FAMS @F78@
 1 SOUR S47
-0 @179@ INDI
+0 @211@ INDI
 1 NAME Suzanne /Herault/
 1 SEX F
 1 BIRT
@@ -2298,10 +2800,10 @@
 1 DEAT
 2 DATE before 1684-04-03
 1 NOTE WikiTree family block only.
-1 FAMS @F71@
-1 FAMS @F71@
+1 FAMS @F78@
+1 FAMS @F78@
 1 SOUR S47
-0 @180@ INDI
+0 @212@ INDI
 1 NAME Odart /Gateau/
 1 SEX M
 1 BIRT
@@ -2309,10 +2811,10 @@
 1 DEAT
 2 DATE before 1671-11-29
 1 NOTE WikiTree family block only.
-1 FAMS @F72@
-1 FAMS @F72@
+1 FAMS @F79@
+1 FAMS @F79@
 1 SOUR S47
-0 @181@ INDI
+0 @213@ INDI
 1 NAME Genevieve /Doucet/
 1 SEX F
 1 BIRT
@@ -2320,17 +2822,17 @@
 1 DEAT
 2 DATE before 1671-11-29
 1 NOTE WikiTree family block only.
-1 FAMS @F72@
-1 FAMS @F72@
+1 FAMS @F79@
+1 FAMS @F79@
 1 SOUR S47
-0 @182@ INDI
+0 @214@ INDI
 1 NAME Jacques /Scelles/
 1 SEX M
 1 BIRT
 2 DATE c. 1560-1570
 1 NOTE Named in Fichier Origine 370013 as Gabriel (de) Celles's paternal grandfather ("Son grand-père paternel est Jacques Scelles").
 1 SOUR S43
-0 @183@ INDI
+0 @215@ INDI
 1 NAME Jean /Poisson/
 1 SEX M
 1 BIRT
@@ -2338,11 +2840,11 @@
 1 DEAT
 2 DATE c. 1678
 1 NOTE WikiTree Celle-5 block names him father of Jean Poisson (1591-1650); biography of Jean Poisson (1591-1650) contradicts this ("parents unknown").
-1 FAMS @F73@
-1 FAMS @F73@
+1 FAMS @F80@
+1 FAMS @F80@
 1 SOUR S40
 1 SOUR S45
-0 @184@ INDI
+0 @216@ INDI
 1 NAME Piette /Thienotte/
 1 SEX F
 1 BIRT
@@ -2350,31 +2852,31 @@
 1 DEAT
 2 DATE c. 1661
 1 NOTE WikiTree Celle-5 block only.
-1 FAMS @F73@
-1 FAMS @F73@
+1 FAMS @F80@
+1 FAMS @F80@
 1 SOUR S40
 1 SOUR S45
-0 @185@ INDI
+0 @217@ INDI
 1 NAME Jacques /Provost/
 1 SEX M
 1 BIRT
 2 DATE c. 1562
 1 NOTE Suggested by PREFEN as father of Barbe Broust (not certain).
-1 FAMS @F74@
-1 FAMS @F74@
+1 FAMS @F81@
+1 FAMS @F81@
 1 SOUR S46
 1 SOUR S40
-0 @186@ INDI
+0 @218@ INDI
 1 NAME Jeanne /Souefve/
 1 SEX F
 1 BIRT
 2 DATE c. 1565
 1 NOTE Suggested by PREFEN as mother of Barbe Broust (not certain).
-1 FAMS @F74@
-1 FAMS @F74@
+1 FAMS @F81@
+1 FAMS @F81@
 1 SOUR S46
 1 SOUR S40
-0 @187@ INDI
+0 @219@ INDI
 1 NAME Brice /Poisson/
 1 SEX M
 1 BIRT
@@ -2382,10 +2884,10 @@
 1 DEAT
 2 DATE c. 1660
 1 NOTE WikiTree Celle-5 2nd-great-grandparent block only (GEDCOM-level).
-1 FAMS @F75@
-1 FAMS @F75@
+1 FAMS @F82@
+1 FAMS @F82@
 1 SOUR S40
-0 @188@ INDI
+0 @220@ INDI
 1 NAME Jehane /Chocquet/
 1 SEX F
 1 BIRT
@@ -2393,8 +2895,8 @@
 1 DEAT
 2 DATE c. 1660
 1 NOTE WikiTree Celle-5 2nd-great-grandparent block only.
-1 FAMS @F75@
-1 FAMS @F75@
+1 FAMS @F82@
+1 FAMS @F82@
 1 SOUR S40
 0 @F1@ FAM
 1 HUSB @4@
@@ -2411,319 +2913,366 @@
 1 WIFE @9@
 1 CHIL @5@
 0 @F4@ FAM
-1 HUSB @26@
-1 WIFE @27@
+1 HUSB @35@
+1 WIFE @36@
 1 CHIL @8@
+1 CHIL @16@
 1 CHIL @15@
-1 CHIL @14@
 0 @F5@ FAM
-1 HUSB @16@
-1 WIFE @17@
+1 HUSB @17@
+1 WIFE @18@
 1 CHIL @9@
 0 @F6@ FAM
-1 HUSB @18@
-1 WIFE @19@
+1 HUSB @19@
+1 WIFE @20@
 1 CHIL @10@
 0 @F7@ FAM
-1 HUSB @21@
-1 WIFE @22@
+1 HUSB @24@
+1 WIFE @29@
 1 CHIL @12@
 1 CHIL @13@
 0 @F8@ FAM
-1 HUSB @37@
-1 WIFE @38@
-1 CHIL @16@
+1 HUSB @26@
+1 WIFE @28@
+1 CHIL @14@
 0 @F9@ FAM
-1 HUSB @39@
-1 WIFE @40@
+1 HUSB @46@
+1 WIFE @47@
 1 CHIL @17@
 0 @F10@ FAM
-1 WIFE @43@
-1 HUSB @45@
+1 HUSB @48@
+1 WIFE @49@
 1 CHIL @18@
 0 @F11@ FAM
-1 HUSB @41@
-1 WIFE @47@
+1 WIFE @52@
+1 HUSB @54@
 1 CHIL @19@
-1 CHIL @51@
-1 CHIL @44@
 0 @F12@ FAM
-1 WIFE @77@
-1 HUSB @78@
-1 CHIL @21@
-0 @F13@ FAM
-1 WIFE @54@
-1 HUSB @55@
-1 CHIL @22@
-1 CHIL @53@
-1 CHIL @52@
-0 @F14@ FAM
-1 HUSB @57@
-1 WIFE @58@
-1 CHIL @27@
-1 CHIL @34@
-1 CHIL @23@
-1 CHIL @33@
-1 CHIL @35@
-1 CHIL @30@
-0 @F15@ FAM
-1 WIFE @59@
-1 HUSB @60@
-1 CHIL @26@
-1 CHIL @29@
-1 CHIL @24@
-1 CHIL @36@
-1 CHIL @28@
-1 CHIL @32@
-1 CHIL @25@
-1 CHIL @31@
-0 @F16@ FAM
-1 HUSB @61@
-1 WIFE @62@
-1 CHIL @37@
-0 @F17@ FAM
-1 HUSB @63@
-1 WIFE @64@
-1 CHIL @38@
-0 @F18@ FAM
-1 HUSB @65@
-1 WIFE @66@
-1 CHIL @39@
-0 @F19@ FAM
-1 HUSB @67@
-1 WIFE @68@
-1 CHIL @40@
-0 @F20@ FAM
-1 HUSB @72@
-1 WIFE @74@
-1 CHIL @41@
-0 @F21@ FAM
-1 WIFE @73@
-1 HUSB @75@
-1 CHIL @45@
-1 CHIL @42@
-1 CHIL @50@
-1 CHIL @49@
-1 CHIL @48@
-1 CHIL @46@
-0 @F22@ FAM
-1 HUSB @69@
-1 WIFE @70@
-1 CHIL @43@
-0 @F23@ FAM
-1 WIFE @71@
-1 HUSB @76@
-1 CHIL @47@
-0 @F24@ FAM
-1 HUSB @79@
-1 WIFE @81@
-1 CHIL @59@
-1 CHIL @57@
-0 @F25@ FAM
-1 HUSB @80@
-1 WIFE @82@
+1 HUSB @50@
+1 WIFE @56@
+1 CHIL @20@
 1 CHIL @60@
-0 @F26@ FAM
+1 CHIL @53@
+0 @F13@ FAM
+1 WIFE @68@
+1 HUSB @75@
+1 CHIL @24@
+1 CHIL @23@
+1 CHIL @27@
+1 CHIL @26@
+0 @F14@ FAM
+1 WIFE @65@
+1 HUSB @76@
+1 CHIL @31@
+1 CHIL @30@
+1 CHIL @25@
+0 @F15@ FAM
+1 WIFE @72@
+1 HUSB @73@
+1 CHIL @29@
+1 CHIL @69@
+1 CHIL @67@
+0 @F16@ FAM
+1 HUSB @81@
+1 WIFE @82@
+1 CHIL @36@
+1 CHIL @43@
+1 CHIL @32@
+1 CHIL @42@
+1 CHIL @44@
+1 CHIL @39@
+0 @F17@ FAM
+1 WIFE @83@
 1 HUSB @84@
-1 WIFE @85@
-1 CHIL @61@
-0 @F27@ FAM
-1 HUSB @86@
-1 WIFE @87@
-1 CHIL @62@
-0 @F28@ FAM
+1 CHIL @35@
+1 CHIL @38@
+1 CHIL @33@
+1 CHIL @45@
+1 CHIL @37@
+1 CHIL @41@
+1 CHIL @34@
+1 CHIL @40@
+0 @F18@ FAM
+1 HUSB @85@
+1 WIFE @86@
+1 CHIL @46@
+0 @F19@ FAM
+1 HUSB @87@
+1 WIFE @88@
+1 CHIL @47@
+0 @F20@ FAM
 1 HUSB @89@
 1 WIFE @90@
-1 CHIL @67@
-0 @F29@ FAM
+1 CHIL @48@
+0 @F21@ FAM
+1 HUSB @91@
+1 WIFE @92@
+1 CHIL @49@
+0 @F22@ FAM
+1 HUSB @96@
+1 WIFE @98@
+1 CHIL @50@
+0 @F23@ FAM
+1 WIFE @97@
+1 HUSB @99@
+1 CHIL @54@
+1 CHIL @51@
+1 CHIL @59@
+1 CHIL @58@
+1 CHIL @57@
+1 CHIL @55@
+0 @F24@ FAM
 1 HUSB @93@
 1 WIFE @94@
-1 CHIL @72@
-0 @F30@ FAM
-1 HUSB @95@
-1 WIFE @96@
-1 CHIL @78@
-0 @F31@ FAM
-1 HUSB @99@
-1 WIFE @100@
-1 CHIL @84@
-0 @F32@ FAM
-1 HUSB @97@
-1 WIFE @98@
-1 CHIL @85@
-0 @F33@ FAM
-1 HUSB @101@
-1 WIFE @102@
-1 CHIL @90@
-0 @F34@ FAM
-1 HUSB @103@
+1 CHIL @52@
+0 @F25@ FAM
+1 WIFE @95@
+1 HUSB @100@
+1 CHIL @56@
+0 @F26@ FAM
+1 HUSB @102@
 1 WIFE @104@
-1 CHIL @99@
-0 @F35@ FAM
+1 CHIL @75@
+1 CHIL @66@
+1 CHIL @64@
+1 CHIL @79@
+1 CHIL @63@
+1 CHIL @61@
+1 CHIL @76@
+1 CHIL @74@
+1 CHIL @78@
+1 CHIL @77@
+1 CHIL @71@
+0 @F27@ FAM
+1 HUSB @101@
+1 WIFE @106@
+1 CHIL @62@
+0 @F28@ FAM
 1 HUSB @105@
 1 WIFE @106@
-1 CHIL @100@
-0 @F36@ FAM
+1 CHIL @68@
+0 @F29@ FAM
+1 WIFE @103@
+1 HUSB @105@
+1 CHIL @70@
+0 @F30@ FAM
 1 HUSB @107@
-1 WIFE @108@
-1 CHIL @102@
-0 @F37@ FAM
-1 HUSB @109@
+1 WIFE @109@
+1 CHIL @83@
+1 CHIL @81@
+0 @F31@ FAM
+1 HUSB @108@
 1 WIFE @110@
-1 CHIL @103@
-0 @F38@ FAM
-1 HUSB @111@
-1 WIFE @112@
-1 CHIL @104@
-0 @F39@ FAM
-1 HUSB @113@
-1 WIFE @114@
-1 CHIL @105@
-0 @F40@ FAM
-1 HUSB @115@
-1 WIFE @116@
-1 CHIL @106@
-0 @F41@ FAM
+1 CHIL @84@
+0 @F32@ FAM
+1 HUSB @112@
+1 WIFE @113@
+1 CHIL @85@
+0 @F33@ FAM
+1 HUSB @114@
+1 WIFE @115@
+1 CHIL @86@
+0 @F34@ FAM
 1 HUSB @117@
 1 WIFE @118@
-1 CHIL @109@
-0 @F42@ FAM
-1 HUSB @119@
-1 WIFE @120@
-1 CHIL @110@
-0 @F43@ FAM
+1 CHIL @91@
+0 @F35@ FAM
 1 HUSB @121@
 1 WIFE @122@
-1 CHIL @111@
-0 @F44@ FAM
-1 HUSB @123@
-1 WIFE @124@
-1 CHIL @112@
-0 @F45@ FAM
+1 CHIL @96@
+0 @F36@ FAM
 1 HUSB @125@
 1 WIFE @126@
+1 CHIL @105@
+0 @F37@ FAM
+1 HUSB @124@
+1 WIFE @127@
+1 CHIL @106@
+1 CHIL @123@
+0 @F38@ FAM
+1 HUSB @130@
+1 WIFE @131@
+1 CHIL @112@
+0 @F39@ FAM
+1 HUSB @128@
+1 WIFE @129@
 1 CHIL @113@
-0 @F46@ FAM
-1 HUSB @127@
-1 WIFE @128@
-1 CHIL @114@
-0 @F47@ FAM
-1 HUSB @129@
-1 WIFE @130@
-1 CHIL @115@
-0 @F48@ FAM
-1 HUSB @131@
-1 WIFE @132@
-1 CHIL @117@
-0 @F49@ FAM
-1 HUSB @133@
-1 WIFE @134@
+0 @F40@ FAM
+1 HUSB @132@
+1 WIFE @133@
 1 CHIL @118@
-0 @F50@ FAM
+0 @F41@ FAM
 1 HUSB @135@
 1 WIFE @136@
-1 CHIL @119@
-0 @F51@ FAM
+1 CHIL @130@
+0 @F42@ FAM
 1 HUSB @137@
 1 WIFE @138@
-1 CHIL @120@
-0 @F52@ FAM
+1 CHIL @131@
+0 @F43@ FAM
 1 HUSB @139@
 1 WIFE @140@
-1 CHIL @121@
-0 @F53@ FAM
+1 CHIL @133@
+0 @F44@ FAM
 1 HUSB @141@
 1 WIFE @142@
-1 CHIL @122@
-0 @F54@ FAM
+1 CHIL @135@
+0 @F45@ FAM
 1 HUSB @143@
 1 WIFE @144@
-1 CHIL @123@
-0 @F55@ FAM
+1 CHIL @136@
+0 @F46@ FAM
 1 HUSB @145@
 1 WIFE @146@
-1 CHIL @124@
-0 @F56@ FAM
+1 CHIL @137@
+0 @F47@ FAM
 1 HUSB @147@
 1 WIFE @148@
-1 CHIL @125@
-0 @F57@ FAM
+1 CHIL @138@
+0 @F48@ FAM
 1 HUSB @149@
 1 WIFE @150@
-1 CHIL @126@
-0 @F58@ FAM
+1 CHIL @141@
+0 @F49@ FAM
 1 HUSB @151@
 1 WIFE @152@
-1 CHIL @127@
-0 @F59@ FAM
+1 CHIL @142@
+0 @F50@ FAM
 1 HUSB @153@
 1 WIFE @154@
-1 CHIL @128@
-0 @F60@ FAM
+1 CHIL @143@
+0 @F51@ FAM
 1 HUSB @155@
 1 WIFE @156@
-1 CHIL @129@
-0 @F61@ FAM
+1 CHIL @144@
+0 @F52@ FAM
 1 HUSB @157@
 1 WIFE @158@
-1 CHIL @132@
-0 @F62@ FAM
+1 CHIL @145@
+0 @F53@ FAM
 1 HUSB @159@
 1 WIFE @160@
-1 CHIL @137@
-0 @F63@ FAM
+1 CHIL @146@
+0 @F54@ FAM
 1 HUSB @161@
 1 WIFE @162@
-1 CHIL @138@
-0 @F64@ FAM
-1 HUSB @164@
-1 WIFE @165@
-1 CHIL @141@
-0 @F65@ FAM
-1 HUSB @166@
-1 WIFE @167@
-1 CHIL @143@
-0 @F66@ FAM
-1 HUSB @168@
-1 WIFE @169@
-1 CHIL @144@
-0 @F67@ FAM
-1 HUSB @170@
-1 WIFE @171@
 1 CHIL @147@
-0 @F68@ FAM
-1 HUSB @172@
-1 WIFE @173@
-1 CHIL @148@
-0 @F69@ FAM
-1 HUSB @174@
-1 WIFE @175@
+0 @F55@ FAM
+1 HUSB @163@
+1 WIFE @164@
+1 CHIL @149@
+0 @F56@ FAM
+1 HUSB @165@
+1 WIFE @166@
+1 CHIL @150@
+0 @F57@ FAM
+1 HUSB @167@
+1 WIFE @168@
 1 CHIL @151@
-0 @F70@ FAM
-1 HUSB @176@
-1 WIFE @177@
+0 @F58@ FAM
+1 HUSB @169@
+1 WIFE @170@
 1 CHIL @152@
-0 @F71@ FAM
-1 HUSB @178@
-1 WIFE @179@
+0 @F59@ FAM
+1 HUSB @171@
+1 WIFE @172@
 1 CHIL @153@
-0 @F72@ FAM
-1 HUSB @180@
-1 WIFE @181@
+0 @F60@ FAM
+1 HUSB @173@
+1 WIFE @174@
 1 CHIL @154@
-0 @F73@ FAM
+0 @F61@ FAM
+1 HUSB @175@
+1 WIFE @176@
+1 CHIL @155@
+0 @F62@ FAM
+1 HUSB @177@
+1 WIFE @178@
+1 CHIL @156@
+0 @F63@ FAM
+1 HUSB @179@
+1 WIFE @180@
+1 CHIL @157@
+0 @F64@ FAM
+1 HUSB @181@
+1 WIFE @182@
+1 CHIL @158@
+0 @F65@ FAM
 1 HUSB @183@
 1 WIFE @184@
-1 CHIL @161@
-0 @F74@ FAM
+1 CHIL @159@
+0 @F66@ FAM
 1 HUSB @185@
 1 WIFE @186@
-1 CHIL @162@
-0 @F75@ FAM
+1 CHIL @160@
+0 @F67@ FAM
 1 HUSB @187@
 1 WIFE @188@
-1 CHIL @183@
+1 CHIL @161@
+0 @F68@ FAM
+1 HUSB @189@
+1 WIFE @190@
+1 CHIL @164@
+0 @F69@ FAM
+1 HUSB @191@
+1 WIFE @192@
+1 CHIL @169@
+0 @F70@ FAM
+1 HUSB @193@
+1 WIFE @194@
+1 CHIL @170@
+0 @F71@ FAM
+1 HUSB @196@
+1 WIFE @197@
+1 CHIL @173@
+0 @F72@ FAM
+1 HUSB @198@
+1 WIFE @199@
+1 CHIL @175@
+0 @F73@ FAM
+1 HUSB @200@
+1 WIFE @201@
+1 CHIL @176@
+0 @F74@ FAM
+1 HUSB @202@
+1 WIFE @203@
+1 CHIL @179@
+0 @F75@ FAM
+1 HUSB @204@
+1 WIFE @205@
+1 CHIL @180@
 0 @F76@ FAM
-1 HUSB @20@
+1 HUSB @206@
+1 WIFE @207@
+1 CHIL @183@
+0 @F77@ FAM
+1 HUSB @208@
+1 WIFE @209@
+1 CHIL @184@
+0 @F78@ FAM
+1 HUSB @210@
+1 WIFE @211@
+1 CHIL @185@
+0 @F79@ FAM
+1 HUSB @212@
+1 WIFE @213@
+1 CHIL @186@
+0 @F80@ FAM
+1 HUSB @215@
+1 WIFE @216@
+1 CHIL @193@
+0 @F81@ FAM
+1 HUSB @217@
+1 WIFE @218@
+1 CHIL @194@
+0 @F82@ FAM
+1 HUSB @219@
+1 WIFE @220@
+1 CHIL @215@
+0 @F83@ FAM
+1 HUSB @21@
 1 WIFE @11@
+0 @F84@ FAM
+1 WIFE @22@
+1 HUSB @23@
 0 TRLR

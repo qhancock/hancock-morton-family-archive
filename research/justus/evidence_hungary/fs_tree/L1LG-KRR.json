@@ -1,0 +1,169 @@
+{
+ "person": {
+  "@context": "http://schema.org",
+  "@type": "Person",
+  "birthDate": "+1881-03-11",
+  "birthPlace": {
+   "@type": "Place",
+   "address": "Bátaszék, Tolna, Magyarország",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 46.1925,
+    "longitude": 18.7226
+   }
+  },
+  "datePublished": "2026-12-25",
+  "events": [
+   {
+    "date": "1881. március 11.",
+    "name": "Birth",
+    "place": "Bátaszék, Tolna, Magyarország",
+    "sources": "0",
+    "year": "1881"
+   },
+   {
+    "name": "Death",
+    "sources": "0"
+   },
+   {
+    "date": "23 MAY 1880",
+    "name": "Marriage",
+    "place": "Hőgyész, Tolna, Hungría",
+    "sources": "0",
+    "type": "Parental",
+    "year": "1880"
+   }
+  ],
+  "fullLifespan": "1881. március 11.–",
+  "gender": "Male",
+  "genderSources": 0,
+  "identifier": "L1LG-KRR",
+  "lifespan": "1881–Male",
+  "memories": 0,
+  "name": "Herman Ermanno Friedenthal",
+  "nameForms": [
+   {
+    "fullText": "Herman Ermanno Friedenthal",
+    "lang": "und",
+    "order": "EUROTYPIC",
+    "parts": [
+     {
+      "type": "http://gedcomx.org/Given",
+      "value": "Herman Ermanno"
+     },
+     {
+      "type": "http://gedcomx.org/Surname",
+      "value": "Friedenthal"
+     }
+    ]
+   }
+  ],
+  "nameSources": 0,
+  "parent": [
+   {
+    "@type": "Person",
+    "age": 77,
+    "birthDate": "+1836",
+    "deathDate": "+1913",
+    "gender": "Male",
+    "identifier": "L1LG-VHY",
+    "lifespan": "1836–1913",
+    "name": "Rafael Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/L1LG-VHY/rafael-friedenthal-1836-1913",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 80,
+    "birthDate": "+1840",
+    "deathDate": "+1920",
+    "gender": "Female",
+    "identifier": "L1LP-3B4",
+    "lifespan": "1840–1920",
+    "name": "Verona Goitein",
+    "url": "https://ancestors.familysearch.org/en/L1LP-3B4/verona-goitein-1840-1920",
+    "published": true
+   }
+  ],
+  "parentMarriage": {
+   "date": "23 MAY 1880",
+   "place": "Hőgyész, Tolna, Hungría",
+   "year": "1880"
+  },
+  "photos": 0,
+  "sibling": [
+   {
+    "@type": "Person",
+    "birthDate": "+1881-03-11",
+    "gender": "Male",
+    "identifier": "L1LG-KRR",
+    "lifespan": "1881–Male",
+    "name": "Herman Ermanno Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/L1LG-KRR/herman-ermanno-friedenthal-1881",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "birthDate": "A+1882",
+    "gender": "Female",
+    "identifier": "L1LG-52F",
+    "lifespan": "1882–Female",
+    "name": "Helen Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/L1LG-52F/helen-friedenthal-1882",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 32,
+    "birthDate": "+1887",
+    "deathDate": "+1919-07/+1919-09",
+    "gender": "Female",
+    "identifier": "L1LP-36S",
+    "lifespan": "1887–1919",
+    "name": "Helena Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/L1LP-36S/helena-friedenthal-1887-1919",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 75,
+    "birthDate": "+1888-08-22",
+    "deathDate": "+1964-02-10",
+    "gender": "Male",
+    "identifier": "L1LG-B9M",
+    "lifespan": "1888–1964",
+    "name": "Gabor Friedenthal Bano",
+    "url": "https://ancestors.familysearch.org/en/L1LG-B9M/gabor-friedenthal-bano-1888-1964",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 55,
+    "birthDate": "+1889-05-01",
+    "deathDate": "A+1944-07",
+    "gender": "Female",
+    "identifier": "GSFG-BCL",
+    "lifespan": "1889–1944",
+    "name": "Frederika Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/GSFG-BCL/frederika-friedenthal-1889-1944",
+    "published": true
+   }
+  ],
+  "sources": 0,
+  "spouse": [
+   {
+    "@type": "Person",
+    "birthDate": "+1900",
+    "gender": "Female",
+    "identifier": "GSF2-S6Q",
+    "lifespan": "1900–Female",
+    "name": "Amalia Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/GSF2-S6Q/amalia-friedenthal-1900",
+    "published": false
+   }
+  ],
+  "stories": 0,
+  "url": "https://ancestors.familysearch.org/en/L1LG-KRR/herman-ermanno-friedenthal-1881"
+ },
+ "version": "1.2"
+}

@@ -1,0 +1,225 @@
+{
+ "person": {
+  "@context": "http://schema.org",
+  "@type": "Person",
+  "ageAtDeath": 58,
+  "birthDate": "+1918-02-10",
+  "birthPlace": {
+   "@type": "Place",
+   "address": "Pécs, Baranya, Hungary",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 46.0754,
+    "longitude": 18.2313
+   }
+  },
+  "burialDate": "+1976-07-28",
+  "burialPlace": {
+   "@type": "Place",
+   "address": "Haifa, Israel",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 32.5833,
+    "longitude": 35.0
+   }
+  },
+  "datePublished": "2026-12-15",
+  "deathDate": "+1976-07-28",
+  "deathPlace": {
+   "@type": "Place",
+   "address": "Haifa, Israel",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 32.5833,
+    "longitude": 35.0
+   }
+  },
+  "events": [
+   {
+    "date": "10 February 1918",
+    "name": "Birth",
+    "place": "Pécs, Baranya, Hungary",
+    "sources": "1",
+    "year": "1918"
+   },
+   {
+    "age": "20",
+    "date": "13 November 1938",
+    "id": "GSFG-BTH",
+    "name": "Marriage",
+    "place": "Budapest, Hungary",
+    "sources": "0",
+    "type": "Spousal",
+    "year": "1938"
+   },
+   {
+    "age": "27",
+    "date": "about 1944",
+    "id": "L1LP-74H",
+    "name": "Death of Parent",
+    "sources": "0",
+    "year": "1944"
+   },
+   {
+    "age": "26",
+    "date": "about July 1944",
+    "id": "GSFG-BCL",
+    "name": "Death of Parent",
+    "place": "Auschwitz concentration camp, Oświęcim, Oświęcim, Kraków, Poland",
+    "sources": "0",
+    "year": "1944"
+   },
+   {
+    "age": "58",
+    "date": "28 July 1976",
+    "name": "Death",
+    "place": "Haifa, Israel",
+    "sources": "0",
+    "year": "1976"
+   },
+   {
+    "age": "58",
+    "date": "28 July 1976",
+    "name": "Burial",
+    "place": "Haifa, Israel",
+    "sources": "0",
+    "year": "1976"
+   }
+  ],
+  "fullLifespan": "10 February 1918–28 July 1976",
+  "gender": "Male",
+  "genderSources": 1,
+  "identifier": "L1LP-WTM",
+  "lifespan": "1918–1976",
+  "memories": 0,
+  "name": "Josef Justus",
+  "nameForms": [
+   {
+    "fullText": "Josef Justus",
+    "lang": "und",
+    "order": "EUROTYPIC",
+    "parts": [
+     {
+      "type": "http://gedcomx.org/Given",
+      "value": "Josef"
+     },
+     {
+      "type": "http://gedcomx.org/Surname",
+      "value": "Justus"
+     }
+    ]
+   }
+  ],
+  "nameSources": 1,
+  "parent": [
+   {
+    "@type": "Person",
+    "age": 56,
+    "birthDate": "+1889-09-12",
+    "deathDate": "A+1944",
+    "gender": "Male",
+    "identifier": "L1LP-74H",
+    "lifespan": "1889–1944",
+    "name": "Lajos Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-74H/lajos-justus-1889-1944",
+    "published": true
+   },
+   {
+    "@type": "Person",
+    "age": 55,
+    "birthDate": "+1889-05-01",
+    "deathDate": "A+1944-07",
+    "gender": "Female",
+    "identifier": "GSFG-BCL",
+    "lifespan": "1889–1944",
+    "name": "Frederika Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/GSFG-BCL/frederika-friedenthal-1889-1944",
+    "published": false
+   }
+  ],
+  "photos": 0,
+  "sibling": [
+   {
+    "@type": "Person",
+    "age": 82,
+    "birthDate": "+1913-08-14",
+    "deathDate": "+1995-08-30",
+    "gender": "Male",
+    "identifier": "L1LP-WRB",
+    "lifespan": "1913–1995",
+    "name": "George Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-WRB/george-justus-1913-1995",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 88,
+    "birthDate": "+1915-03-19",
+    "deathDate": "+2003-11-21",
+    "gender": "Male",
+    "identifier": "L1LP-6Y2",
+    "lifespan": "1915–2003",
+    "name": "Ferenc Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-6Y2/ferenc-justus-1915-2003",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 58,
+    "birthDate": "+1918-02-10",
+    "deathDate": "+1976-07-28",
+    "gender": "Male",
+    "identifier": "L1LP-WTM",
+    "lifespan": "1918–1976",
+    "name": "Josef Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-WTM/josef-justus-1918-1976",
+    "published": true
+   },
+   {
+    "@type": "Person",
+    "age": 93,
+    "birthDate": "+1920-03-01",
+    "deathDate": "+2013-06-10",
+    "gender": "Male",
+    "identifier": "L1LP-D5F",
+    "lifespan": "1920–2013",
+    "name": "Janos Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-D5F/janos-justus-1920-2013",
+    "published": true
+   }
+  ],
+  "sourceList": [
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-WTM/images/i/0/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6JB9-C8MY",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-WTM/images/t/0/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "QK2Y-CJ4",
+    "title": "Jusztusz József, \"Hungary Civil Registration, 1895-1980\""
+   }
+  ],
+  "sources": 1,
+  "spouse": [
+   {
+    "@type": "Person",
+    "age": 68,
+    "birthDate": "+1920-01-30",
+    "deathDate": "+1988-08-25",
+    "gender": "Female",
+    "identifier": "GSFG-BTH",
+    "lifespan": "1920–1988",
+    "marriage": {
+     "date": "13 November 1938",
+     "place": "Budapest, Hungary",
+     "year": "1938"
+    },
+    "name": "Erzsebet",
+    "url": "https://ancestors.familysearch.org/en/GSFG-BTH/erzsebet-1920-1988",
+    "published": false
+   }
+  ],
+  "stories": 0,
+  "url": "https://ancestors.familysearch.org/en/L1LP-WTM/josef-justus-1918-1976"
+ },
+ "version": "1.2"
+}

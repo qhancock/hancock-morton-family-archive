@@ -1,0 +1,206 @@
+{
+ "person": {
+  "@context": "http://schema.org",
+  "@type": "Person",
+  "ageAtDeath": 82,
+  "birthDate": "+1913-08-14",
+  "birthPlace": {
+   "@type": "Place",
+   "address": "Hőgyész, Tolna, Hungary",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 46.4923,
+    "longitude": 18.4242
+   }
+  },
+  "burialPlace": {
+   "@type": "Place",
+   "address": "Federal Way, King, Washington, United States",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.3225,
+    "longitude": -122.31139
+   }
+  },
+  "datePublished": "2026-12-25",
+  "deathDate": "+1995-08-30",
+  "deathPlace": {
+   "@type": "Place",
+   "address": "Federal Way, King, Washington, United States",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.3225,
+    "longitude": -122.31139
+   }
+  },
+  "events": [
+   {
+    "date": "14 August 1913",
+    "name": "Birth",
+    "place": "Hőgyész, Tolna, Hungary",
+    "sources": "4",
+    "year": "1913"
+   },
+   {
+    "age": "32",
+    "date": "about 1944",
+    "id": "L1LP-74H",
+    "name": "Death of Parent",
+    "sources": "0",
+    "year": "1944"
+   },
+   {
+    "age": "31",
+    "date": "about July 1944",
+    "id": "GSFG-BCL",
+    "name": "Death of Parent",
+    "place": "Auschwitz concentration camp, Oświęcim, Oświęcim, Kraków, Poland",
+    "sources": "0",
+    "year": "1944"
+   },
+   {
+    "age": "82",
+    "date": "30 de agosto de 1995",
+    "name": "Death",
+    "place": "Federal Way, King, Washington, United States",
+    "sources": "2",
+    "year": "1995"
+   },
+   {
+    "name": "Burial",
+    "place": "Federal Way, King, Washington, United States",
+    "sources": "0"
+   }
+  ],
+  "fullLifespan": "14 August 1913–30 de agosto de 1995",
+  "gender": "Male",
+  "genderSources": 2,
+  "identifier": "L1LP-WRB",
+  "lifespan": "1913–1995",
+  "memories": 0,
+  "name": "George Justus",
+  "nameForms": [
+   {
+    "fullText": "George Justus",
+    "lang": "und",
+    "order": "EUROTYPIC",
+    "parts": [
+     {
+      "type": "http://gedcomx.org/Given",
+      "value": "George"
+     },
+     {
+      "type": "http://gedcomx.org/Surname",
+      "value": "Justus"
+     }
+    ]
+   }
+  ],
+  "nameSources": 4,
+  "parent": [
+   {
+    "@type": "Person",
+    "age": 56,
+    "birthDate": "+1889-09-12",
+    "deathDate": "A+1944",
+    "gender": "Male",
+    "identifier": "L1LP-74H",
+    "lifespan": "1889–1944",
+    "name": "Lajos Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-74H/lajos-justus-1889-1944",
+    "published": true
+   },
+   {
+    "@type": "Person",
+    "age": 55,
+    "birthDate": "+1889-05-01",
+    "deathDate": "A+1944-07",
+    "gender": "Female",
+    "identifier": "GSFG-BCL",
+    "lifespan": "1889–1944",
+    "name": "Frederika Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/GSFG-BCL/frederika-friedenthal-1889-1944",
+    "published": true
+   }
+  ],
+  "photos": 0,
+  "sibling": [
+   {
+    "@type": "Person",
+    "age": 82,
+    "birthDate": "+1913-08-14",
+    "deathDate": "+1995-08-30",
+    "gender": "Male",
+    "identifier": "L1LP-WRB",
+    "lifespan": "1913–1995",
+    "name": "George Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-WRB/george-justus-1913-1995",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 88,
+    "birthDate": "+1915-03-19",
+    "deathDate": "+2003-11-21",
+    "gender": "Male",
+    "identifier": "L1LP-6Y2",
+    "lifespan": "1915–2003",
+    "name": "Ferenc Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-6Y2/ferenc-justus-1915-2003",
+    "published": true
+   },
+   {
+    "@type": "Person",
+    "age": 58,
+    "birthDate": "+1918-02-10",
+    "deathDate": "+1976-07-28",
+    "gender": "Male",
+    "identifier": "L1LP-WTM",
+    "lifespan": "1918–1976",
+    "name": "Josef Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-WTM/josef-justus-1918-1976",
+    "published": true
+   },
+   {
+    "@type": "Person",
+    "age": 93,
+    "birthDate": "+1920-03-01",
+    "deathDate": "+2013-06-10",
+    "gender": "Male",
+    "identifier": "L1LP-D5F",
+    "lifespan": "1920–2013",
+    "name": "Janos Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-D5F/janos-justus-1920-2013",
+    "published": true
+   }
+  ],
+  "sourceList": [
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-WRB/images/i/0/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6ZRF-S1XC",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-WRB/images/t/0/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "QK2Y-D8G",
+    "title": "George Robert Justus, \"Washington Naturalization Records, 1850-1994\""
+   },
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-WRB/images/i/1/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6VB9-58Q2",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-WRB/images/t/1/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "QK2Y-CBV",
+    "title": "Jusztusz György, \"Hungary Civil Registration, 1895-1980\""
+   },
+   {
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:JT4M-5ZS",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "QK2Y-DWX",
+    "title": "George R Justus, “Estados Unidos, índice de mortalidade da seguridade social”"
+   }
+  ],
+  "sources": 4,
+  "stories": 0,
+  "url": "https://ancestors.familysearch.org/en/L1LP-WRB/george-justus-1913-1995"
+ },
+ "version": "1.2"
+}

@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-25T18:09:50.464Z",
+  "startedAt": "2026-12-25T20:31:28.208Z",
   "browsers": {
     "desktop": {
       "version": "161.0.8219.4",
@@ -174,12 +174,12 @@
     {
       "name": "desktop: artifacts gallery renders cards",
       "ok": true,
-      "detail": "count=47, imgs=47"
+      "detail": "count=55, imgs=55"
     },
     {
       "name": "desktop: artifact kind filters exist",
       "ok": true,
-      "detail": "All 47 | Photographs 25 | Documents 22"
+      "detail": "All 55 | Photographs 25 | Documents 30"
     },
     {
       "name": "desktop: artifacts view has no page-level horizontal overflow",
@@ -189,17 +189,17 @@
     {
       "name": "desktop: artifact kind filter narrows the grid",
       "ok": true,
-      "detail": "photographs=25 of 47"
+      "detail": "photographs=25 of 55"
     },
     {
       "name": "desktop: artifact viewer opens as a modal",
       "ok": true,
-      "detail": "{\"open\":true,\"counter\":\"01/47\",\"title\":\"Madeleine Justus, “Nano”\",\"img\":true,\"hash\":\"#artifact=a_madeleine_portrait\"}"
+      "detail": "{\"open\":true,\"counter\":\"01/55\",\"title\":\"Madeleine Justus, “Nano”\",\"img\":true,\"hash\":\"#artifact=a_madeleine_portrait\"}"
     },
     {
       "name": "desktop: viewer ArrowRight advances to the next artifact",
       "ok": true,
-      "detail": "01/47 → 02/47"
+      "detail": "01/55 → 02/55"
     },
     {
       "name": "desktop: Escape closes the viewer and returns to #artifacts",
@@ -209,12 +209,12 @@
     {
       "name": "desktop: timeline renders event cards",
       "ok": true,
-      "detail": "events=69, eras=6"
+      "detail": "events=95, eras=6"
     },
     {
       "name": "desktop: timeline line filters exist",
       "ok": true,
-      "detail": "All 69 | Hancock 25 | Justus 20 | Morton 21 | Boyer & Nunnold 12"
+      "detail": "All 95 | Hancock 25 | Justus 46 | Morton 21 | Boyer & Nunnold 12"
     },
     {
       "name": "desktop: timeline has no page-level horizontal overflow",
@@ -224,12 +224,12 @@
     {
       "name": "desktop: timeline line filter narrows the events",
       "ok": true,
-      "detail": "filtered=25 of 69"
+      "detail": "filtered=25 of 95"
     },
     {
       "name": "desktop: places map renders world paths and markers",
       "ok": true,
-      "detail": "markers=9, paths=177"
+      "detail": "markers=10, paths=177"
     },
     {
       "name": "desktop: places has no page-level horizontal overflow",
@@ -239,7 +239,7 @@
     {
       "name": "desktop: selecting a place opens its side panel",
       "ok": true,
-      "detail": "{\"open\":true,\"text\":\"Places 21 01 Oradea / Nagyvárad ROMANIA · BIHOR / TRANSYLVANIA 14 02 Hőgyész HUNGARY · TOL\",\"hash\":\"#places\"}"
+      "detail": "{\"open\":true,\"text\":\"Places 26 01 Oradea / Nagyvárad ROMANIA · BIHOR / TRANSYLVANIA 14 02 Hőgyész HUNGARY · TOL\",\"hash\":\"#places\"}"
     },
     {
       "name": "desktop: story opens with a chapter",
@@ -269,7 +269,7 @@
     {
       "name": "desktop: drawer has Story / Family / Sources / Gallery tabs",
       "ok": true,
-      "detail": "Story | Family 9 | Sources 10 | Gallery 19"
+      "detail": "Story | Family 9 | Sources 16 | Gallery 21"
     },
     {
       "name": "desktop: no horizontal overflow with drawer open",
@@ -284,17 +284,17 @@
     {
       "name": "desktop: drawer family tab renders content",
       "ok": true,
-      "detail": "{\"active\":\"family\",\"textLen\":994,\"cards\":9}"
+      "detail": "{\"active\":\"family\",\"textLen\":1106,\"cards\":9}"
     },
     {
       "name": "desktop: drawer sources tab renders content",
       "ok": true,
-      "detail": "{\"active\":\"sources\",\"textLen\":3930,\"cards\":10}"
+      "detail": "{\"active\":\"sources\",\"textLen\":9541,\"cards\":16}"
     },
     {
       "name": "desktop: drawer gallery tab renders content",
       "ok": true,
-      "detail": "{\"active\":\"gallery\",\"textLen\":1050,\"cards\":19}"
+      "detail": "{\"active\":\"gallery\",\"textLen\":1291,\"cards\":21}"
     },
     {
       "name": "desktop: \"View in tree\" returns to the tree and closes the drawer",
@@ -309,7 +309,7 @@
     {
       "name": "desktop: Sources panel explains the confidence labels and lists sources",
       "ok": true,
-      "detail": "sources≈149, groups=11"
+      "detail": "sources≈192, groups=11"
     },
     {
       "name": "desktop: Escape closes the Evidence modal",
@@ -324,7 +324,7 @@
     {
       "name": "desktop: search returns results for \"Oradea\"",
       "ok": true,
-      "detail": "{\"n\":25,\"first\":\"Janka Schonberger Dates not yet found / 2× great-grandparents / Justus line PERS\"}"
+      "detail": "{\"n\":26,\"first\":\"Janka Schonberger Dates not yet found / 2× great-grandparents / Justus line PERS\"}"
     },
     {
       "name": "desktop: Escape closes search",
@@ -349,12 +349,12 @@
     {
       "name": "desktop: deep link #artifact= opens the statute artifact",
       "ok": true,
-      "detail": "{\"open\":true,\"counter\":\"24/47\"}"
+      "detail": "{\"open\":true,\"counter\":\"24/55\"}"
     },
     {
       "name": "desktop: book.html renders",
       "ok": true,
-      "detail": "{\"title\":\"The Hancocks & Mortons — Printable Edition\",\"h\":12,\"textLen\":158072,\"imgs\":9,\"broken\":0,\"overflowX\":0}"
+      "detail": "{\"title\":\"The Hancocks & Mortons — Printable Edition\",\"h\":12,\"textLen\":219661,\"imgs\":9,\"broken\":0,\"overflowX\":0}"
     },
     {
       "name": "desktop: zero console errors",
@@ -414,12 +414,12 @@
     {
       "name": "mobile: artifacts gallery renders cards",
       "ok": true,
-      "detail": "count=47, imgs=47"
+      "detail": "count=55, imgs=55"
     },
     {
       "name": "mobile: artifact kind filters exist",
       "ok": true,
-      "detail": "All 47 | Photographs 25 | Documents 22"
+      "detail": "All 55 | Photographs 25 | Documents 30"
     },
     {
       "name": "mobile: artifacts view has no page-level horizontal overflow",
@@ -429,17 +429,17 @@
     {
       "name": "mobile: artifact kind filter narrows the grid",
       "ok": true,
-      "detail": "photographs=25 of 47"
+      "detail": "photographs=25 of 55"
     },
     {
       "name": "mobile: artifact viewer opens as a modal",
       "ok": true,
-      "detail": "{\"open\":true,\"counter\":\"01/47\",\"title\":\"Madeleine Justus, “Nano”\",\"img\":true,\"hash\":\"#artifact=a_madeleine_portrait\"}"
+      "detail": "{\"open\":true,\"counter\":\"01/55\",\"title\":\"Madeleine Justus, “Nano”\",\"img\":true,\"hash\":\"#artifact=a_madeleine_portrait\"}"
     },
     {
       "name": "mobile: viewer ArrowRight advances to the next artifact",
       "ok": true,
-      "detail": "01/47 → 02/47"
+      "detail": "01/55 → 02/55"
     },
     {
       "name": "mobile: Escape closes the viewer and returns to #artifacts",
@@ -449,12 +449,12 @@
     {
       "name": "mobile: timeline renders event cards",
       "ok": true,
-      "detail": "events=69, eras=6"
+      "detail": "events=95, eras=6"
     },
     {
       "name": "mobile: timeline line filters exist",
       "ok": true,
-      "detail": "All 69 | Hancock 25 | Justus 20 | Morton 21 | Boyer & Nunnold 12"
+      "detail": "All 95 | Hancock 25 | Justus 46 | Morton 21 | Boyer & Nunnold 12"
     },
     {
       "name": "mobile: timeline has no page-level horizontal overflow",
@@ -464,12 +464,12 @@
     {
       "name": "mobile: timeline line filter narrows the events",
       "ok": true,
-      "detail": "filtered=25 of 69"
+      "detail": "filtered=25 of 95"
     },
     {
       "name": "mobile: places map renders world paths and markers",
       "ok": true,
-      "detail": "markers=4, paths=177"
+      "detail": "markers=5, paths=177"
     },
     {
       "name": "mobile: places has no page-level horizontal overflow",
@@ -479,7 +479,7 @@
     {
       "name": "mobile: selecting a place opens its side panel",
       "ok": true,
-      "detail": "{\"open\":true,\"text\":\"Places 21 01 Oradea / Nagyvárad ROMANIA · BIHOR / TRANSYLVANIA 14 02 Hőgyész HUNGARY · TOL\",\"hash\":\"#places\"}"
+      "detail": "{\"open\":true,\"text\":\"Places 26 01 Oradea / Nagyvárad ROMANIA · BIHOR / TRANSYLVANIA 14 02 Hőgyész HUNGARY · TOL\",\"hash\":\"#places\"}"
     },
     {
       "name": "mobile: story opens with a chapter",
@@ -509,7 +509,7 @@
     {
       "name": "mobile: drawer has Story / Family / Sources / Gallery tabs",
       "ok": true,
-      "detail": "Story | Family 9 | Sources 10 | Gallery 19"
+      "detail": "Story | Family 9 | Sources 16 | Gallery 21"
     },
     {
       "name": "mobile: no horizontal overflow with drawer open",
@@ -519,17 +519,17 @@
     {
       "name": "mobile: drawer family tab renders content",
       "ok": true,
-      "detail": "{\"active\":\"family\",\"textLen\":994,\"cards\":9}"
+      "detail": "{\"active\":\"family\",\"textLen\":1106,\"cards\":9}"
     },
     {
       "name": "mobile: drawer sources tab renders content",
       "ok": true,
-      "detail": "{\"active\":\"sources\",\"textLen\":3930,\"cards\":10}"
+      "detail": "{\"active\":\"sources\",\"textLen\":9541,\"cards\":16}"
     },
     {
       "name": "mobile: drawer gallery tab renders content",
       "ok": true,
-      "detail": "{\"active\":\"gallery\",\"textLen\":1050,\"cards\":19}"
+      "detail": "{\"active\":\"gallery\",\"textLen\":1291,\"cards\":21}"
     },
     {
       "name": "mobile: \"View in tree\" returns to the tree and closes the drawer",
@@ -544,7 +544,7 @@
     {
       "name": "mobile: Sources panel explains the confidence labels and lists sources",
       "ok": true,
-      "detail": "sources≈149, groups=11"
+      "detail": "sources≈192, groups=11"
     },
     {
       "name": "mobile: Escape closes the Evidence modal",
@@ -559,7 +559,7 @@
     {
       "name": "mobile: search returns results for \"Oradea\"",
       "ok": true,
-      "detail": "{\"n\":25,\"first\":\"Janka Schonberger Dates not yet found / 2× great-grandparents / Justus line\"}"
+      "detail": "{\"n\":26,\"first\":\"Janka Schonberger Dates not yet found / 2× great-grandparents / Justus line\"}"
     },
     {
       "name": "mobile: Escape closes search",
@@ -584,12 +584,12 @@
     {
       "name": "mobile: deep link #artifact= opens the statute artifact",
       "ok": true,
-      "detail": "{\"open\":true,\"counter\":\"24/47\"}"
+      "detail": "{\"open\":true,\"counter\":\"24/55\"}"
     },
     {
       "name": "mobile: book.html renders",
       "ok": true,
-      "detail": "{\"title\":\"The Hancocks & Mortons — Printable Edition\",\"h\":12,\"textLen\":158049,\"imgs\":9,\"broken\":0,\"overflowX\":0}"
+      "detail": "{\"title\":\"The Hancocks & Mortons — Printable Edition\",\"h\":12,\"textLen\":219638,\"imgs\":9,\"broken\":0,\"overflowX\":0}"
     },
     {
       "name": "mobile: zero console errors",
@@ -643,13 +643,13 @@
       "navActive": "Tree"
     },
     "desktop-artifacts": {
-      "count": 47,
-      "imgs": 47,
+      "count": 55,
+      "imgs": 55,
       "active": "view-artifacts",
       "kinds": [
-        "All 47",
+        "All 55",
         "Photographs 25",
-        "Documents 22"
+        "Documents 30"
       ],
       "overflowX": 0
     },
@@ -671,17 +671,17 @@
       "navActive": "Tree"
     },
     "mobile-artifacts": {
-      "count": 47,
-      "imgs": 47,
+      "count": 55,
+      "imgs": 55,
       "active": "view-artifacts",
       "kinds": [
-        "All 47",
+        "All 55",
         "Photographs 25",
-        "Documents 22"
+        "Documents 30"
       ],
       "overflowX": 0
     }
   },
-  "finishedAt": "2026-12-25T18:10:54.560Z",
+  "finishedAt": "2026-12-25T20:32:32.598Z",
   "ok": true
 }

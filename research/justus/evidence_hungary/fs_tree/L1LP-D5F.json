@@ -1,0 +1,294 @@
+{
+ "person": {
+  "@context": "http://schema.org",
+  "@type": "Person",
+  "ageAtDeath": 93,
+  "alternateName": "Janos Juzstuzs",
+  "birthDate": "+1920-03-01",
+  "birthPlace": {
+   "@type": "Place",
+   "address": "Pécsi járás, Baranya, Hungria",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 46.0709,
+    "longitude": 18.24891
+   }
+  },
+  "burialDate": "+2013-06-11",
+  "burialPlace": {
+   "@type": "Place",
+   "address": "Cemitério Israelita do Butantã, São Paulo, São Paulo, Brazil",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -23.592659,
+    "longitude": -46.780501
+   }
+  },
+  "children": [
+   {
+    "@type": "Person",
+    "birthDate": "+1943-11-06",
+    "gender": "Female",
+    "identifier": "GGP6-1CQ",
+    "lifespan": "1943–Female",
+    "name": "Julianne Justus",
+    "otherParentId": "GZ8R-VBW",
+    "url": "https://ancestors.familysearch.org/en/GGP6-1CQ/julianne-justus-1943",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "birthDate": "+1953-03-21",
+    "gender": "Female",
+    "identifier": "GGP4-X2S",
+    "lifespan": "1953–Female",
+    "name": "Catarina Justus",
+    "otherParentId": "GZ8R-VBW",
+    "url": "https://ancestors.familysearch.org/en/GGP4-X2S/catarina-justus-1953",
+    "published": false
+   }
+  ],
+  "datePublished": "2026-12-15",
+  "deathDate": "+2013-06-10",
+  "deathPlace": {
+   "@type": "Place",
+   "address": "São Paulo, São Paulo, Brasil",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -23.55,
+    "longitude": -46.64
+   }
+  },
+  "events": [
+   {
+    "date": "1 de março de 1920",
+    "name": "Birth",
+    "place": "Pécsi járás, Baranya, Hungria",
+    "sources": "2",
+    "year": "1920"
+   },
+   {
+    "age": "25",
+    "date": "about 1944",
+    "id": "L1LP-74H",
+    "name": "Death of Parent",
+    "sources": "0",
+    "year": "1944"
+   },
+   {
+    "age": "23",
+    "date": "6 de novembro de 1943",
+    "id": "GGP6-1CQ",
+    "name": "Birth of Child",
+    "place": "Budapest, Hungria",
+    "sources": "0",
+    "year": "1943"
+   },
+   {
+    "age": "24",
+    "date": "about July 1944",
+    "id": "GSFG-BCL",
+    "name": "Death of Parent",
+    "place": "Auschwitz concentration camp, Oświęcim, Oświęcim, Kraków, Poland",
+    "sources": "0",
+    "year": "1944"
+   },
+   {
+    "age": "29",
+    "date": "1949",
+    "name": "Immigration",
+    "place": "São Paulo, São Paulo, Brazil",
+    "sources": "0",
+    "year": "1949"
+   },
+   {
+    "age": "33",
+    "date": "21 de março de 1953",
+    "id": "GGP4-X2S",
+    "name": "Birth of Child",
+    "place": "Bela Vista, São Paulo, São Paulo, Brasil",
+    "sources": "0",
+    "year": "1953"
+   },
+   {
+    "age": "85",
+    "date": "27 de maio de 2005",
+    "id": "GZ8R-VBW",
+    "name": "Death of Spouse",
+    "place": "São Paulo, São Paulo, Brasil",
+    "sources": "0",
+    "year": "2005"
+   },
+   {
+    "age": "93",
+    "date": "10 de junho de 2013",
+    "name": "Death",
+    "place": "São Paulo, São Paulo, Brasil",
+    "sources": "1",
+    "year": "2013"
+   },
+   {
+    "age": "93",
+    "date": "11 June 2013",
+    "name": "Burial",
+    "place": "Cemitério Israelita do Butantã, São Paulo, São Paulo, Brazil",
+    "sources": "1",
+    "year": "2013"
+   }
+  ],
+  "fullLifespan": "1 de março de 1920–10 de junho de 2013",
+  "gender": "Male",
+  "genderSources": 1,
+  "identifier": "L1LP-D5F",
+  "lifespan": "1920–2013",
+  "memories": 1,
+  "memoryArtifacts": [
+   {
+    "@type": "ImageObject",
+    "deepZoomUrl": "https://sg30p0.familysearch.org/service/records/storage/deepzoomcloud/dzpatron/v1/TH-7793-109773-10574-35/scale?ctx=ArtCtxPublic",
+    "memoryType": "PHOTO",
+    "memoryUrl": "https://www.familysearch.org/photos/artifacts/130850596",
+    "thumbnailUrl": "https://sg30p0.familysearch.org/service/records/storage/dascloud/patron/v2/TH-7793-109773-10574-35/thumb200s.jpg?ctx=ArtCtxPublic",
+    "url": "https://sg30p0.familysearch.org/service/records/storage/dascloud/patron/v2/TH-7793-109773-10574-35/dist.jpg?ctx=ArtCtxPublic"
+   }
+  ],
+  "name": "Janos Justus",
+  "nameForms": [
+   {
+    "fullText": "Janos Justus",
+    "lang": "und",
+    "order": "EUROTYPIC",
+    "parts": [
+     {
+      "type": "http://gedcomx.org/Given",
+      "value": "Janos"
+     },
+     {
+      "type": "http://gedcomx.org/Surname",
+      "value": "Justus"
+     }
+    ]
+   }
+  ],
+  "nameSources": 5,
+  "parent": [
+   {
+    "@type": "Person",
+    "age": 56,
+    "birthDate": "+1889-09-12",
+    "deathDate": "A+1944",
+    "gender": "Male",
+    "identifier": "L1LP-74H",
+    "lifespan": "1889–1944",
+    "name": "Lajos Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-74H/lajos-justus-1889-1944",
+    "published": true
+   },
+   {
+    "@type": "Person",
+    "age": 55,
+    "birthDate": "+1889-05-01",
+    "deathDate": "A+1944-07",
+    "gender": "Female",
+    "identifier": "GSFG-BCL",
+    "lifespan": "1889–1944",
+    "name": "Frederika Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/GSFG-BCL/frederika-friedenthal-1889-1944",
+    "published": false
+   }
+  ],
+  "photos": 1,
+  "sibling": [
+   {
+    "@type": "Person",
+    "age": 82,
+    "birthDate": "+1913-08-14",
+    "deathDate": "+1995-08-30",
+    "gender": "Male",
+    "identifier": "L1LP-WRB",
+    "lifespan": "1913–1995",
+    "name": "George Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-WRB/george-justus-1913-1995",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 88,
+    "birthDate": "+1915-03-19",
+    "deathDate": "+2003-11-21",
+    "gender": "Male",
+    "identifier": "L1LP-6Y2",
+    "lifespan": "1915–2003",
+    "name": "Ferenc Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-6Y2/ferenc-justus-1915-2003",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 58,
+    "birthDate": "+1918-02-10",
+    "deathDate": "+1976-07-28",
+    "gender": "Male",
+    "identifier": "L1LP-WTM",
+    "lifespan": "1918–1976",
+    "name": "Josef Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-WTM/josef-justus-1918-1976",
+    "published": true
+   },
+   {
+    "@type": "Person",
+    "age": 93,
+    "birthDate": "+1920-03-01",
+    "deathDate": "+2013-06-10",
+    "gender": "Male",
+    "identifier": "L1LP-D5F",
+    "lifespan": "1920–2013",
+    "name": "Janos Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-D5F/janos-justus-1920-2013",
+    "published": true
+   }
+  ],
+  "sourceList": [
+   {
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:X7BD-DS6X",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "W7SZ-Q3Z",
+    "title": "Janos Justus, \"Find a Grave Index\""
+   },
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-D5F/images/i/1/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6X8S-MTFX",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-D5F/images/t/1/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "7QWM-GXL",
+    "title": "Jams Justos, “Brasil, São Paulo, Registro Civil, 1925-1995”"
+   },
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-D5F/images/i/2/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:WHTS-HSPZ",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/L1LP-D5F/images/t/2/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "3TP1-X14",
+    "title": "Janos Justus, “Brasil, São Paulo, Registro Civil, 1925-1995”"
+   }
+  ],
+  "sources": 5,
+  "spouse": [
+   {
+    "@type": "Person",
+    "age": 85,
+    "birthDate": "+1920-05-17",
+    "deathDate": "+2005-05-27",
+    "gender": "Female",
+    "identifier": "GZ8R-VBW",
+    "lifespan": "1920–2005",
+    "name": "Lídia Weisz",
+    "url": "https://ancestors.familysearch.org/en/GZ8R-VBW/l%C3%ADdia-weisz-1920-2005",
+    "published": true
+   }
+  ],
+  "stories": 0,
+  "url": "https://ancestors.familysearch.org/en/L1LP-D5F/janos-justus-1920-2013"
+ },
+ "version": "1.2"
+}

@@ -13,11 +13,11 @@ const { chromium } = require('playwright');
   await page.goto('file:///' + root + '/site/index.html', { waitUntil: 'load' });
   await page.waitForTimeout(1800);
 
-  // stats on tree page (25 Dec follow-up counts)
+  // stats on tree page (25 Dec follow-up counts, including the Justus integration)
   const treeText = await page.locator('body').innerText();
-  check(/PEOPLE\s+188/i.test(treeText), 'tree stats show 188 people');
-  check(/SOURCES\s+149/i.test(treeText), 'tree stats show 149 sources');
-  check(/PLACES\s+21/i.test(treeText), 'tree stats show 21 places');
+  check(/PEOPLE\s+220/i.test(treeText), 'tree stats show 220 people');
+  check(/SOURCES\s+192/i.test(treeText), 'tree stats show 192 sources');
+  check(/PLACES\s+26/i.test(treeText), 'tree stats show 26 places');
   check(/GENERATIONS\s+14/i.test(treeText), 'tree stats show 14 generations');
   await page.screenshot({ path: root + '/site/screenshots/final-tree.png' });
 
@@ -86,9 +86,155 @@ const { chromium } = require('playwright');
   t = await page.locator('body').innerText();
   check(/Leo Fix/.test(t) && /Charles Lipscombe/.test(t) && /Sarah Anne Lipscombe/.test(t), 'Winifred drawer records Leo Fix marriage with parents as witnesses');
 
-  // New artifact viewers — 1950 census and Clara death certificate (existing) plus follow-up artifacts
+  // ---- Justus / Friedenthal / Goitein drawers (25 Dec integration) ----
+  await page.goto('file:///' + root + '/site/index.html#person=J_George', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/entry no\. 94/.test(t) && /14 August 1913/.test(t), 'George drawer records 1913 Hőgyész birth entry no. 94');
+  check(/bérkocsis|cabman/.test(t) && /Friedenthal Friderika/.test(t), 'George drawer names parents Lajos (cabman) and Friderika');
+  check(/2827 30th Ave W/.test(t) && /frozen[- ]foods/i.test(t), 'George drawer records 1950 census address and frozen-foods business');
+  check(/Justus Solid Cedar Homes/.test(t) && /28 February 1936/.test(t), 'George drawer records 1995 obituary business titles and 1936 marriage date');
+  check(/György Justus/.test(t) && /9 February 1913/.test(t), 'George drawer separates the same-name cousin György Justus');
+  check(/entry no\. 94/.test(t) && /not the same man/.test(t), 'George drawer keeps entry 94 and cousin warning');
+  const gFam = page.getByRole('button', { name: /^Family/ }).first();
+  if (await gFam.count()) {
+    await gFam.click(); await page.waitForTimeout(700);
+    t = await page.locator('body').innerText();
+    check(/Ferenc Justus/.test(t) && /József Justus/.test(t) && /János/.test(t), 'George Family tab lists siblings Ferenc, József and János');
+    check(/Lajos Justus/.test(t) && /Friderica Friedenthal/.test(t), 'George Family tab lists parents Lajos and Friderica');
+    await page.screenshot({ path: root + '/site/screenshots/final-drawer-george-family.png' });
+  }
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Lajos', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/20 September 1889/.test(t) && /12 September 1889/.test(t), 'Lajos drawer keeps 20 vs 12 September 1889 date conflict');
+  check(/Móricz/.test(t) && /Nina Guthmann/.test(t), 'Lajos drawer names parents Móricz and Nina Guthmann');
+  check(/bérkocsis|cabman/.test(t) && /Harc/.test(t) && /Auschwitz/.test(t), 'Lajos drawer records cabman occupation, Harc and Auschwitz');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Friderica', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/3 May 1889/.test(t) && /1 May/.test(t), 'Friderica drawer keeps 3 vs 1 May 1889 date conflict');
+  check(/Rafael Friedenthal/.test(t) && /Verona Goitein/.test(t), 'Friderica drawer names parents Rafael Friedenthal and Verona Goitein');
+  check(/Mucsi/.test(t) && /Auschwitz/.test(t), 'Friderica drawer records Mucsi and Auschwitz');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Rafael', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/15 November 1913/.test(t) && /Kecskemét/.test(t), 'Rafael drawer records 1913 Kecskemét death');
+  check(/Lajos Friedenthal/.test(t) && /Róza Mandel/.test(t) && /Verona Goitein/.test(t), 'Rafael drawer names parents Lajos Friedenthal and Róza Mandel and wife Verona');
+  check(/retired merchant/i.test(t) && /1913/.test(t), 'Rafael drawer records retired-merchant occupation');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Verona', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Hermann/.test(t) && /Sarolta Teller/.test(t), 'Verona drawer names parents Hermann Goitein and Sarolta Teller');
+  check(/Adolf Rubin/.test(t) && /Rafael Friedenthal/.test(t), 'Verona drawer records both husbands Adolf Rubin and Rafael Friedenthal');
+  check(/Adolfine/.test(t) && /Friderika/.test(t), 'Verona drawer names children Adolfine and Friderika');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_HermannGoitein', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/rabbi of Hőgyész/i.test(t) && /Baruch Bendit Goitein/.test(t), 'Hermann Goitein drawer records Hőgyész rabbinate and father Baruch Bendit');
+  check(/1805/.test(t) && /1859 or 1860/.test(t) && /conflict/i.test(t), 'Hermann Goitein drawer keeps 1805–1859/60 dates and conflict');
+  check(/Verona/.test(t) && /probable/i.test(t), 'Hermann Goitein drawer labels Verona link probable');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Moricz', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/13 January 1858/.test(t) && /24 March 1929/.test(t), 'Móricz drawer records OFB dates 1858–1929');
+  check(/eleven children/.test(t) && /Nina Guthmann/.test(t), 'Móricz drawer records eleven children and wife Nina Guthmann');
+  check(/Regina/.test(t) && /unexplained/i.test(t), 'Móricz drawer keeps “Regina” conflict visible');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Ferenc', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/19 March 1915/.test(t) && /Etelka Billitzer/.test(t) && /17 December 1940/.test(t), 'Ferenc drawer records 1915 birth and 1940 Budapest marriage');
+  check(/DEGOB/.test(t) && /missing/i.test(t) && /survived/i.test(t), 'Ferenc drawer keeps labour-battalion “missing” vs DEGOB “survived” conflict');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Jozsef', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/10 February 1918/.test(t) && /pécsváradi országút 54/.test(t), 'József drawer records 1918 Pécs birth entry and address');
+  check(/Haifa/.test(t) && /13 November 1938/.test(t), 'József drawer records 1938 Budapest marriage and 1976 Haifa death');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Janos', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/1 March 1920/.test(t) && /Pécs/.test(t) && /Brazil/.test(t), 'János drawer records 1920 Pécs birth and Brazil');
+  check(/Roberto/.test(t) && /probable/i.test(t), 'János drawer names Roberto Justus link as probable');
+  check(/10 June 2013/.test(t) && /Butantã/.test(t), 'János drawer records 2013 São Paulo death and Butantã burial');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Lidia', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/17 May 1920/.test(t) && /Eger/.test(t) && /27 May 2005/.test(t), 'Lídia drawer records 1920 Eger birth and 2005 São Paulo death');
+  check(/Gyula Weisz/.test(t) && /Iren Stern/.test(t), 'Lídia drawer records Yad Vashem Pages of Testimony for Gyula Weisz and Iren Stern');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Roberto', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/30 April 1955/.test(t) && /São Paulo/.test(t), 'Roberto Justus drawer records 1955 São Paulo birth');
+  check(/probable/i.test(t) && /nephew/.test(t), 'Roberto Justus drawer labels probable nephew link and keeps caveat');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Blanka', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/29 September 1885/.test(t) && /15 August 1944/.test(t) && /Nagykónyi/.test(t), 'Blanka drawer records 1885 birth, Nagykónyi and 1944 Auschwitz');
+  check(/Yad Vashem|Yad Vashem record/i.test(t) && /Gutmann/.test(t), 'Blanka drawer cites Yad Vashem record naming parents');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Paula', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Dombóvár/.test(t) && /Simon Fürst/.test(t) && /Guttmann/.test(t), 'Paula drawer records Dombóvár, Simon Fürst and parents Guttmann');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Miksa', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/textile merchant/i.test(t) && /Beila/.test(t) && /Béla/.test(t), 'Miksa drawer records textile merchant, Beila and Béla conflict');
+  check(/conflict/i.test(t), 'Miksa drawer keeps the Miksa/Béla parent-name conflict');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_GyorgyMiksa', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/31 March 1945/.test(t) && /Mauthausen/.test(t) && /Béla/.test(t), 'György Jusztusz (1929–1945) drawer records Mauthausen and Béla conflict');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Salamon', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/not merged/.test(t) && /Sándor/.test(t), 'Salamon drawer keeps Sándor Jusztusz as an unmerged same-birth-date lead');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Imre', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Boldyrevka/.test(t) && /not merged/.test(t), 'Imre drawer distinguishes Lajos’s brother (b. 1902) from nephew Imre (b. 1910)');
+
+  // ---- New artifact viewers ----
+  const artifactCases = [
+    ['a_justus_1950_census', [/Justus, George R\./, /2827 30th Ave W/, /frozen foods/i, /Rengei, Hedwig/], '1950 Justus census household crop'],
+    ['a_george_justus_obituary_1995', [/Justus Solid Cedar Homes/, /Feb\. 28, 1936/, /Federal Way/, /Hogyesz/], 'George R. Justus 1995 obituary clipping'],
+    ['a_justus_birth_1913_entry94', [/Folyó szám \(entry no\.\): 94/, /György, fiú, izr\./, /bérkocsis/, /Friedenthal Friderika/], 'Hőgyész 1913 birth entry no. 94'],
+    ['a_justus_marriage_1912_entry34', [/Folyó szám: 34/, /Jusztus Móricz/, /Guthmann Nina/, /Goitein Verona/, /Friedenthal Frida/], 'Hőgyész 1912 marriage entry no. 34'],
+    ['a_jozsef_birth_1918_entry124', [/Folyó szám: 124/, /József, fiú, izr\./, /pécsváradi országút 54/, /27 February 1918/], 'Pécs 1918 birth entry no. 124'],
+    ['a_rafael_friedenthal_death_1913', [/Folyó szám: 1028/, /Friedenthal Rafael/, /Friedenthal Lajos/, /Mandel Róza/, /77 éves/], 'Kecskemét 1913 Rafael Friedenthal death entry'],
+    ['a_ferenc_etelka_marriage_1940', [/Folyószám: 1644/, /Billitzer Etelka/, /Friedenthal Frida/, /építési rajzoló/], 'Budapest 1940 Ferenc–Etelka marriage entry'],
+    ['a_benedek_goitein_death_1921', [/Folyó szám: 1202/, /Goitein Benedek/, /Teller Sarolta/, /órasműves/], 'Budapest 1921 Benedek Goitein death entry'],
+  ];
+  for (const [aid, res, label] of artifactCases) {
+    await page.goto('file:///' + root + '/site/index.html#artifact=' + aid, { waitUntil: 'load' });
+    await page.waitForTimeout(1300);
+    t = await page.locator('body').innerText();
+    check(res.every(rx => rx.test(t)), 'artifact viewer opens ' + label);
+    check(/TRANSCRIPTION/i.test(t), 'artifact viewer shows transcription for ' + label);
+    if (aid === 'a_justus_1950_census') await page.screenshot({ path: root + '/site/screenshots/final-artifact-justus-census.png' });
+    if (aid === 'a_justus_birth_1913_entry94') await page.screenshot({ path: root + '/site/screenshots/final-artifact-justus-birth.png' });
+    await page.keyboard.press('Escape'); await page.waitForTimeout(350);
+  }
+
+  // ---- Earlier (pre-Justus) artifact viewers ----
   await page.goto('file:///' + root + '/site/index.html#artifact=a_1950_morton_census', { waitUntil: 'load' });
-  await page.waitForTimeout(1800);
+  await page.waitForTimeout(1600);
   t = await page.locator('body').innerText();
   check(/1950 census of the David Morton household/.test(t), 'artifact viewer opens the 1950 Morton census');
   check(/18317 Sorrento/.test(t) && /physician/i.test(t), 'census artifact shows transcription details');
@@ -96,13 +242,13 @@ const { chromium } = require('playwright');
   await page.keyboard.press('Escape'); await page.waitForTimeout(500);
 
   await page.goto('file:///' + root + '/site/index.html#artifact=a_clara_steinbock_death', { waitUntil: 'load' });
-  await page.waitForTimeout(1800);
+  await page.waitForTimeout(1600);
   t = await page.locator('body').innerText();
   check(/Steinbock/.test(t) && /1876/.test(t) && /TRANSCRIPTION/i.test(t), 'Clara Steinbock death certificate artifact opens');
   await page.screenshot({ path: root + '/site/screenshots/final-artifact-clara.png' });
   await page.keyboard.press('Escape'); await page.waitForTimeout(400);
 
-  const artifactCases = [
+  const earlierCases = [
     ['a_john_hancock_death_1909', [/John A\. Hancock/, /Boston/, /Miner/, /TRANSCRIPTION/i], 'John A. Hancock 1909 death certificate'],
     ['a_john_hancock_headstone', [/DEC\. 14, 1860/, /JAN\. 16, 1909/, /Lakeside 64/i], 'John A. Hancock headstone'],
     ['a_hancock_kings_county_clipping', [/Kings County Man/, /Greenwich/, /White Rock/, /decoy/i], 'Kings County 1909 newspaper clipping'],
@@ -116,14 +262,12 @@ const { chromium } = require('playwright');
     ['a_hannah_goldstein_gravestone', [/HANNAH GOLDSTEIN/, /Mordechai David/, /AGE 62/], 'Hannah Goldstein gravestone'],
     ['a_abraham_dora_jakubowitz_gravestone', [/ABRAHAM/, /DORA/, /Mordechai David/, /Yisrael Baruch/], 'Abraham and Dora Jakubowitz gravestone'],
   ];
-  for (const [aid, res, label] of artifactCases) {
+  for (const [aid, res, label] of earlierCases) {
     await page.goto('file:///' + root + '/site/index.html#artifact=' + aid, { waitUntil: 'load' });
-    await page.waitForTimeout(1300);
+    await page.waitForTimeout(1200);
     t = await page.locator('body').innerText();
     check(res.every(rx => rx.test(t)), 'artifact viewer opens ' + label);
-    if (aid === 'a_john_hancock_death_1909') await page.screenshot({ path: root + '/site/screenshots/final-artifact-hancock.png' });
-    if (aid === 'a_abraham_dora_jakubowitz_gravestone') await page.screenshot({ path: root + '/site/screenshots/final-artifact-gravestones.png' });
-    await page.keyboard.press('Escape'); await page.waitForTimeout(350);
+    await page.keyboard.press('Escape'); await page.waitForTimeout(300);
   }
 
   // Timeline sorted ascending
@@ -138,6 +282,13 @@ const { chromium } = require('playwright');
   check(/John A\. Hancock is murdered in Helena/.test(t), 'timeline contains the 1909 Hancock murder event');
   check(/Hannah Goldstein and eight children arrive/.test(t), 'timeline contains the 1921 S.S. Finland arrival event');
   check(/David Morton marries Goldye Jakubowitz in Windsor/.test(t), 'timeline contains the 1932 Windsor marriage event');
+  check(/György \(George\) Justus is born at Hőgyész/.test(t), 'timeline contains the 1913 Hőgyész birth event');
+  check(/Lajos Jusztus marries Friderika Friedenthal at Hőgyész/.test(t), 'timeline contains the 1912 Hőgyész marriage event');
+  check(/The Jews of Hőgyész and Harc are deported to Auschwitz/.test(t), 'timeline contains the 1944 Tolna deportation event');
+  check(/George R\. Justus dies at Federal Way/.test(t), 'timeline contains the 1995 George Justus death event');
+  check(/Roberto Luiz Justus is born at São Paulo/.test(t), 'timeline contains the 1955 São Paulo birth event');
+  check(/Rafael Friedenthal dies at Kecskemét/.test(t), 'timeline contains the 1913 Kecskemét death event');
+  check(/Hőgyész’s Jewish mother community/.test(t), 'timeline contains the 1929 Hőgyész community event');
   await page.screenshot({ path: root + '/site/screenshots/final-timeline.png', fullPage: false });
 
   // Story chapters
@@ -147,7 +298,35 @@ const { chromium } = require('playwright');
   check(/Riseberga/.test(t) && /Thomas Tyley Hancock/.test(t), 'story chapter 1 carries Nova Scotia and Riseberga evidence');
   check(/Charles Bromes Lipscombe/.test(t) && /White Rock/.test(t), 'story chapter 1 carries Lipscombe parents and 1909 newspaper clue');
   check(!/the marriage details remain a lead/.test(t), 'story chapter 1 drops the old derivative-only marriage statement');
-  await page.screenshot({ path: root + '/site/screenshots/final-story-ch1.png' });
+
+  await page.goto('file:///' + root + '/site/index.html#story/ch2', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/28 February 1936/.test(t) && /family-supplied/i.test(t), 'story chapter 2 marks the 1936 marriage date family-supplied');
+  check(/Madeleine Krausz/.test(t) && /5 July 1937/.test(t), 'story chapter 2 keeps the Krausz record and Marta’s 1937 birth');
+
+  await page.goto('file:///' + root + '/site/index.html#story/ch3', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/Lajos Justus/.test(t) && /Friderica/.test(t) && /Harc/.test(t), 'story chapter 3 names Lajos and Friderica of Harc');
+  check(/Blanka/.test(t) && /Sarolta Deutsch/.test(t) && /Paula Fürst/.test(t), 'story chapter 3 names Lajos’s sisters murdered at Auschwitz');
+  check(/Erzsébet \(Beila\) Weiss/.test(t) && /4,790/.test(t), 'story chapter 3 records Beila Weiss and the 4,790 Tolna Jews');
+  check(/Mor and Nina/.test(t), 'story chapter 3 explains the Mor-and-Nina corroboration');
+
+  await page.goto('file:///' + root + '/site/index.html#story/ch4', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/entry no\. 94/.test(t) && /14 August 1913/.test(t), 'story chapter 4 carries George’s 1913 birth entry no. 94');
+  check(/bérkocsis/.test(t) && /Jusztus Lajos/.test(t) && /Friedenthal Friderika/.test(t), 'story chapter 4 names Lajos the cabman and Friderika');
+  check(/3 November 1912/.test(t) && /Goitein Verona/.test(t) && /Róza Mandel/.test(t), 'story chapter 4 carries the 1912 marriage and grandparents');
+  check(/20 September 1889/.test(t) && /3 May 1889/.test(t) && /12 September/.test(t), 'story chapter 4 keeps Lajos and Friderica birth-date conflicts');
+  check(/2827 30th Avenue W/.test(t) && /frozen-foods/.test(t), 'story chapter 4 carries the 1950 Seattle census and frozen foods');
+  check(/Justus Solid Cedar Homes/.test(t) && /28 February 1936/.test(t), 'story chapter 4 carries 1995 obituary titles and 1936 date');
+  check(/Roberto Justus/.test(t) && /probable/.test(t), 'story chapter 4 labels the Roberto Justus link probable');
+  check(!/George is linked to them by convergence/.test(t), 'story chapter 4 drops the old convergence-only parentage claim');
+  check(!/No passenger manifest has been found/.test(t), 'story chapter 4 drops the old “no passenger manifest” paragraph');
+  check(!/a birth record would make it proof/.test(t), 'story chapter 4 drops the old “a birth record would make it proof” sentence');
+  await page.screenshot({ path: root + '/site/screenshots/final-story-ch4.png' });
 
   await page.goto('file:///' + root + '/site/index.html#story/ch5', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
@@ -157,19 +336,24 @@ const { chromium } = require('playwright');
   check(/16 August 1932/.test(t) && /Windsor/.test(t), 'story chapter 5 carries 1932 Windsor marriage');
   check(/first cousins/.test(t) && /medium-high/.test(t), 'story chapter 5 labels David-Goldie as probably first cousins');
   check(/unlinked leads only/.test(t) && /not as family members/.test(t), 'story chapter 5 keeps Holocaust candidates unlinked');
-  await page.screenshot({ path: root + '/site/screenshots/final-story-ch5.png' });
 
   await page.goto('file:///' + root + '/site/index.html#story/ch7', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
   t = await page.locator('body').innerText();
   check(/Riseberga/.test(t) && /Mordechai David/.test(t) && /Windsor/.test(t), 'story chapter 7 names Riseberga, Mordechai David and Windsor');
   check(/Portland, Maine/.test(t) && /S\.S\. Finland/.test(t), 'story chapter 7 carries the Lipscombe and Goldstein crossings');
+  check(/284 souls/.test(t) && /Kecskemét/.test(t) && /Goitein/.test(t), 'story chapter 7 carries Hőgyész 284 souls, Kecskemét and Goitein');
+  check(/2827 30th Avenue W/.test(t) && /frozen-foods/.test(t), 'story chapter 7 carries the 1950 Seattle address and frozen foods');
 
   await page.goto('file:///' + root + '/site/index.html#story/ch8', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
   t = await page.locator('body').innerText();
   check(/unlinked leads only/.test(t) && /DDSS/.test(t), 'story chapter 8 explains new sources and unlinked Holocaust leads');
   check(!/when David arrived and naturalized/.test(t), 'story chapter 8 drops the resolved arrival/naturalization question');
+  check(/entry 94/.test(t) && /entry 34/.test(t), 'story chapter 8 explains the entry 94 / entry 34 correction');
+  check(/9 February 1913/.test(t), 'story chapter 8 warns about the same-name cousin György Justus');
+  check(!/When did the Justus family land in New York/.test(t), 'story chapter 8 drops the resolved Justus arrival question');
+  check(/probable only/.test(t) && /manifest/.test(t), 'story chapter 8 keeps the 1948 manifest and Roberto link open questions');
 
   // Places: new places present in the list/panel
   await page.goto('file:///' + root + '/site/index.html#places', { waitUntil: 'load' });
@@ -177,13 +361,26 @@ const { chromium } = require('playwright');
   t = await page.locator('body').innerText();
   check(/Częstochowa/.test(t) && /Toronto/.test(t), 'places view includes Częstochowa and Toronto');
   check(/Wolfville/.test(t) && /Riseberga/.test(t) && /Windsor/.test(t), 'places view includes Wolfville, Riseberga and Windsor');
+  check(/Pécs/.test(t) && /Kecskemét/.test(t), 'places view includes Pécs and Kecskemét');
+  check(/São Paulo/.test(t) && /New York/.test(t) && /Budapest/.test(t), 'places view includes São Paulo, New York and Budapest');
   await page.screenshot({ path: root + '/site/screenshots/final-places.png' });
 
+  await page.goto('file:///' + root + '/site/index.html#places/place=hovgyesz', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/284 souls/.test(t) && /Goitein/.test(t), 'Hőgyész place panel carries the 1929 community and rabbi Goitein');
+  check(/entry no\. 94/.test(t) && /3 November 1912/.test(t), 'Hőgyész place panel carries entry 94 and the 1912 marriage');
+  check(/Auschwitz/.test(t) && /Kaposvár/.test(t) && /4,790/.test(t), 'Hőgyész place panel carries the 1944 deportation and 4,790 figure');
+  await page.screenshot({ path: root + '/site/screenshots/final-place-hogyesz.png' });
+  await page.keyboard.press('Escape'); await page.waitForTimeout(300);
+
   // Evidence panel counts
+  await page.goto('file:///' + root + '/site/index.html', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
   await page.locator('#evidenceOpen').click(); await page.waitForTimeout(900);
   t = await page.locator('body').innerText();
-  check(/Sources/.test(t) && /\b149\b/.test(t), 'Sources panel shows 149 sources');
-  check(/X88|Yad Vashem searches and unlinked Holocaust candidate clusters/.test(t), 'Sources panel lists the new follow-up sources');
+  check(/Sources/.test(t) && /\b192\b/.test(t), 'Sources panel shows 192 sources');
+  check(/X131|NARA 1950 Census ED 40-274 definition/.test(t), 'Sources panel lists the new Justus sources');
   await page.keyboard.press('Escape'); await page.waitForTimeout(400);
 
   // book.html
@@ -196,6 +393,8 @@ const { chromium } = require('playwright');
   const bt = await bp.locator('body').innerText();
   check(/Goldie Jakubowitz Morton/.test(bt) && /Częstochowa/.test(bt), 'book.html includes the Morton/Goldstein story');
   check(/Riseberga/.test(bt) && /S\.S\. Finland/.test(bt) && /Windsor/.test(bt), 'book.html includes the follow-up evidence');
+  check(/Goitein/.test(bt) && /entry no\. 94/.test(bt) && /Justus Solid Cedar Homes/.test(bt), 'book.html includes the Justus/Friedenthal/Goitein story');
+  check(/2827 30th Avenue W/.test(bt) && /Roberto Justus/.test(bt), 'book.html includes the 1950 census and Roberto Justus caveat');
   check(berr.length === 0, 'book.html has zero console/page errors');
   await bp.close();
 

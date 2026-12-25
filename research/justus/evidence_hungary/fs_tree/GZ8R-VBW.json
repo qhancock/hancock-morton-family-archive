@@ -1,0 +1,300 @@
+{
+ "person": {
+  "@context": "http://schema.org",
+  "@type": "Person",
+  "ageAtDeath": 85,
+  "alternateName": "Lidia Weisz",
+  "birthDate": "+1920-05-17",
+  "birthPlace": {
+   "@type": "Place",
+   "address": "Eger, Heves, Hungria",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.9167,
+    "longitude": 20.4
+   }
+  },
+  "burialPlace": {
+   "@type": "Place",
+   "address": "Cemitério Israelita do Butantã, São Paulo, São Paulo, Brazil",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -23.592659,
+    "longitude": -46.780501
+   }
+  },
+  "children": [
+   {
+    "@type": "Person",
+    "birthDate": "+1943-11-06",
+    "gender": "Female",
+    "identifier": "GGP6-1CQ",
+    "lifespan": "1943–Female",
+    "name": "Julianne Justus",
+    "otherParentId": "L1LP-D5F",
+    "url": "https://ancestors.familysearch.org/en/GGP6-1CQ/julianne-justus-1943",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "birthDate": "+1953-03-21",
+    "gender": "Female",
+    "identifier": "GGP4-X2S",
+    "lifespan": "1953–Female",
+    "name": "Catarina Justus",
+    "otherParentId": "L1LP-D5F",
+    "url": "https://ancestors.familysearch.org/en/GGP4-X2S/catarina-justus-1953",
+    "published": false
+   }
+  ],
+  "datePublished": "2026-12-20",
+  "deathDate": "+2005-05-27",
+  "deathPlace": {
+   "@type": "Place",
+   "address": "São Paulo, São Paulo, Brasil",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -23.55,
+    "longitude": -46.64
+   }
+  },
+  "events": [
+   {
+    "date": "17 de maio de 1920",
+    "name": "Birth",
+    "place": "Eger, Heves, Hungria",
+    "sources": "5",
+    "year": "1920"
+   },
+   {
+    "age": "23",
+    "date": "6 de novembro de 1943",
+    "id": "GGP6-1CQ",
+    "name": "Birth of Child",
+    "place": "Budapest, Hungria",
+    "sources": "0",
+    "year": "1943"
+   },
+   {
+    "age": "24",
+    "date": "6 February 1945",
+    "id": "GZ8R-6JT",
+    "name": "Death of Parent",
+    "place": "Felixdorf, Wiener Neustadt, Lower Austria, Austria",
+    "sources": "0",
+    "year": "1945"
+   },
+   {
+    "age": "29",
+    "date": "1949",
+    "name": "Immigration",
+    "place": "Rio de Janeiro, Rio de Janeiro, Brazil",
+    "sources": "0",
+    "year": "1949"
+   },
+   {
+    "age": "29",
+    "date": "1949",
+    "name": "Immigration",
+    "place": "São Paulo, São Paulo, Brazil",
+    "sources": "0",
+    "year": "1949"
+   },
+   {
+    "age": "32",
+    "date": "21 de março de 1953",
+    "id": "GGP4-X2S",
+    "name": "Birth of Child",
+    "place": "Bela Vista, São Paulo, São Paulo, Brasil",
+    "sources": "0",
+    "year": "1953"
+   },
+   {
+    "age": "60",
+    "date": "7 August 1980",
+    "id": "GZ8R-HHF",
+    "name": "Death of Parent",
+    "place": "Tel Aviv, Tel Aviv District, Israel",
+    "sources": "0",
+    "year": "1980"
+   },
+   {
+    "age": "85",
+    "date": "27 de maio de 2005",
+    "name": "Death",
+    "place": "São Paulo, São Paulo, Brasil",
+    "sources": "1",
+    "year": "2005"
+   },
+   {
+    "name": "Burial",
+    "place": "Cemitério Israelita do Butantã, São Paulo, São Paulo, Brazil",
+    "sources": "1"
+   }
+  ],
+  "fullLifespan": "17 de maio de 1920–27 de maio de 2005",
+  "gender": "Female",
+  "genderSources": 4,
+  "identifier": "GZ8R-VBW",
+  "lifespan": "1920–2005",
+  "memories": 1,
+  "memoryArtifacts": [
+   {
+    "@type": "ImageObject",
+    "deepZoomUrl": "https://sg30p0.familysearch.org/service/records/storage/deepzoomcloud/dzpatron/v1/TH-7794-109773-13901-86/scale?ctx=ArtCtxPublic",
+    "memoryType": "PHOTO",
+    "memoryUrl": "https://www.familysearch.org/photos/artifacts/130851146",
+    "thumbnailUrl": "https://sg30p0.familysearch.org/service/records/storage/dascloud/patron/v2/TH-7794-109773-13901-86/thumb200s.jpg?ctx=ArtCtxPublic",
+    "url": "https://sg30p0.familysearch.org/service/records/storage/dascloud/patron/v2/TH-7794-109773-13901-86/dist.jpg?ctx=ArtCtxPublic"
+   }
+  ],
+  "name": "Lídia Weisz",
+  "nameForms": [
+   {
+    "fullText": "Lídia Weisz",
+    "lang": "en",
+    "order": "EUROTYPIC",
+    "parts": [
+     {
+      "type": "http://gedcomx.org/Given",
+      "value": "Lídia"
+     },
+     {
+      "type": "http://gedcomx.org/Surname",
+      "value": "Weisz"
+     }
+    ]
+   }
+  ],
+  "nameSources": 8,
+  "parent": [
+   {
+    "@type": "Person",
+    "age": 50,
+    "birthDate": "+1894-12-28",
+    "deathDate": "+1945-02-06",
+    "gender": "Male",
+    "identifier": "GZ8R-6JT",
+    "lifespan": "1894–1945",
+    "name": "Gyula Weisz",
+    "url": "https://ancestors.familysearch.org/en/GZ8R-6JT/gyula-weisz-1894-1945",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 85,
+    "birthDate": "+1894-12-23",
+    "deathDate": "+1980-08-07",
+    "gender": "Female",
+    "identifier": "GZ8R-HHF",
+    "lifespan": "1894–1980",
+    "name": "Helen Schwarcz",
+    "url": "https://ancestors.familysearch.org/en/GZ8R-HHF/helen-schwarcz-1894-1980",
+    "published": false
+   }
+  ],
+  "photos": 1,
+  "sibling": [
+   {
+    "@type": "Person",
+    "age": 85,
+    "birthDate": "+1920-05-17",
+    "deathDate": "+2005-05-27",
+    "gender": "Female",
+    "identifier": "GZ8R-VBW",
+    "lifespan": "1920–2005",
+    "name": "Lídia Weisz",
+    "url": "https://ancestors.familysearch.org/en/GZ8R-VBW/l%C3%ADdia-weisz-1920-2005",
+    "published": true
+   },
+   {
+    "@type": "Person",
+    "age": 96,
+    "birthDate": "+1921-06-11",
+    "deathDate": "+2017-08-28",
+    "gender": "Female",
+    "identifier": "GZ8R-DJP",
+    "lifespan": "1921–2017",
+    "name": "Magda Weisz",
+    "url": "https://ancestors.familysearch.org/en/GZ8R-DJP/magda-weisz-1921-2017",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "birthDate": "+1922-08-05",
+    "gender": "Female",
+    "identifier": "GZ8T-3Y3",
+    "lifespan": "1922–Female",
+    "name": "Olga Weisz",
+    "url": "https://ancestors.familysearch.org/en/GZ8T-3Y3/olga-weisz-1922",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 52,
+    "birthDate": "+1923-08-08",
+    "deathDate": "+1976-05-25",
+    "gender": "Female",
+    "identifier": "GZ8R-29Y",
+    "lifespan": "1923–1976",
+    "name": "Vera Weisz",
+    "url": "https://ancestors.familysearch.org/en/GZ8R-29Y/vera-weisz-1923-1976",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 89,
+    "birthDate": "+1925-04-14",
+    "deathDate": "+2014-09-02",
+    "gender": "Female",
+    "identifier": "GZ8R-CB2",
+    "lifespan": "1925–2014",
+    "name": "Klara Weisz",
+    "url": "https://ancestors.familysearch.org/en/GZ8R-CB2/klara-weisz-1925-2014",
+    "published": false
+   }
+  ],
+  "sourceList": [
+   {
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:X7BD-DY7D",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "W7SZ-QJB",
+    "title": "Lidia Justus, \"Find a Grave Index\""
+   },
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GZ8R-VBW/images/i/1/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6X8S-MTFK",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GZ8R-VBW/images/t/1/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "7QWM-GVX",
+    "title": "Licia Justos, “Brasil, São Paulo, Registro Civil, 1925-1995”"
+   },
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GZ8R-VBW/images/i/2/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:KC6T-X3B",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GZ8R-VBW/images/t/2/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "3TP1-JY3",
+    "title": "Lidia Justus, \"Brazil, Rio de Janeiro, Immigration Cards, 1900-1965\""
+   }
+  ],
+  "sources": 8,
+  "spouse": [
+   {
+    "@type": "Person",
+    "age": 93,
+    "birthDate": "+1920-03-01",
+    "deathDate": "+2013-06-10",
+    "gender": "Male",
+    "identifier": "L1LP-D5F",
+    "lifespan": "1920–2013",
+    "name": "Janos Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-D5F/janos-justus-1920-2013",
+    "published": true
+   }
+  ],
+  "stories": 0,
+  "url": "https://ancestors.familysearch.org/en/GZ8R-VBW/l%C3%ADdia-weisz-1920-2005"
+ },
+ "version": "1.2"
+}

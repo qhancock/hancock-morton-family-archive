@@ -1,0 +1,87 @@
+{
+ "person": {
+  "@context": "http://schema.org",
+  "@type": "Person",
+  "children": [
+   {
+    "@type": "Person",
+    "age": 56,
+    "birthDate": "+1889-09-12",
+    "deathDate": "A+1944",
+    "gender": "Male",
+    "identifier": "L1LP-74H",
+    "lifespan": "1889–1944",
+    "name": "Lajos Justus",
+    "otherParentId": "GGP4-9SX",
+    "url": "https://ancestors.familysearch.org/en/L1LP-74H/lajos-justus-1889-1944",
+    "published": true
+   }
+  ],
+  "datePublished": "2026-12-25",
+  "events": [
+   {
+    "date": "12 September 1889",
+    "id": "L1LP-74H",
+    "name": "Birth of Child",
+    "place": "Hőgyész, Tolna, Hungary",
+    "sources": "0",
+    "year": "1889"
+   },
+   {
+    "name": "Death",
+    "sources": "0"
+   }
+  ],
+  "fullLifespan": "–",
+  "gender": "Male",
+  "genderSources": 1,
+  "identifier": "GGP4-SLG",
+  "lifespan": "–Male",
+  "memories": 0,
+  "name": "Móricz Jusztusz",
+  "nameForms": [
+   {
+    "fullText": "Móricz Jusztusz",
+    "lang": "pt",
+    "order": "EUROTYPIC",
+    "parts": [
+     {
+      "type": "http://gedcomx.org/Given",
+      "value": "Móricz"
+     },
+     {
+      "type": "http://gedcomx.org/Surname",
+      "value": "Jusztusz"
+     }
+    ]
+   }
+  ],
+  "nameSources": 1,
+  "photos": 0,
+  "sourceList": [
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GGP4-SLG/images/i/0/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6VBM-J5DT",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GGP4-SLG/images/t/0/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "QK2Y-ZYB",
+    "title": "Jusztusz Móricz, \"Hungary Civil Registration, 1895-1980\""
+   }
+  ],
+  "sources": 1,
+  "spouse": [
+   {
+    "@type": "Person",
+    "gender": "Female",
+    "identifier": "GGP4-9SX",
+    "lifespan": "–Female",
+    "name": "Nina Guthmann",
+    "url": "https://ancestors.familysearch.org/en/GGP4-9SX/nina-guthmann-",
+    "published": false
+   }
+  ],
+  "stories": 0,
+  "url": "https://ancestors.familysearch.org/en/GGP4-SLG/m%C3%B3ricz-jusztusz-"
+ },
+ "version": "1.2"
+}

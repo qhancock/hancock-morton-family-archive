@@ -7,6 +7,7 @@ from fd_places_events import places, events
 from fd_artifacts import artifacts
 from fd_extra import *  # 25 Dec 2026 addendum: Goldstein/Morton and Ahnfeldt/Steinbock
 from fd_followup import *  # 25 Dec 2026 follow-up: sources X39-X88, parents, censuses, artifacts
+from fd_justus import *  # 25 Dec 2026 Justus/Friedenthal/Goitein: sources X89-X131, generation fix, extended family
 
 OUT = os.path.join(ROOT, 'site', 'data', 'family.json')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
@@ -174,7 +175,15 @@ era_map={
  'e_lipscombe_marriage_1890':'long19','e_lipscombe_1907_arrival':'long19','e_lipscombe_1910_trip':'long19','e_israel_goldstein_birth':'long19',
  'e_clara_steinbock_remarriage_1918':'interwar','e_clara_king_1920':'interwar','e_florence_bacon_marriage':'interwar','e_winifred_fix_marriage':'interwar',
  'e_david_naturalization_1926':'interwar','e_goldstein_arrival_1921':'interwar','e_goldstein_1930_census':'interwar','e_david_goldie_marriage_1932':'interwar','e_morton_1940_census':'interwar',
- 'e_sarah_lipscombe_death':'war','e_charles_lipscombe_death':'newlife'
+ 'e_sarah_lipscombe_death':'war','e_charles_lipscombe_death':'newlife',
+ # 25 Dec Justus / Friedenthal / Goitein events
+ 'e_ignac_marriage_1902':'long19','e_lajos_friderika_marriage_1912':'long19','e_rafael_death_1913':'long19','e_ferenc_birth_1915':'long19',
+ 'e_josef_hodonin_1916':'interwar','e_jozsef_birth_1918':'interwar','e_janos_birth_1920':'interwar','e_benedek_death_1921':'interwar',
+ 'e_adolfine_death_1927':'interwar','e_hogyesz_kehillah_1929':'interwar','e_george_madeleine_marriage_1936':'interwar',
+ 'e_jozsef_erzsebet_marriage_1938':'interwar','e_ferenc_etelka_marriage_1940':'interwar',
+ 'e_tolna_deportation_1944':'war','e_lajos_friderica_murdered':'war','e_sisters_auschwitz_1944':'war','e_miksa_family_1944':'war','e_ferenc_war_1945':'war',
+ 'e_janos_brazil_1952':'newlife','e_roberto_birth_1955':'newlife','e_gabor_arrival_1956':'newlife','e_jozsef_haifa_1976':'newlife','e_george_death_1995':'newlife',
+ 'e_ferenc_death_2003':'recent','e_lidia_death_2005':'recent','e_janos_death_2013':'recent'
 }
 for e in events:
     e['era']=era_map.get(e['id'],'recent')
@@ -200,6 +209,11 @@ place_meta={
  'wolfville':('Canada','Nova Scotia','hancock','Wolfville · Greenwich · Kings County'),
  'riseberga':('Sweden','Skåne','hancock','Riseberga · Barkåkra · Kristianstad'),
  'windsor':('Canada','Ontario','morton','Windsor · Essex County'),
+ 'pecs':('Hungary','Baranya County','justus','Pécs · Fünfkirchen'),
+ 'kecskemet':('Hungary','Bács-Kiskun County','justus','Kecskemét'),
+ 'sao_paulo':('Brazil','São Paulo','justus','São Paulo'),
+ 'new_york':('United States','New York','justus','New York City'),
+ 'budapest':('Hungary','Central Hungary','justus','Buda · Pest · Óbuda'),
 }
 for pl in places:
     m=place_meta.get(pl['id'],('','','',''))

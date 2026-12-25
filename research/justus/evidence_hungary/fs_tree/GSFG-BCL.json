@@ -1,0 +1,329 @@
+{
+ "person": {
+  "@context": "http://schema.org",
+  "@type": "Person",
+  "ageAtDeath": 55,
+  "alternateName": "Frederika Justus",
+  "birthDate": "+1889-05-01",
+  "birthPlace": {
+   "@type": "Place",
+   "address": "Mucsi, Tolna, Hungary",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 46.423699,
+    "longitude": 18.3911
+   }
+  },
+  "children": [
+   {
+    "@type": "Person",
+    "age": 82,
+    "birthDate": "+1913-08-14",
+    "deathDate": "+1995-08-30",
+    "gender": "Male",
+    "identifier": "L1LP-WRB",
+    "lifespan": "1913–1995",
+    "name": "George Justus",
+    "otherParentId": "L1LP-74H",
+    "url": "https://ancestors.familysearch.org/en/L1LP-WRB/george-justus-1913-1995",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 88,
+    "birthDate": "+1915-03-19",
+    "deathDate": "+2003-11-21",
+    "gender": "Male",
+    "identifier": "L1LP-6Y2",
+    "lifespan": "1915–2003",
+    "name": "Ferenc Justus",
+    "otherParentId": "L1LP-74H",
+    "url": "https://ancestors.familysearch.org/en/L1LP-6Y2/ferenc-justus-1915-2003",
+    "published": true
+   },
+   {
+    "@type": "Person",
+    "age": 58,
+    "birthDate": "+1918-02-10",
+    "deathDate": "+1976-07-28",
+    "gender": "Male",
+    "identifier": "L1LP-WTM",
+    "lifespan": "1918–1976",
+    "name": "Josef Justus",
+    "otherParentId": "L1LP-74H",
+    "url": "https://ancestors.familysearch.org/en/L1LP-WTM/josef-justus-1918-1976",
+    "published": true
+   },
+   {
+    "@type": "Person",
+    "age": 93,
+    "birthDate": "+1920-03-01",
+    "deathDate": "+2013-06-10",
+    "gender": "Male",
+    "identifier": "L1LP-D5F",
+    "lifespan": "1920–2013",
+    "name": "Janos Justus",
+    "otherParentId": "L1LP-74H",
+    "url": "https://ancestors.familysearch.org/en/L1LP-D5F/janos-justus-1920-2013",
+    "published": true
+   }
+  ],
+  "datePublished": "2026-12-25",
+  "deathDate": "+1944-07",
+  "deathPlace": {
+   "@type": "Place",
+   "address": "Auschwitz concentration camp, Oświęcim, Oświęcim, Kraków, Poland",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 50.0264,
+    "longitude": 19.2039
+   }
+  },
+  "events": [
+   {
+    "date": "1 May 1889",
+    "name": "Birth",
+    "place": "Mucsi, Tolna, Hungary",
+    "sources": "1",
+    "year": "1889"
+   },
+   {
+    "age": "24",
+    "date": "1913",
+    "id": "L1LG-VHY",
+    "name": "Death of Parent",
+    "place": "Kecskemet, Hungary",
+    "sources": "0",
+    "year": "1913"
+   },
+   {
+    "age": "24",
+    "date": "14 August 1913",
+    "id": "L1LP-WRB",
+    "name": "Birth of Child",
+    "place": "Hőgyész, Tolna, Hungary",
+    "sources": "0",
+    "year": "1913"
+   },
+   {
+    "age": "25",
+    "date": "19 March 1915",
+    "id": "L1LP-6Y2",
+    "name": "Birth of Child",
+    "place": "Hőgyész, Tolna, Hungary",
+    "sources": "0",
+    "year": "1915"
+   },
+   {
+    "age": "28",
+    "date": "10 February 1918",
+    "id": "L1LP-WTM",
+    "name": "Birth of Child",
+    "place": "Pécs, Baranya, Hungary",
+    "sources": "0",
+    "year": "1918"
+   },
+   {
+    "age": "31",
+    "date": "1920",
+    "id": "L1LP-3B4",
+    "name": "Death of Parent",
+    "place": "Kecskemét, Bács-Kiskun, Hungary",
+    "sources": "0",
+    "year": "1920"
+   },
+   {
+    "age": "30",
+    "date": "1 de março de 1920",
+    "id": "L1LP-D5F",
+    "name": "Birth of Child",
+    "place": "Pécsi járás, Baranya, Hungria",
+    "sources": "0",
+    "year": "1920"
+   },
+   {
+    "age": "56",
+    "date": "about 1944",
+    "id": "L1LP-74H",
+    "name": "Death of Spouse",
+    "sources": "0",
+    "year": "1944"
+   },
+   {
+    "age": "55",
+    "date": "about July 1944",
+    "name": "Death",
+    "place": "Auschwitz concentration camp, Oświęcim, Oświęcim, Kraków, Poland",
+    "sources": "0",
+    "year": "1944"
+   },
+   {
+    "date": "23 MAY 1880",
+    "name": "Marriage",
+    "place": "Hőgyész, Tolna, Hungría",
+    "sources": "0",
+    "type": "Parental",
+    "year": "1880"
+   }
+  ],
+  "fullLifespan": "1 May 1889–about July 1944",
+  "gender": "Female",
+  "genderSources": 6,
+  "identifier": "GSFG-BCL",
+  "lifespan": "1889–1944",
+  "memories": 0,
+  "name": "Frederika Friedenthal",
+  "nameForms": [
+   {
+    "fullText": "Frederika Friedenthal",
+    "lang": "und",
+    "order": "EUROTYPIC",
+    "parts": [
+     {
+      "type": "http://gedcomx.org/Given",
+      "value": "Frederika"
+     },
+     {
+      "type": "http://gedcomx.org/Surname",
+      "value": "Friedenthal"
+     }
+    ]
+   }
+  ],
+  "nameSources": 6,
+  "parent": [
+   {
+    "@type": "Person",
+    "age": 77,
+    "birthDate": "+1836",
+    "deathDate": "+1913",
+    "gender": "Male",
+    "identifier": "L1LG-VHY",
+    "lifespan": "1836–1913",
+    "name": "Rafael Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/L1LG-VHY/rafael-friedenthal-1836-1913",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 80,
+    "birthDate": "+1840",
+    "deathDate": "+1920",
+    "gender": "Female",
+    "identifier": "L1LP-3B4",
+    "lifespan": "1840–1920",
+    "name": "Verona Goitein",
+    "url": "https://ancestors.familysearch.org/en/L1LP-3B4/verona-goitein-1840-1920",
+    "published": false
+   }
+  ],
+  "parentMarriage": {
+   "date": "23 MAY 1880",
+   "place": "Hőgyész, Tolna, Hungría",
+   "year": "1880"
+  },
+  "photos": 0,
+  "sibling": [
+   {
+    "@type": "Person",
+    "birthDate": "+1881-03-11",
+    "gender": "Male",
+    "identifier": "L1LG-KRR",
+    "lifespan": "1881–Male",
+    "name": "Herman Ermanno Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/L1LG-KRR/herman-ermanno-friedenthal-1881",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "birthDate": "A+1882",
+    "gender": "Female",
+    "identifier": "L1LG-52F",
+    "lifespan": "1882–Female",
+    "name": "Helen Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/L1LG-52F/helen-friedenthal-1882",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 32,
+    "birthDate": "+1887",
+    "deathDate": "+1919-07/+1919-09",
+    "gender": "Female",
+    "identifier": "L1LP-36S",
+    "lifespan": "1887–1919",
+    "name": "Helena Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/L1LP-36S/helena-friedenthal-1887-1919",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 75,
+    "birthDate": "+1888-08-22",
+    "deathDate": "+1964-02-10",
+    "gender": "Male",
+    "identifier": "L1LG-B9M",
+    "lifespan": "1888–1964",
+    "name": "Gabor Friedenthal Bano",
+    "url": "https://ancestors.familysearch.org/en/L1LG-B9M/gabor-friedenthal-bano-1888-1964",
+    "published": false
+   },
+   {
+    "@type": "Person",
+    "age": 55,
+    "birthDate": "+1889-05-01",
+    "deathDate": "A+1944-07",
+    "gender": "Female",
+    "identifier": "GSFG-BCL",
+    "lifespan": "1889–1944",
+    "name": "Frederika Friedenthal",
+    "url": "https://ancestors.familysearch.org/en/GSFG-BCL/frederika-friedenthal-1889-1944",
+    "published": false
+   }
+  ],
+  "sourceList": [
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GSFG-BCL/images/i/0/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6YBD-6YVS",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GSFG-BCL/images/t/0/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "7ZV7-WG7",
+    "title": "Friedenthal Frida, \"Hungary, Civil Registration, 1895-1980\""
+   },
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GSFG-BCL/images/i/1/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6VBM-J567",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GSFG-BCL/images/t/1/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "QK2Y-ZKH",
+    "title": "Friedenthal Friderika, \"Hungary Civil Registration, 1895-1980\""
+   },
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GSFG-BCL/images/i/2/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6VB9-58QR",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GSFG-BCL/images/t/2/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "QK2Y-CYM",
+    "title": "Friedenthal Friderika, \"Hungary Civil Registration, 1895-1980\""
+   }
+  ],
+  "sources": 6,
+  "spouse": [
+   {
+    "@type": "Person",
+    "age": 56,
+    "birthDate": "+1889-09-12",
+    "deathDate": "A+1944",
+    "gender": "Male",
+    "identifier": "L1LP-74H",
+    "lifespan": "1889–1944",
+    "name": "Lajos Justus",
+    "url": "https://ancestors.familysearch.org/en/L1LP-74H/lajos-justus-1889-1944",
+    "published": true
+   }
+  ],
+  "stories": 0,
+  "url": "https://ancestors.familysearch.org/en/GSFG-BCL/frederika-friedenthal-1889-1944"
+ },
+ "version": "1.2"
+}

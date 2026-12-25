@@ -1,0 +1,87 @@
+{
+ "person": {
+  "@context": "http://schema.org",
+  "@type": "Person",
+  "children": [
+   {
+    "@type": "Person",
+    "age": 56,
+    "birthDate": "+1889-09-12",
+    "deathDate": "A+1944",
+    "gender": "Male",
+    "identifier": "L1LP-74H",
+    "lifespan": "1889–1944",
+    "name": "Lajos Justus",
+    "otherParentId": "GGP4-SLG",
+    "url": "https://ancestors.familysearch.org/en/L1LP-74H/lajos-justus-1889-1944",
+    "published": true
+   }
+  ],
+  "datePublished": "2026-12-25",
+  "events": [
+   {
+    "date": "12 September 1889",
+    "id": "L1LP-74H",
+    "name": "Birth of Child",
+    "place": "Hőgyész, Tolna, Hungary",
+    "sources": "0",
+    "year": "1889"
+   },
+   {
+    "name": "Death",
+    "sources": "0"
+   }
+  ],
+  "fullLifespan": "–",
+  "gender": "Female",
+  "genderSources": 1,
+  "identifier": "GGP4-9SX",
+  "lifespan": "–Female",
+  "memories": 0,
+  "name": "Nina Guthmann",
+  "nameForms": [
+   {
+    "fullText": "Nina Guthmann",
+    "lang": "pt",
+    "order": "EUROTYPIC",
+    "parts": [
+     {
+      "type": "http://gedcomx.org/Given",
+      "value": "Nina"
+     },
+     {
+      "type": "http://gedcomx.org/Surname",
+      "value": "Guthmann"
+     }
+    ]
+   }
+  ],
+  "nameSources": 1,
+  "photos": 0,
+  "sourceList": [
+   {
+    "sourceImageLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GGP4-9SX/images/i/0/image.jpg",
+    "sourceLink": "https://familysearch.org/ark:/61903/1:1:6VBM-J56M",
+    "sourceThumbnailLink": "https://ancestors.familysearch.org/service/tree/tree-data/published/sources/GGP4-9SX/images/t/0/image.jpg",
+    "sourceType": "FSREADONLY",
+    "sourceUri": "QK2Y-8Q2",
+    "title": "Guthmann Nina, \"Hungary Civil Registration, 1895-1980\""
+   }
+  ],
+  "sources": 1,
+  "spouse": [
+   {
+    "@type": "Person",
+    "gender": "Male",
+    "identifier": "GGP4-SLG",
+    "lifespan": "–Male",
+    "name": "Móricz Jusztusz",
+    "url": "https://ancestors.familysearch.org/en/GGP4-SLG/m%C3%B3ricz-jusztusz-",
+    "published": true
+   }
+  ],
+  "stories": 0,
+  "url": "https://ancestors.familysearch.org/en/GGP4-9SX/nina-guthmann-"
+ },
+ "version": "1.2"
+}
