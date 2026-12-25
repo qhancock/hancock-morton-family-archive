@@ -188,7 +188,9 @@ era_map={
  # 25 Dec Fredi / Alfredo Schönberger follow-up events
  'e_jeno_marriage_1914':'long19','e_fredi_birth':'interwar',
  'e_fredi_marriage_1953':'newlife','e_alfred_rio_arrival_1953':'newlife','e_alfred_resp_1953':'newlife','e_madeleine_brazil_1961':'newlife',
- 'e_eivor_death_2001':'recent','e_snb_article_2002':'recent','e_snb_articles_2004':'recent'
+ 'e_eivor_death_2001':'recent','e_snb_article_2002':'recent','e_snb_articles_2004':'recent',
+ # 25 Dec Europe pass-2 correction events
+ 'e_magdolna_birth':'interwar','e_magdolna_death':'interwar','e_jeno_death_1945':'war'
 }
 for e in events:
     e['era']=era_map.get(e['id'],'recent')

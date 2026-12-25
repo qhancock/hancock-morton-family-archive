@@ -20,6 +20,7 @@ ROOT = r"C:\Users\Quinn\HancockFamilyHistory"
 SITE = os.path.join(ROOT, "site", "assets")
 BR = os.path.join(ROOT, "research", "schonberger", "evidence_fredi_brazil")
 EU = os.path.join(ROOT, "research", "schonberger", "evidence_fredi_europe")
+EP2 = os.path.join(ROOT, "research", "schonberger", "evidence_fredi_europe_pass2")
 
 FONT_REG = r"C:\Windows\Fonts\segoeui.ttf"
 FONT_BOLD = r"C:\Windows\Fonts\segoeuib.ttf"
@@ -373,6 +374,13 @@ def main():
     cthumb.save(os.path.join(SITE, "thumbs", "camexim_cnpj_alfred_eivor_belem_2026-12-25.jpg"), "JPEG", quality=80, optimize=True, progressive=True)
     print("WROTE docs/camexim_cnpj_alfred_eivor_belem_2026-12-25.png", cx.size,
           os.path.getsize(os.path.join(SITE, "docs", "camexim_cnpj_alfred_eivor_belem_2026-12-25.png")) // 1024, "KB; thumb", cthumb.size)
+    # Europe pass-2 register images (read directly from Descoperă PDFs; no huge PDFs copied)
+    save_doc(Image.open(os.path.join(EP2, "marriage_entry141_crop_p005.png")),
+             "docs/schonberger_marriage_1914_entry141.jpg", 1800, 86)
+    save_doc(Image.open(os.path.join(EP2, "gabriella_entry385_full_p017.png")),
+             "docs/schonberger_gabriella_1918_entry385.jpg", 1800, 86)
+    save_doc(Image.open(os.path.join(EP2, "magdolna_entry431_full_p034.png")),
+             "docs/schonberger_magdolna_1916_entry431.jpg", 1800, 86)
 
 
 if __name__ == "__main__":

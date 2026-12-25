@@ -2462,7 +2462,8 @@
     "Madeleine Joan Justus was born Magda (Magdalena) Schönberger on 2 October 1916 in Nagyvárad, then Austria-Hungary and now Oradea, Romania, to Jenő Schonberger and Janka née Berger. She studied at the University of Cluj, graduating in 1936, and trained in the Montessori method.",
     "She married before the war; the 1951 federal record naming her “formerly Madeleine Krausz” preserves that earlier name. Her daughter Marta was born in 1937. By the early 1940s Madeleine was a divorced single mother. When the Nazis came in 1944 she hid Marta with a Christian couple, was deported to Auschwitz, and survived death marches; her sister Gabriella died on a march in March 1945.",
     "After the war she married George Robert Justus; his 1995 obituary gives the date as 28 February 1936, family-supplied information with no certificate found. New York arrival index entries for 1948 include “Magdalena Justus” and “Marta Justus” (with a probable “Georges Justus”), and their sons Peter and Robert were born in New York. On 14 April 1950 the census recorded Madeline J. Justus, 33, born Hungary, not yet naturalized, working 78 hours a week as a proprietor of a frozen-foods business beside George at 2827 30th Ave W, Seattle. The family’s 1949 move to Seattle rests on George’s obituary (“resided in King Co. since 1949”), a Washington Social Security number issued in October 1949 and the April 1950 census; her obituary’s Boeing wind-tunnel story is family narrative, not verified.",
-    "In 1951 Madeleine founded what became the first private Montessori school in the Pacific Northwest, Spring Valley Montessori School; Washington State Senate Resolution 8700 (2001) records her 1948 arrival, the 1951 preschool at Seattle’s Grosvenor House, and her fifty years as founder and executive director. She died on 3 May 2016, in her hundredth year; her obituary and Find a Grave memorial give Federal Way (an earlier family note said Bellevue). Two Brazilian records from 1961 place Madeleine herself in Brazil: the São Paulo state archive’s Delegacia de Estrangeiros index lists “Madeleine Joan Schonberger Justus” (id 2062279), R.E. issued 1961, page 33 (all other fields blank), and Ancestry’s Rio de Janeiro immigration-card index lists Madeleine Joan Justus (record 5349839), born 2 October 1916 in Romania, arriving in 1961 with “Relative(s): Eugene, Johanna.” The likely reading is a visit to her brother Alfredo, but neither card image has been viewed and the interpretation remains open."
+    "In 1951 Madeleine founded what became the first private Montessori school in the Pacific Northwest, Spring Valley Montessori School; Washington State Senate Resolution 8700 (2001) records her 1948 arrival, the 1951 preschool at Seattle’s Grosvenor House, and her fifty years as founder and executive director. She died on 3 May 2016, in her hundredth year; her obituary and Find a Grave memorial give Federal Way (an earlier family note said Bellevue). Two Brazilian records from 1961 place Madeleine herself in Brazil: the São Paulo state archive’s Delegacia de Estrangeiros index lists “Madeleine Joan Schonberger Justus” (id 2062279), R.E. issued 1961, page 33 (all other fields blank), and Ancestry’s Rio de Janeiro immigration-card index lists Madeleine Joan Justus (record 5349839), born 2 October 1916 in Romania, arriving in 1961 with “Relative(s): Eugene, Johanna.” The likely reading is a visit to her brother Alfredo, but neither card image has been viewed and the interpretation remains open.",
+    "The Oradea civil registers read in Europe pass 2 complicate her birth date. The only Magdolna born in 1916 in the online registers is the daughter of Jenő Schönberger and Hani Berger, born 2 September 1916 at Templomtér 13 (entry 431) and registered on 3 October 1916, with an indexed death on 26 November 1916 (image unread). No birth entry for a Magdolna or Madeleine on 2 October 1916 has been found, and the 1920 birth register is not digitised. Her own birth record therefore remains missing. If Hani Berger is the Janka of the family testimony and the Johanna of her 1961 Rio card — probable, but not directly proved — her parents were Jenő Schönberger (b. 18 May 1891) and Hani/Janka Berger; if they are different women, the civil-record children belong to another marriage of the same Jenő."
    ],
    "facts": [
     {
@@ -2514,6 +2515,16 @@
      "label": "1961 Brazil visit",
      "value": "Likely a visit to her brother Alfredo; card images not viewed — interpretation open",
      "confidence": "medium"
+    },
+    {
+     "label": "Birth record (not found)",
+     "value": "No birth entry in the online Oradea registers; the only 1916 Magdolna is Jenő & Hani’s daughter b. 2 Sep 1916 with indexed death 26 Nov 1916. Family/Rio-card date is 2 Oct 1916 — conflict kept; own birth entry remains open",
+     "confidence": "open"
+    },
+    {
+     "label": "Parents (probable)",
+     "value": "Jenő Schönberger b. 18 May 1891 (Sámuel & Johanna Bleier) and Hani/Janka Berger (Salamon & Regina Leitmann) — probable if Hani = Janka; equation unproved",
+     "confidence": "medium-high"
     }
    ],
    "father": "J_Jeno",
@@ -2581,6 +2592,12 @@
      "name": "Klara Koller",
      "note": "",
      "confidence": "lead"
+    },
+    {
+     "id": "J_Magdolna",
+     "name": "Magdolna Schönberger",
+     "note": "",
+     "confidence": "documented"
     }
    ],
    "sources": [
@@ -2588,20 +2605,27 @@
     "X07",
     "X09",
     "X10",
+    "X105",
+    "X106",
+    "X107",
     "X11",
     "X12",
     "X13",
+    "X133",
+    "X148",
+    "X160",
+    "X161",
+    "X162",
+    "X163",
+    "X164",
+    "X165",
+    "X166",
     "X22",
     "X27",
     "X28",
     "X89",
     "X90",
-    "X92",
-    "X105",
-    "X106",
-    "X107",
-    "X133",
-    "X148"
+    "X92"
    ],
    "portrait": {
     "src": "assets/photos/madeleine_portrait.jpg",
@@ -2614,7 +2638,7 @@
     "paternal-great-grandmother",
     "holocaust-survivor"
    ],
-   "notes": "Born 1916; recorded as “Madeline J.”, age 33, in the 1950 census original sheet. First husband’s given name unknown. Obituary and Find a Grave give death at Federal Way; earlier family notes said Bellevue. Also in Brazil in 1961 per São Paulo R.E. index id 2062279 and Rio card index 5349839 (indices only; likely a visit to her brother Alfredo).",
+   "notes": "Born 1916; recorded as “Madeline J.”, age 33, in the 1950 census original sheet. First husband’s given name unknown. Obituary and Find a Grave give death at Federal Way; earlier family notes said Bellevue. Also in Brazil in 1961 per São Paulo R.E. index id 2062279 and Rio card index 5349839 (indices only; likely a visit to her brother Alfredo). The online Oradea registers contain only one 1916 Magdolna: b. 2 Sep 1916 (Jenő & Hani), indexed death 26 Nov 1916 (image unread). No 2 Oct 1916 birth entry found; her own birth record remains open. Parents probably Jenő b. 1891 & Hani/Janka (equation unproved).",
    "confidenceLevel": "high"
   },
   {
@@ -6527,6 +6551,12 @@
      "name": "Madeleine Joan Justus",
      "note": "",
      "confidence": "documented"
+    },
+    {
+     "id": "J_Magdolna",
+     "name": "Magdolna Schönberger",
+     "note": "",
+     "confidence": "documented"
     }
    ],
    "sources": [
@@ -6534,14 +6564,15 @@
     "X139",
     "X145",
     "X152",
-    "X153"
+    "X153",
+    "X164"
    ],
    "portrait": null,
    "tags": [
     "schonberger",
     "lead"
    ],
-   "notes": "User tree only; no record verified. Do not merge with Yizkor Imre (Yad Vashem 9476942).",
+   "notes": "User tree only; no record verified. Do not merge with Yizkor Imre (Yad Vashem 9476942). No Emeric/Imre entry appears in the digitised Oradea birth indexes (X164).",
    "altNames": [
     "Emeric Schonberger",
     "Emeric Schoenberger",
@@ -6708,7 +6739,7 @@
    "deathPlace": "",
    "summary": "Madeleine’s brother, remembered in the family as Fredi in Brazil and probably the same man as Alfredo (Alfred) Schönberger, born 31 March 1920 at Oradea to Jenő/Eugen Schonberger and Janka/Hanna née Berger; married Eivor Nilsson at Belém in 1953; father of three living children (details withheld); a São Paulo numismatist in 2002–2004; death and burial not found. Identity is probable, not proved by one record naming Fredi.",
    "story": [
-    "Family memory and two photographs call Madeleine’s brother “Fredi” and place him in Brazil; the family also remembers that Fredi was known as Alfredo. The convergence of name, place and date points with high probability to Alfredo (Alfred) Schönberger, born on 31 March 1920 at Oradea (Nagyvárad), son of Jenő Schonberger and Janka née Berger, and brother of Madeleine and Gabriella. A Geni/MyHeritage family tree lists “Alfredo Schönberger” among Madeleine’s siblings, alongside Klara Koller and Emeric; another Swedish genealogy page gives Alfredo’s birth at Oradea on 31 March 1920. No single record uses the name “Fredi” or names him as Jenő and Janka’s son, so the identification is probable rather than proved.",
+    "Family memory and two photographs call Madeleine’s brother “Fredi” and place him in Brazil; the family also remembers that Fredi was known as Alfredo. The convergence of name, place and date points with high probability to Alfredo (Alfred) Schönberger, born on 31 March 1920 at Oradea (Nagyvárad), son of Jenő Schonberger and Janka née Berger, and brother of Madeleine and Gabriella. A Geni/MyHeritage family tree lists “Alfredo Schönberger” among Madeleine’s siblings, alongside Klara Koller and Emeric; another Swedish genealogy page gives Alfredo’s birth at Oradea on 31 March 1920. No single record uses the name “Fredi” or names him as Jenő and Janka’s son, so the identification is probable rather than proved. The Oradea register that would contain a birth on 31 March 1920 (book BH-F-00032-01509-00062, 1919–1920, Descoperă cid 9919014) is catalogued but has no online scan, and no Alfred/Alfréd/Fredi entry exists in the online index; the page is still unread. The register images of 1914, 1916 and 1918 make it probable that his parents were Jenő Schönberger (b. 18 May 1891, son of Sámuel Schönberger and Johanna Bleier) and Hani Berger (probably the Janka/Johanna of the family testimony), but Hani = Janka is not directly proved and no record yet names Fredi as their son.",
     "The official indices fit the same man. The São Paulo state archive’s Delegacia de Estrangeiros index lists “Alfred Schonberger” (id 3273460), married, Romanian, son of “Eugen Schonberger” and “Hanna Berger”, with a foreigner-registration card (R.E.) issued in 1953, certificate 1809431, registration 406252, page 163; the 1953 year is the card-issue year, not an arrival year. The Rio de Janeiro immigration-card index records “Alfred Schõnberger”, born 31 March 1920 at “Orada Romania”, arriving in 1953. The Segerstedt genealogy page puts Alfredo in Brazil at his marriage to Eivor Theresia Margareta Nilsson (born 29 October 1929 at Stockholm) at Belém in 1953, and gives them three children, born 1956–1959, living (details withheld). Eivor’s own São Paulo R.E. rows run from 1953 to 1977 and name her parents Rudolf Nilsson and Sigrid Margareta Renström; the same page says she died at Belém on 20 March 2001.",
     "In 1961 Madeleine herself received a São Paulo R.E. (index id 2062279, page 33; all other fields blank) and appears in the Rio immigration-card index as Madeleine Joan Justus, born 2 October 1916 in Romania, arriving in 1961 with “Relative(s): Eugene, Johanna” — probably a visit to her brother. An “Alfredo Schönberger” published four numismatic articles in the São Paulo-based Sociedade Numismática Brasileira’s Boletim in 2002–2004 and is counted in its 2021 author tally; he is probably Fredi, though the articles give no birth data. Public Receita Federal CNPJ data for the Belém company Camexim Captura Exportação e Importação Ltda (CNPJ 63.883.748/0001-08, opened 20 November 1991) list Alfred Schonberger as a partner-administrator from 20 November 1991 and Eivor Teresia Margareta Schonberger from 26 January 1996; the company became inapta on 6 November 2018 for omitted declarations, which is an administrative status, not a death record. No Belém marriage record, Eivor death record, or Alfredo death or burial record has been found: he was alive in the 2000s, and he does not lie in the four São Paulo Chevra Kadisha cemeteries. The identification rests on converging indices, a secondary genealogy and family memory; the card images, the Belém marriage record and a 1920 Oradea birth entry have not been read."
    ],
@@ -6720,12 +6751,12 @@
     },
     {
      "label": "Born",
-     "value": "31 March 1920 · Oradea (Nagyvárad), Romania — Segerstedt and Rio card index (as Alfred); identity probable; no birth register read",
+     "value": "31 March 1920 · Oradea (Nagyvárad), Romania — Segerstedt and Rio card index (as Alfred); the 1920 Oradea birth register book BH-F-00032-01509-00062 is catalogued but not digitised and no index entry exists; identity probable",
      "confidence": "medium-high"
     },
     {
      "label": "Parents",
-     "value": "Jenő (Eugen / Eugene Joseph) Schonberger and Janka (Hanna / Johanna) née Berger — named “Eugen Schonberger” and “Hanna Berger” on the APESP index row; probable identity",
+     "value": "Probably Jenő Schönberger b. 18 May 1891 (Sámuel Schönberger & Johanna Bleier) and Hani/Janka Berger (Salamon Berger & Regina Leitmann); APESP index says “Eugen Schonberger” and “Hanna Berger”; Hani = Janka probable, not proved",
      "confidence": "medium-high"
     },
     {
@@ -6756,6 +6787,11 @@
     {
      "label": "Death / burial",
      "value": "Not found — alive in the 2000s; not in the four São Paulo Chevra Kadisha cemeteries; no Belém marriage 1953, Eivor death 2001, or Alfredo death/burial record found (Belém/Pará and São Paulo public indexes offline or negative)",
+     "confidence": "open"
+    },
+    {
+     "label": "Birth register status",
+     "value": "Book BH-F-00032-01509-00062 (1919.10.10–1920.08.14, cid 9919014) catalogued with 0 online files; index 00098 (1916–1921) also 0 files; no Alfred/Alfréd/Alfredo/Fredi index entry",
      "confidence": "open"
     }
    ],
@@ -6797,11 +6833,16 @@
      "name": "Madeleine Joan Justus",
      "note": "",
      "confidence": "documented"
+    },
+    {
+     "id": "J_Magdolna",
+     "name": "Magdolna Schönberger",
+     "note": "",
+     "confidence": "documented"
     }
    ],
    "sources": [
     "X07",
-    "X22",
     "X132",
     "X133",
     "X134",
@@ -6829,7 +6870,16 @@
     "X156",
     "X157",
     "X158",
-    "X159"
+    "X159",
+    "X160",
+    "X161",
+    "X162",
+    "X163",
+    "X164",
+    "X165",
+    "X166",
+    "X167",
+    "X22"
    ],
    "portrait": null,
    "tags": [
@@ -6838,7 +6888,7 @@
     "brazil",
     "fredi"
    ],
-   "notes": "Identity with Alfredo/Alfred Schonberger is probable (confidence label lead), not proved: family statement + Geni/MyHeritage sibling list + Segerstedt (b. 31 Mar 1920 Oradea) + APESP R.E. index (parents Eugen Schonberger/Hanna Berger, issued 1953) + Rio card index (b. 31 Mar 1920 Orada Romania, arrival 1953) + Belém CNPJ partnership with Eivor from 1991/1996 (Receita open-data mirrors X156/X157). No single record names Fredi or names him as Jenő/Janka’s son. Excluded or unlinked lookalikes: APESP id 3272994 and Rio records 848195/878287 (Alfred Schonberger b. 20 Feb 1930 Novi Sad, arrival 1954, parents Sigmund/Irene); APESP Hospedaria Albert Schönberger (1920, Catholic, b. c. 1881); USHMM oral history irn509863 (Alfred Schonberger, 1989; no birth data; still unlinked); living São Paulo “Alfredo Schonberger” / “Alfredo Schonberger Junior” and STF AI 546.875; the 2015 New York Times obituary for Alfred Schonberger (NY insurance man, d. 2 Aug 2015) is another man. Yizkor Imre/Ella and Yad Vashem 9476942/9476943 are unlinked candidates, not merged with Emeric/Klara. His three children (born 1956–1959, living) are not added to the archive; names and birthdates withheld. The 1990s photo sign “SCHÖNBERGER” and date imprint “31 3 ’90” are corroboration only (timestamp low-medium). Pass-2 negatives: no Belém marriage 1953, no Eivor death 2001 record, no Alfredo death/burial record; Belém and São Paulo cemetery indexes unavailable/negative; SNB Boletins 81–89 (to 2026) 0 hits; APESP card image needs logged-in certificate request; FamilySearch catalog 2140223 sign-in; company INAPTA 6 Nov 2018 is not proof of death.",
+   "notes": "Identity with Alfredo/Alfred Schonberger is probable (confidence label lead), not proved: family statement + Geni/MyHeritage sibling list + Segerstedt (b. 31 Mar 1920 Oradea) + APESP R.E. index (parents Eugen Schonberger/Hanna Berger, issued 1953) + Rio card index (b. 31 Mar 1920 Orada Romania, arrival 1953) + Belém CNPJ partnership with Eivor from 1991/1996 (Receita open-data mirrors X156/X157). No single record names Fredi or names him as Jenő/Janka’s son. Excluded or unlinked lookalikes: APESP id 3272994 and Rio records 848195/878287 (Alfred Schonberger b. 20 Feb 1930 Novi Sad, arrival 1954, parents Sigmund/Irene); APESP Hospedaria Albert Schönberger (1920, Catholic, b. c. 1881); USHMM oral history irn509863 (Alfred Schonberger, 1989; no birth data; still unlinked); living São Paulo “Alfredo Schonberger” / “Alfredo Schonberger Junior” and STF AI 546.875; the 2015 New York Times obituary for Alfred Schonberger (NY insurance man, d. 2 Aug 2015) is another man. Yizkor Imre/Ella and Yad Vashem 9476942/9476943 are unlinked candidates, not merged with Emeric/Klara. His three children (born 1956–1959, living) are not added to the archive; names and birthdates withheld. The 1990s photo sign “SCHÖNBERGER” and date imprint “31 3 ’90” are corroboration only (timestamp low-medium). Pass-2 negatives: no Belém marriage 1953, no Eivor death 2001 record, no Alfredo death/burial record; Belém and São Paulo cemetery indexes unavailable/negative; SNB Boletins 81–89 (to 2026) 0 hits; APESP card image needs logged-in certificate request; FamilySearch catalog 2140223 sign-in; company INAPTA 6 Nov 2018 is not proof of death. Europe pass-2 correction: the Oradea register pages of 1914, 1916 and 1918 name Jenő b. 18 May 1891 (Sámuel & Johanna Bleier) and Hani Berger (Salamon & Regina Leitmann); if Hani = Janka, this Jenő is Fredi’s probable father. Fredi’s 1920 birth entry is in the non-digitised book BH-F-00032-01509-00062; no index entry; 1940–1952 transit check negative. Identity with Alfred remains probable (lead), not proved.",
    "altNames": [
     "Fredi",
     "Alfredo",
@@ -7015,19 +7065,29 @@
    "deathPlace": "Death march, Upper Silesia / toward Czechoslovakia",
    "summary": "Madeleine’s sister; wife of Tibor Stern; died on a death march in 1945, days before liberation.",
    "story": [
-    "Gabriella Ela Schonberger was born in April 1918 in Nagyvárad to Jenő and Janka Schonberger. She lived at 13 Sztaroveszky Street with her husband Tibor Stern.",
-    "In 1944 she was forced into the Nagyvárad ghetto and deported. Her husband’s Page of Testimony records that she died in 1945 on a death march. The family documentary says she died in March 1945, two days before liberation.",
-    "The National Archives of Romania’s Descoperă index (via Hungarian Records) lists “Schonberger Gabriella”, born at Oradea on 18 April 1918, birth register BH-F-00032-01509-00060, page 270; the register page itself has not been read, and Yad Vashem gives only the year 1918."
+    "Gabriella, a girl, was born on 18 April 1918 at Nagyvárad (Oradea) and registered in the civil birth register (book BH-F-00032-01509-00060, p. 270, entry 385). The record names her father as Schönberger Jenő, a kereskedősegéd (shop assistant), aged 26, and her mother as Berger Hani, aged 27 (the second digit is not fully clear), and gives the family address as Nagyvárad, Szacsvay u. 10. A later Romanian annotation records an ex officio registration on 29 April 1945 citing death act no. 1132 of 2 September 1945 (not itself the date of death).",
+    "The mother’s name in the civil record is Hani, not Janka. Gabriella’s Yad Vashem Page of Testimony, submitted by her husband Tibor Stern, calls her mother Janka; Hani/Hanni and Janka are probably forms of the same woman, but the equation is unproved. She lived at 13 Sztaroveszky Street with Tibor Stern.",
+    "In 1944 she was forced into the Nagyvárad ghetto and deported. Her husband’s Page of Testimony records that she died in 1945 on a death march. The family documentary says she died in March 1945, two days before liberation."
    ],
    "facts": [
     {
      "label": "Born",
-     "value": "18 April 1918 · Nagyvárad (Oradea) — Descoperă civil index date; register image not read (Yad Vashem: 1918)",
-     "confidence": "medium-high"
+     "value": "18 April 1918 · Nagyvárad (Oradea), Szacsvay u. 10 — civil birth entry 385 (book 00060, p. 270)",
+     "confidence": "high"
+    },
+    {
+     "label": "Parents in civil record",
+     "value": "Schönberger Jenő, kereskedősegéd (shop assistant), age 26, and Berger Hani, age 27 — not “Janka”; Hani = Janka is probable, not proved",
+     "confidence": "high"
+    },
+    {
+     "label": "1945 annotation",
+     "value": "Ex officio registration 29 April 1945 citing death act no. 1132 of 2 September 1945 (not itself the date of death)",
+     "confidence": "high"
     },
     {
      "label": "Died",
-     "value": "1945 · death march",
+     "value": "1945 · death march (Yad Vashem 3916937; family says March 1945)",
      "confidence": "high"
     },
     {
@@ -7064,9 +7124,20 @@
      "name": "Madeleine Joan Justus",
      "note": "",
      "confidence": "documented"
+    },
+    {
+     "id": "J_Magdolna",
+     "name": "Magdolna Schönberger",
+     "note": "",
+     "confidence": "documented"
     }
    ],
    "sources": [
+    "X160",
+    "X161",
+    "X162",
+    "X164",
+    "X166",
     "X11",
     "X22",
     "X26",
@@ -7079,7 +7150,7 @@
     "stern",
     "holocaust-victim"
    ],
-   "notes": "Sister of Madeleine; identity supported by the 2018 documentary and the shared parental names. Birth date 18 April 1918 comes from the Descoperă/Hungarian Records index only (register image not read); Yad Vashem says 1918.",
+   "notes": "Birth entry 385 image read (X161): father Jenő Schönberger b. 1891, mother Hani Berger; address Szacsvay u. 10; 1945 ex officio annotation citing death act no. 1132 of 2 September 1945. The Page of Testimony calls the mother Janka; civil record says Hani — probable same woman, equation unproved. Sister of Madeleine and source of the parental names in the earlier research.",
    "confidenceLevel": "high"
   },
   {
@@ -7297,9 +7368,9 @@
   },
   {
    "id": "J_Janka",
-   "name": "Janka (Johanna / Hanna) Schonberger née Berger",
-   "displayName": "Janka (Johanna) Schonberger",
-   "given": "Janka (Johanna)",
+   "name": "Janka (Hani / Johanna) Schonberger née Berger",
+   "displayName": "Janka (Hani / Johanna) Schonberger",
+   "given": "Janka (Hani / Johanna)",
    "surname": "Schonberger",
    "sex": "F",
    "living": false,
@@ -7307,21 +7378,22 @@
    "line": "justus",
    "confidence": "documented",
    "birth": {
-    "date": "",
-    "display": "",
-    "place": ""
+    "date": "1890",
+    "display": "c. 1890",
+    "place": "Nagyvárad (Oradea), Romania"
    },
    "death": {
     "date": "",
     "display": "",
     "place": ""
    },
-   "birthPlace": "",
+   "birthPlace": "Nagyvárad (Oradea), Bihor, Romania",
    "deathPlace": "",
-   "summary": "Wife of Jenő Schonberger of Oradea; mother of Madeleine, Gabriella, Fredi (probably Alfredo) and, per a family tree only, Klara and Emeric; named “Hanna Berger” on Alfred’s APESP index row and “Johanna” on Madeleine’s 1961 Rio card index; murdered in the Shoah.",
+   "summary": "Wife of Jenő Schönberger (b. 1891); named Hani Berger (b. c. 1890, daughter of Salamon Berger and Regina Leitmann) in the Oradea civil marriage and birth registers; probably the Janka of Yad Vashem/Yizkor and the Johanna of Madeleine’s 1961 Rio card and Geni tree; murdered in the Shoah (no date or place stated).",
    "story": [
-    "Janka Schonberger née Berger lived in Nagyvárad with her husband Jenő. A researcher-submitted Page of Testimony at Yad Vashem and the Oradea Yizkor list both record her murder in the Shoah. Her birth date and parents remain unknown.",
-    "Other records give her in related forms: “Hanna Berger” as the mother of Alfred Schonberger on the APESP Delegacia index row of 1953 (father “Eugen Schonberger”), and “Johanna” among the “Relative(s): Eugene, Johanna” on Madeleine’s 1961 Rio de Janeiro immigration-card index row. Janka is a Hungarian diminutive of Anna/Johanna; Berger is the maiden name recorded at Yad Vashem and in the Yizkor list; the Geni/MyHeritage tree calls her Johanna Hannah/Hana. No single document names her both as “Janka née Berger” and as “Hanna Berger”."
+    "Hani (Hanni) Berger was born about 1890 at Nagyvárad (Oradea), daughter of Salamon Berger and Regina Leitmann. On 29 March 1914 she married Jenő Schönberger (b. 18 May 1891) at Oradea; the civil marriage entry no. 141 records her as a varrónő (seamstress), born 1890, living at Rómer u. 5. As Hani she is named as the mother of Magdolna, born 2 September 1916 at Templomtér 13 (entry 431), and of Gabriella, born 18 April 1918 at Szacsvay u. 10 (entry 385), with her age given as 26 and 27.",
+    "Other records use different forms of her name. Gabriella’s Yad Vashem Page of Testimony, submitted by her husband Tibor Stern, calls her mother “Janka”; the Oradea Yizkor list has Jenő and Janka née Berger; Madeleine’s 1961 Rio de Janeiro immigration-card index gives “Johanna”; a Geni/MyHeritage family tree calls her Johanna Hannah/Hana. “Janka” is a Hungarian diminutive of Johanna and Hani/Hanni is a short form of the same name, so these probably refer to one woman, but no record directly equates Hani with Janka. A researcher-submitted Page of Testimony (7701924) and the Yizkor list record that Janka was murdered in the Shoah; no date, place or camp is stated.",
+    "Whether the civil-record Hani Berger and the Janka of the testimony are the same woman is the central open question. If they are, she is the mother of Madeleine and Fredi as well as Magdolna and Gabriella; if they are not, the civil-record children belong to another marriage of the same Jenő and Madeleine’s own birth record is still missing."
    ],
    "facts": [
     {
@@ -7330,42 +7402,52 @@
      "confidence": "high"
     },
     {
-     "label": "Husband",
-     "value": "Jenő (Eugen / Eugene) Schonberger",
-     "confidence": "high"
-    },
-    {
      "label": "Name forms",
-     "value": "Janka (Hungarian; diminutive of Johanna), Johanna/Hanna/Hannah (APESP index, Rio card, Geni tree)",
+     "value": "Hani/Hanni (Oradea civil registers 1914, 1916, 1918), Janka (Yad Vashem/Yizkor), Johanna/Hannah (1961 Rio card, Geni tree) — probably one woman, not directly proved",
      "confidence": "medium-high"
     },
     {
-     "label": "APESP index (son Alfred)",
-     "value": "Named as mother “Hanna Berger” (father “Eugen Schonberger”), R.E. issued 1953",
+     "label": "Born",
+     "value": "c. 1890 · Nagyvárad (Oradea) — marriage entry 141 reads “szül. 1890”",
      "confidence": "medium-high"
     },
     {
-     "label": "Rio card index (Madeleine, 1961)",
-     "value": "Listed among “Relative(s): Eugene, Johanna”",
-     "confidence": "high"
+     "label": "Parents",
+     "value": "Salamon Berger and Regina Leitmann — named in marriage entry 141 as parents of Berger Hani; through the probable Hani = Janka equation",
+     "confidence": "medium-high"
+    },
+    {
+     "label": "Married",
+     "value": "Jenő Schönberger · 29 March 1914 · Oradea, entry 141 — civil record names her Hani Berger; equation with Janka/Johanna probable, not proved",
+     "confidence": "medium-high"
+    },
+    {
+     "label": "Children",
+     "value": "Magdolna (1916), Gabriella (1918) by the civil registers; probably Madeleine and Fredi (Alfred) if Hani = Janka; Klara/Emeric user tree only; Yizkor Imre/Ella unlinked",
+     "confidence": "medium-high"
     },
     {
      "label": "Fate",
-     "value": "Murdered in the Shoah",
+     "value": "Murdered in the Shoah — Yad Vashem Page of Testimony 7701924 / Yizkor list; no date or place stated",
      "confidence": "high"
+    },
+    {
+     "label": "Central open question",
+     "value": "Is Hani/Hanni of the Oradea civil registers the same woman as the Janka of Yad Vashem/Yizkor and Johanna of the 1961 Rio card?",
+     "confidence": "open"
     }
    ],
-   "father": null,
-   "mother": null,
+   "father": "J_SalamonBerger",
+   "mother": "J_ReginaLeitmann",
    "spouses": [
     {
      "id": "J_Jeno",
      "name": "Jenő Schonberger",
-     "date": "",
-     "place": "",
-     "note": "Parents of Madeleine Joan Justus, Gabriella (Ela) Schonberger Stern, Fredi Schonberger",
-     "status": "",
-     "confidence": "documented"
+     "date": "29 March 1914",
+     "place": "Oradea, Bihor, Romania",
+     "note": "Oradea civil marriage entry 141 names the bride Hani Berger (probably the Janka/Johanna of testimony and 1961 Rio card); equation unproved",
+     "confidence": "lead",
+     "status": ""
     }
    ],
    "children": [
@@ -7398,10 +7480,22 @@
      "name": "Emeric Schönberger",
      "note": "",
      "confidence": "lead"
+    },
+    {
+     "id": "J_Magdolna",
+     "name": "Magdolna Schönberger",
+     "note": "",
+     "confidence": "documented"
     }
    ],
    "siblings": [],
    "sources": [
+    "X160",
+    "X161",
+    "X162",
+    "X163",
+    "X164",
+    "X166",
     "X12",
     "X13",
     "X26",
@@ -7413,7 +7507,8 @@
     "X145",
     "X150",
     "X151",
-    "X152"
+    "X152",
+    "X153"
    ],
    "portrait": null,
    "tags": [
@@ -7421,16 +7516,18 @@
     "berger",
     "holocaust-victim"
    ],
-   "notes": "Name forms Janka/Johanna/Hanna are treated as equivalent; no single record combines them. Mother of Madeleine, Gabriella and Fredi (probably Alfredo); Klara and Emeric rest on the Geni tree only. Yizkor Imre/Ella are unlinked.",
+   "notes": "Civil marriage entry 141 (X160) names Berger Hani b. 1890, parents Salamon Berger & Regina Leitmann; 1916 Magdolna and 1918 Gabriella entries (X162, X161) name her as mother. Yad Vashem 17492892 calls her Hanni née Berger; Yad Vashem PoT 3916937 and the Yizkor list call her Janka; the 1961 Rio card says Johanna; Geni says Johanna Hannah/Hana. Hani/Hanni, Janka and Johanna are probably forms of the same woman, but no record directly equates them. Her parents are attached through that probable equation. No death date or place stated in the testimony.",
    "altNames": [
     "Janka Berger",
+    "Hani Berger",
+    "Hanni Berger",
     "Johanna Berger",
     "Hanna Berger",
     "Hannah Berger",
     "Janka née Berger",
-    "Johanna Hannah Schönberger",
-    "Janka Schonberger née Berger",
-    "Hanna Schonberger"
+    "Hani née Berger",
+    "Hanni née Berger",
+    "Johanna Hannah Schönberger"
    ],
    "confidenceLevel": "medium-high"
   },
@@ -7446,66 +7543,76 @@
    "line": "justus",
    "confidence": "documented",
    "birth": {
-    "date": "",
-    "display": "",
-    "place": ""
+    "date": "1891-05-18",
+    "display": "18 May 1891",
+    "place": "Nagyvárad (Oradea), Romania"
    },
    "death": {
-    "date": "",
-    "display": "",
-    "place": ""
+    "date": "1945-02-09",
+    "display": "9 February 1945",
+    "place": "Wille"
    },
-   "birthPlace": "",
-   "deathPlace": "",
-   "summary": "Oradea merchant; husband of Janka (Johanna/Hanna) née Berger; father of Madeleine, Gabriella, Fredi (probably Alfredo) and, per a family tree only, Klara and Emeric; named “Eugen Schonberger” on Alfred’s APESP R.E. index row; murdered in the Shoah.",
+   "birthPlace": "Nagyvárad (Oradea), Bihor, Romania",
+   "deathPlace": "Wille (location not confidently identified)",
+   "summary": "Oradea shop assistant (kereskedősegéd), born 18 May 1891 to Sámuel Schönberger and Johanna Bleier; married Hani (Hanni) Berger on 29 March 1914; father of Magdolna (1916), Gabriella (1918) and probably Madeleine and Fredi if Hani is the Janka/Johanna of the testimony and 1961 Rio card; deported 1944 and said by Yad Vashem testimony to have died at Wille on 9 February 1945.",
    "story": [
-    "Jenő Schonberger lived in Nagyvárad with his wife Janka née Berger. Both are named as parents on their daughter Gabriella’s Page of Testimony and both appear in the Oradea Yizkor necrology as victims of the Shoah.",
-    "Later records give the couple in German and Portuguese forms. The APESP Delegacia index row for Alfred Schonberger (id 3273460, R.E. issued 1953) names his father as “Eugen Schonberger” and his mother as “Hanna Berger”; Eugen is the German equivalent of Hungarian Jenő, and Hanna is a form of Johanna/Janka. Madeleine’s 1961 Rio de Janeiro immigration-card index row lists “Relative(s): Eugene, Johanna”, matching the same equation. A Geni/MyHeritage family tree names the parents “Eugene Joseph” and “Johanna Hannah/Hana” and adds Klara Koller and Emeric as siblings; those two names rest on the user-generated tree only. The National Archives of Romania’s Descoperă index (via Hungarian Records) lists a “Schonberger Jeno” marriage at Oradea on 29 March 1914, register BH-F-00032-01509-00033, page 169; no bride is shown and the register image has not been read, so that entry is a candidate only.",
-    "His own birth date, parents, occupation and exact death remain unknown. He must not be confused with a different Jenő Schönberger (b. 18 May 1891, wife Hanni née Berger), who died at Wille in 1945."
+    "Jenő (Eugen / Eugene Joseph) Schönberger was born on 18 May 1891 at Nagyvárad (Oradea), son of Sámuel Schönberger and Johanna Bleier. He worked as a kereskedősegéd, a shop assistant. On 29 March 1914 he married Hani Berger (born 1890), daughter of Salamon Berger and Regina Leitmann, at Oradea; the civil marriage entry no. 141 (book BH-F-00032-01509-00033, p. 169) records both sets of parents and the bride’s residence at Rómer u. 5.",
+    "The same couple appears in the Oradea civil birth registers: Magdolna, born 2 September 1916 at Templomtér 13 and registered on 3 October 1916 (entry 431), and Gabriella, born 18 April 1918 at Szacsvay u. 10 (entry 385). In both entries the father is Schönberger Jenő, shop assistant, aged 25 and 26, and the mother is Berger Hani, aged 26 and 27; the father’s ages fit a birth in 1891. The 1914 marriage, the 1916 Magdolna birth and the 1918 Gabriella birth therefore belong to one couple: Jenő b. 18 May 1891 (Sámuel and Johanna Bleier) and Hani Berger (Salamon and Regina Leitmann).",
+    "Yad Vashem item 17492892 records Jenő Schönberger (Jeno Schonberger), born 18 May 1891 to Szamuel and Johanna née Bleier, husband of Hanni née Berger, deported in 1944, dying at Wille on 9 February 1945 of wounds from an air attack on the transport. That is researcher-submitted testimony, not a civil death record. The earlier research treated this man as a different Jenő, because Gabriella’s Page of Testimony and the Yizkor list call her mother Janka and Madeleine’s 1961 Rio card gives Johanna. The civil registers name Hani. Hani/Hanni, Janka and Johanna are probably forms of the same woman, and this Jenő is probably Madeleine’s and Fredi’s father, but no record directly equates Hani with Janka, and Madeleine’s own birth record has not been found. The Oradea death-index row for Samuel Schönberger on 30 October 1916 is a possible link to his father but is index-only and unconfirmed."
    ],
    "facts": [
     {
-     "label": "Wife",
-     "value": "Janka (Johanna / Hanna) née Berger",
+     "label": "Born",
+     "value": "18 May 1891 · Nagyvárad (Oradea) — civil marriage entry 141 and Yad Vashem 17492892",
      "confidence": "high"
     },
     {
+     "label": "Parents",
+     "value": "Sámuel Schönberger and Johanna Bleier — named in marriage entry 141; “Szamuel and Johanna née Bleier” in Yad Vashem 17492892",
+     "confidence": "high"
+    },
+    {
+     "label": "Occupation",
+     "value": "Kereskedősegéd (shop assistant) — marriage 1914, Magdolna 1916, Gabriella 1918",
+     "confidence": "high"
+    },
+    {
+     "label": "Married",
+     "value": "Hani (Hanni) Berger · 29 March 1914 · Oradea, entry 141 — probably the Janka/Johanna of testimony and 1961 Rio card; equation unproved",
+     "confidence": "medium-high"
+    },
+    {
      "label": "Children",
-     "value": "Madeleine (Magda), Gabriella, and Fredi (probably Alfredo); Klara and Emeric named only in a family tree; Yizkor Imre/Ella unlinked",
+     "value": "Magdolna (b. 2 Sep 1916), Gabriella (b. 18 Apr 1918); probably Madeleine and Fredi (Alfred) if Hani = Janka; Klara/Emeric Geni-tree only; Yizkor Imre/Ella unlinked",
      "confidence": "medium-high"
     },
     {
-     "label": "Name forms",
-     "value": "Jenő (Hungarian), Eugen (German, APESP index), Eugene Joseph (Geni/MyHeritage tree)",
-     "confidence": "medium-high"
-    },
-    {
-     "label": "Named as father",
-     "value": "“Eugen Schonberger” on Alfred Schonberger’s APESP Delegacia index row (R.E. issued 1953); mother “Hanna Berger”",
+     "label": "Died",
+     "value": "9 February 1945 · Wille — Yad Vashem 17492892 testimony: deported 1944, died of wounds from an air attack on the transport; civil death record not read",
      "confidence": "medium-high"
     },
     {
      "label": "1914 marriage index",
-     "value": "“Schonberger Jeno”, Oradea marriage 29 March 1914, p. 169 — candidate only; bride not shown, image not read; another Jenő lived in Oradea",
-     "confidence": "lead"
+     "value": "Entry 141, book BH-F-00032-01509-00033 p. 169 — image read: Jenő b. 18 May 1891, Sámuel & Johanna Bleier; bride Hani Berger b. 1890, Salamon & Regina Leitmann",
+     "confidence": "high"
     },
     {
      "label": "Fate",
-     "value": "Murdered in the Shoah",
-     "confidence": "high"
+     "value": "Deported in 1944; died at Wille 9 February 1945 (Yad Vashem testimony)",
+     "confidence": "medium-high"
     }
    ],
-   "father": null,
-   "mother": null,
+   "father": "J_Samuel",
+   "mother": "J_JohannaBleier",
    "spouses": [
     {
      "id": "J_Janka",
      "name": "Janka Schonberger",
-     "date": "",
-     "place": "",
-     "note": "Parents of Madeleine Joan Justus, Gabriella (Ela) Schonberger Stern, Fredi Schonberger",
-     "status": "",
-     "confidence": "documented"
+     "date": "29 March 1914",
+     "place": "Oradea, Bihor, Romania",
+     "note": "Oradea civil marriage entry 141 names the bride Hani Berger (probably the Janka/Johanna of testimony and 1961 Rio card); equation unproved",
+     "confidence": "lead",
+     "status": ""
     }
    ],
    "children": [
@@ -7538,15 +7645,24 @@
      "name": "Emeric Schönberger",
      "note": "",
      "confidence": "lead"
+    },
+    {
+     "id": "J_Magdolna",
+     "name": "Magdolna Schönberger",
+     "note": "",
+     "confidence": "documented"
     }
    ],
    "siblings": [],
    "sources": [
-    "X11",
-    "X12",
-    "X13",
-    "X26",
-    "X22",
+    "X160",
+    "X161",
+    "X162",
+    "X163",
+    "X164",
+    "X165",
+    "X166",
+    "X167",
     "X132",
     "X148",
     "X138",
@@ -7555,24 +7671,32 @@
     "X150",
     "X151",
     "X152",
-    "X153"
+    "X153",
+    "X11",
+    "X12",
+    "X13",
+    "X26",
+    "X22"
    ],
    "portrait": null,
    "tags": [
     "schonberger",
-    "holocaust-victim"
+    "schönberger",
+    "holocaust-victim",
+    "justus"
    ],
-   "notes": "Separate from Jenő b. 1891 (wife Hanni). 1914 Oradea marriage index “Schonberger Jeno” is a candidate only — bride not shown, image not read; two Jenő Schönbergers lived in Oradea. APESP/Rio forms Eugen/Eugene and Hanna/Johanna refer to this Jenő/Janka by convergence of parents, place and 1953; no single record joins both name forms. Yizkor Imre/Ella remain unlinked.",
+   "notes": "Corrected 25 December 2026 from the Oradea register images (X160–X162): the 1914 marriage, 1916 Magdolna birth and 1918 Gabriella birth name Jenő b. 18 May 1891 (parents Sámuel Schönberger & Johanna Bleier) and Hani Berger (parents Salamon Berger & Regina Leitmann). This is the man earlier called “the other Jenő” and Yad Vashem 17492892; the earlier separation is no longer supported. He is probably the same as Madeleine’s and Fredi’s father if Hani = Janka/Johanna, but that equation is unproved and Madeleine’s own birth record is missing. Yad Vashem 17492892 says he died at Wille on 9 February 1945 (testimony); the civil death record has not been read. Index-only rows X150/X151 are superseded by the image readings. The 1920 birth register book 00062 that would name Fredi’s father is catalogued but not digitised (X165).",
    "altNames": [
     "Jeno Schonberger",
     "Jenő Schönberger",
     "Jeno Schoenberger",
+    "Schönberger Jenő",
     "Eugen Schonberger",
     "Eugen Schönberger",
     "Eugene Joseph Schönberger",
     "Eugene Joseph Schonberger"
    ],
-   "confidenceLevel": "medium-high"
+   "confidenceLevel": "high"
   },
   {
    "id": "J_Josef",
@@ -7715,7 +7839,8 @@
    "summary": "Named in a Geni/MyHeritage family tree as a sister of Madeleine (Magda) Schönberger and wife of a Koller; no record verified; living status unknown, so treated as private with no dates.",
    "story": [
     "A Geni profile for Madeleine (read only in search snippets) and the Emeric Schönberger profile list “Klara Koller (born Schönberger)” / “Klara Koller” as a sibling; a MyHeritage copy of the same tree repeats the name. No birth, marriage, death or burial record for her has been found, and no record places her in Brazil.",
-    "Whether she was living or dead, and whether she is the “Schönberger Ella” of the Oradea Yizkor list (Yad Vashem 9476943), is unproved. She is treated as living/private here, with no dates published."
+    "Whether she was living or dead, and whether she is the “Schönberger Ella” of the Oradea Yizkor list (Yad Vashem 9476943), is unproved. She is treated as living/private here, with no dates published.",
+    "The digitised Oradea birth indexes contain a “Schonberger Klara” born on 6 January 1915 (book BH-F-00032-01509-00058, p. 166), but the entry’s parents have not been read and no link to this Geni-tree Klara is proved. The index rows for Karolina (1912), Pal (1917) and Fridolin (1917) are likewise unassigned; Pal, born 21 January 1917, cannot be Hani Berger’s child four and a half months after Magdolna."
    ],
    "facts": [
     {
@@ -7732,6 +7857,11 @@
      "label": "Living status",
      "value": "Unknown; treated as private, no dates published",
      "confidence": "unknown"
+    },
+    {
+     "label": "Possible Oradea index row",
+     "value": "“Schonberger Klara”, birth 6 January 1915, book BH-F-00032-01509-00058 p. 166 — parents unread; possible link to Geni’s Klara, not merged",
+     "confidence": "low"
     }
    ],
    "father": "J_Jeno",
@@ -7762,6 +7892,12 @@
      "name": "Madeleine Joan Justus",
      "note": "",
      "confidence": "documented"
+    },
+    {
+     "id": "J_Magdolna",
+     "name": "Magdolna Schönberger",
+     "note": "",
+     "confidence": "documented"
     }
    ],
    "sources": [
@@ -7769,7 +7905,8 @@
     "X139",
     "X145",
     "X152",
-    "X153"
+    "X153",
+    "X164"
    ],
    "portrait": null,
    "tags": [
@@ -7777,7 +7914,7 @@
     "koller",
     "lead"
    ],
-   "notes": "User tree only; no record verified. Living status unknown, so treated as living/private with no dates. Do not merge with Yizkor Ella.",
+   "notes": "User tree only; no record verified. Living status unknown, so treated as living/private with no dates. Do not merge with Yizkor Ella. A 1915 Oradea index row for a Klara Schönberger is a possible link only (parents unread).",
    "altNames": [
     "Klara Koller",
     "Klara Schönberger",
@@ -7976,6 +8113,113 @@
    ],
    "notes": "Birth-date conflict kept: 20 September 1889 (1912 marriage entry, OFB, Geni) vs 12 September 1889 (Yad Vashem PoT by son Janos, FamilySearch tree). Parents: Móricz and Nina (1912 marriage entry; Yad Vashem records for Paula and Blanka) vs “Mor and Regina” in Janos’s testimony; Regina unexplained. Yad Vashem monument entry 9330971 gives d. 1944, murdered, no place.",
    "confidenceLevel": "medium-high"
+  },
+  {
+   "id": "J_Magdolna",
+   "name": "Magdolna Schönberger",
+   "displayName": "Magdolna Schönberger",
+   "given": "Magdolna",
+   "surname": "Schönberger",
+   "sex": "F",
+   "living": false,
+   "generation": 5,
+   "line": "justus",
+   "confidence": "documented",
+   "birth": {
+    "date": "1916-09-02",
+    "display": "2 September 1916",
+    "place": "Nagyvárad (Oradea), Romania"
+   },
+   "death": {
+    "date": "1916-11-26",
+    "display": "26 November 1916",
+    "place": "Oradea (index only)"
+   },
+   "birthPlace": "Nagyvárad (Oradea), Bihor, Romania",
+   "deathPlace": "Oradea (Nagyvárad), Romania (index only)",
+   "summary": "Infant daughter of Jenő Schönberger and Hani Berger, born 2 September 1916 at Templomtér 13, Oradea (entry 431); probably the Magdolna whose death is indexed on 26 November 1916 (death image not read); not Madeleine.",
+   "story": [
+    "The Oradea civil birth register entry no. 431 (book BH-F-00032-01509-00059, p. 240) records Magdolna, a girl, born on 2 September 1916 at Nagyvárad, Templomtér 13, and registered on 3 October 1916. Her father is Schönberger Jenő, a shop assistant (kereskedősegéd), aged 25; her mother is Berger Hani, aged 26. The same couple married at Oradea on 29 March 1914, and the father’s age fits a birth in 1891.",
+    "An Oradea civil death index row records “Schonberger Magdolna” dying on 26 November 1916 (book BH-F-00032-01509-00072, p. 234); the death image has not been read, so the identification with this infant is probable only. She is a different child from Madeleine, whose family and 1961 Rio-card date is 2 October 1916, and she is not merged with Madeleine."
+   ],
+   "facts": [
+    {
+     "label": "Born",
+     "value": "2 September 1916 · Nagyvárad, Templomtér 13 (entry 431; registered 3 October 1916)",
+     "confidence": "high"
+    },
+    {
+     "label": "Parents",
+     "value": "Schönberger Jenő, shop assistant aged 25, and Berger Hani, aged 26 — named in entry 431",
+     "confidence": "high"
+    },
+    {
+     "label": "Died",
+     "value": "26 November 1916 · Oradea — death index only, image unread; likely this infant but unproved",
+     "confidence": "lead"
+    },
+    {
+     "label": "Not Madeleine",
+     "value": "Different birth date from Madeleine’s family/Rio-card date (2 October 1916) and indexed infant death; kept separate",
+     "confidence": "high"
+    }
+   ],
+   "father": "J_Jeno",
+   "mother": "J_Janka",
+   "spouses": [],
+   "children": [],
+   "siblings": [
+    {
+     "id": "J_Emeric",
+     "name": "Emeric Schönberger",
+     "note": "",
+     "confidence": "lead"
+    },
+    {
+     "id": "J_Fredi",
+     "name": "Fredi (Alfredo) Schönberger",
+     "note": "",
+     "confidence": "lead"
+    },
+    {
+     "id": "J_Gabriella",
+     "name": "Gabriella (Ela) Schonberger Stern",
+     "note": "",
+     "confidence": "documented"
+    },
+    {
+     "id": "J_Klara",
+     "name": "Klara Koller",
+     "note": "",
+     "confidence": "lead"
+    },
+    {
+     "id": "J_Madeleine",
+     "name": "Madeleine Joan Justus",
+     "note": "",
+     "confidence": "documented"
+    }
+   ],
+   "sources": [
+    "X162",
+    "X163",
+    "X164",
+    "X160",
+    "X161"
+   ],
+   "portrait": null,
+   "tags": [
+    "schonberger",
+    "schönberger",
+    "infant"
+   ],
+   "notes": "Birth read from entry 431 image; death index only (image unread). Daughter of Jenő b. 1891 and Hani Berger by the civil record; linked here to J_Jeno/J_Janka on the probable Hani=Janka equation. Not Madeleine.",
+   "altNames": [
+    "Magdolna Schonberger",
+    "Schonberger Magdolna",
+    "Magdolna Schönberger"
+   ],
+   "confidenceLevel": "high"
   },
   {
    "id": "J_Miksa",
@@ -10695,6 +10939,79 @@
    "confidenceLevel": "medium-high"
   },
   {
+   "id": "J_JohannaBleier",
+   "name": "Johanna Bleier",
+   "displayName": "Johanna Bleier",
+   "given": "Johanna",
+   "surname": "Bleier",
+   "sex": "F",
+   "living": false,
+   "generation": 6,
+   "line": "justus",
+   "confidence": "documented",
+   "birth": {
+    "date": "",
+    "display": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "display": "",
+    "place": ""
+   },
+   "birthPlace": "",
+   "deathPlace": "",
+   "summary": "Named in the Oradea civil marriage entry of 29 March 1914 as the mother of Jenő Schönberger (b. 18 May 1891); Yad Vashem 17492892 gives the same name.",
+   "story": [
+    "The Oradea civil marriage register entry no. 141 of 29 March 1914 names the groom Schönberger Jenő, born 18 May 1891, as son of Schönberger Sámuel and Bleier Johanna. Yad Vashem item 17492892 gives his parents as Szamuel and Johanna née Bleier."
+   ],
+   "facts": [
+    {
+     "label": "Named as mother",
+     "value": "Bleier Johanna in son Jenő’s 1914 marriage entry no. 141; Johanna née Bleier in Yad Vashem 17492892",
+     "confidence": "high"
+    }
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    {
+     "id": "J_Samuel",
+     "name": "Sámuel Schönberger",
+     "date": "",
+     "place": "",
+     "note": "Co-parent",
+     "status": "",
+     "confidence": "documented"
+    }
+   ],
+   "children": [
+    {
+     "id": "J_Jeno",
+     "name": "Jenő (Eugen) Schonberger",
+     "note": "",
+     "confidence": "documented"
+    }
+   ],
+   "siblings": [],
+   "sources": [
+    "X160",
+    "X166"
+   ],
+   "portrait": null,
+   "tags": [
+    "schonberger",
+    "bleier"
+   ],
+   "notes": "",
+   "altNames": [
+    "Bleier Johanna",
+    "Johanna Bleier",
+    "Hanna Bleier"
+   ],
+   "confidenceLevel": "high"
+  },
+  {
    "id": "J_Moricz",
    "name": "Móricz (Moritz, Mor) Jusztusz",
    "displayName": "Móricz (Moritz) Jusztusz",
@@ -11216,6 +11533,234 @@
     "justus"
    ],
    "notes": "Death entry names his parents and wife; identification as Ignác’s father is probable. Verona’s death in 1920 and the 1880 and 1868 marriages are tree/OFB only. Gábor Friedenthal Bano is not added as a person (probable son per tree and 1956 passenger list).",
+   "confidenceLevel": "high"
+  },
+  {
+   "id": "J_ReginaLeitmann",
+   "name": "Regina Leitmann",
+   "displayName": "Regina Leitmann",
+   "given": "Regina",
+   "surname": "Leitmann",
+   "sex": "F",
+   "living": false,
+   "generation": 6,
+   "line": "justus",
+   "confidence": "documented",
+   "birth": {
+    "date": "",
+    "display": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "display": "",
+    "place": ""
+   },
+   "birthPlace": "",
+   "deathPlace": "",
+   "summary": "Named in the Oradea civil marriage entry of 29 March 1914 as the mother of Hani Berger (b. 1890), probably the Janka/Johanna of the family testimony and 1961 Rio card.",
+   "story": [
+    "The Oradea civil marriage register entry no. 141 of 29 March 1914 names the bride Berger Hani, born 1890, as daughter of Berger Salamon and Leitmann Regina. The same Hani appears as mother of Magdolna (1916) and Gabriella (1918). Whether she is the Janka of Yad Vashem and the Yizkor list and the Johanna of Madeleine’s 1961 Rio card is probable, not directly proved."
+   ],
+   "facts": [
+    {
+     "label": "Named as mother",
+     "value": "Leitmann Regina in daughter Hani’s 1914 marriage entry no. 141",
+     "confidence": "high"
+    }
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    {
+     "id": "J_SalamonBerger",
+     "name": "Salamon Berger",
+     "date": "",
+     "place": "",
+     "note": "Co-parent",
+     "status": "",
+     "confidence": "documented"
+    }
+   ],
+   "children": [
+    {
+     "id": "J_Janka",
+     "name": "Janka (Hani / Johanna) Schonberger",
+     "note": "",
+     "confidence": "documented"
+    }
+   ],
+   "siblings": [],
+   "sources": [
+    "X160",
+    "X161",
+    "X162"
+   ],
+   "portrait": null,
+   "tags": [
+    "berger",
+    "leitmann"
+   ],
+   "notes": "",
+   "altNames": [
+    "Leitmann Regina",
+    "Regina Leitmann"
+   ],
+   "confidenceLevel": "high"
+  },
+  {
+   "id": "J_SalamonBerger",
+   "name": "Salamon Berger",
+   "displayName": "Salamon Berger",
+   "given": "Salamon",
+   "surname": "Berger",
+   "sex": "M",
+   "living": false,
+   "generation": 6,
+   "line": "justus",
+   "confidence": "documented",
+   "birth": {
+    "date": "",
+    "display": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "display": "",
+    "place": ""
+   },
+   "birthPlace": "",
+   "deathPlace": "",
+   "summary": "Named in the Oradea civil marriage entry of 29 March 1914 as the father of Hani Berger (b. 1890), probably the Janka/Johanna of the family testimony and 1961 Rio card.",
+   "story": [
+    "The Oradea civil marriage register entry no. 141 of 29 March 1914 names the bride Berger Hani, born 1890, as daughter of Berger Salamon and Leitmann Regina. The same Hani appears as mother of Magdolna (1916) and Gabriella (1918). Whether she is the Janka of Yad Vashem and the Yizkor list and the Johanna of Madeleine’s 1961 Rio card is probable, not directly proved."
+   ],
+   "facts": [
+    {
+     "label": "Named as father",
+     "value": "Berger Salamon in daughter Hani’s 1914 marriage entry no. 141",
+     "confidence": "high"
+    }
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    {
+     "id": "J_ReginaLeitmann",
+     "name": "Regina Leitmann",
+     "date": "",
+     "place": "",
+     "note": "Co-parent",
+     "status": "",
+     "confidence": "documented"
+    }
+   ],
+   "children": [
+    {
+     "id": "J_Janka",
+     "name": "Janka (Hani / Johanna) Schonberger",
+     "note": "",
+     "confidence": "documented"
+    }
+   ],
+   "siblings": [],
+   "sources": [
+    "X160",
+    "X161",
+    "X162"
+   ],
+   "portrait": null,
+   "tags": [
+    "berger",
+    "leitmann"
+   ],
+   "notes": "",
+   "altNames": [
+    "Salamon Berger",
+    "Berger Salamon",
+    "Salomon Berger"
+   ],
+   "confidenceLevel": "high"
+  },
+  {
+   "id": "J_Samuel",
+   "name": "Sámuel Schönberger",
+   "displayName": "Sámuel Schönberger",
+   "given": "Sámuel",
+   "surname": "Schönberger",
+   "sex": "M",
+   "living": false,
+   "generation": 6,
+   "line": "justus",
+   "confidence": "documented",
+   "birth": {
+    "date": "",
+    "display": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "display": "",
+    "place": ""
+   },
+   "birthPlace": "",
+   "deathPlace": "",
+   "summary": "Named in the Oradea civil marriage entry of 29 March 1914 as the father of Jenő Schönberger (b. 18 May 1891); Yad Vashem 17492892 calls him Szamuel. No birth, marriage or death dates are proved.",
+   "story": [
+    "The Oradea civil marriage register entry no. 141 of 29 March 1914 (book BH-F-00032-01509-00033, p. 169) names the groom Schönberger Jenő, born 18 May 1891, as son of Schönberger Sámuel and Bleier Johanna. Yad Vashem item 17492892 gives the same parents as Szamuel and Johanna née Bleier.",
+    "An Oradea civil death index row for “Schonberger Samuel” on 30 October 1916 (book BH-F-00032-01509-00072, p. 207) is index-only; the image has not been read and no parents or age are shown in the index. It could be this Samuel, but it is a lead only and is not merged as a fact."
+   ],
+   "facts": [
+    {
+     "label": "Named as father",
+     "value": "Schönberger Sámuel in son Jenő’s 1914 marriage entry no. 141; “Szamuel” in Yad Vashem 17492892",
+     "confidence": "high"
+    },
+    {
+     "label": "Possible death index",
+     "value": "“Schonberger Samuel”, death Oradea 30 October 1916, book 00072 p. 207 — index only, image unread; not merged",
+     "confidence": "lead"
+    }
+   ],
+   "father": null,
+   "mother": null,
+   "spouses": [
+    {
+     "id": "J_JohannaBleier",
+     "name": "Johanna Bleier",
+     "date": "",
+     "place": "",
+     "note": "Co-parent",
+     "status": "",
+     "confidence": "documented"
+    }
+   ],
+   "children": [
+    {
+     "id": "J_Jeno",
+     "name": "Jenő (Eugen) Schonberger",
+     "note": "",
+     "confidence": "documented"
+    }
+   ],
+   "siblings": [],
+   "sources": [
+    "X160",
+    "X166",
+    "X163"
+   ],
+   "portrait": null,
+   "tags": [
+    "schonberger",
+    "schönberger"
+   ],
+   "notes": "",
+   "altNames": [
+    "Samuel Schönberger",
+    "Schonberger Samuel",
+    "Schönberger Sámuel",
+    "Schönberger Samuel"
+   ],
    "confidenceLevel": "high"
   },
   {
@@ -22568,6 +23113,102 @@
    "quote": "No Belém marriage record for 1953, no Eivor death record for 2001, and no Alfredo death or burial record after 2001 were found. Pará civil registration (FamilySearch 4473609) is login-gated; Belém municipal cemeteries (Santa Izabel-Guamá, São Jorge-Marambaia, São José, Parque Tapanã, Santa Izabel-Icoaraci, Santa Maria-Mosqueiro) have no public online name search; Belém Jewish cemeteries (Cemitério Judeu Antigo do Guamá, c. 1883–1969; Cemitério Israelita Novo do Guamá, from 1940, 492 burials as of 1997) have no post-1997 online index and CAHJP Belém registers stop at 1962; JewishGen JOWBR requires login. São Paulo Chevra Kadisha remains zero for Schonberger/Schönberger/Schoenberger in Butantã, Embu, Vila Mariana and Cubatão; São Paulo municipal cemetery indexes are not online (AHM books only to 1960/1927; Araçá/Cortel site search returned “No results found for ‘Schonberger’”). Find a Grave/BillionGraves searches surfaced no Brazilian Schonberger grave. SNB has no bulletin after no. 89 (2026); full-text search of Boletins 81–89 gave 0 hits for Schönberger/Schonberger and no in memoriam or death notice. USHMM oral history irn509863 (Alfred Schonberger, 7 Nov 1989) still has no birth date or place in public metadata; HSV DB entry 10385 “Schomberger, Alfred” shows no birth date; chapter VTT returns 403. The 2015 New York Times obituary for Alfred Schonberger (Manhattan/Stockbridge, formerly Teaneck NJ, insurance industry, wife Carole, died 2 August 2015) is a different man; other excluded US namesakes include Alfred Schonberger b. 1919 NY (1950 census) and Alfred A. Schonberger Sr. (1918–2000). Captures: research/schonberger/evidence_fredi_brazil_pass2/cemetery_indexes_pass2.txt, obituary_namesakes_pass2.txt, snb_pass2_notes.txt, ushmm_irn509863_pass2_notes.txt."
   },
   {
+   "id": "X160",
+   "shortTitle": "Oradea civil marriage register 1914, entry 141 (book BH-F-00032-01509-00033, p. 169) — Schönberger Jenő (b. 18 May 1891, Sámuel & Johanna Bleier) × Berger Hani (b. 1890, Salamon & Regina Leitmann), 29 March 1914",
+   "title": "Oradea civil marriage register, 1913–1914, book BH-F-00032-01509-00033, register page 169, entry (Folyó szám) 141: Schönberger Jenő, kereskedősegéd, and Berger Hani, varrónő, married 29 March 1914 at Nagyvárad (Oradea) — original register image read",
+   "publisher": "Arhivele Naționale ale României, Descoperă portal; Oradea civil registration book BH-F-00032-01509-00033 (PDF reg_00033_part04.pdf p. 5 = register p. 169; image BH-FD-00032-01509-00033_0171.TIFF)",
+   "date": "29 March 1914; read 25 December 2026",
+   "url": "https://descopera.arhivelenationale.ro/cota/?cid=9747032",
+   "type": "civil marriage register (original image read)",
+   "reliability": "primary civil-register image read directly; minor uncertainty in bride’s birth month/day and witness names; earlier index-only row X150/X151 superseded by this image",
+   "accessed": "2026-12-25",
+   "quote": "Oradea civil marriage register, 1913–1914, book BH-F-00032-01509-00033, register p. 169, entry (Folyó szám) 141; PDF reg_00033_part04.pdf p. 5 = register p. 169; image BH-FD-00032-01509-00033_0171.TIFF. Date/place: Nagyvárad, 1914. március 29. Groom: Schönberger Jenő, kereskedősegéd (shop assistant), izr., born 1891. május 18., residence Mvárad, parents Schönberger Sámuel and Bleier Johanna. Bride: Berger Hani, varrónő (seamstress), izr., born 1890 (month/day partly legible), residence Mvárad, Rómer u. 5, parents Berger Salamon and Leitmann Regina. Witness names partly legible (one appears to be Tóth Lajos). Reads in research/schonberger/evidence_fredi_europe_pass2/page_readings_pass2.md; crops marriage_entry141_crop_p005.png and marriage_entry141_bride_p005.png."
+  },
+  {
+   "id": "X161",
+   "shortTitle": "Oradea civil birth register 1918, entry 385 (book BH-F-00032-01509-00060, p. 270) — Gabriella, daughter of Schönberger Jenő (shop assistant, 26) and Berger Hani (27), 18 April 1918, Szacsvay u. 10; 1945 ex officio annotation",
+   "title": "Oradea civil birth register, 1916–1918, book BH-F-00032-01509-00060, register page 270, entry (Folyó szám) 385: Gabriella, daughter of Schönberger Jenő and Berger Hani, born 18 April 1918 at Nagyvárad, Szacsvay u. 10 — original register image read",
+   "publisher": "Arhivele Naționale ale României, Descoperă portal; Oradea civil registration book BH-F-00032-01509-00060 (PDF reg_00060_part07.pdf p. 17 = register p. 270; image BH-FD-00032-01509-00060_0342.TIFF)",
+   "date": "18 April 1918; read 25 December 2026",
+   "url": "https://descopera.arhivelenationale.ro/cota/?cid=9919012",
+   "type": "civil birth register (original image read)",
+   "reliability": "primary civil-register image read directly; mother’s age second digit uncertain (27 with descender; father’s 26 clear); mother’s name clearly reads Hani, not Janka",
+   "accessed": "2026-12-25",
+   "quote": "Oradea civil birth register, 1916–1918, book BH-F-00032-01509-00060, register p. 270, entry (Folyó szám) 385; PDF reg_00060_part07.pdf p. 17 = register p. 270; image BH-FD-00032-01509-00060_0342.TIFF. Registered 1918 April (day looks 29); born 1918. ápr. 18. Child: Gabriella, leány (girl), izr. Father: Schönberger Jenő, kereskedősegéd (shop assistant), izr., age 26. Mother: Berger Hani, izr., age 27 (second digit has a descender; could be misread; fits Hani age 26 in Sep 1916). Residence: Nagyvárad, Szacsvay u. 10. Later Romanian annotation: “Înscrisă din oficiu la 29 Aprilie 1945. Actul de moarte No. 1132 din 2 Septembrie 1945 … 13 Decembrie 1945” — an ex officio 1945 registration citing death act no. 1132 of 2 September 1945 (not itself the date of death). Reads in research/schonberger/evidence_fredi_europe_pass2/page_readings_pass2.md; crops gabriella_entry385_full_p017.png, gabriella_entry385_note_p017.png, gabriella_parents_zoom_p017.png."
+  },
+  {
+   "id": "X162",
+   "shortTitle": "Oradea civil birth register 1916, entry 431 (book BH-F-00032-01509-00059, p. 240) — Magdolna, daughter of Schönberger Jenő (shop assistant, 25) and Berger Hani (26), born 2 September 1916, registered 3 October 1916, Templomtér 13",
+   "title": "Oradea civil birth register, 1915–1916, book BH-F-00032-01509-00059, register page 240, entry (Folyó szám) 431: Magdolna, daughter of Schönberger Jenő and Berger Hani, born 2 September 1916 at Nagyvárad, Templomtér 13 — original register image read",
+   "publisher": "Arhivele Naționale ale României, Descoperă portal; Oradea civil registration book BH-F-00032-01509-00059 (PDF reg_00059_part05.pdf p. 34 = register p. 240; image BH-FD-00032-01509-00059_0309.TIFF)",
+   "date": "2 September 1916 (registered 3 October 1916); read 25 December 2026",
+   "url": "https://descopera.arhivelenationale.ro/cota/?cid=9919011",
+   "type": "civil birth register (original image read)",
+   "reliability": "primary civil-register image read directly; parents, ages, dates and address legible",
+   "accessed": "2026-12-25",
+   "quote": "Oradea civil birth register, 1915–1916, book BH-F-00032-01509-00059, register p. 240, entry (Folyó szám) 431; PDF reg_00059_part05.pdf p. 34 = register p. 240; image BH-FD-00032-01509-00059_0309.TIFF. Registered 1916. okt. 3.; born 1916. szept. 2. Child: Magdolna, leány (girl), izr. Father: Schönberger Jenő, kereskedősegéd (shop assistant), izr., age 25. Mother: Berger Hani, izr., age 26. Residence: Nagyvárad, Templomtér 13. Reads in research/schonberger/evidence_fredi_europe_pass2/page_readings_pass2.md; crops magdolna_entry431_full_p034.png, magdolna_address2_p034.png, magdolna_mother_600_p034.png."
+  },
+  {
+   "id": "X163",
+   "shortTitle": "Oradea civil death index rows only — Magdolna Schönberger d. 26 Nov 1916 (book 00072 p. 234) and Samuel Schönberger d. 30 Oct 1916 (p. 207); images not read",
+   "title": "Oradea civil death index rows, 1916, book BH-F-00032-01509-00072 — “Schonberger Magdolna” (26 November 1916, p. 234, image _0236.TIFF) and “Schonberger Samuel” (30 October 1916, p. 207, image _0209.TIFF); index only, images not read",
+   "publisher": "Arhivele Naționale ale României, Descoperă portal, Descoperă IDX PDF book 00072 (cid 9919030) and Hungarian Records index",
+   "date": "index rows 1916; accessed 25 December 2026",
+   "url": "https://descopera.arhivelenationale.ro/cota/?cid=9919030",
+   "type": "civil death register index (images not read)",
+   "reliability": "index only; no parents, ages or places shown; images not downloaded or read; identifications are leads only",
+   "accessed": "2026-12-25",
+   "quote": "Oradea civil death index rows (index only; images not read): “Schonberger Magdolna”, death 26 November 1916, book BH-F-00032-01509-00072, p. 234, image BH-FD-00032-01509-00072_0236.TIFF, Descoperă cid 9919030 (IDX 00072 p. 88 + Hungarian Records); “Schonberger Samuel”, death 30 October 1916, same book, p. 207, image BH-FD-00032-01509-00072_0209.TIFF (IDX 00072 p. 78). No parents, ages or places shown; images were not downloaded or read. The Magdolna row is likely the infant born 2 September 1916, and Samuel a possible relative (even the father of Jenő), but neither is confirmed and neither is merged as fact."
+  },
+  {
+   "id": "X164",
+   "shortTitle": "Oradea birth index rows only — Karolina (24 Mar 1912), Klara (6 Jan 1915), Pal (21 Jan 1917), Fridolin (20 Mar 1917); parents unread, unassigned",
+   "title": "Oradea civil birth index rows only (Descoperă IDX PDFs + Hungarian Records): Karolina 24 March 1912, Klara 6 January 1915, Pal 21 January 1917, Fridolin 20 March 1917 — parents and images unread; no Emeric/Imre/Ella/Fredi/Alfred entry",
+   "publisher": "Arhivele Naționale ale României, Descoperă portal IDX PDFs for books 00015, 00058, 00060 and Hungarian Records name index",
+   "date": "index rows 1912–1917; accessed 25 December 2026",
+   "url": "https://descopera.arhivelenationale.ro/cota/?cid=9919010",
+   "type": "civil birth register index (images not read)",
+   "reliability": "index only; parents and images unread; rows unassigned and not added as people; no second Magdolna/Madeleine entry found",
+   "accessed": "2026-12-25",
+   "quote": "Oradea birth index rows (index only; parents and images unread): “Schonberger Karolina”, birth 24 March 1912, book BH-F-00032-01509-00015 p. 137, image BH-FD-00032-01509-00015_0176.TIFF, cid 9746998 (IDX 00015 p. 51 + Hungarian Records); “Schonberger Klara”, birth 6 January 1915, book BH-F-00032-01509-00058 p. 166, image BH-FD-00032-01509-00058_0206.TIFF, cid 9919010 (IDX 00058); “Schonberger Pal”, birth 21 January 1917, book BH-F-00032-01509-00060 p. 27, image BH-FD-00032-01509-00060_0036.TIFF, cid 9919012 (IDX 00060 p. 10); “Schonberger Fridolin”, birth 20 March 1917, book 00060 p. 56, image BH-FD-00032-01509-00060_0073.TIFF (IDX 00060 p. 20; locality “–”, outside the Nagyvárad-filtered list). No Emeric/Imre, Ella, Fredi, Alfred, Alfredo or Alfréd entries exist in the online indexes (books 00058–00061) or Hungarian Records; no second Magdolna/Madeleine 1916 birth entry was found; book 00061 (1918–1919) has no Schönberger rows. Klara (Jan 1915) comes 9 months after the March 1914 marriage and could be a first child of Jenő & Hani; Pal (Jan 1917) is only 4.5 months after Magdolna (Sep 1916) and cannot be Hani’s child. All four are unassigned index rows and are not added as people."
+  },
+  {
+   "id": "X165",
+   "shortTitle": "1920 Oradea birth register BH-F-00032-01509-00062 (cid 9919014, 1919–1920) catalogued but not digitised; index 00098 (1916–1921) also 0 online files; no Alfred/Alfréd index entry",
+   "title": "Descoperă 1920 Oradea birth register BH-F-00032-01509-00062 (1919.10.10–1920.08.14, cid 9919014) and alphabetical birth index 00098 (1916–1921, cid 15534171) catalogued with zero online files; no Alfred/Alfréd/Alfredo/Fredi entry in the online indexes; FamilySearch catalog 1452460 requires sign-in",
+   "publisher": "Arhivele Naționale ale României, Descoperă portal; Hungarian Records name index; FamilySearch catalog 1452460",
+   "date": "checked 25 December 2026",
+   "url": "https://descopera.arhivelenationale.ro/cota/?cid=9919014",
+   "type": "archive catalogue / access negative",
+   "reliability": "catalogue/access negative; absence from online index is not proof of no birth record; register images not seen",
+   "accessed": "2026-12-25",
+   "quote": "Descoperă cota pages: Oradea births BH-F-00032-01509-00062 (1919.10.10–1920.08.14, cid 9919014, 300 pages) and next book 00063 (cid 9919015), the 1921–1924 birth books 00087–00090 and the 1916–1921 alphabetical birth index BH-F-00032-01509-00098 (cid 15534171) are catalogued but contain 0 online media/PDF files; the cota HTML has zero api/media/file links. The 1920 birth register that would contain an Alfred/Alfréd birth on 31 March 1920 is therefore not readable online. Hungarian Records queries (Descoperă index) for Schönberger + Nagyvárad with given Alfréd, Alfred, Alfredo, Fredi or Frigyes returned no entry; all-towns Alfréd/Alfred/Alfredo/Fredi returned none (Frigyes returned only unrelated Schönberger Frigyesné b. 1902, Arolsen 3.1.1.3/78775514). FamilySearch catalog 1452460 and record search redirect to ident.familysearch.org sign-in; no login attempted. No other free index or hosted copy of the 1920 Oradea births was found. See research/schonberger/evidence_fredi_europe_pass2/oradea_birth_books_online_status.tsv and cota_9919014.html."
+  },
+  {
+   "id": "X166",
+   "shortTitle": "Yad Vashem 17492892 — Jenő (Jeno) Schönberger, b. 18 May 1891, parents Szamuel & Johanna Bleier, wife Hanni née Berger, deported 1944, died at Wille 9 February 1945 (testimony)",
+   "title": "Yad Vashem, Hall of Names, Item 17492892 — Jenő Schönberger (Jeno Schonberger), born 18 May 1891 at Nagyvárad to Szamuel and Johanna née Bleier, husband of Hanni née Berger, deported in 1944, died at Wille on 9 February 1945 of wounds from an air attack on the transport",
+   "publisher": "Yad Vashem, Hall of Names (researcher-submitted Page of Testimony)",
+   "date": "accessed 25 December 2026",
+   "url": "https://collections.yadvashem.org/en/names/17492892",
+   "type": "Holocaust testimony (Page of Testimony)",
+   "reliability": "researcher-submitted testimony; not a civil death record; birth date/place, parents, wife and death details stated by submitter, not independently civil-verified",
+   "accessed": "2026-12-25",
+   "quote": "Yad Vashem item 17492892: “Jeno Schonberger” / Jenő Schönberger, born 18 May 1891 at Nagyvárad, parents Szamuel and Johanna née Bleier, wife Hanni née Berger; deported in 1944; died at Wille on 9 February 1945 of wounds from an air attack on the transport. Researcher-submitted testimony (submitter Jürgen Kutscheidt); no civil death record read."
+  },
+  {
+   "id": "X167",
+   "shortTitle": "Europe pass-2 pre-Brazil transit check — no 1940–1952 record found for Alfred/Alfréd/Alfredo/Fredi Schönberger b. 1920; Arolsen CM/1 and Brazil rolls not name-searchable",
+   "title": "Europe pass-2 quick 1940–1952 transit/emigration check — no record found for Alfred/Alfréd/Alfredo/Fredi Schönberger (b. 31 March 1920); Arolsen CM/1 and Brazil emigration rolls not searched by name",
+   "publisher": "Web searches and Hungarian Records index (including Arolsen entries); Arolsen CM/1 files and Brazil emigration nominal rolls (3.1.3.2) not name-searchable here",
+   "date": "checked 25 December 2026",
+   "url": "https://hungarianrecords.com/name-index/?q=Sch%C3%B6nberger&t=Nagyv%C3%A1rad&sp=exact",
+   "type": "negative search / access note",
+   "reliability": "negative search only; limited access; not proof of absence",
+   "accessed": "2026-12-25",
+   "quote": "Europe pass-2 quick check of 1940–1952 pre-Brazil transit: web searches (Alfred/Alfréd/Alfredo Schönberger + DP camp/refugee/1946–1952/Brazil) and Hungarian Records index (including Arolsen entries) for Alfred/Alfréd/Alfredo/Fredi Schönberger returned no relevant 1940–1952 emigration, DP-camp or Brazil-transit record for Alfred b. 1920. The only Frigyes entry is unrelated (Schönberger Frigyesné, b. 1902, Arolsen 3.1.1.3/78775514). Arolsen CM/1 Care & Maintenance files and Brazil emigration nominal rolls (3.1.3.2) were not name-searchable here. Not found; no conclusion beyond that."
+  },
+  {
    "id": "X30",
    "shortTitle": "Yad Vashem â€” Bandi Schonberger",
    "title": "Page of Testimony â€” Bandi Schonberger",
@@ -23791,6 +24432,72 @@
    "context": "Rendered on 25 December 2026 from research/schonberger/evidence_fredi_brazil_pass2/camexim_cnpj_search_excerpts.txt, which records public Receita Federal CNPJ open data as shown on Brasil CNPJs, cnpj.biz and ConsultaSocio search-index renderings; the Casa dos Dados mirror was fetched directly and confirms the company status and opening date but not the partner names (X157). This is not a screenshot of the Receita Federal site; the official consultation page is captcha-gated and was not fetched. No CPF numbers are reproduced. The partner names match the APESP card forms Alfred Schonberger and Eivor Teresia Margareta Schonberger, placing the couple in Belém from 1991–1996. The company became inapta on 6 November 2018 for omitted declarations; that is an administrative status, not a death record, and does not prove when Alfred died or that he was alive then. No Belém marriage, death or burial record was found.",
    "credit": "Receita Federal do Brasil CNPJ open data via Brasil CNPJs, cnpj.biz, ConsultaSocio and Casa dos Dados; excerpt captured in research/schonberger/evidence_fredi_brazil_pass2/; table rendered by tools/make_fredi_assets.py.",
    "featured": true
+  },
+  {
+   "id": "a_schonberger_marriage_1914_entry141",
+   "title": "Oradea civil marriage register, 1914, entry 141 (book BH-F-00032-01509-00033, p. 169) — Schönberger Jenő and Berger Hani, 29 March 1914",
+   "date": "29 March 1914; image read 25 December 2026",
+   "place": "Nagyvárad (Oradea), Bihor, Romania",
+   "kind": "Record",
+   "image": "assets/docs/schonberger_marriage_1914_entry141.jpg",
+   "thumb": "assets/thumbs/schonberger_marriage_1914_entry141.jpg",
+   "personIds": [
+    "J_Jeno",
+    "J_Janka",
+    "J_Samuel",
+    "J_JohannaBleier",
+    "J_SalamonBerger",
+    "J_ReginaLeitmann"
+   ],
+   "sourceId": "X160",
+   "transcription": "Oradea civil marriage register, 1913–1914, book BH-F-00032-01509-00033, register p. 169, entry (Folyó szám) 141. Nagyvárad, 1914. március 29. Groom: Schönberger Jenő, kereskedősegéd (shop assistant), izr., szül. 1891. május 18., lak. Mvárad; szülei: Schönberger Sámuel és Bleier Johanna. Bride: Berger Hani, varrónő (seamstress), izr., szül. 1890 (month/day partly legible), lak. Mvárad, Rómer u. 5; szülei: Berger Salamon és Leitmann Regina. Tanúk részben olvashatók (one appears to be Tóth Lajos).",
+   "translation": "Entry no. 141. Nagyvárad, 29 March 1914. Groom: Jenő Schönberger, shop assistant, Israelite, born 18 May 1891, residing Nagyvárad; parents Sámuel Schönberger and Johanna Bleier. Bride: Hani Berger, seamstress, Israelite, born 1890, residing Nagyvárad, Rómer u. 5; parents Salamon Berger and Regina Leitmann. Witnesses partly legible.",
+   "language": "Hungarian (register); English translation",
+   "context": "Original register image read from Descoperă PDF reg_00033_part04.pdf p. 5 (register p. 169; image BH-FD-00032-01509-00033_0171.TIFF; cota cid 9747032). This is the record that corrects the earlier index-only reading: the 1914 “Schonberger Jeno” marriage is the b. 1891 Jenő (Sámuel Schönberger and Johanna Bleier) marrying Hani Berger (Salamon Berger and Regina Leitmann), not a marriage of a separate Jenő to Janka. Bride’s birth month/day and witness names are partly legible.",
+   "credit": "Descoperă Arhivele Naționale (Romania), Oradea civil marriage register BH-F-00032-01509-00033, p. 169; crop marriage_entry141_crop_p005.png in research/schonberger/evidence_fredi_europe_pass2/.",
+   "featured": true
+  },
+  {
+   "id": "a_gabriella_birth_1918_entry385",
+   "title": "Oradea civil birth register, 1918, entry 385 (book BH-F-00032-01509-00060, p. 270) — Gabriella, daughter of Schönberger Jenő and Berger Hani, 18 April 1918",
+   "date": "18 April 1918 (registered April 1918); image read 25 December 2026",
+   "place": "Nagyvárad (Oradea), Szacsvay u. 10",
+   "kind": "Record",
+   "image": "assets/docs/schonberger_gabriella_1918_entry385.jpg",
+   "thumb": "assets/thumbs/schonberger_gabriella_1918_entry385.jpg",
+   "personIds": [
+    "J_Gabriella",
+    "J_Jeno",
+    "J_Janka"
+   ],
+   "sourceId": "X161",
+   "transcription": "Oradea civil birth register, 1916–1918, book BH-F-00032-01509-00060, register p. 270, entry (Folyó szám) 385. Registered 1918 April (day looks 29); born 1918. ápr. 18. Child: Gabriella, leány (girl), izr. Father: Schönberger Jenő, kereskedősegéd (shop assistant), izr., age 26. Mother: Berger Hani, izr., age 27 (second digit has a descender; could be misread; father’s 26 clear). Residence: Nagyvárad, Szacsvay u. 10. Later Romanian annotation: “Înscrisă din oficiu la 29 Aprilie 1945. Actul de moarte No. 1132 din 2 Septembrie 1945 … 13 Decembrie 1945.”",
+   "translation": "Entry 385. Born 18 April 1918, Nagyvárad. Child Gabriella, girl, Israelite. Father Jenő Schönberger, shop assistant, Israelite, age 26. Mother Hani Berger, Israelite, age 27 (digit uncertain). Address Nagyvárad, Szacsvay u. 10. Later annotation: registered ex officio on 29 April 1945, death act no. 1132 of 2 September 1945 (not itself the date of death).",
+   "language": "Hungarian (register) and Romanian (annotation); English translation",
+   "context": "Original register image read from Descoperă PDF reg_00060_part07.pdf p. 17 (register p. 270; image BH-FD-00032-01509-00060_0342.TIFF; cota cid 9919012). The mother’s name reads Hani (Berger), not Janka. The Page of Testimony submitted by Gabriella’s husband Tibor Stern calls her mother Janka; whether Hani and Janka are the same woman is probable, not proved. The 1945 Romanian annotation cites a death act of 2 September 1945, not a date of death.",
+   "credit": "Descoperă Arhivele Naționale (Romania), Oradea civil birth register BH-F-00032-01509-00060, p. 270; crop gabriella_entry385_full_p017.png in research/schonberger/evidence_fredi_europe_pass2/.",
+   "featured": true
+  },
+  {
+   "id": "a_magdolna_birth_1916_entry431",
+   "title": "Oradea civil birth register, 1916, entry 431 (book BH-F-00032-01509-00059, p. 240) — Magdolna, daughter of Schönberger Jenő and Berger Hani, born 2 September 1916",
+   "date": "2 September 1916 (registered 3 October 1916); image read 25 December 2026",
+   "place": "Nagyvárad (Oradea), Templomtér 13",
+   "kind": "Record",
+   "image": "assets/docs/schonberger_magdolna_1916_entry431.jpg",
+   "thumb": "assets/thumbs/schonberger_magdolna_1916_entry431.jpg",
+   "personIds": [
+    "J_Magdolna",
+    "J_Jeno",
+    "J_Janka"
+   ],
+   "sourceId": "X162",
+   "transcription": "Oradea civil birth register, 1915–1916, book BH-F-00032-01509-00059, register p. 240, entry (Folyó szám) 431. Registered 1916. okt. 3.; born 1916. szept. 2. Child: Magdolna, leány (girl), izr. Father: Schönberger Jenő, kereskedősegéd (shop assistant), izr., age 25. Mother: Berger Hani, izr., age 26. Residence: Nagyvárad, Templomtér 13.",
+   "translation": "Entry 431. Registered 3 October 1916; born 2 September 1916. Child Magdolna, girl, Israelite. Father Jenő Schönberger, shop assistant, Israelite, age 25. Mother Hani Berger, Israelite, age 26. Address Nagyvárad, Templomtér 13.",
+   "language": "Hungarian (register); English translation",
+   "context": "Original register image read from Descoperă PDF reg_00059_part05.pdf p. 34 (register p. 240; image BH-FD-00032-01509-00059_0309.TIFF; cota cid 9919011). The same couple as the 1914 marriage and 1918 Gabriella birth. The index also has a “Schonberger Magdolna” death on 26 November 1916 (book 00072 p. 234) whose image was not read; if it is this infant she is not Madeleine (family date 2 October 1916).",
+   "credit": "Descoperă Arhivele Naționale (Romania), Oradea civil birth register BH-F-00032-01509-00059, p. 240; crop magdolna_entry431_full_p034.png in research/schonberger/evidence_fredi_europe_pass2/.",
+   "featured": true
   }
  ],
  "events": [
@@ -23988,8 +24695,8 @@
    "id": "e_oradea_birth",
    "year": 1916,
    "date": "2 October 1916",
-   "title": "Magda Schönberger is born in Nagyvárad",
-   "body": "Magda (Madeleine) Schönberger is born in Nagyvárad, then Austria-Hungary and now Oradea, Romania, to Jenő Schonberger and Janka née Berger. The 1951 federal record names her as “Madeleine or Magda, formerly Madeleine Krausz (née Magdalena Schonberger).”",
+   "title": "Magda (Madeleine) Schönberger — family date 2 October 1916 at Nagyvárad",
+   "body": "Family memory and the 1961 Rio de Janeiro immigration-card index give Madeleine/Magda’s birth as 2 October 1916 at Nagyvárad, to Jenő Schonberger and Janka (Johanna) née Berger; the 1951 federal record names her “Madeleine or Magda, formerly Madeleine Krausz (nee Magdalena Schonberger).” No birth entry for 2 October 1916 has been found in the online Oradea registers. The only Magdolna born in 1916 in the digitised books is the daughter of Jenő and Hani Berger, born 2 September 1916 (entry 431) with an indexed death on 26 November 1916; the conflict is kept, and Madeleine’s own birth record remains missing.",
    "placeId": "oradea",
    "personIds": [
     "J_Madeleine",
@@ -24000,20 +24707,26 @@
     "X06",
     "X09",
     "X11",
-    "X12"
+    "X12",
+    "X160",
+    "X161",
+    "X162",
+    "X163",
+    "X164",
+    "X165"
    ],
    "line": "justus",
    "image": "assets/photos/madeleine_portrait.jpg",
    "confidence": "documented",
-   "confidenceLevel": "high",
+   "confidenceLevel": "medium-high",
    "era": "interwar"
   },
   {
    "id": "e_gabriella_birth",
    "year": 1918,
    "date": "18 April 1918",
-   "title": "Gabriella Schonberger is born in Nagyvárad (Oradea)",
-   "body": "Gabriella (Ela) Schonberger, Madeleine’s sister, is born at Nagyvárad/Oradea to Jenő and Janka Schonberger. The National Archives of Romania’s Descoperă index (via Hungarian Records) lists “Schonberger Gabriella”, birth 18 April 1918, register BH-F-00032-01509-00060, page 270; the register image itself has not been read, and Yad Vashem’s Page of Testimony gives only the year 1918.",
+   "title": "Gabriella Schönberger is born at Oradea (entry 385)",
+   "body": "Oradea civil birth register, book BH-F-00032-01509-00060, p. 270, entry 385 records Gabriella, a girl, born on 18 April 1918 at Nagyvárad. Her father is Schönberger Jenő, a kereskedősegéd (shop assistant), aged 26; her mother is Berger Hani, aged 27 (second digit not fully clear); the address is Nagyvárad, Szacsvay u. 10. A later Romanian annotation records an ex officio registration on 29 April 1945 citing death act no. 1132 of 2 September 1945, not itself the date of death. The mother’s name is Hani, not Janka; the Page of Testimony calls her Janka, probably the same woman, but the equation is unproved.",
    "placeId": "oradea",
    "personIds": [
     "J_Gabriella",
@@ -24021,14 +24734,15 @@
     "J_Janka"
    ],
    "sourceIds": [
-    "X11",
-    "X150",
-    "X151"
+    "X161",
+    "X160",
+    "X166",
+    "X11"
    ],
    "line": "justus",
-   "image": "assets/docs/descopera_oradea_births_1916-1918_gabriella_index.jpg",
+   "image": "assets/docs/schonberger_gabriella_1918_entry385.jpg",
    "confidence": "documented",
-   "confidenceLevel": "medium-high",
+   "confidenceLevel": "high",
    "era": "interwar"
   },
   {
@@ -24143,7 +24857,7 @@
    "year": 1944,
    "date": "May–June 1944",
    "title": "Oradea’s Jews are deported to Auschwitz",
-   "body": "Madeleine is forced into the Nagyvárad ghetto and deported to Auschwitz with her sister Gabriella. Her parents Jenő and Janka are murdered in the Shoah.",
+   "body": "Madeleine is forced into the Nagyvárad ghetto and deported to Auschwitz with her sister Gabriella; her parents Jenő Schönberger (b. 18 May 1891) and Hani/Janka née Berger are deported in 1944. Yad Vashem item 17492892 records that Jenő, husband of Hanni née Berger, died at Wille on 9 February 1945 of wounds from an air attack on the transport; Janka’s Page of Testimony and the Yizkor list record only that she was murdered in the Shoah.",
    "placeId": "oradea",
    "personIds": [
     "J_Madeleine",
@@ -24155,7 +24869,9 @@
     "X11",
     "X12",
     "X13",
-    "X22"
+    "X22",
+    "X166",
+    "X160"
    ],
    "line": "justus",
    "image": "",
@@ -25978,7 +26694,7 @@
    "year": 1920,
    "date": "31 March 1920",
    "title": "Fredi (Alfredo) Schönberger is born at Oradea",
-   "body": "Alfredo (Alfred) Schönberger — probably the brother remembered as Fredi — is born at Oradea (Nagyvárad) on 31 March 1920, according to the Segerstedt genealogy page and the Ancestry Rio de Janeiro immigration-card index (“Alfred Schõnberger”, born 31 March 1920 at “Orada Romania”). His parents are given as Jenő/Eugen Schonberger and Janka/Hanna née Berger by the APESP index row for Alfred (parents “Eugen Schonberger” and “Hanna Berger”). No Oradea birth register entry for 1920 has been read, and no single record names “Fredi”; the identification is probable, not proved.",
+   "body": "Alfredo (Alfred) Schönberger — probably the brother remembered as Fredi — is born at Oradea (Nagyvárad) on 31 March 1920, according to the Segerstedt genealogy page and the Ancestry Rio de Janeiro immigration-card index (“Alfred Schõnberger”, born 31 March 1920 at “Orada Romania”). The Oradea birth register that would contain a birth on that date (book BH-F-00032-01509-00062, 1919–1920, Descoperă cid 9919014) is catalogued but not digitised, and no index entry for Alfred/Alfréd/Fredi exists. The register pages read in 2026 make it probable that his parents were Jenő Schönberger (b. 18 May 1891, Sámuel Schönberger & Johanna Bleier) and Hani Berger (probably the Janka/Johanna of the family testimony; equation unproved). No single record names Fredi; the identification remains probable, not proved.",
    "placeId": "oradea",
    "personIds": [
     "J_Fredi",
@@ -25989,7 +26705,10 @@
     "X137",
     "X147",
     "X132",
-    "X150"
+    "X165",
+    "X160",
+    "X161",
+    "X166"
    ],
    "line": "justus",
    "image": "",
@@ -26001,20 +26720,26 @@
    "id": "e_jeno_marriage_1914",
    "year": 1914,
    "date": "29 March 1914",
-   "title": "“Schonberger Jeno” marriage index entry, Oradea — candidate only",
-   "body": "The Descoperă/Hungarian Records index lists “Schonberger Jeno”, marriage at Oradea on 29 March 1914, register BH-F-00032-01509-00033, page 169 (Descoperă cid 9747032; TIFF BH-FD-00032-01509-00033_0171.TIFF). The index names only the groom: the bride is not shown and the register image has not been read. Another Jenő Schönberger lived at Oradea (born 1891, wife Hanni née Berger), so this entry is a candidate for our Jenő’s marriage to Janka née Berger, not proof.",
+   "title": "Jenő Schönberger marries Hani Berger at Oradea (entry 141)",
+   "body": "The Oradea civil marriage register, book BH-F-00032-01509-00033, p. 169, entry 141, records the marriage on 29 March 1914 at Nagyvárad of Schönberger Jenő, a kereskedősegéd (shop assistant), born 18 May 1891, son of Schönberger Sámuel and Bleier Johanna, and Berger Hani, a varrónő (seamstress), born 1890, daughter of Berger Salamon and Leitmann Regina. The earlier index-only reading had suggested this might be “our Jenő’s” marriage to Janka Berger; the image shows the groom is the b. 1891 Jenő (Sámuel and Johanna Bleier) and the bride is Hani Berger. Whether Hani is the Janka/Johanna of the Yad Vashem testimony and 1961 Rio card is probable, not proved.",
    "placeId": "oradea",
    "personIds": [
-    "J_Jeno"
+    "J_Jeno",
+    "J_Janka",
+    "J_Samuel",
+    "J_JohannaBleier",
+    "J_SalamonBerger",
+    "J_ReginaLeitmann"
    ],
    "sourceIds": [
+    "X160",
     "X150",
     "X151"
    ],
    "line": "justus",
-   "image": "assets/docs/descopera_oradea_marriages_1913-1914_jeno_index.jpg",
-   "confidence": "lead",
-   "confidenceLevel": "lead",
+   "image": "assets/docs/schonberger_marriage_1914_entry141.jpg",
+   "confidence": "documented",
+   "confidenceLevel": "high",
    "era": "long19"
   },
   {
@@ -26170,6 +26895,68 @@
    "confidence": "lead",
    "confidenceLevel": "medium",
    "era": "recent"
+  },
+  {
+   "id": "e_magdolna_birth",
+   "year": 1916,
+   "date": "2 September 1916",
+   "title": "Magdolna Schönberger is born at Oradea (entry 431)",
+   "body": "Oradea civil birth register, book BH-F-00032-01509-00059, p. 240, entry 431 records Magdolna, a girl, born on 2 September 1916 at Nagyvárad, Templomtér 13, and registered on 3 October 1916. Her father is Schönberger Jenő, a kereskedősegéd (shop assistant), aged 25; her mother is Berger Hani, aged 26. She is an infant daughter of the same couple as the 1914 marriage and 1918 Gabriella birth, not Madeleine.",
+   "placeId": "oradea",
+   "personIds": [
+    "J_Magdolna",
+    "J_Jeno",
+    "J_Janka"
+   ],
+   "sourceIds": [
+    "X162",
+    "X160",
+    "X161"
+   ],
+   "line": "justus",
+   "image": "assets/docs/schonberger_magdolna_1916_entry431.jpg",
+   "confidence": "documented",
+   "confidenceLevel": "high",
+   "era": "interwar"
+  },
+  {
+   "id": "e_magdolna_death",
+   "year": 1916,
+   "date": "26 November 1916",
+   "title": "Magdolna Schönberger death index entry, Oradea — lead only",
+   "body": "An Oradea civil death index row records “Schonberger Magdolna” dying on 26 November 1916 (book BH-F-00032-01509-00072, p. 234, image BH-FD-00032-01509-00072_0236.TIFF). The index gives no parents, age or place and the death image has not been read; the row probably refers to the infant born 2 September 1916, but the identification is unproved.",
+   "placeId": "oradea",
+   "personIds": [
+    "J_Magdolna"
+   ],
+   "sourceIds": [
+    "X163",
+    "X164"
+   ],
+   "line": "justus",
+   "image": "",
+   "confidence": "lead",
+   "confidenceLevel": "lead",
+   "era": "interwar"
+  },
+  {
+   "id": "e_jeno_death_1945",
+   "year": 1945,
+   "date": "9 February 1945",
+   "title": "Jenő Schönberger is said to have died at Wille",
+   "body": "Yad Vashem item 17492892, researcher-submitted testimony, records Jenő Schönberger (Jeno Schonberger), born 18 May 1891 at Nagyvárad to Szamuel and Johanna née Bleier, husband of Hanni née Berger, as deported in 1944 and dying at Wille on 9 February 1945 of wounds from an air attack on the transport. It is testimony, not a civil death record; the location of Wille is not confidently identified and the civil death entry has not been read.",
+   "placeId": "",
+   "personIds": [
+    "J_Jeno"
+   ],
+   "sourceIds": [
+    "X166"
+   ],
+   "line": "justus",
+   "image": "",
+   "confidence": "documented",
+   "confidenceLevel": "medium-high",
+   "era": "war"
   }
  ],
  "places": [
@@ -26180,18 +26967,23 @@
    "lat": 47.052,
    "lng": 21.931,
    "dates": "1916–1948 (family); city today",
-   "summary": "The city where Madeleine (Magda) Schönberger was born, where her siblings Gabriella and probably Fredi/Alfredo were born, and where she survived the Holocaust with her daughter Marta. The Descoperă/Hungarian Records index adds a 1914 marriage entry for “Schonberger Jeno” (candidate only) and an 18 April 1918 birth entry for “Schonberger Gabriella”.",
-   "history": "Known in Hungarian as Nagyvárad and in German as Großwardein, the city lay in Austria-Hungary until 1918, in Romania afterward, returned to Hungary in 1940, and became Romanian again in 1944–45. Its Jewish community numbered about 30,000 before the war; most were deported to Auschwitz in May–June 1944. The Descoperă/Hungarian Records index adds two civil-register index entries: “Schonberger Jeno”, marriage 29 March 1914, register BH-F-00032-01509-00033, page 169 (bride not shown; candidate only), and “Schonberger Gabriella”, birth 18 April 1918, register BH-F-00032-01509-00060, page 270; neither register image has been read. A Swedish genealogy page gives 31 March 1920 at Oradea as the birth date of Alfredo Schönberger, probably Fredi, but no 1920 Oradea birth entry has been found in the typed index. The family’s other possible children named only in a Geni tree, Klara and Emeric, have no Oradea records attached; the Yizkor names Imre and Ella are unlinked candidates.",
+   "summary": "The city where Madeleine (Magda) Schönberger was born (family date 2 October 1916), where her siblings Gabriella (18 April 1918) and Magdolna (2 September 1916) were born to Jenő Schönberger and Hani Berger, and where she survived the Holocaust with her daughter Marta. The read civil registers document the 1914 marriage of Jenő (b. 1891) and Hani Berger and name the family at Templomtér 13 and Szacsvay u. 10.",
+   "history": "Known in Hungarian as Nagyvárad and in German as Großwardein, the city lay in Austria-Hungary until 1918, in Romania afterward, returned to Hungary in 1940, and became Romanian again in 1944–45. Its Jewish community numbered about 30,000 before the war; most were deported to Auschwitz in May–June 1944. The Descoperă/Hungarian Records index adds two civil-register index entries: “Schonberger Jeno”, marriage 29 March 1914, register BH-F-00032-01509-00033, page 169 (bride not shown; candidate only), and “Schonberger Gabriella”, birth 18 April 1918, register BH-F-00032-01509-00060, page 270; neither register image has been read. A Swedish genealogy page gives 31 March 1920 at Oradea as the birth date of Alfredo Schönberger, probably Fredi, but no 1920 Oradea birth entry has been found in the typed index. The family’s other possible children named only in a Geni tree, Klara and Emeric, have no Oradea records attached; the Yizkor names Imre and Ella are unlinked candidates. The three Oradea register pages read in the Europe pass-2 follow-up name the same couple: Schönberger Jenő (b. 18 May 1891, son of Sámuel Schönberger and Johanna Bleier) married Berger Hani (b. 1890, daughter of Salamon Berger and Regina Leitmann) on 29 March 1914 (entry 141, book BH-F-00032-01509-00033, p. 169); their daughter Magdolna was born 2 September 1916 at Templomtér 13 (entry 431, book 00059, p. 240) and indexed as dying on 26 November 1916 (image unread); their daughter Gabriella was born 18 April 1918 at Szacsvay u. 10 (entry 385, book 00060, p. 270), with a later 1945 ex officio annotation citing death act no. 1132 of 2 September 1945. Jenő is recorded at Yad Vashem (17492892) as deported in 1944 and dying at Wille on 9 February 1945. The 1914 marriage, 1916 Magdolna birth and 1918 Gabriella birth are not children of a separate Jenő–Janka couple; Hani is probably the Janka/Johanna of the testimony and 1961 Rio card, but the equation is unproved. The 1920 birth register that would contain Alfred/Fredi’s entry (book 00062) is catalogued but not digitised; no 1920 Oradea birth entry appears in the online index.",
    "personIds": [
-    "J_Madeleine",
-    "J_Marta",
-    "J_Jeno",
-    "J_Janka",
-    "J_Gabriella",
-    "J_Tibor",
+    "J_Emeric",
     "J_Fredi",
+    "J_Gabriella",
+    "J_Janka",
+    "J_Jeno",
+    "J_JohannaBleier",
     "J_Klara",
-    "J_Emeric"
+    "J_Madeleine",
+    "J_Magdolna",
+    "J_Marta",
+    "J_ReginaLeitmann",
+    "J_SalamonBerger",
+    "J_Samuel",
+    "J_Tibor"
    ],
    "eventIds": [
     "e_oradea_birth",
@@ -26202,7 +26994,10 @@
     "e_gabriella_death",
     "e_reunion",
     "e_fredi_birth",
-    "e_jeno_marriage_1914"
+    "e_jeno_marriage_1914",
+    "e_magdolna_birth",
+    "e_magdolna_death",
+    "e_jeno_death_1945"
    ],
    "image": "assets/photos/nano_marta_apu_1940s.jpg",
    "country": "Romania",
@@ -27197,12 +27992,12 @@
    "subtitle": "",
    "paragraphs": [
     "The city has four names: Nagyvárad in Hungarian, Großwardein in German, Oradea in Romanian, Groysvardeyn in Yiddish. In October 1916 it was Hungarian, in Austria-Hungary. After the First World War it became Romanian; the Second Vienna Award of 30 August 1940 returned northern Transylvania to Hungary; German troops occupied Hungary in March 1944; since 1945 the city has been Romanian, now in Bihor County. The family memorial says she always considered herself Hungarian.",
-    "Magda Schönberger was born on 2 October 1916 in Nagyvárad to Jenő Schonberger and Janka née Berger, a Jewish family. The 2018 documentary by her great-grandson Quinn Hancock remembers an upper-middle-class household and five children: Madeleine, two sisters, and two brothers. Gabriella, called Ela, was born in April 1918; her Yad Vashem page fixes the family's details, and the Oradea civil-register index now gives 18 April 1918 (the register image has not been read). The brother remembered as Fredi is, with high probability, Alfredo (Alfred) Schönberger, born on 31 March 1920 at Oradea, son of Jenő/Eugen Schonberger and Janka/Hanna née Berger; a São Paulo foreigner-registration index gives those parents in the forms Eugen Schonberger and Hanna Berger, and a Rio immigration-card index gives an Alfred Schönberger born 31 March 1920 at Orada arriving in 1953. A Geni/MyHeritage tree names two further siblings, Klara Koller and Emeric Schönberger, and a 1914 Oradea marriage index entry for “Schonberger Jeno” may be Jenő and Janka's marriage, though the bride is not shown; the Yizkor names Imre and Ella stay unlinked. Much of this rests on indices and a user tree, not yet on original records.",
+    "Magda Schönberger was born on 2 October 1916 in Nagyvárad, according to family memory and her 1961 Rio de Janeiro immigration-card index, to Jenő Schonberger and Janka née Berger, a Jewish family. The 2018 documentary by her great-grandson Quinn Hancock remembers an upper-middle-class household and five children: Madeleine, two sisters, and two brothers. The Oradea civil registers read in 2026 name one couple with full details: Schönberger Jenő, a shop assistant (kereskedősegéd) born on 18 May 1891 to Sámuel Schönberger and Johanna Bleier, married Berger Hani, a seamstress born in 1890 to Salamon Berger and Regina Leitmann, at Oradea on 29 March 1914 (entry 141). Their daughter Magdolna was born on 2 September 1916 at Templomtér 13 and registered on 3 October 1916 (entry 431); an Oradea death index row has a Magdolna Schönberger dying on 26 November 1916 (image unread), probably this infant, and she is not Madeleine. Their daughter Gabriella was born on 18 April 1918 at Szacsvay u. 10 (entry 385), with a later 1945 ex officio annotation citing death act no. 1132 of 2 September 1945; her Yad Vashem Page of Testimony calls her mother Janka. Hani/Hanni, Janka and Johanna (Madeleine’s 1961 Rio card) are probably forms of the same woman, so the b. 1891 Jenő is probably Madeleine’s and Fredi’s father, but Hani = Janka is not directly proved and Madeleine’s own 2 October 1916 birth entry has not been found; no second 1916 Magdolna appears in the online indexes. The brother remembered as Fredi is, with high probability, Alfredo (Alfred) Schönberger, born on 31 March 1920 at Oradea; the register that would contain his birth, book BH-F-00032-01509-00062 (1919–1920), is catalogued but not digitised, and no index entry for Alfred/Alfréd exists. A Geni/MyHeritage tree names two further siblings, Klara Koller and Emeric Schönberger; an Oradea birth index row for a Klara Schönberger on 6 January 1915 is a possible link (parents unread, not merged), and the index rows for Karolina (1912), Pal (1917) and Fridolin (1917) are unassigned; Pal cannot be Hani’s child. The Yizkor names Imre and Ella stay unlinked. The identifications rest partly on original register images and partly on indices and a user tree.",
     "Magda graduated from the University of Cluj in 1936, studying liberal arts, music, child development, and Montessori education, according to the family memorial. In 1935–36 she trained in the Montessori method in Vienna with Dr. Montessori's associates. The family story: in 1936, or early in 1937, she met Maria Montessori at the League of Nations in Geneva while pregnant with Marta. Montessori drew back the young woman's cape, saw she was expecting, smiled, and kissed her cheek. The memorial dates this to 1936; the Seattle Times obituary says she was pregnant in 1937. It is family testimony.",
     "Marta was born on 5 July 1937 in Oradea. By the early 1940s Madeleine was a divorced single mother, her first husband not yet named. The strongest evidence is a federal line: in 1951 Congress listed her among aliens granted permanent residence as \"Justus, Madeleine or Magda, formerly Madeleine Krausz (nee Magdalena Schonberger).\" The order runs birth name, married name, married name again, which makes Krausz a married surname and points to a first husband named Krausz. It gives no first name. No marriage, divorce, or birth record naming Marta's father has been found. Mr. Krausz is a lead, not a solved question.",
     "One date in the family record needs care. George Justus's 1995 newspaper obituary says he married Madeleine on 28 February 1936, and a Find a Grave memorial repeats the year. No marriage certificate has been found, the place is not stated, and the date sits beside the documentary trail from Oradea: the 1951 federal record calls Madeleine \"formerly Madeleine Krausz,\" and Marta, born in July 1937, was named as Madeleine's daughter in Madeleine's obituary and as having emigrated with \"her parents Madeleine and George Justus\" in her own. The 1936 date is kept as family-supplied information, not as a proved civil fact.",
-    "After the Second Vienna Award, Oradea's Jews lived under Hungary's anti-Jewish laws. In the documentary Madeleine, a single mother in her twenties, reads Hitler's *Mein Kampf* and tries to persuade her parents to leave Europe. They think Hitler is far away; surely they are safe. Her sister Gabriella had married Tibor Stern and lived at 13 Sztaroveszky Street. Jenő and Janka stayed. Neither Janka's Yad Vashem page nor the Yizkor list for Jenő gives a date, place, or camp for their deaths. Both say only that they were murdered in the Shoah.",
-    "*Sources & notes:* Madeleine Justus obituary, *Seattle Times*/Legacy, `legacy.com/us/obituaries/seattletimes/name/madeleine-justus-obituary?id=21065023`; MuchLoved memorial, `mrs-justus.muchloved.com`; Quinn Hancock, *Madeleine Justus: Conflict and Compromise During the Holocaust* (2018), `youtube.com/watch?v=knDKyQYpoz8`; Statutes at Large 65, B32; Yad Vashem items 3916937, 7701924, 9476940, 9476941; George R. Justus obituary, *The News Tribune* (Tacoma), 1 September 1995, p. 30 (Find a Grave 304447471); Find a Grave memorials 304447471 and 173752386; `research/schonberger/dossier.md`; `research/justus/america_followup.md`. APESP Delegacia index (X132), Ancestry Rio immigration-card index (X147), Segerstedt genealogy (X137), Descoperă/Hungarian Records (X150, X151), Geni snippets (X138, X139, X145); `research/schonberger/fredi_brazil_followup.md`, `fredi_europe_followup.md`."
+    "After the Second Vienna Award, Oradea's Jews lived under Hungary's anti-Jewish laws. In the documentary Madeleine, a single mother in her twenties, reads Hitler's *Mein Kampf* and tries to persuade her parents to leave Europe. They think Hitler is far away; surely they are safe. Her sister Gabriella had married Tibor Stern and lived at 13 Sztaroveszky Street. Jenő and Janka stayed. The civil records call his wife Hani Berger; Yad Vashem's Page of Testimony for Gabriella and the Yizkor list call her Janka, and Madeleine's 1961 Rio card says Johanna — probably one woman under different forms of the name. Yad Vashem item 17492892, researcher-submitted testimony, records Jenő Schönberger, born 18 May 1891 to Szamuel and Johanna née Bleier, husband of Hanni née Berger, as deported in 1944 and dying at Wille on 9 February 1945 of wounds from an air attack on the transport. Janka's Yad Vashem page (7701924) and the Yizkor list for Jenő say only that they were murdered in the Shoah; no date, place or camp is given for her, and no civil death record has been read for either.",
+    "*Sources & notes:* Madeleine Justus obituary, *Seattle Times*/Legacy, `legacy.com/us/obituaries/seattletimes/name/madeleine-justus-obituary?id=21065023`; MuchLoved memorial, `mrs-justus.muchloved.com`; Quinn Hancock, *Madeleine Justus: Conflict and Compromise During the Holocaust* (2018), `youtube.com/watch?v=knDKyQYpoz8`; Statutes at Large 65, B32; Yad Vashem items 3916937, 7701924, 9476940, 9476941; George R. Justus obituary, *The News Tribune* (Tacoma), 1 September 1995, p. 30 (Find a Grave 304447471); Find a Grave memorials 304447471 and 173752386; `research/schonberger/dossier.md`; `research/justus/america_followup.md`. APESP Delegacia index (X132), Ancestry Rio immigration-card index (X147), Segerstedt genealogy (X137), Descoperă/Hungarian Records (X150, X151), Geni snippets (X138, X139, X145); `research/schonberger/fredi_brazil_followup.md`, `fredi_europe_followup.md`. Europe pass-2 register readings: Oradea civil marriage 1914 entry 141 (X160), Gabriella birth 1918 entry 385 (X161), Magdolna birth 1916 entry 431 (X162), death index rows (X163), sibling index rows (X164), 1920 register status (X165), Yad Vashem 17492892 (X166); `research/schonberger/fredi_europe_pass2.md`, `fredi_europe_pass2_findings.json`."
    ],
    "image": "assets/photos/nanos_family_1920s.jpg",
    "caption": "Madeleine’s family, 1920s. MuchLoved memorial.",
@@ -27214,9 +28009,14 @@
     "J_George",
     "J_Janka",
     "J_Jeno",
+    "J_JohannaBleier",
     "J_Klara",
     "J_Madeleine",
-    "J_Marta"
+    "J_Magdolna",
+    "J_Marta",
+    "J_ReginaLeitmann",
+    "J_SalamonBerger",
+    "J_Samuel"
    ],
    "sourceIds": [
     "X06",
@@ -27236,6 +28036,14 @@
     "X151",
     "X152",
     "X153",
+    "X160",
+    "X161",
+    "X162",
+    "X163",
+    "X164",
+    "X165",
+    "X166",
+    "X167",
     "X22",
     "X90",
     "X91"
@@ -27253,46 +28061,59 @@
     "Marta's memory of that time, on the 2018 recording, is brief and hard. She said she did not think about them, that it was very difficult. The transcript is incomplete. What she owed them is beyond what the archive can say.",
     "On 27 May 1944, the documentary says, the transports began to leave Oradea. Madeleine was deported to Auschwitz-Birkenau, her sister Gabriella with her. The family account follows them onto the marches that began as the Soviet army approached. In autumn 1944 they were sent to Upper Silesia to dig trenches against the tanks; in January 1945 they were marched toward the Czechoslovak border. Family memory places Gabriella's death in March 1945, two days before liberation by American soldiers. The Yad Vashem page submitted by her husband Tibor Stern in 1999 gives her age as twenty-six, place of death Auschwitz, date 1945, cause \"death march.\" The page gives the year and the cause; the month, the two days, and the Americans are family memory.",
     "Madeleine lived. With a few survivors she was taken to the nearest town, given food and medicine, and slowly nursed back to strength. She wanted only to go home. Four months passed; in July 1945, the family says, she was well enough to return to Marta.",
-    "The war ended; the speaking did not begin at once. Janka's Yad Vashem page was submitted by a researcher, Xavier Messalati of Jerusalem, in 2008; Jenő's name appears in the 1984 Yizkor book remembrance of Nagyvárad's martyrs. Madeleine's Seattle Times obituary names neither her parents nor her siblings. Her grandchildren knew her as Nano. What the records did not say, the family carried in private and eventually said into a camera.",
+    "The war ended; the speaking did not begin at once. Janka's Yad Vashem Page of Testimony was submitted by a researcher, Xavier Messalati of Jerusalem, in 2008; Jenő's name appears in the 1984 Yizkor book remembrance of Nagyvárad's martyrs, and Yad Vashem item 17492892 records Jenő Schönberger, born 18 May 1891 to Szamuel and Johanna née Bleier, husband of Hanni née Berger, as deported in 1944 and dying at Wille on 9 February 1945 of wounds from an air attack on the transport. The Oradea civil marriage and birth registers read in 2026 name his wife Hani Berger, while Gabriella's Page of Testimony and the Yizkor list call her Janka and Madeleine's 1961 Rio card gives Johanna. Hani/Hanni, Janka and Johanna are probably forms of the same woman, though no record directly equates them. Madeleine's Seattle Times obituary names neither her parents nor her siblings. Her grandchildren knew her as Nano. What the records did not say, the family carried in private and eventually said into a camera.",
     "The Justus side of the family carries its own names. George Justus's parents, Lajos Justus and Friderica née Friedenthal, lived at Harc in Tolna County and were deported in 1944; both were murdered at Auschwitz. Their son János, by then in São Paulo, Brazil, filled out Pages of Testimony for them at Yad Vashem in October 1984. Those pages preserved the parents' names as he remembered them — \"Mor and Regina\" for his father's parents — and gave Lajos's birth date as 12 September 1889 and Friderica's as 1 May 1889. The civil registers say 20 September and 3 May; the conflict is kept in this book.",
     "Three of Lajos's sisters are recorded at Yad Vashem as murdered at Auschwitz in 1944: Blanka (Berta) Fürst née Jusztus, of Nagykónyi, wife of Lajos Fürst; Sarolta (Charlotte) Deutsch née Iusztusz, of Hőgyész, wife of Eugenio Deutsch, remembered in a Page of Testimony by her daughter Arpad Deri Deutsch; and Paula Fürst née Jusztus, of Dombóvár, wife of Simon Fürst. The records for Paula and Blanka give their parents as Mor and Nina née Guttmann — the same parents as Lajos — and so independently confirm the family Lajos's own marriage entry names. His brother Miksa's wife, Erzsébet (Beila) Weiss, was murdered at Auschwitz on 8 July 1944; their daughters Zsuzsanna and Terezia were sent on to Stutthof in August 1944, and their son György died at Mauthausen on 31 March 1945. Tolna's Jews were taken through the Kaposvár entrainment centre; 4,790 of them reached Auschwitz on 9 July 1944.",
-    "In memory of Jenő Schonberger and Janka née Berger, murdered in the Shoah, and their daughter Gabriella (Ela) Stern née Schönberger, born in Nagyvárad in April 1918, deported from the Nagyvárad ghetto, dead in 1945 on a death march; and of Lajos and Friderica Justus of Harc; Blanka Fürst, Sarolta Deutsch and Paula Fürst; Erzsébet Beila, Zsuzsanna, Terezia and György Jusztusz; and all the unnamed of Hőgyész and Oradea. Other Schonberger households of Oradea appear on Yad Vashem's pages: Armin and Juliska and their son Bandi, a clerk born in 1910; Marton and Miriam and their sons Lajos, Ernő, and Martin. No record links them to Jenő and Janka, and this book does not claim them as kin. They had the same name in the same city and were killed in the same years; they are remembered here as neighbors.",
-    "*Sources & notes:* 2018 documentary transcript, `tools/doc-transcript.txt`; Yad Vashem items 3916937 (Gabriela Stern), 7701924 (Janka Schonberger), 9476940 and 9476941 (Jeno and Janka Schoenberger, Yizkor list), 9477422, 13744178 (Bandi Schonberger), 1235279 (Lajos Justus), 1724006 (Friderica Justus), 9330971 and 9330972 (monument lists), 16855450 (Janos Iustus survivor page), 13449901 and 5823295 (Paula Fuerst), 13750699 and 5828836 (Blanka Fuerst), 1902212 (Sarolta Deutsch), 13427094 (Erzsébet Beila Jusztusz), 16756113 and 16756116 (Zsuzsanna and Terezia Jusztusz), 13427061 (György Jusztusz), 13427063 (Edit Jusztusz); JewishGen Oradea Yizkor necrology, `jewishgen.org/yizkor/oradea/oradea390.html`; Madeleine Justus obituary; Randolph L. Braham, *A IV. zóna*; Online-OFB Hőgyész; `research/schonberger/dossier.md`; `research/justus/hungary_followup.md`, `america_followup.md`, `dossier.md`."
+    "In memory of Jenő Schönberger (b. 18 May 1891), deported in 1944 and recorded at Yad Vashem as dying at Wille on 9 February 1945, and Hani/Janka née Berger, recorded as murdered in the Shoah; their infant daughter Magdolna (1916); their daughter Gabriella (Ela) Stern née Schönberger, born in Nagyvárad on 18 April 1918, deported from the Nagyvárad ghetto, dead in 1945 on a death march; and of Lajos and Friderica Justus of Harc; Blanka Fürst, Sarolta Deutsch and Paula Fürst; Erzsébet Beila, Zsuzsanna, Terezia and György Jusztusz; and all the unnamed of Hőgyész and Oradea. Other Schonberger households of Oradea appear on Yad Vashem's pages: Armin and Juliska and their son Bandi, a clerk born in 1910; Marton and Miriam and their sons Lajos, Ernő, and Martin. No record links them to Jenő and Hani/Janka, and this book does not claim them as kin. They had the same name in the same city and were killed in the same years; they are remembered here as neighbors.",
+    "*Sources & notes:* 2018 documentary transcript, `tools/doc-transcript.txt`; Yad Vashem items 3916937 (Gabriela Stern), 7701924 (Janka Schonberger), 9476940 and 9476941 (Jeno and Janka Schoenberger, Yizkor list), 9477422, 13744178 (Bandi Schonberger), 1235279 (Lajos Justus), 1724006 (Friderica Justus), 9330971 and 9330972 (monument lists), 16855450 (Janos Iustus survivor page), 13449901 and 5823295 (Paula Fuerst), 13750699 and 5828836 (Blanka Fuerst), 1902212 (Sarolta Deutsch), 13427094 (Erzsébet Beila Jusztusz), 16756113 and 16756116 (Zsuzsanna and Terezia Jusztusz), 13427061 (György Jusztusz), 13427063 (Edit Jusztusz); JewishGen Oradea Yizkor necrology, `jewishgen.org/yizkor/oradea/oradea390.html`; Madeleine Justus obituary; Randolph L. Braham, *A IV. zóna*; Online-OFB Hőgyész; `research/schonberger/dossier.md`; `research/justus/hungary_followup.md`, `america_followup.md`, `dossier.md`. Europe pass-2 register readings: Oradea marriage entry 141 (X160), Gabriella birth entry 385 (X161), Magdolna birth entry 431 (X162), death index rows (X163), Yad Vashem 17492892 (X166); `research/schonberger/fredi_europe_pass2.md`, `fredi_europe_pass2_findings.json`."
    ],
    "image": "assets/docs/yad_gabriela_stern_page_of_testimony.jpg",
    "caption": "Page of Testimony for Gabriela (Ela) Stern née Schonberger, submitted by her husband Tibor Stern in 1999. Yad Vashem.",
    "pullQuote": "She died two days before liberation.",
    "personIds": [
-    "J_Madeleine",
-    "J_Marta",
-    "J_Gabriella",
-    "J_Tibor",
-    "J_Lajos",
-    "J_Friderica",
-    "J_Janos",
     "J_Blanka",
-    "J_Sarolta",
-    "J_Paula",
-    "J_Miksa",
     "J_ElisabethBeila",
-    "J_Zsuzsanna",
-    "J_Terezia",
-    "J_GyorgyMiksa",
     "J_Ferenc",
-    "J_Jozsef"
+    "J_Friderica",
+    "J_Gabriella",
+    "J_GyorgyMiksa",
+    "J_Janos",
+    "J_JohannaBleier",
+    "J_Jozsef",
+    "J_Lajos",
+    "J_Madeleine",
+    "J_Magdolna",
+    "J_Marta",
+    "J_Miksa",
+    "J_Paula",
+    "J_ReginaLeitmann",
+    "J_SalamonBerger",
+    "J_Samuel",
+    "J_Sarolta",
+    "J_Terezia",
+    "J_Tibor",
+    "J_Zsuzsanna"
    ],
    "sourceIds": [
-    "X11",
-    "X12",
-    "X13",
-    "X22",
-    "X14",
-    "X15",
-    "X120",
-    "X118",
     "X108",
+    "X11",
+    "X118",
+    "X12",
+    "X120",
     "X122",
     "X127",
+    "X13",
+    "X14",
+    "X15",
+    "X160",
+    "X161",
+    "X162",
+    "X163",
+    "X164",
+    "X165",
+    "X166",
+    "X167",
+    "X22",
     "X96",
     "X97"
    ]
@@ -27313,8 +28134,8 @@
     "The businesses followed. Docomomo US/WEWA's biography by Michael C. Houser says George managed a lumber company in Europe and had begun planning prefabricated houses for postwar Europe when the new Communist government took the company over. In Seattle he and Madeleine ran the Justus Company, a Hungarian frozen-food business: she cooked chicken paprikash, stuffed green peppers, lecsó, goulash and Danubian meatballs; he packaged, froze and sold them. By night he took classes at the University of Washington, sold for Tacoma Sash & Door and detailed for Acme Millwork. In 1954 he opened a prefabricated-home factory on the Tacoma tide flats; in 1955 it showed a two-room cabin at the Puyallup State Fair. The firm became Justus Homes, Justus Cedar Homes, Justus Solid Cedar Homes, Justus Log Homes. Walls were solid Western red cedar, four inches by eight, double tongue-and-groove, dovetailed and tied with steel rods; the pieces were numbered and shipped with a step-by-step booklet. By 1979 there were seventy models and twenty-nine dealerships. Homes went to Honolulu, to Japan (490 precut houses in 1973), to Sharjah and Abu Dhabi, and inside the Arctic Circle. The company was sold in 1971 and bought by Lindal Cedar Homes in 1983. Justus crews built Spring Valley Montessori School around 1965; George's 1995 obituary calls him C.E.O. of Justus Solid Cedar Homes and C.E.O. of Spring Valley Montessori School.",
     "Madeleine opened a preschool and extended day care at Grosvenor House in Seattle in 1951. The family memorial says she had read about Seattle in *Scientific American* and was drawn by its salmon creeks. In 1957 the school moved to the Federal Way Shopping Center; two years later it moved to more than fourteen acres on Hylebos Creek, where salmon still came up. Washington State Senate Resolution 8700, adopted on 22 May 2001, honors her fifty years as founder and executive director of Spring Valley Montessori, calls it the first private Montessori school in the Pacific Northwest, and records that she led the writing of the state's first day-care regulations in 1953. She also helped found the Pacific Northwest Montessori Association and volunteered with the Red Cross.",
     "George died on 30 August 1995 at Federal Way, aged 82. His obituary in *The News Tribune* of Tacoma names his children Marta Justus Foldi, Dr. Peter G. Justus of Bellevue and Dr. Robert E. Justus of Okanogan County and eight grandchildren, and says he married Madeleine on 28 February 1936. That date is family-supplied: no certificate has been found, the place is not stated, and it sits beside the record of Madeleine's earlier married name, Krausz, and Marta's birth in July 1937. Where George was buried is not stated; Find a Grave records the burial as unknown. Madeleine died on 3 May 2016 in her hundredth year at Federal Way. A 1985 photograph shows her at a long table in Hungary, George and family around her; a 1990s photograph shows her in Brazil with Fredi. At her school the sign read: “MRS JUSTUS WILL ALWAYS BE IN OUR HEARTS AND MEMORY.”",
-    "Madeleine's brother Fredi lived in Brazil. Family memory says he was also known as Alfredo, and a Geni/MyHeritage tree lists an Alfredo Schönberger among her siblings. The Segerstedt genealogy page gives Alfredo Schönberger, born 31 March 1920 at Oradea, married to Eivor Theresia Margareta Nilsson at Belém in 1953, with three children born 1956–1959 (living; details withheld); it also gives Eivor's birth at Stockholm on 29 October 1929 and her death at Belém on 20 March 2001. The São Paulo state archive's Delegacia de Estrangeiros index lists “Alfred Schonberger”, married, Romanian, son of Eugen Schonberger and Hanna Berger, with a foreigner-registration card (R.E.) issued in 1953 — certificate 1809431, registration 406252, page 163 — and the Rio de Janeiro immigration-card index lists an Alfred Schönberger born 31 March 1920 at “Orada Romania” arriving in 1953. Eivor's own São Paulo R.E. rows run from 1953 to 1977 and name her parents Rudolf Nilsson and Sigrid Margareta Renström, matching Segerstedt. In 1961 Madeleine herself appears in both indices: a São Paulo R.E. issued in 1961 (page 33; all other fields blank) and a Rio card arriving in 1961 with “Relative(s): Eugene, Johanna” — probably a visit to her brother. An Alfredo Schönberger published four numismatic articles in the São Paulo-based Sociedade Numismática Brasileira's Boletim in 2002–2004 and is counted in its 2021 author tally; he is probably the same man. Fredi was alive in the 2000s; no death or burial record has been found, and he does not lie in the four São Paulo Chevra Kadisha cemeteries. The identification rests on indices, a secondary genealogy and family memory; no single record names “Fredi” or names him as Jenő and Janka's son, so it is probable, not proved, until the APESP card image, the 1953 Belém marriage record or a 1920 Oradea birth entry is read.",
-    "*Sources & notes:* Docomomo US/WEWA, “George R. Justus” (Michael C. Houser), `docomomo-wewa.org/architect/justus-george-r`; Hőgyész civil birth register 1913 entry no. 94 (FamilySearch ark 6VB9-58Q2); Hőgyész marriage register 1912 entry no. 34 (ark 6VBM-J5DL); Pécs birth register 1918 entry no. 124 (ark 6JB9-C8MY); Kecskemét death register 1913 entry no. 1028 (ark 6JSZ-WBD4); Kecskemét marriage register 1902 entry no. 344; Budapest death registers 1921 no. 1202 and 1927 no. 90; Budapest marriage register 1940 entry no. 1644; 1950 U.S. Census, Seattle ED 40-274, sheet 75 (NARA image 43290879-Washington-094862-0024), read on the original sheet; *The News Tribune* (Tacoma), 1 September 1995, p. 30 (Find a Grave 304447471); Find a Grave memorials 304447471 and 173752386; Statue of Liberty–Ellis Island Foundation arrival index (1948 rows); Sortedbyname SS-5/NUMIDENT transcript; Yad Vashem items 1235279, 1724006, 9330971, 9330972, 16855450, 10264669, 13449901, 13750699, 1902212, 13427094, 16756113, 16756116, 13427061; Online-OFB Hőgyész (Justus and Friedenthal family reports); UOL, 11 June 2013; Roberto Justus, *Construindo uma vida* (excerpt); Washington State Senate Resolution 8700 (2001); MuchLoved memorial; `research/justus/hungary_followup.md`, `america_followup.md`, `dossier.md` and their findings JSON; `research/schonberger/dossier.md`. Fredi / Alfredo follow-up: APESP Delegacia index (X132–X135), Ancestry Rio de Janeiro immigration-card index (X147–X149), Segerstedt genealogy pages (X137), SNB Boletim 50, 53, 54 and 80 (X140–X143), Descoperă/Hungarian Records (X150, X151); `research/schonberger/fredi_brazil_followup.md`, `fredi_europe_followup.md` and their findings JSON."
+    "Madeleine's brother Fredi lived in Brazil. Family memory says he was also known as Alfredo, and a Geni/MyHeritage tree lists an Alfredo Schönberger among her siblings. The Segerstedt genealogy page gives Alfredo Schönberger, born 31 March 1920 at Oradea, married to Eivor Theresia Margareta Nilsson at Belém in 1953, with three children born 1956–1959 (living; details withheld); it also gives Eivor's birth at Stockholm on 29 October 1929 and her death at Belém on 20 March 2001. The São Paulo state archive's Delegacia de Estrangeiros index lists “Alfred Schonberger”, married, Romanian, son of Eugen Schonberger and Hanna Berger, with a foreigner-registration card (R.E.) issued in 1953 — certificate 1809431, registration 406252, page 163 — and the Rio de Janeiro immigration-card index lists an Alfred Schönberger born 31 March 1920 at “Orada Romania” arriving in 1953. Eivor's own São Paulo R.E. rows run from 1953 to 1977 and name her parents Rudolf Nilsson and Sigrid Margareta Renström, matching Segerstedt. In 1961 Madeleine herself appears in both indices: a São Paulo R.E. issued in 1961 (page 33; all other fields blank) and a Rio card arriving in 1961 with “Relative(s): Eugene, Johanna” — probably a visit to her brother. An Alfredo Schönberger published four numismatic articles in the São Paulo-based Sociedade Numismática Brasileira's Boletim in 2002–2004 and is counted in its 2021 author tally; he is probably the same man. Fredi was alive in the 2000s; no death or burial record has been found, and he does not lie in the four São Paulo Chevra Kadisha cemeteries. The identification rests on indices, a secondary genealogy, family memory and now the Oradea registers read in 2026. Fredi's birth on 31 March 1920 falls in Oradea civil birth book BH-F-00032-01509-00062 (1919–1920), which is catalogued but not digitised; no index entry for Alfred or Alfréd exists. Those registers make it probable that his parents were Jenő Schönberger (b. 18 May 1891, son of Sámuel Schönberger and Johanna Bleier) and Hani Berger (probably the Janka/Johanna of the family testimony and the 1961 Rio card), married at Oradea on 29 March 1914. Hani = Janka is not directly proved, no record yet names Fredi as their son, and the 1920 entry remains to be read.",
+    "*Sources & notes:* Docomomo US/WEWA, “George R. Justus” (Michael C. Houser), `docomomo-wewa.org/architect/justus-george-r`; Hőgyész civil birth register 1913 entry no. 94 (FamilySearch ark 6VB9-58Q2); Hőgyész marriage register 1912 entry no. 34 (ark 6VBM-J5DL); Pécs birth register 1918 entry no. 124 (ark 6JB9-C8MY); Kecskemét death register 1913 entry no. 1028 (ark 6JSZ-WBD4); Kecskemét marriage register 1902 entry no. 344; Budapest death registers 1921 no. 1202 and 1927 no. 90; Budapest marriage register 1940 entry no. 1644; 1950 U.S. Census, Seattle ED 40-274, sheet 75 (NARA image 43290879-Washington-094862-0024), read on the original sheet; *The News Tribune* (Tacoma), 1 September 1995, p. 30 (Find a Grave 304447471); Find a Grave memorials 304447471 and 173752386; Statue of Liberty–Ellis Island Foundation arrival index (1948 rows); Sortedbyname SS-5/NUMIDENT transcript; Yad Vashem items 1235279, 1724006, 9330971, 9330972, 16855450, 10264669, 13449901, 13750699, 1902212, 13427094, 16756113, 16756116, 13427061; Online-OFB Hőgyész (Justus and Friedenthal family reports); UOL, 11 June 2013; Roberto Justus, *Construindo uma vida* (excerpt); Washington State Senate Resolution 8700 (2001); MuchLoved memorial; `research/justus/hungary_followup.md`, `america_followup.md`, `dossier.md` and their findings JSON; `research/schonberger/dossier.md`. Fredi / Alfredo follow-up: APESP Delegacia index (X132–X135), Ancestry Rio de Janeiro immigration-card index (X147–X149), Segerstedt genealogy pages (X137), SNB Boletim 50, 53, 54 and 80 (X140–X143), Descoperă/Hungarian Records (X150, X151); `research/schonberger/fredi_brazil_followup.md`, `fredi_europe_followup.md` and their findings JSON. Europe pass-2 register readings: Oradea marriage entry 141 (X160), Gabriella birth entry 385 (X161), Magdolna birth entry 431 (X162), death index rows (X163), sibling index rows (X164), 1920 register status (X165), Yad Vashem 17492892 (X166); `research/schonberger/fredi_europe_pass2.md`, `fredi_europe_pass2_findings.json`."
    ],
    "image": "assets/photos/madeleine_portrait.jpg",
    "caption": "Madeleine Joan Justus, “Nano.” MuchLoved memorial.",
@@ -27334,11 +28155,13 @@
     "J_Janka",
     "J_Janos",
     "J_Jeno",
+    "J_JohannaBleier",
     "J_Jozsef",
     "J_Klara",
     "J_Lajos",
     "J_Lidia",
     "J_Madeleine",
+    "J_Magdolna",
     "J_Marta",
     "J_Miksa",
     "J_Moricz",
@@ -27346,8 +28169,11 @@
     "J_Paula",
     "J_Peter",
     "J_Rafael",
+    "J_ReginaLeitmann",
     "J_Robert",
     "J_Roberto",
+    "J_SalamonBerger",
+    "J_Samuel",
     "J_Sarolta",
     "J_SaroltaTeller",
     "J_Terezia",
@@ -27404,6 +28230,14 @@
     "X154",
     "X155",
     "X16",
+    "X160",
+    "X161",
+    "X162",
+    "X163",
+    "X164",
+    "X165",
+    "X166",
+    "X167",
     "X17",
     "X27",
     "X89",
@@ -27525,7 +28359,7 @@
    "subtitle": "",
    "paragraphs": [
     "A short tour of the ground these families covered, in the order the records show it.",
-    "**Oradea.** The city was Hungarian when Magda Schönberger was born there in 1916, Romanian between the wars, Hungarian again from 1940, occupied by Germany in 1944, and Romanian since 1945. Her parents stayed through most of those changes and died in the last one. She left after the war, kept her Hungarian self-description in Seattle, and went back for a visit in 1985. The city is still called Oradea, and it is still called Nagyvárad.",
+    "**Oradea.** The city was Hungarian when Magda Schönberger was born there in 1916, Romanian between the wars, Hungarian again from 1940, occupied by Germany in 1944, and Romanian since 1945. Its civil registers now name her probable family in detail: on 29 March 1914 Schönberger Jenő, a shop assistant born on 18 May 1891 to Sámuel Schönberger and Johanna Bleier, married Berger Hani, a seamstress born in 1890 to Salamon Berger and Regina Leitmann (entry 141). Their daughter Magdolna was born on 2 September 1916 at Templomtér 13 (entry 431) and indexed as dying on 26 November 1916; their daughter Gabriella was born on 18 April 1918 at Szacsvay u. 10 (entry 385). Jenő is recorded at Yad Vashem as deported in 1944 and dying at Wille on 9 February 1945; the registers call his wife Hani, the family testimony calls her Janka, and Madeleine's 1961 Rio card says Johanna — probably one woman, but the equation is unproved. Madeleine's own 2 October 1916 birth entry has not been found, and the 1920 register that would name Fredi's parents is catalogued but not digitised. She left after the war, kept her Hungarian self-description in Seattle, and went back for a visit in 1985. The city is still called Oradea, and it is still called Nagyvárad.",
     "**Belém and São Paulo.** From Oradea, Fredi — probably Alfredo Schönberger — reached Brazil by 1953, when a Rio immigration-card index records an Alfred born at Oradea on 31 March 1920 and a São Paulo foreigner-card index records an Alfred Schonberger, son of Eugen Schonberger and Hanna Berger. The Segerstedt page marries him to Eivor Nilsson at Belém in 1953, gives three living children born 1956–1959, and places Eivor's death at Belém in 2001. Madeleine's own 1961 São Paulo R.E. and Rio card, naming relatives Eugene and Johanna, point to a visit to her brother there. The Oradea–Brazil crossing takes its place beside New York, Seattle, London and Montreal.",
     "**Hőgyész, Pécs, Kecskemét and Harc.** Hőgyész was the seat of an orthodox Jewish mother community of 284 souls in 1929, whose registrar rabbi was Goitein; its district included Mucsi, where Friderika Friedenthal was born in 1889, and it was in Hőgyész that she married Lajos Jusztus on 3 November 1912 and their son György was born on 14 August 1913. Rabbi Hermann (Zvi Hirsch) Goitein, his wife Sarolta Teller, and their daughter Verona — Friderika's mother — belong to that community; Verona's second husband Rafael Friedenthal, a merchant of Mucsi and Kecskemét, died there on 15 November 1913. The family moved to Pécs, where József was born in 1918 and János in 1920, then to Harc in Tolna County. Lajos and Friderica were deported in 1944 and murdered at Auschwitz, as were Lajos's sisters Blanka, Sarolta and Paula and Miksa's wife and children; Hőgyész's ghetto, no. 6 of Tolna's eight, fed the Kaposvár transports of July 1944. Their sons went to Budapest, Haifa, São Paulo and, in George's case, New York and Seattle — where his cedar houses went around the world, including to Honolulu, where Madeleine's granddaughter later raised her sons.",
     "**Mile End and the East End.** Three sisters were born in London’s East End: Florence Maud at Poplar in 1891, Winifred Geraldine at Mile End in 1895 and Violet May at Mile End in 1898. Their parents, Charles Bromes Lipscombe and Sarah Ann Burgess, married at Bethnal Green in 1890 and lived at Mile End Old Town in 1901. In 1907 all five sailed to Portland, Maine, and by 1910 they were in Seattle; that November the parents and two youngest daughters went back to England and returned through Quebec. Winifred married in King County in 1926 with her parents as witnesses, seven weeks before Violet married Sidney Hancock under the same minister. Sarah died in Seattle in 1945 and Charles in 1953.",
@@ -27535,7 +28369,7 @@
     "**Puget Sound.** The addresses are still there: the bride's home at 9642, 18 S.W., where the 1926 wedding took place; 107 N.W. 83rd Street; 2827 30th Avenue W., where the 1950 census found George and Madeleine working as frozen-foods proprietors; the fourteen acres on Hylebos Creek in Federal Way. Cedar houses from Tacoma went out to the world. A creek with salmon in it ran through the school.",
     "**Detroit, Toledo, Honolulu.** Eastern Avenue in the South End, the parish school, Calvary Cemetery; 18317 Sorrento in Detroit, where the 1950 census found David, Goldie, Carl, Marian and Hannah; Clover Hill Park Cemetery in Birmingham, where David, Goldie and David’s parents lie, and Machpelah in Ferndale, where Goldie’s parents lie; Honolulu, where Carl and Sharon spent forty years; then Toledo again, where both died in 2026. One move was for school, one for medicine, the last for home.",
     "None of the states that ruled Oradea, Częstochowa, Alsace, the Palatinate, Anjou, New France, or the Northwest Territory exists as it did, and most of the borders drawn around these people have been redrawn. The names carried through: Schönberger and Berger, Justus and Jusztus, Friedenthal and Goitein, Weiss, Lipscombe and Burgess, Ahnfeldt and Steinbock, Goldstein and Jakubowitz and Birencholc, Boyer and Nunnold and Marshall and Mackin, Hancock and Morton. Some are on tombstones, some on Yad Vashem's pages, some on birth registrations, and some on Christmas cards sent this year. The names are still being signed.",
-    "*Sources & notes:* Drawn only from facts documented in the preceding chapters: YIVO Encyclopedia, “Oradea” (`encyclopedia.yivo.org/article/1416`); Hőgyész civil registers (birth 1913 entry 94, marriage 1912 entry 34, Pécs birth 1918 entry 124), Kecskemét death 1913 entry 1028, Budapest deaths 1921 entry 1202 and 1927 entry 90; 1950 U.S. Census, Seattle ED 40-274, sheet 75; Docomomo US/WEWA, “George R. Justus”; Washington State Senate Resolution 8700; “Zsidó hitközségek” (1929); Randolph L. Braham, *A IV. zóna*; Riksarkivet DDSS birth register; JRI-Poland indexes; FreeBMD/GRO indexes; Find a Grave gravestone inscriptions; Yad Vashem Central Database; Online-OFB Hőgyész; `research/schonberger/dossier.md`; `research/justus/dossier.md`, `hungary_followup.md`, `america_followup.md`; `research/hancock2/dossier.md`, `followup_dec25.md`, `lipscombe_followup.md` and `clara_addendum.md`; `research/morton/dossier.md`, `followup_dec25.md` and `goldstein_addendum.md`; `research/boyer/dossier.md`. Fredi / Alfredo follow-up: APESP Delegacia index (X132–X135), Ancestry Rio immigration-card index (X147–X149), Segerstedt genealogy pages (X137), Descoperă/Hungarian Records (X150, X151); `research/schonberger/fredi_brazil_followup.md`, `fredi_europe_followup.md`."
+    "*Sources & notes:* Drawn only from facts documented in the preceding chapters: YIVO Encyclopedia, “Oradea” (`encyclopedia.yivo.org/article/1416`); Hőgyész civil registers (birth 1913 entry 94, marriage 1912 entry 34, Pécs birth 1918 entry 124), Kecskemét death 1913 entry 1028, Budapest deaths 1921 entry 1202 and 1927 entry 90; 1950 U.S. Census, Seattle ED 40-274, sheet 75; Docomomo US/WEWA, “George R. Justus”; Washington State Senate Resolution 8700; “Zsidó hitközségek” (1929); Randolph L. Braham, *A IV. zóna*; Riksarkivet DDSS birth register; JRI-Poland indexes; FreeBMD/GRO indexes; Find a Grave gravestone inscriptions; Yad Vashem Central Database; Online-OFB Hőgyész; `research/schonberger/dossier.md`; `research/justus/dossier.md`, `hungary_followup.md`, `america_followup.md`; `research/hancock2/dossier.md`, `followup_dec25.md`, `lipscombe_followup.md` and `clara_addendum.md`; `research/morton/dossier.md`, `followup_dec25.md` and `goldstein_addendum.md`; `research/boyer/dossier.md`. Fredi / Alfredo follow-up: APESP Delegacia index (X132–X135), Ancestry Rio immigration-card index (X147–X149), Segerstedt genealogy pages (X137), Descoperă/Hungarian Records (X150, X151); `research/schonberger/fredi_brazil_followup.md`, `fredi_europe_followup.md`. Europe pass-2 register readings: Oradea marriage entry 141 (X160), Gabriella birth entry 385 (X161), Magdolna birth entry 431 (X162), death index rows (X163), sibling index rows (X164), 1920 register status (X165), Yad Vashem 17492892 (X166); `research/schonberger/fredi_europe_pass2.md`, `fredi_europe_pass2_findings.json`."
    ],
    "image": "assets/photos/fredi_marta_nano_2000s.jpg",
    "caption": "Fredi, Marta and Nano in the 2000s. MuchLoved memorial.",
@@ -27562,15 +28396,20 @@
     "J_Janka",
     "J_Janos",
     "J_Jeno",
+    "J_JohannaBleier",
     "J_Jozsef",
     "J_Klara",
     "J_Lajos",
     "J_Madeleine",
+    "J_Magdolna",
     "J_Marta",
     "J_Miksa",
     "J_Paula",
     "J_Rafael",
+    "J_ReginaLeitmann",
     "J_Roberto",
+    "J_SalamonBerger",
+    "J_Samuel",
     "J_Sarolta",
     "J_SaroltaTeller",
     "J_Terezia",
@@ -27616,6 +28455,14 @@
     "X151",
     "X152",
     "X153",
+    "X160",
+    "X161",
+    "X162",
+    "X163",
+    "X164",
+    "X165",
+    "X166",
+    "X167",
     "X31",
     "X32",
     "X34",
@@ -27656,11 +28503,11 @@
    "subtitle": "",
    "paragraphs": [
     "This book rests on paper and on people, and it tries to keep them distinct. The papers now include the Hőgyész civil registers: George Justus's birth entry of 14 August 1913 (entry no. 94), his parents' marriage entry of 3 November 1912 (entry no. 34), the Pécs birth entry of József (1918, no. 124), the Kecskemét death entry of Rafael Friedenthal (1913, no. 1028), the Kecskemét marriage entry of Ignác Friedenthal (1902, no. 344), the Budapest death entries of Adolfine Rubin Taubmann (1927, no. 90) and Benedek Goitein (1921, no. 1202), and the Budapest marriage entry of Ferenc Jusztus (1940, no. 1644). They sit beside the 1950 census sheet for the Justus household at 2827 30th Ave W, Seattle, read on the original NARA image, and George's 1995 obituary in *The News Tribune* of Tacoma. The earlier chapters add certificates from the Washington State Digital Archives, the original 1950 census sheet for the David Morton household at 18317 Sorrento, Montana state and county death and marriage records, English birth and marriage indexes and London parish registers, passenger lists from 1907, 1921 and 1948, Ontario's 1932 Windsor marriage index, David Morton's 1926 naturalization declaration, JRI-Poland indexes, Riksarkivet's DDSS Swedish register, the Statutes at Large, a state senate resolution, University of Michigan records, a 1949 Detroit church booklet, a Waterloo directory, architectural and funeral-home obituaries, Find a Grave memorials, and the family's MuchLoved memorial. The people include the sons and daughters who filled out Yad Vashem Pages of Testimony — among them János Justus, who recorded his parents Lajos and Friderica in São Paulo in 1984 — the family members who sat for Quinn Hancock's 2018 documentary, and Quinn's own account of the Goldstein surname. No DNA test was used, no living relative was interviewed for this edition beyond the family's own memories, and nothing here was purchased.",
-    "The strongest documents are civil and official: a marriage entry written by a clerk at the time, a census sheet read from the original image, a statute printed by the government. Handwriting is a source of error. The Hungarian registers are in clerk's cursive, and the first pass through the Hőgyész images misread the 1913 birth as entry 45 and the marriage as 1911 entry 84; the original images show entry 94 and entry 34, and the correction is printed at the top of the Hungary research report. The 1948 New York arrival rests on index rows for “Magdalena,” “Marta” and a probable “Georges” Justus — no manifest, ship or date has been read, and the book says so. Yad Vashem's Pages of Testimony are different again: they are sworn family testimony; they prove what a relative knew and chose to report, not what a clerk recorded. They gave the family Lajos's and Friderica's names, and also “Mor and Regina” where the 1912 marriage entry and later records say Mor/Móricz and Nina; the contemporaneous record is preferred, and the testimony is not erased. The same rule applies to dates: 20 September and 3 May 1889 come from the marriage entry and the family book, while 12 September and 1 May come from the Pages of Testimony and the FamilySearch tree. Family trees on FamilySearch, Geni, or WikiTree, and compiled family books such as the Online-OFB Hőgyész, are finding aids; some of the pre-1725 Quebec generations rest on a single secondary source citing PRDH and are offered as leads for the original parish and notarial records. The 2018 documentary, *Madeleine Justus: Conflict and Compromise During the Holocaust*, won first place at the Howard County regional History Day competition and preserved family memory that appears nowhere else. Its auto-generated transcript is imperfect; this book quotes it sparingly and corrects obvious mishearings, such as \"Aradia\" for Oradea. The 2026 Fredi follow-up rests on a different kind of evidence: official state-archive indices, a Swedish family-tree page, periodical OCR and search snippets, not yet original images. The São Paulo Delegacia de Estrangeiros index (APESP) lists Alfred Schonberger, son of Eugen Schonberger and Hanna Berger, with an R.E. issued in 1953; the Rio de Janeiro immigration-card index lists an Alfred Schönberger born 31 March 1920 at Orada, Romania, arriving in 1953; the Descoperă index lists a “Schonberger Jeno” marriage in 1914 and a “Schonberger Gabriella” birth on 18 April 1918; and the Geni/MyHeritage tree that names Klara Koller and Emeric was read only in snippets. The card images and register pages are unread, and the typed indices give no parents or bride. They prove what the index says; they do not yet prove Fredi = Alfredo or that Alfredo was Jenő and Janka's son. What would prove it is the APESP R.E. card image for id 3273460, the 1953 Belém marriage record, or the Oradea birth entry of 31 March 1920 naming Jenő and Janka.",
+    "The strongest documents are civil and official: a marriage entry written by a clerk at the time, a census sheet read from the original image, a statute printed by the government. Handwriting is a source of error. The Hungarian registers are in clerk's cursive, and the first pass through the Hőgyész images misread the 1913 birth as entry 45 and the marriage as 1911 entry 84; the original images show entry 94 and entry 34, and the correction is printed at the top of the Hungary research report. The 1948 New York arrival rests on index rows for “Magdalena,” “Marta” and a probable “Georges” Justus — no manifest, ship or date has been read, and the book says so. Yad Vashem's Pages of Testimony are different again: they are sworn family testimony; they prove what a relative knew and chose to report, not what a clerk recorded. They gave the family Lajos's and Friderica's names, and also “Mor and Regina” where the 1912 marriage entry and later records say Mor/Móricz and Nina; the contemporaneous record is preferred, and the testimony is not erased. The same rule applies to dates: 20 September and 3 May 1889 come from the marriage entry and the family book, while 12 September and 1 May come from the Pages of Testimony and the FamilySearch tree. Family trees on FamilySearch, Geni, or WikiTree, and compiled family books such as the Online-OFB Hőgyész, are finding aids; some of the pre-1725 Quebec generations rest on a single secondary source citing PRDH and are offered as leads for the original parish and notarial records. The 2018 documentary, *Madeleine Justus: Conflict and Compromise During the Holocaust*, won first place at the Howard County regional History Day competition and preserved family memory that appears nowhere else. Its auto-generated transcript is imperfect; this book quotes it sparingly and corrects obvious mishearings, such as \"Aradia\" for Oradea. The 2026 Fredi follow-up began with official state-archive indices, a Swedish family-tree page, periodical OCR and search snippets; the Europe pass-2 follow-up then downloaded and read three Oradea register images. The 1914 marriage entry 141, the 1916 Magdolna birth entry 431 and the 1918 Gabriella birth entry 385 all name the same couple: Schönberger Jenő, born 18 May 1891 to Sámuel Schönberger and Johanna Bleier, a shop assistant, and Berger Hani, born 1890 to Salamon Berger and Regina Leitmann. The index row for the 1914 marriage had shown only the groom’s name and had suggested this might be “our Jenő’s” marriage to Janka; reading the image corrected that inference, and the 1916 and 1918 entries name Hani (not Janka) as the mother. The earlier separation of a second, b. 1891 Jenő with wife Hanni née Berger from Madeleine’s father is therefore no longer supported: he is probably Madeleine’s and Fredi’s father if Hani is the Janka/Johanna of the testimony and the 1961 Rio card, but that equation is probable, not proved. Other things remain index-only or unread: the APESP Delegacia index (X132) and the Rio de Janeiro immigration-card index (X147) for Alfred Schonberger; the 1920 Oradea birth register BH-F-00032-01509-00062, catalogued but not digitised and absent from the online index; Madeleine’s own birth entry for 2 October 1916, which has not been found (the only 1916 Magdolna entry is the infant born 2 September 1916 to Jenő and Hani, with an indexed death on 26 November 1916 whose image is unread); and the death-index image for Samuel Schönberger (30 October 1916). The Geni/MyHeritage tree naming Klara Koller and Emeric was read only in snippets, and Yad Vashem 17492892 is researcher-submitted testimony that Jenő died at Wille on 9 February 1945. The indices prove what they record; the read register images establish the 1914 marriage and the 1916 and 1918 births, while Hani = Janka, Madeleine’s own birth, and Fredi’s parentage remain to be proved.",
     "Some open questions, kept visible:",
-    "- Which ship brought George, Madeleine and Marta to New York in 1948, and is the index row for “Georges Justus” his? The index rows are found; the manifest, his naturalization record and the original Social Security application remain to be read.\n- Will a São Paulo civil record or an immigration card name Janos Justus as the son of Lajos and Friderika, proving the link to Roberto Justus? For now it is probable only.\n- Do the 1889 Hőgyész and Mucsi birth registers give 20 September or 12 September for Lajos, and 3 May or 1 May for Friderika? And will a record name Verona Goitein explicitly as a daughter of Hermann Goitein and Sarolta Teller?\n- What became of Lajos's brothers Armin, Adolf, Salamon and Miksa, and of his sister Etel's family? The Hőgyész family book says only “deceased.” Who were the parents of Móricz Justus and Nina Guthmann?\n- Who was Mr. Krausz, and when did the marriage to Madeleine begin and end? Was she married to George in 1936, as his obituary says, or later?\n- Klara Koller née Schönberger and Emeric Schönberger are named only in a user-generated Geni/MyHeritage family tree; are they the “Schönberger Imre” and “Schönberger Ella” of the Oradea Yizkor list? No record yet names their parents.\n- Will the APESP R.E. card image for Alfred Schonberger (id 3273460), the 1953 Belém marriage record, or the 1920 Oradea birth entry name Jenő and Janka as his parents and prove Fredi = Alfredo? And when and where did Fredi die, and where is he buried? His three living children (born 1956–1959) are not named in this archive.\n- Can a Nova Scotia baptism or other record name John A. Hancock as a son of Thomas Tyley Hancock and Maria Catherine Salsman, and explain why his Montana records said Boston? His death, burial and his parents' probable identity are documented; the parent link is medium-high.\n- How did Clara Ahnfeldt acquire the surname Ahnfeldt, and was the Riseberga Clara Elise born in 1876 really her? The identification is probable, not proved; Carl Ahnfeldt has not been found in Swedish records.\n- Was Sarah Ann Burgess's father William Henry Burgess, William Dawe Burgess, or a third form? And what was the family's 1901 Mile End street address?\n- Will a record name Hannah Jakubowicz and Abraham Jakubowitz as siblings, making David and Goldie first cousins? The shared father's and mother's names and the Hebrew stones make it probable only.\n- Which Goldstein or Birenholc relatives remained in Poland and were murdered in the Holocaust? No victim is yet matched; the Częstochowa candidate clusters are unlinked leads only.\n- What was Goldie's exact birthplace? Toronto, 9 March 1910 is on her stone, but the 1940 and 1950 censuses say Michigan and no Ontario birth record was found.\n- Is Mary Catherine Marshall a daughter of Christian Marshall and Catherine Mackin? The case is strong but not closed.\n- Who was the father of Henry Nunnold (1841–1896), and how does he connect to the Nunnolds of Hornbach?",
-    "Warnings about look-alikes. There was another György Justus born at Hőgyész in the same year — on 9 February 1913, son of Jakob Jonathan Justus and Theresia Kohn — and he must not be fused with George Robert Justus (born 14 August 1913, son of Lajos); the Hőgyész family book lists them separately. The Hőgyész Jusztusz and Friedenthal families who appear in Yad Vashem's database are unlinked leads except where a record names a parent: the Rachel, Imre Yaakov, Mária, Judit, Sándor, Jenő, Béla, Bella and Győző Viktor Jusztusz records, and the Margit and Agnes Friedenthal records, are recorded in the research notes and are not presented as proved relatives. Likewise, there was another Jenő Schönberger in Oradea, married to Hanni née Berger, with a daughter Magda born in 1918; their records are not this family's. The Fredi trail has its own same-name people: the São Paulo foreigner index's single Israeli Alfred Schonberger (id 3272994, R.E. 1955, parents Sigmund and Irene) and the Rio card Alfred Schonberger born 20 February 1930 at Novi Sad, arriving 1954, with parents Sigmund and Irene, are not our Alfred; the only Schonberger in the APESP Hospedaria index is Albert Schönberger, a Catholic born about 1881 who arrived in 1920; and a 1989 USHMM oral history with an Alfred Schonberger gives no birth data. Living São Paulo professionals “Alfredo Schonberger” and “Alfredo Schonberger Junior”, and an STF pension case naming an Alfredo Schonberger (2010), are unlinked same-name traces, not proved family. The Yizkor “Schönberger Imre” and “Schönberger Ella” remain unlinked candidates: if they were Jenő and Janka's children the sibling set would be five, but no record names their parents, and they are not merged with the Geni names Klara and Emeric. The Częstochowa Birenholc and Moshe Aaron Goldstein families are unlinked candidates, not proved relatives. From here the work is straightforward: census pages, city directories, passenger manifests, the Oradea civil registers for 1916 and 1937, Hungarian Jewish birth registers, Polish and Swedish parish records, and the memories of the surviving family. This is a living archive. If you know a missing name, a photograph with the people named on the back, a date, or a story someone told you, add it. The next edition will be better for it.",
-    "*Sources & notes:* `research/editorial_brief.md`; dossiers and addenda in `research/justus/` (`dossier.md`, `hungary_followup.md`, `hungary_followup_findings.json`, `america_followup.md`, `america_followup_findings.json`), `research/hancock2/` (`dossier.md`, `clara_addendum.md`, `followup_dec25.md`, `followup_findings.json`, `lipscombe_followup.md`, `lipscombe_followup_findings.json`), `research/hancock/`, `research/schonberger/`, `research/morton/` (`dossier.md`, `goldstein_addendum.md`, `followup_dec25.md`, `followup_findings.json`), `research/boyer/`, and `research/deep-ancestry/`; `research/lipscombe_notes.md`; `research/docs_manifest.json`; `research/assets_manifest.json`. Fredi / Alfredo follow-up: `research/schonberger/fredi_brazil_followup.md`, `fredi_brazil_followup_findings.json`, `fredi_europe_followup.md`, `fredi_europe_followup_findings.json`; APESP Delegacia and Hospedaria indices; Ancestry Rio de Janeiro immigration-card index; Segerstedt genealogy pages; SNB Boletim 50, 53, 54 and 80; Descoperă/Hungarian Records index; Oradea Yizkor and Yad Vashem Yizkor entries; Gidó & Sólyom 1946 survey; USHMM oral-history catalogue."
+    "- Which ship brought George, Madeleine and Marta to New York in 1948, and is the index row for “Georges Justus” his? The index rows are found; the manifest, his naturalization record and the original Social Security application remain to be read.\n- Will a São Paulo civil record or an immigration card name Janos Justus as the son of Lajos and Friderika, proving the link to Roberto Justus? For now it is probable only.\n- Do the 1889 Hőgyész and Mucsi birth registers give 20 September or 12 September for Lajos, and 3 May or 1 May for Friderika? And will a record name Verona Goitein explicitly as a daughter of Hermann Goitein and Sarolta Teller?\n- What became of Lajos's brothers Armin, Adolf, Salamon and Miksa, and of his sister Etel's family? The Hőgyész family book says only “deceased.” Who were the parents of Móricz Justus and Nina Guthmann?\n- Who was Mr. Krausz, and when did the marriage to Madeleine begin and end? Was she married to George in 1936, as his obituary says, or later?\n- Is Hani/Hanni Berger of the Oradea civil registers (b. c. 1890, daughter of Salamon Berger and Regina Leitmann) the same woman as the Janka of Gabriella's Page of Testimony and the Yizkor list and the Johanna of Madeleine's 1961 Rio card? If so, Jenő Schönberger b. 18 May 1891 is Madeleine's and Fredi's father.\n- Where is Madeleine's own birth record for the family date 2 October 1916? The only 1916 Magdolna in the online Oradea registers is Jenő and Hani's daughter born 2 September 1916 (entry 431), with an indexed death on 26 November 1916 whose image is unread; no second Magdolna/Madeleine entry was found.\n- Will the 1920 Oradea birth register BH-F-00032-01509-00062 (catalogued, not digitised) or the 1916–1921 index 00098 name Alfred/Alfréd as son of Jenő and Hani/Janka? Does the 1920 entry, the APESP card image (id 3273460) or the 1953 Belém marriage record prove Fredi = Alfredo? And when and where did Fredi die, and where is he buried? His three living children (born 1956–1959) are not named in this archive.\n- Klara Koller née Schönberger and Emeric Schönberger are named only in the Geni/MyHeritage tree; are they the Yizkor “Schönberger Imre” and “Schönberger Ella”? A “Schonberger Klara” birth index row of 6 January 1915 exists (parents unread) and may be the tree's Klara; the 1912 Karolina, 1917 Pal and 1917 Fridolin rows are unassigned, and Pal cannot be Hani's child. No record names Imre or Ella's parents.\n- Can a Nova Scotia baptism or other record name John A. Hancock as a son of Thomas Tyley Hancock and Maria Catherine Salsman, and explain why his Montana records said Boston? His death, burial and his parents' probable identity are documented; the parent link is medium-high.\n- How did Clara Ahnfeldt acquire the surname Ahnfeldt, and was the Riseberga Clara Elise born in 1876 really her? The identification is probable, not proved; Carl Ahnfeldt has not been found in Swedish records.\n- Was Sarah Ann Burgess's father William Henry Burgess, William Dawe Burgess, or a third form? And what was the family's 1901 Mile End street address?\n- Will a record name Hannah Jakubowicz and Abraham Jakubowitz as siblings, making David and Goldie first cousins? The shared father's and mother's names and the Hebrew stones make it probable only.\n- Which Goldstein or Birenholc relatives remained in Poland and were murdered in the Holocaust? No victim is yet matched; the Częstochowa candidate clusters are unlinked leads only.\n- What was Goldie's exact birthplace? Toronto, 9 March 1910 is on her stone, but the 1940 and 1950 censuses say Michigan and no Ontario birth record was found.\n- Is Mary Catherine Marshall a daughter of Christian Marshall and Catherine Mackin? The case is strong but not closed.\n- Who was the father of Henry Nunnold (1841–1896), and how does he connect to the Nunnolds of Hornbach?",
+    "Warnings about look-alikes. There was another György Justus born at Hőgyész in the same year — on 9 February 1913, son of Jakob Jonathan Justus and Theresia Kohn — and he must not be fused with George Robert Justus (born 14 August 1913, son of Lajos); the Hőgyész family book lists them separately. The Hőgyész Jusztusz and Friedenthal families who appear in Yad Vashem's database are unlinked leads except where a record names a parent: the Rachel, Imre Yaakov, Mária, Judit, Sándor, Jenő, Béla, Bella and Győző Viktor Jusztusz records, and the Margit and Agnes Friedenthal records, are recorded in the research notes and are not presented as proved relatives. The earlier separation of a second Jenő Schönberger (b. 18 May 1891, wife Hani/Hanni née Berger) from Madeleine's father is no longer supported: the Oradea register images read in Europe pass 2 name Jenő b. 1891 (Sámuel Schönberger and Johanna Bleier) and Hani Berger (Salamon Berger and Regina Leitmann) as the couple married in 1914 and as parents of Magdolna (1916) and Gabriella (1918). This Jenő is probably Madeleine's and Fredi's father if Hani is the Janka/Johanna of the testimony and the 1961 Rio card; the equation is probable, not directly proved. The 1912 Karolina, 1915 Klara, 1917 Pal and 1917 Fridolin index rows are unassigned; Pal cannot be Hani's child, and none is merged. Other Oradea Schönberger households remain unlinked. The Fredi trail has its own same-name people: the São Paulo foreigner index's single Israeli Alfred Schonberger (id 3272994, R.E. 1955, parents Sigmund and Irene) and the Rio card Alfred Schonberger born 20 February 1930 at Novi Sad, arriving 1954, with parents Sigmund and Irene, are not our Alfred; the only Schonberger in the APESP Hospedaria index is Albert Schönberger, a Catholic born about 1881 who arrived in 1920; and a 1989 USHMM oral history with an Alfred Schonberger gives no birth data. Living São Paulo professionals “Alfredo Schonberger” and “Alfredo Schonberger Junior”, and an STF pension case naming an Alfredo Schonberger (2010), are unlinked same-name traces, not proved family. The Yizkor “Schönberger Imre” and “Schönberger Ella” remain unlinked candidates: if they were Jenő and Janka's children the sibling set would be five, but no record names their parents, and they are not merged with the Geni names Klara and Emeric. The Częstochowa Birenholc and Moshe Aaron Goldstein families are unlinked candidates, not proved relatives. From here the work is straightforward: census pages, city directories, passenger manifests, the non-digitised 1920 Oradea birth register, the 1916 death images, Madeleine's birth record, Hungarian Jewish birth registers, Polish and Swedish parish records, and the memories of the surviving family. This is a living archive. If you know a missing name, a photograph with the people named on the back, a date, or a story someone told you, add it. The next edition will be better for it.",
+    "*Sources & notes:* `research/editorial_brief.md`; dossiers and addenda in `research/justus/` (`dossier.md`, `hungary_followup.md`, `hungary_followup_findings.json`, `america_followup.md`, `america_followup_findings.json`), `research/hancock2/` (`dossier.md`, `clara_addendum.md`, `followup_dec25.md`, `followup_findings.json`, `lipscombe_followup.md`, `lipscombe_followup_findings.json`), `research/hancock/`, `research/schonberger/`, `research/morton/` (`dossier.md`, `goldstein_addendum.md`, `followup_dec25.md`, `followup_findings.json`), `research/boyer/`, and `research/deep-ancestry/`; `research/lipscombe_notes.md`; `research/docs_manifest.json`; `research/assets_manifest.json`. Fredi / Alfredo follow-up: `research/schonberger/fredi_brazil_followup.md`, `fredi_brazil_followup_findings.json`, `fredi_europe_followup.md`, `fredi_europe_followup_findings.json`; APESP Delegacia and Hospedaria indices; Ancestry Rio de Janeiro immigration-card index; Segerstedt genealogy pages; SNB Boletim 50, 53, 54 and 80; Descoperă/Hungarian Records index; Oradea Yizkor and Yad Vashem Yizkor entries; Gidó & Sólyom 1946 survey; USHMM oral-history catalogue. Europe pass-2 register readings: Oradea marriage entry 141 (X160), Gabriella birth entry 385 (X161), Magdolna birth entry 431 (X162), death index rows (X163), sibling index rows (X164), 1920 register status (X165), Yad Vashem 17492892 (X166), 1940–1952 transit check (X167); `research/schonberger/fredi_europe_pass2.md`, `fredi_europe_pass2_findings.json`."
    ],
    "image": "assets/photos/quinn_documentary_thumbnail.jpg",
    "caption": "Quinn Hancock’s 2018 National History Day documentary. YouTube.",
@@ -27681,14 +28528,19 @@
     "J_Janka",
     "J_Janos",
     "J_Jeno",
+    "J_JohannaBleier",
     "J_Klara",
     "J_Lajos",
     "J_Madeleine",
+    "J_Magdolna",
     "J_Marta",
     "J_Peter",
     "J_Rafael",
+    "J_ReginaLeitmann",
     "J_Robert",
     "J_Roberto",
+    "J_SalamonBerger",
+    "J_Samuel",
     "J_Verona",
     "M_Abraham",
     "M_David",
@@ -27748,6 +28600,14 @@
     "X153",
     "X154",
     "X155",
+    "X160",
+    "X161",
+    "X162",
+    "X163",
+    "X164",
+    "X165",
+    "X166",
+    "X167",
     "X22",
     "X25",
     "X31",

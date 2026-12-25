@@ -1,0 +1,123 @@
+{
+  "project": "Fredi / Alfredo Schonberger (Oradea) - pass 2: Europe/registers",
+  "researched_on": "2026-12-25",
+  "scope": "Public sources only; no purchases, logins, captcha bypass, or living-person contact. Only new files under research/schonberger/fredi_europe_pass2.md, fredi_europe_pass2_findings.json and research/schonberger/evidence_fredi_europe_pass2/ were written in this pass.",
+  "bottom_line": [
+    "GOAL 1 (Alfred/Alfréd b. 31 Mar 1920 birth record): NOT FOUND AS AN INDEX ENTRY AND NOT READABLE ONLINE. The register that would contain it, Oradea births BH-F-00032-01509-00062 (1919.10.10-1920.08.14, Descopera cid 9919014, 300 pages), has NO online PDF/media on Descopera. The following 1920 book (00063, cid 9919015), the 1921-1924 birth books (00087-00090) and the alphabetical birth index 1916-1921 (00098, cid 15534171) also have 0 online files. No Alfred/Alfréd/Alfredo/Fredi/Frigyes entry exists in any online index or Hungarian Records query. The original entry must be ordered from SJAN Bihor / viewed at the archive (or found on FamilySearch with a login).",
+    "GOAL 2 (read located pages): ALL THREE PAGES WERE READ after completing large PDF downloads. (1) The 29 Mar 1914 marriage (book 00033 p.169, entry 141) is NOT a Jeno-Janka marriage: groom is Jeno Schonberger born 18 May 1891 in Nagyvarad to Samuel Schonberger and Johanna Bleier; bride is Hani Berger born 1890, parents Salamon Berger and Regina Leitmann. (2) The 18 Apr 1918 birth (book 00060 p.270, entry 385) is Gabriella, daughter of Schonberger Jeno (age 26) and Berger Hani (age 27?), Nagyvarad, Szacsvay u. 10 - the mother reads Hani, NOT Janka. (3) The 2 Sep 1916 birth (book 00059 p.240, entry 431) is Magdolna, daughter of Schonberger Jeno (age 25) and Berger Hani (age 26), Nagyvarad, Templomter 13 - also the same couple.",
+    "IMPLICATION: the 1914 marriage, the 1916 Magdolna birth and the 1918 Gabriella birth all belong to one couple: Jeno Schonberger (b. 18 May 1891, parents Samuel Schonberger & Johanna Bleier) and Hani (Hanni) Berger (b. 1890, parents Salamon Berger & Regina Leitmann). This is the man the prior dossier called the 'other Jeno' (Yad Vashem 17492892, wife Hanni née Berger). The civil register does NOT support a separate Jeno+Janka couple for Gabriella. Hani may be the same woman later called Janka (Yizkor/PoT) and Johanna (Madeleine's 1961 Rio card); that is unresolved but now plausible. Madeleine's own birth (2 Oct 1916 per family/Rio card) was not found in the online 1915-1919 birth indexes, and conflicts with the 2 Sep 1916 Magdolna birth if Hani is her mother.",
+    "GOAL 3 (siblings/1916): online indexes 1912-1919 contain Oradea births of Karolina (1912), Klara (1915), Magdolna (1916), Pal (1917), Fridolin (1917, locality '-') and Gabriella (1918); no entry for Emeric/Imre, Ella, Fredi/Alfred/Alfréd, and no second Magdolna/Madeleine. The 1916 Magdolna entry is the daughter of Jeno & Hani and is probably the infant whose death is indexed on 26 Nov 1916 (death image not read).",
+    "GOAL 4 (1940-1952): no quick trace of Alfred Schonberger b. 1920 Oradea in pre-1953 emigration/transit sources; Arolsen index via Hungarian Records has no Alfred; no relevant hit in web searches. Still undocumented."
+  ],
+  "page_readings": [
+    {
+      "id": "P2-E1",
+      "record": "Oradea civil marriage register 1913-1914, book BH-F-00032-01509-00033, register page 169, entry (Folyó szám) 141",
+      "image": "BH-FD-00032-01509-00033_0171.TIFF; PDF reg_00033_part04.pdf page 5",
+      "date": "1914-03-29",
+      "place": "Nagyvarad (Oradea)",
+      "groom": {"name": "Schonberger Jeno", "occupation": "kereskedősegéd (shop assistant)", "religion": "izr. (Jewish)", "birth": "18 May 1891, Nagyvarad", "parents": ["Schonberger Samuel", "Bleier Johanna"]},
+      "bride": {"name": "Berger Hani", "occupation": "varrónő (seamstress)", "religion": "izr.", "birth": "1890 (month/day partly legible: ... 4.)", "residence": "Nagyvarad, Romer u. 5", "parents": ["Berger Salamon", "Leitmann Regina"]},
+      "confidence": "high for the names/dates as read; minor uncertainty on the bride's birth month/day and witness names",
+      "crops": ["marriage_p005_p005.png", "marriage_entry141_crop_p005.png", "marriage_entry141_bride_p005.png"],
+      "significance": "Proves the 29 Mar 1914 'Schonberger Jeno' marriage is the 1891-born Jeno with parents Samuel Schonberger and Johanna Bleier, marrying Hani Berger - i.e. the prior dossier's 'other Jeno' and wife Hanni. Not a Jeno + Janka marriage."
+    },
+    {
+      "id": "P2-E2",
+      "record": "Oradea civil birth register 1916-1918, book BH-F-00032-01509-00060, register page 270, entry 385",
+      "image": "BH-FD-00032-01509-00060_0342.TIFF; PDF reg_00060_part07.pdf page 17",
+      "registration_date": "1918, April (day looks 29; not critical)",
+      "birth_date": "1918-04-18",
+      "child": {"name": "Gabriella", "sex": "leány (girl)", "religion": "izr."},
+      "father": {"name": "Schonberger Jeno", "occupation": "kereskedősegéd (shop assistant)", "religion": "izr.", "age": 26},
+      "mother": {"name": "Berger Hani", "religion": "izr.", "age": "27 (second digit has a descender; father's 26 is clear; 27 fits Hani age 26 in Sep 1916)"},
+      "residence": "Nagyvarad, Szacsvay u. 10",
+      "later_note": "Romanian annotation: 'Înscrisă din oficiu la 29 Aprilie 1945. Actul de moarte No. 1132 din 2 Septembrie 1945 ... 13 Decembrie 1945' - an ex officio 1945 registration citing death act no. 1132 of 2 Sep 1945.",
+      "confidence": "high for child, date, father; high that mother's name is written Hani (not Janka); age digit slight uncertainty",
+      "crops": ["gabriella_birth_p017.png", "gabriella_entry385_full_p017.png", "gabriella_entry385_note_p017.png", "gabriella_mother_name_p017.png", "gabriella_parents_zoom_p017.png", "gabriella_address_zoom_p017.png"],
+      "significance": "Civil record for Gabriella names father Jeno and mother Hani Berger. This is the same couple as the 1914 marriage and the 1916 Magdolna birth. The Yad Vashem Page of Testimony says mother Janka; the discrepancy is unresolved (possible alternate name or different person)."
+    },
+    {
+      "id": "P2-E3",
+      "record": "Oradea civil birth register 1915-1916, book BH-F-00032-01509-00059, register page 240, entry 431",
+      "image": "BH-FD-00032-01509-00059_0309.TIFF; PDF reg_00059_part05.pdf page 34",
+      "registration_date": "1916-10-03",
+      "birth_date": "1916-09-02",
+      "child": {"name": "Magdolna", "sex": "leány (girl)", "religion": "izr."},
+      "father": {"name": "Schonberger Jeno", "occupation": "kereskedősegéd (shop assistant)", "religion": "izr.", "age": 25},
+      "mother": {"name": "Berger Hani", "religion": "izr.", "age": 26},
+      "residence": "Nagyvarad, Templomter 13",
+      "confidence": "high for names/ages/dates as read",
+      "crops": ["magdolna_p034_035_p034.png", "magdolna_entry431_full_p034.png", "magdolna_address2_p034.png", "magdolna_mother_600_p034.png"],
+      "significance": "This is not a child of a separate Jeno+Janka couple. It belongs to Jeno b. 1891 & Hani Berger. The index also has Magdolna Schonberger death on 26 Nov 1916 (book 00072 p.234, image 00072_0236.TIFF) - image not read; likely this infant but unconfirmed. Therefore this Magdolna is probably not Madeleine (family date 2 Oct 1916)."
+    }
+  ],
+  "goal_1_alfred_birth": {
+    "status": "not found / not readable online",
+    "index_rows_found_for_Alfred_1919_1924": [],
+    "reason": "The register containing births of 31 Mar 1920 is BH-F-00032-01509-00062 (Oradea - născuți, 1919.10.10-1920.08.14, Descopera cid 9919014, 300 pages, no online PDF/media). The next 1920 book 00063 (1920.08.14-1920.12.31, cid 9919015, 110 pages) and the 1916-1921 alphabetical birth index 00098 (cid 15534171) also have no online media. 1921-1924 books 00087-00090 also have 0 online files.",
+    "hungarian_records_queries": [
+      {"query": "Schönberger + Nagyvárad (all)", "result": "45 entries: 44 Romania civil registers + 1 Arolsen (Sara born Auspitz, 1910, Arolsen 1.1.41.2/4631714). No Alfred/Alfréd/Alfredo/Fredi."},
+      {"query": "Schonberger + Nagyvárad (no diacritic)", "result": "same 45 entries; no Alfred."},
+      {"query": "Schoenberger + Nagyvárad (similar)", "result": "1 entry, Arolsen only: Sara born Auspitz 1910; no Alfred."},
+      {"query": "Schönberger + Nagyvárad, given Alfréd / Alfred / Alfredo / Fredi / Frigyes", "result": "No entry for each."},
+      {"query": "Schönberger all towns, given Alfréd / Alfred / Alfredo / Fredi (similar)", "result": "No entry for each. Given Frigyes: 1 unrelated Arolsen entry — SCHÖNBERGER Frigyesné, born 1902, survivor list 1945-1946, 3.1.1.3/78775514 (a woman, wife of a Frigyes; not Alfred)."},
+      {"query": "Schönberger + Nagyvárad, born about 1920 (+/-2 years)", "result": "3 entries: Gabriella birth 1918-04-18; Mayer death 1918-05-04; Irma death 1919-03-05. No Alfred; no 1920 birth entries at all."},
+      {"query": "Schönberger + Nagyvárad, given Klara / Emeric / Imre / Ella / Magdolna / Fridolin", "result": "Klara: 1 birth 1915-01-06 (book 00058 p.166). Emeric: none. Imre: none. Ella: none. Magdolna: 2 (birth 1916-09-02 book 00059; death 1916-11-26 book 00072 p.234). Fridolin: none in the Nagyvárad list (IDX has a Fridolin birth 1917-03-20 with locality '-')."}
+    ],
+    "alternate_sources_checked": [
+      "Descopera cota pages: cid 9919014, 9919015, 15534160, 15534161, 15534162, 15534163, 15534171 — zero /api/media/file links each (no PDFs/IDX).",
+      "FamilySearch catalogue 1452460 and record search redirect logged-out Chrome to ident.familysearch.org login; not accessed; film/DGS not identified logged out.",
+      "Hungarian Records index (built on Descopera typed name index) has no Alfred because the 1920 books are not digitised/indexed.",
+      "Brief web searches found no other free index or hosted copy of the Oradea 1920 birth register."
+    ]
+  },
+  "goal_3_sibling_births": {
+    "index_rows": [
+      {"name": "Schonberger Karolina", "event": "Birth", "date": "1912-03-24", "book": "BH-F-00032-01509-00015", "page": "137", "image": "BH-FD-00032-01509-00015_0176.TIFF", "cid": "9746998", "source": "IDX 00015 p.51 + Hungarian Records; image not read"},
+      {"name": "Schonberger Klara", "event": "Birth", "date": "1915-01-06", "book": "BH-F-00032-01509-00058", "page": "166", "image": "BH-FD-00032-01509-00058_0206.TIFF", "cid": "9919010", "source": "IDX 00058 + Hungarian Records; image not read"},
+      {"name": "Schonberger Magdolna", "event": "Birth", "date": "1916-09-02", "book": "BH-F-00032-01509-00059", "page": "-", "image": "BH-FD-00032-01509-00059_0309.TIFF", "cid": "9919011", "source": "IDX 00059 + image read (entry 431); parents Jeno & Hani; DOB 2 Sep 1916"},
+      {"name": "Schonberger Pal", "event": "Birth", "date": "1917-01-21", "book": "BH-F-00032-01509-00060", "page": "27", "image": "BH-FD-00032-01509-00060_0036.TIFF", "cid": "9919012", "source": "IDX 00060 p.10 + Hungarian Records; image not read"},
+      {"name": "Schonberger Fridolin", "event": "Birth", "date": "1917-03-20", "book": "BH-F-00032-01509-00060", "page": "56", "image": "BH-FD-00032-01509-00060_0073.TIFF", "cid": "9919012", "source": "IDX 00060 p.20; locality '-' (not in Nagyvarad-filtered HR list); image not read"},
+      {"name": "Schonberger Gabriella", "event": "Birth", "date": "1918-04-18", "book": "BH-F-00032-01509-00060", "page": "270", "image": "BH-FD-00032-01509-00060_0342.TIFF", "cid": "9919012", "source": "IDX 00060 p.99 + image read (entry 385); parents Jeno & Hani"},
+      {"name": "Schonberger Magdolna", "event": "Death", "date": "1916-11-26", "book": "BH-F-00032-01509-00072", "page": "234", "image": "BH-FD-00032-01509-00072_0236.TIFF", "cid": "9919030", "source": "IDX 00072 p.88 + Hungarian Records; image not read"},
+      {"name": "Schonberger Samuel", "event": "Death", "date": "1916-10-30", "book": "BH-F-00032-01509-00072", "page": "207", "image": "BH-FD-00032-01509-00072_0209.TIFF", "cid": "9919030", "source": "IDX 00072 p.78; image not read"}
+    ],
+    "negatives": ["No Emeric/Imre, Ella, Fredi, Alfred, Alfredo or Alfréd entry in any online index (1912-1919 books).", "No second Magdolna/Madeleine birth entry in the online 1915-1919 IDX books.", "No Schonberger birth in book 00061 IDX (1918-06-25 to 1919-10-10)."]
+  },
+  "new_interpretation": {
+    "one_couple_for_three_records": "Jeno Schonberger (b. 18 May 1891, Nagyvarad; parents Samuel Schonberger and Johanna Bleier; shop assistant) married Hani Berger (b. 1890; parents Salamon Berger and Regina Leitmann) at Nagyvarad on 29 Mar 1914. Their civil-record children: Magdolna b. 2 Sep 1916 (registered 3 Oct 1916), Gabriella b. 18 Apr 1918. Father's ages 25 (1916) and 26 (1918) fit the 1891-born Jeno.",
+    "conflict_with_prior_dossier": "Prior dossier treated our Jeno (wife Janka née Berger; father of Gabriella per Yad Vashem PoT 3916937) as a different man from the b. 1891 Jeno (wife Hanni née Berger; Yad Vashem 17492892). The civil register images now show the 1914 marriage, 1916 Magdolna and 1918 Gabriella all belong to the b. 1891 Jeno and his wife Hani. Either Hani = Janka (alternate names for the same woman; cf. 'Johanna' on Madeleine's 1961 Rio card) or the civil-record Gabriella is another child and our Gabriella's birth record is elsewhere. This is unresolved but the prior two-Jeno separation is no longer supported by these records.",
+    "madeleine_open": "Madeleine/Magda (b. 2 Oct 1916 per family and 1961 Rio card; parents Eugene & Johanna) has no birth entry in the online Oradea birth indexes 1915-1919. She cannot be the 2 Sep 1916 Magdolna if the latter died on 26 Nov 1916, and one mother could not bear both on 2 Sep and 2 Oct 1916. Either the 1916 Magdolna is a different child, the family date for Madeleine is off, the death index refers to another Magdolna, or there is another family/mother. Needs death-record image and Madeleine's actual birth record."
+  },
+  "goal_4_pre1953": {
+    "status": "negative / nothing quick found",
+    "searched": ["Web searches for Alfred/Alfréd/Alfredo Schonberger + displaced person/DP camp/refugee/1946-1952/Brazil", "Hungarian Records Arolsen index (all towns) for Alfred/Alfréd/Alfredo/Fredi/Frigyes", "Arolsen CM/1 and emigration files pages (context only; not name-searchable here)"],
+    "result": "No pre-1953 transit/emigration record for Alfred b. 1920 Oradea. Arolsen CM/1 Care & Maintenance files (DE ITS 3.2.1, 1947-1952) and Arolsen emigration nominal rolls to Brazil (3.1.3.2) remain unsearched; direct Arolsen site search was not usable in pass 1."
+  },
+  "access_details": {
+    "descopera_media": "Only whole-register PDFs (~91-104 MB each) + small _IDX.pdf; no per-page image endpoint; no Accept-Ranges; HTTP Range ignored (HTTP 200 full file); ~40-57 KB/s per connection, parallel connections each got similar speed.",
+    "downloads": "All three needed PDF parts were eventually downloaded completely in parallel (files reg_00033_part04.pdf 103,653,816 bytes; reg_00059_part05.pdf 103,660,173 bytes; reg_00060_part07.pdf 95,500,425 bytes). Earlier attempts were terminated by tool timeouts and restarted from zero (no resume support).",
+    "familysearch": "Redirects logged-out Chrome to ident.familysearch.org sign-in for search and catalog; no login attempted.",
+    "missing_online": "Oradea birth books 00062 (1919-1920), 00063 (1920), 00087-00090 (1921-1924) and alphabetical birth index 00098 (1916-1921) all have no media links on Descopera."
+  },
+  "evidence_files": {
+    "reports": ["research/schonberger/fredi_europe_pass2.md", "research/schonberger/fredi_europe_pass2_findings.json"],
+    "dir": "research/schonberger/evidence_fredi_europe_pass2/",
+    "key": ["page_readings_pass2.md", "access_notes_pass2.md", "oradea_birth_books_online_status.tsv", "oradea_children_parsed.tsv", "oradea_schonberger_birth_index_rows.tsv", "hungarianrecords_results_pass2.json", "hungarianrecords_pass2_summary.txt", "reg_00033_part04.pdf", "reg_00060_part07.pdf", "reg_00059_part05.pdf", "marriage_p005_p005.png", "gabriella_birth_p017.png", "magdolna_p034_035_p034.png", "descopera_births_00015_IDX.pdf", "descopera_births_00058_IDX.pdf", "descopera_births_00059_IDX.pdf", "descopera_births_00060_IDX.pdf", "descopera_births_00061_IDX.pdf", "descopera_deaths_00072_IDX.pdf", "descopera_marriages_00033_IDX.pdf"]
+  },
+  "next_steps": [
+    "Order from SJAN Bihor / Arhivele Naționale (email request; paid archive service, not used here): birth entry of Alfred/Alfréd Schonberger, born 31 Mar 1920, Oradea; cite register BH-F-00032-01509-00062 (1919.10.10-1920.08.14) and/or alphabetical index BH-F-00032-01509-00098 (1916-1921); parents expected Jeno Schonberger and Hani/Janka Berger. Also ask for the 1920 birth book 00063 only if the date falls later in error.",
+    "Check FamilySearch 'Hungary, Civil Registration, 1895-1980' (collection 1452460) with a free login: Bihar county / Nagyvarad births 1920 (Hungarian duplicate) may include the March 1920 entry.",
+    "Read the Magdolna death entry (book 00072 p.234, image 00072_0236.TIFF; point in part with mediaId 593864 or nearby) to see whether the 2 Sep 1916 infant died 26 Nov 1916 and who her parents are; this partly resolves the Madeleine date conflict.",
+    "Read Klara birth entry (book 00058 p.166, image 00058_0206.TIFF) to see whether parents are Jeno & Hani (first child) or another Schonberger family; likewise Pal b.1917-01-21 (00060 p.27, image _0036) and Fridolin (00060 p.56, image _0073).",
+    "Find a marriage record of a Jeno Schonberger to a Janka Berger other than 1914-03-29; check earlier/later marriage books and other towns. If none, treat Hani/Janka/Johanna as one woman and the b. 1891 Jeno as Madeleine's father, pending direct proof.",
+    "Resolve Yad Vashem 12611449 (Magda b. 1918, mother Hani née Berger): is she a separate daughter of Jeno & Hani, or an alias/indexing of Gabriella? No Schonberger birth was found in the 1918-1919 book 00061 IDX.",
+    "Search Madeleine's 2 Oct 1916 birth record outside the Schonberger index rows (wider spelling variants, other denominations/registers, nearby localities, or Hungarian Jewish community registers BH-F-00032-00087 births 1881-1950)."
+  ],
+  "corrections_to_pass1": [
+    "Pass 1 suggested the 1914-03-29 Oradea marriage 'Schonberger Jeno' might be our Jeno's marriage to Janka Berger; it is not. The image names the 1891-born Jeno (parents Samuel Schonberger and Johanna Bleier) and bride Hani Berger (parents Salamon Berger and Regina Leitmann).",
+    "Pass 1 asked whether Gabriella's 1918 birth record names parents Jeno and Janka; the image names father Jeno and mother Hani (Berger), ages 26 and 27-ish, with residence Nagyvarad, Szacsvay u. 10.",
+    "Pass 1 treated the 1916 Magdolna birth as ambiguous with Madeleine; the image shows parents Jeno and Hani, the same couple as the 1914 marriage and 1918 Gabriella; her birth date is written 2 Sep 1916 (registered 3 Oct 1916)."
+  ]
+}

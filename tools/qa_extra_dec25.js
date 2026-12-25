@@ -15,8 +15,8 @@ const { chromium } = require('playwright');
 
   // stats on tree page (25 Dec Fredi / Alfredo integration)
   const treeText = await page.locator('body').innerText();
-  check(/PEOPLE\s+223/i.test(treeText), 'tree stats show 223 people');
-  check(/SOURCES\s+220/i.test(treeText), 'tree stats show 220 sources');
+  check(/PEOPLE\s+228/i.test(treeText), 'tree stats show 228 people');
+  check(/SOURCES\s+228/i.test(treeText), 'tree stats show 228 sources');
   check(/PLACES\s+28/i.test(treeText), 'tree stats show 28 places');
   check(/GENERATIONS\s+14/i.test(treeText), 'tree stats show 14 generations');
   await page.screenshot({ path: root + '/site/screenshots/final-tree.png' });
@@ -224,14 +224,16 @@ const { chromium } = require('playwright');
   check(/Sociedade Numismática/.test(t) && /2002/.test(t) && /2004/.test(t), 'Fredi drawer records probable SNB numismatic authorship');
   check(/Camexim/.test(t) && /63\.883\.748\/0001-08/.test(t) && /inapta/i.test(t) && /not a death record/i.test(t), 'Fredi drawer records Belém Camexim CNPJ and inapta-is-not-death caveat');
   check(/no Belém marriage record|No Belém marriage record/i.test(t), 'Fredi drawer notes Belém marriage/death records remain unfound');
+  check(/BH-F-00032-01509-00062/.test(t) && /not digitised/i.test(t) && /not proved/i.test(t), 'Fredi drawer notes 1920 birth register not digitised and keeps identity probable');
+  check(/Sámuel Schönberger/.test(t) && /Johanna Bleier/.test(t) && /Hani/.test(t), 'Fredi drawer carries probable grandparents Sámuel/Johanna and Hani/Janka');
   check(!/Krister|Curt Olof|Suzanne Margareta|1957-10-29/.test(t), 'Fredi drawer does not publish living children names or dates');
   await page.screenshot({ path: root + '/site/screenshots/final-drawer-fredi.png' });
   const fFam = page.getByRole('button', { name: /^Family/ }).first();
   if (await fFam.count()) {
     await fFam.click(); await page.waitForTimeout(700);
     t = await page.locator('body').innerText();
-    check(/Eivor Theresia Margareta Schönberger/.test(t) && /Klara Koller/.test(t) && /Emeric Schönberger/.test(t), 'Fredi Family tab lists Eivor, Klara and Emeric');
-    check(/Jenő \(Eugen\) Schonberger/.test(t) && /Janka \(Johanna\) Schonberger/.test(t), 'Fredi Family tab lists parents Jenő and Janka');
+    check(/Eivor Theresia Margareta Schönberger/.test(t) && /Klara Koller/.test(t) && /Emeric Schönberger/.test(t) && /Magdolna Schönberger/.test(t), 'Fredi Family tab lists Eivor, Klara, Emeric and Magdolna');
+    check(/Jenő \(Eugen\) Schonberger/.test(t) && /Janka \(Hani \/ Johanna\) Schonberger/.test(t), 'Fredi Family tab lists parents Jenő and Janka (Hani/Johanna)');
   }
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Eivor', { waitUntil: 'load' });
@@ -260,25 +262,46 @@ const { chromium } = require('playwright');
   await page.goto('file:///' + root + '/site/index.html#person=J_Jeno', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
-  check(/Jenő \(Eugen\) Schonberger/.test(t) && /Eugen Schonberger/.test(t) && /Hanna Berger/.test(t), 'Jenő drawer includes Eugen and APESP Eugen/Hanna forms');
-  check(/Eugene, Johanna/.test(t) && /29 March 1914/.test(t) && /candidate/i.test(t), 'Jenő drawer carries Eugene/Johanna and 1914 candidate-only marriage index');
-  check(/1891/.test(t) && /Hanni/.test(t), 'Jenő drawer keeps the 1891 namesake warning');
+  check(/Jenő \(Eugen\) Schonberger/.test(t) && /18 May 1891/.test(t) && /Sámuel Schönberger/.test(t) && /Johanna Bleier/.test(t), 'Jenő drawer shows 18 May 1891, parents Sámuel Schönberger and Johanna Bleier');
+  check(/29 March 1914/.test(t) && /entry 141/.test(t) && /Hani Berger/.test(t) && /kereskedősegéd/.test(t), 'Jenő drawer carries 1914 entry 141 and Hani Berger, shop assistant');
+  check(/9 February 1945/.test(t) && /Wille/.test(t) && /17492892/.test(t) && /not a civil death record/i.test(t), 'Jenő drawer carries Yad Vashem 17492892 death at Wille 9 Feb 1945 as testimony');
+  check(/Templomtér 13/.test(t) && /Szacsvay u\. 10/.test(t) && /Magdolna/.test(t), 'Jenő drawer carries 1916 Magdolna and 1918 Gabriella entries/addresses');
+  check(/probably the same/.test(t) || /probably Madeleine/.test(t) || /probably forms of the same woman/i.test(t), 'Jenő drawer states probable identification with Madeleine/Fredi');
+  check(!/must not be confused with a different Jenő/.test(t), 'Jenő drawer drops old other-Jenő warning');
   await page.goto('file:///' + root + '/site/index.html#person=J_Janka', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
-  check(/Janka \(Johanna\) Schonberger/.test(t) && /Hanna Berger/.test(t) && /diminutive/i.test(t), 'Janka drawer explains Janka/Johanna/Hanna name forms');
+  check(/Janka \(Hani \/ Johanna\) Schonberger/.test(t) && /Hani/.test(t) && /Hanni/.test(t) && /Johanna/.test(t), 'Janka drawer explains Hani/Hanni/Johanna/Janka name forms');
+  check(/c\. 1890/.test(t) && /Salamon Berger/.test(t) && /Regina Leitmann/.test(t) && /Rómer u\. 5/.test(t), 'Janka drawer shows c. 1890, parents Salamon Berger and Regina Leitmann');
+  check(/probably/.test(t) && /not directly proved/i.test(t) && /central open question/i.test(t), 'Janka drawer keeps Hani=Janka probable, not proved');
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Gabriella', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
-  check(/18 April 1918/.test(t) && /Descoperă/.test(t) && /not been read/.test(t), 'Gabriella drawer carries 18 April 1918 index date with image-not-read caveat');
-  check(/Yad Vashem/.test(t), 'Gabriella drawer keeps Yad Vashem year-only comparison');
+  check(/18 April 1918/.test(t) && /entry 385/.test(t) && /Szacsvay u\. 10/.test(t) && /Berger Hani/.test(t), 'Gabriella drawer carries birth entry 385, Hani Berger and Szacsvay u. 10');
+  check(/29 April 1945/.test(t) && /death act no\. 1132/.test(t) && /not itself the date of death/i.test(t), 'Gabriella drawer carries 1945 ex officio annotation caveat');
+  check(/Yad Vashem/.test(t) && /not janka/i.test(t), 'Gabriella drawer keeps Janka testimony and Hani-not-Janka distinction');
+  await page.screenshot({ path: root + '/site/screenshots/final-drawer-gabriella-pass2.png' });
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Madeleine', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
   check(/2062279/.test(t) && /1961/.test(t) && /5349839/.test(t), 'Madeleine drawer adds 1961 São Paulo R.E. and Rio card indices');
   check(/Eugene, Johanna/.test(t) && /visit/i.test(t) && /interpretation remains open/i.test(t), 'Madeleine drawer marks 1961 Brazil visit as likely but open');
+  check(/2 September 1916/.test(t) && /26 November 1916/.test(t) && /birth record/i.test(t) && /remains missing/i.test(t), 'Madeleine drawer carries 2 Sep 1916 Magdolna conflict and missing birth record');
+  check(/Hani\/Janka/.test(t) && /not directly proved/i.test(t), 'Madeleine drawer marks probable parents Jenő & Hani/Janka as not directly proved');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Magdolna', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Magdolna Schönberger/.test(t) && /2 September 1916/.test(t) && /26 November 1916/.test(t), 'Magdolna drawer shows 2 Sep 1916 birth and 26 Nov 1916 death index');
+  check(/entry 431/.test(t) && /Templomtér 13/.test(t) && /aged 25/.test(t) && /aged 26/.test(t), 'Magdolna drawer carries entry 431, Templomtér 13 and parents’ ages');
+  check(/not Madeleine/i.test(t) && /image has not been read|image unread|death image has not been read/i.test(t), 'Magdolna drawer separates her from Madeleine and flags unread death image');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Samuel', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Sámuel Schönberger/.test(t) && /30 October 1916/.test(t) && /lead/i.test(t) && /not merged/i.test(t), 'Sámuel drawer keeps 30 Oct 1916 death index as unmerged lead');
 
   // ---- New artifact viewers ----
   const artifactCases = [
@@ -296,6 +319,9 @@ const { chromium } = require('playwright');
     ['a_apesp_delegacia_alfred_madeleine', [/Alfred Schonberger/, /3273460/, /Eugen Schonberger/, /Hanna Berger/, /1809431/, /406252/, /Madeleine Joan Schonberger Justus/, /2062279/, /not a screenshot/i, /Emissão R\.E\./], 'APESP Delegacia index rendered rows (Alfred + Madeleine)'],
     ['a_segerstedt_alfredo_eivor', [/Alfredo Schönberger/, /1920-03-31/, /Eivor Theresia Margareta/, /2001-03-20/, /Vigda 1953/, /name and year withheld/, /redacted/i], 'Segerstedt genealogy capture (children redacted)'],
     ['a_camexim_cnpj_alfred_eivor', [/CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA/, /63\.883\.748\/0001-08/, /ALFRED SCHONBERGER/, /EIVOR TERESIA MARGARETA SCHONBERGER/, /20\/11\/1991/, /26\/01\/1996/, /INAPTA/, /06\/11\/2018/, /not a death record/i], 'Camexim CNPJ rendered table (Alfred + Eivor, Belém)'],
+    ['a_schonberger_marriage_1914_entry141', [/entry \(Folyó szám\) 141/, /Schönberger Jenő/, /kereskedősegéd/, /1891\. május 18/, /Schönberger Sámuel/, /Bleier Johanna/, /Berger Hani/, /varrónő/, /1890/, /Berger Salamon/, /Leitmann Regina/, /Rómer u\. 5/], 'Oradea marriage entry 141 (Jenő × Hani, 1914)'],
+    ['a_gabriella_birth_1918_entry385', [/entry \(Folyó szám\) 385/, /1918\. ápr\. 18/, /Gabriella/, /Schönberger Jenő/, /age 26/, /Berger Hani/, /age 27/, /Szacsvay u\. 10/, /29 Aprilie 1945/, /Actul de moarte No\. 1132/, /2 Septembrie 1945/], 'Oradea Gabriella birth entry 385 (1918)'],
+    ['a_magdolna_birth_1916_entry431', [/entry \(Folyó szám\) 431/, /1916\. okt\. 3/, /1916\. szept\. 2/, /Magdolna/, /Schönberger Jenő/, /age 25/, /Berger Hani/, /age 26/, /Templomtér 13/, /not Madeleine/i, /26 November 1916/], 'Oradea Magdolna birth entry 431 (1916)'],
   ];
   for (const [aid, res, label] of artifactCases) {
     await page.goto('file:///' + root + '/site/index.html#artifact=' + aid, { waitUntil: 'load' });
@@ -370,6 +396,10 @@ const { chromium } = require('playwright');
   check(/São Paulo foreigner registration card \(R\.E\.\) issued to Alfred Schonberger/.test(t), 'timeline contains the 1953 APESP R.E. event');
   check(/Eivor Theresia Margareta Schönberger is said to have died at Belém/.test(t), 'timeline contains the 2001 Eivor death event');
   check(/“Alfredo Schonberger” publishes a numismatic article/.test(t), 'timeline contains the 2002 SNB article event');
+  check(/Magdolna Schönberger is born at Oradea \(entry 431\)/.test(t), 'timeline contains the 1916 Magdolna birth event');
+  check(/Magdolna Schönberger death index entry, Oradea/.test(t), 'timeline contains the 1916 Magdolna death-index event');
+  check(/Jenő Schönberger is said to have died at Wille/.test(t), 'timeline contains the 1945 Jenő death at Wille event');
+  check(/Jenő Schönberger marries Hani Berger at Oradea \(entry 141\)/.test(t), 'timeline contains the corrected 1914 marriage event');
   await page.screenshot({ path: root + '/site/screenshots/final-timeline.png', fullPage: false });
 
   // Story chapters
@@ -386,7 +416,9 @@ const { chromium } = require('playwright');
   check(/28 February 1936/.test(t) && /family-supplied/i.test(t), 'story chapter 2 marks the 1936 marriage date family-supplied');
   check(/Madeleine Krausz/.test(t) && /5 July 1937/.test(t), 'story chapter 2 keeps the Krausz record and Marta’s 1937 birth');
   check(!/No record of Fredi/.test(t) && /Alfredo \(Alfred\) Schönberger/.test(t) && /Klara Koller/.test(t) && /Emeric/.test(t), 'story chapter 2 replaces the old Fredi claim with probable Alfredo, Klara and Emeric');
-  check(/18 April 1918/.test(t) && /register image has not been read/.test(t), 'story chapter 2 carries the 18 April 1918 index date with caveat');
+  check(/18 April 1918/.test(t) && /entry 385/.test(t) && /Magdolna/.test(t) && /Templomtér 13/.test(t) && /Szacsvay u\. 10/.test(t), 'story chapter 2 carries entry 385, Magdolna, Templomtér 13 and Szacsvay u. 10');
+  check(/entry 141/.test(t) && /Hani Berger/.test(t) && /Hani = Janka is not directly proved/.test(t) && /BH-F-00032-01509-00062/.test(t), 'story chapter 2 carries entry 141, Hani Berger, unproved equation and non-digitised 1920 register');
+  check(!/another Jenő Schönberger/.test(t) && !/their records are not this family/.test(t) && !/No record of Fredi/.test(t), 'story chapter 2 drops old two-Jenős / no-Fredi statements');
 
   await page.goto('file:///' + root + '/site/index.html#story/ch3', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
@@ -412,7 +444,9 @@ const { chromium } = require('playwright');
   check(/Fredi/.test(t) && /Alfredo Schönberger/.test(t) && /31 March 1920/.test(t) && /Eivor Theresia Margareta Nilsson/.test(t), 'story chapter 4 carries Fredi/Alfredo, 31 March 1920 and Eivor');
   check(/Eugen Schonberger/.test(t) && /Hanna Berger/.test(t) && /Belém/.test(t) && /1953/.test(t), 'story chapter 4 carries APESP parents and the 1953 Belém marriage');
   check(/Eugene, Johanna/.test(t) && /1961/.test(t) && /Sociedade Numismática/.test(t) && /Chevra Kadisha/.test(t), 'story chapter 4 carries 1961 Brazil records, numismatics and cemetery negative');
-  check(/probable, not proved/.test(t) && /three children born 1956–1959/.test(t), 'story chapter 4 labels identity probable-not-proved and withholds children details');
+  check(/not directly proved/.test(t) && /three children born 1956–1959/.test(t), 'story chapter 4 labels identity probable-not-proved and withholds children details');
+  check(/BH-F-00032-01509-00062/.test(t) && /Sámuel Schönberger/.test(t) && /Johanna Bleier/.test(t) && /Hani Berger/.test(t), 'story chapter 4 adds non-digitised 1920 register and probable parents Sámuel/Bleier and Hani');
+  check(/Hani = Janka is not directly proved/.test(t) && /29 March 1914/.test(t), 'story chapter 4 keeps 1914 marriage and Hani=Janka unproved');
   check(!/Krister|Curt Olof|Suzanne Margareta|1957-10-29/.test(t), 'story chapter 4 does not name Alfredo/Eivor’s living children');
   await page.screenshot({ path: root + '/site/screenshots/final-story-ch4.png' });
 
@@ -434,6 +468,8 @@ const { chromium } = require('playwright');
   check(/2827 30th Avenue W/.test(t) && /frozen-foods/.test(t), 'story chapter 7 carries the 1950 Seattle address and frozen foods');
   check(/Belém and São Paulo/.test(t) && /Eivor Nilsson at Belém in 1953/.test(t) && /1961/.test(t), 'story chapter 7 carries Belém, São Paulo and the 1961 visit');
   check(/Eugen Schonberger/.test(t) && /Hanna Berger/.test(t) && /three living children born 1956–1959/.test(t), 'story chapter 7 summarizes APESP parents and redacted children');
+  check(/entry 141/.test(t) && /Templomtér 13/.test(t) && /Szacsvay u\. 10/.test(t) && /Magdolna/.test(t), 'story chapter 7 Oradea paragraph carries entry 141, Templomtér 13, Szacsvay u. 10 and Magdolna');
+  check(/Wille/.test(t) && /9 February 1945/.test(t) && /Hani/.test(t) && /equation is unproved/.test(t), 'story chapter 7 carries Wille 1945 death and Hani/Janka caveat');
 
   await page.goto('file:///' + root + '/site/index.html#story/ch8', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
@@ -444,9 +480,11 @@ const { chromium } = require('playwright');
   check(/9 February 1913/.test(t), 'story chapter 8 warns about the same-name cousin György Justus');
   check(!/When did the Justus family land in New York/.test(t), 'story chapter 8 drops the resolved Justus arrival question');
   check(/probable only/.test(t) && /manifest/.test(t), 'story chapter 8 keeps the 1948 manifest and Roberto link open questions');
-  check(/What would prove it/.test(t) && /APESP R\.E\. card image for id 3273460/.test(t) && /Belém marriage record/.test(t), 'story chapter 8 names the proof documents for Fredi = Alfredo');
-  check(/card images and register pages are unread/.test(t) && /indices, a Swedish family-tree page/.test(t), 'story chapter 8 distinguishes indices from unread images');
-  check(/Klara Koller née Schönberger and Emeric Schönberger are named only/.test(t) && /Yizkor/.test(t), 'story chapter 8 narrows the sibling question to Klara/Emeric vs Yizkor');
+  check(/The 1914 marriage entry 141/.test(t) && /reading the image corrected that inference/.test(t) && /no longer supported/.test(t), 'story chapter 8 explains the register-image correction of the two-Jenős separation');
+  check(/downloaded and read three Oradea register images/.test(t) && /catalogued but not digitised/.test(t) && /read only in snippets/.test(t), 'story chapter 8 distinguishes read register images from indices/unread 1920 register/snippets');
+  check(/Is Hani\/Hanni Berger of the Oradea civil registers/.test(t) && /Where is Madeleine's own birth record/.test(t) && /BH-F-00032-01509-00062/.test(t), 'story chapter 8 opens questions on Hani=Janka, Madeleine’s birth and the 1920 register');
+  check(/Klara Koller née Schönberger and Emeric Schönberger are named only/.test(t) && /Yizkor/.test(t) && /6 January 1915/.test(t), 'story chapter 8 narrows the sibling question to Klara/Emeric vs Yizkor and notes 1915 index row');
+  check(!/another Jenő Schönberger in Oradea/.test(t) && !/their records are not this family/.test(t) && !/must not be confused with a different Jenő/.test(t), 'story chapter 8 drops the old other-Jenő warning');
   check(!/Who were Madeleine's other two siblings/.test(t) && !/Who were Madeleine’s other two siblings/.test(t), 'story chapter 8 drops the old unnamed-sibling question');
   check(/Alfred Schonberger \(id 3272994/.test(t) && /Novi Sad/.test(t) && /remain unlinked candidates/.test(t), 'story chapter 8 carries Fredi lookalike warnings and unlinked Yizkor Imre/Ella');
   check(/three living children \(born 1956–1959\) are not named in this archive/.test(t), 'story chapter 8 states living children are not named');
@@ -470,6 +508,14 @@ const { chromium } = require('playwright');
   check(/entry no\. 94/.test(t) && /3 November 1912/.test(t), 'Hőgyész place panel carries entry 94 and the 1912 marriage');
   check(/Auschwitz/.test(t) && /Kaposvár/.test(t) && /4,790/.test(t), 'Hőgyész place panel carries the 1944 deportation and 4,790 figure');
   await page.screenshot({ path: root + '/site/screenshots/final-place-hogyesz.png' });
+  await page.keyboard.press('Escape'); await page.waitForTimeout(300);
+
+  await page.goto('file:///' + root + '/site/index.html#places/place=oradea', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/29 March 1914/.test(t) && /entry 141/.test(t) && /Templomtér 13/.test(t) && /Szacsvay u\. 10/.test(t), 'Oradea place panel carries 1914 marriage, Templomtér 13 and Szacsvay u. 10');
+  check(/Magdolna/.test(t) && /9 February 1945/.test(t) && /Wille/.test(t) && /00062/.test(t), 'Oradea place panel carries Magdolna, Wille 1945 death and 1920 register note');
+  await page.screenshot({ path: root + '/site/screenshots/final-place-oradea-pass2.png' });
   await page.keyboard.press('Escape'); await page.waitForTimeout(300);
 
   await page.goto('file:///' + root + '/site/index.html#places/place=belem', { waitUntil: 'load' });
@@ -497,9 +543,9 @@ const { chromium } = require('playwright');
   await page.waitForTimeout(1500);
   await page.locator('#evidenceOpen').click(); await page.waitForTimeout(900);
   t = await page.locator('body').innerText();
-  check(/Sources/.test(t) && /\b220\b/.test(t), 'Sources panel shows 220 sources');
-  check(/APESP Delegacia index/.test(t) && /Segerstedt genealogy/.test(t), 'Sources panel lists new Fredi/APESP/Segerstedt sources');
-  check(/X155/.test(t) || /Same-name public traces in Brazil/.test(t), 'Sources panel includes the last new Fredi source');
+  check(/Sources/.test(t) && /\b228\b/.test(t), 'Sources panel shows 228 sources');
+  check(/APESP Delegacia index/.test(t) && /Segerstedt genealogy/.test(t) && /Oradea civil marriage register 1914, entry 141/.test(t), 'Sources panel lists Fredi/APESP/Segerstedt and the 1914 marriage source');
+  check(/X167/.test(t) || /Same-name public traces in Brazil/.test(t) || /pre-Brazil transit check/.test(t), 'Sources panel includes the latest Fredi sources');
   await page.keyboard.press('Escape'); await page.waitForTimeout(400);
 
   // book.html
@@ -518,6 +564,9 @@ const { chromium } = require('playwright');
   check(/APESP|Delegacia/.test(bt) && /Sociedade Numismática/.test(bt) && /Klara Koller/.test(bt) && /Emeric/.test(bt), 'book.html includes APESP, SNB, Klara and Emeric');
   check(!/No record of Fredi has been found/.test(bt) && !/Who were Madeleine's other two siblings/.test(bt), 'book.html drops superseded Fredi statements');
   check(!/Krister|Curt Olof|Suzanne Margareta|1957-10-29/.test(bt), 'book.html withholds Alfredo/Eivor living children details');
+  check(/entry 141/.test(bt) && /Berger Hani/.test(bt) && /Magdolna/.test(bt) && /Templomtér 13/.test(bt) && /Wille/.test(bt), 'book.html includes the Europe pass-2 register readings and corrected Jenő/Hani/Magdolna account');
+  check(/BH-F-00032-01509-00062/.test(bt) && /17492892/.test(bt) && /Hani = Janka is not directly proved/.test(bt), 'book.html includes 1920 register negative, YV 17492892 and Hani=Janka caveat');
+  check(!/their records are not this family/.test(bt) && !/must not be confused with a different Jenő/.test(bt) && !/another Jenő Schönberger in Oradea/.test(bt), 'book.html drops the old other-Jenő separation statements');
   check(berr.length === 0, 'book.html has zero console/page errors');
   await bp.close();
 
