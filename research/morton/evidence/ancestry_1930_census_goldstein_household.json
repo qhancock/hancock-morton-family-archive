@@ -1,0 +1,21 @@
+{
+  "captured": "2026-12-25",
+  "source": "Ancestry public search results API (unmasked fields from embedded result JSON)",
+  "note": "Public search-result rows only; record images/paywalled detail pages were not accessed.",
+  "queries": [
+    {
+      "collection": "6224 (1930 United States Federal Census)",
+      "effective_query": "name=_Goldstien + keyword=Detroit / name=Herman_Goldstein etc., filtered client-side",
+      "household_rows": [
+        {"record": "6224/12919403", "name": "Isadel Goldstien", "parent_or_spouse": "Anna", "home_in_1930": "Detroit, Wayne, Michigan", "birth_year": "abt 1872", "birthplace": "Poland", "relation": "Head"},
+        {"record": "6224/12919389", "name": "Anna Goldstien", "parent_or_spouse": "Isadel", "home_in_1930": "Detroit, Wayne, Michigan", "birth_year": "abt 1875", "birthplace": "Poland", "relation": "Wife"},
+        {"record": "6224/12919390", "name": "David Morton", "parent_or_spouse": "Isadel,Anna", "home_in_1930": "Detroit, Wayne, Michigan", "birth_year": "abt 1908", "birthplace": "Poland", "relation": "Son"},
+        {"record": "6224/12919405", "name": "Herman Goldstien", "parent_or_spouse": "Isadel,Anna", "home_in_1930": "Detroit, Wayne, Michigan", "birth_year": "abt 1910", "birthplace": "Poland", "relation": "Son"},
+        {"record": "6224/12919406", "name": "Rose Goldstien", "parent_or_spouse": "Isadel,Anna", "home_in_1930": "Detroit, Wayne, Michigan", "birth_year": "abt 1912", "birthplace": "Poland", "relation": "Daughter"},
+        {"record": "6224/12919416", "name": "Carol Goldstien", "parent_or_spouse": "Isadel,Anna", "home_in_1930": "Detroit, Wayne, Michigan", "birth_year": "abt 1917", "birthplace": "Poland", "relation": "Son"},
+        {"record": "6224/12919394", "name": "Morris Goldstien", "parent_or_spouse": "Isadel,Anna", "home_in_1930": "Detroit, Wayne, Michigan", "birth_year": "abt 1920", "birthplace": "Poland", "relation": "Son"}
+      ],
+      "notes": "Index spellings preserved. 'Isadel'/'Anna' are the index forms for Israel/Hannah; 'Carol' is Carl. David is already indexed as MORTON in 1930 while parents/siblings are GOLDSTIEN."
+    }
+  ]
+}

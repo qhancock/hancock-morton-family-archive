@@ -1,0 +1,352 @@
+﻿{
+  "project": "Justus / Schoenberger family research",
+  "researched_on": "2026-12-24",
+  "scope": "Public sources only; no living-person contact or record purchases. Only research/justus was modified.",
+  "confidence_guide": {
+    "high": "A named institutional record directly reports the fact or relationship; for a Page of Testimony this describes the testimony, not a contemporaneous civil record.",
+    "medium": "A reliable secondary or derivative source gives the fact, but its underlying record was not reviewed.",
+    "low": "A shared tree or unverified same-name match; a research lead only.",
+    "unresolved": "The reviewed evidence does not settle the question."
+  },
+  "facts": [
+    {
+      "id": "lajos_birth_and_parents",
+      "subject": "Lajos Justus",
+      "predicate": "born; reported parents",
+      "date": "1889-09-12",
+      "place": "Hőgyész, Hungary",
+      "reported_parents": ["Móricz Jusztusz", "Nina Guthmann"],
+      "confidence": "high for date/place; unresolved for parents",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://collections.yadvashem.org/en/names/1235279",
+          "quote": "Lajos Justus was born in Hőgyész, Hungary, 1889 to Mor and Regina.",
+          "limitation": "Yad Vashem Page of Testimony submitted by his son Janos. It gives parents Mor and Regina, which conflicts with the FamilySearch tree's Móricz Jusztusz and Nina Guthmann. Do not equate these names without more evidence."
+        },
+        {
+          "source_id": "S3",
+          "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/L1LP-74H",
+          "quote": "Lajos Justus was born on 12 September 1889, in Hőgyész, Simontornya járás, Tolna, Hungary as the son of Móricz Jusztusz and Nina Guthmann.",
+          "limitation": "Auto-generated text from a public shared tree. The profile lists civil-registration citations, but their contents were not independently reviewed."
+        }
+      ],
+      "notes": "The Yad Vashem record gives the exact date as 12/09/1889. The identity match is supported by birth year/place and the named wife; parent names still conflict."
+    },
+    {
+      "id": "lajos_friderica_family",
+      "subject": "Lajos Justus and Friderica Justus, née Fridenthal",
+      "predicate": "spouses; reported children",
+      "value": {
+        "wife_name_variants": ["Friderica Justus", "Frederika Friedenthal", "Fridenthal", "Fridental"],
+        "tree_listed_sons": ["George", "Ferenc", "Josef", "Janos"]
+      },
+      "confidence": "high for spouses and Janos as son per Yad testimony; low for all four tree-listed sons",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://collections.yadvashem.org/en/names/1235279",
+          "quote": "He was married to Friderica.",
+          "limitation": "Page of Testimony submitted by Janos Justus, identified as son."
+        },
+        {
+          "source_id": "S2",
+          "url": "https://collections.yadvashem.org/en/names/1724006",
+          "quote": "Friderica Justus nee Fridenthal was born in Mucsi, Hungary, 1889. She was married to Lajos.",
+          "limitation": "Page of Testimony submitted by Janos Justus, identified as son. Maiden-name variants are transcribed by Yad Vashem as Fridenthal and Fridental."
+        },
+        {
+          "source_id": "S3",
+          "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/L1LP-74H",
+          "quote": "He had at least 4 sons with Frederika Friedenthal.",
+          "limitation": "Public shared-tree summary. The profile lists George, Ferenc, Josef, and Janos; the child relationships have not all been independently verified."
+        }
+      ],
+      "notes": "Frederika/Friedenthal in the tree is a strong likely name match to Friderica/Fridenthal in the Yad testimony, but spelling differences remain recorded."
+    },
+    {
+      "id": "lajos_shoah_fate",
+      "subject": "Lajos Justus",
+      "predicate": "murdered in the Shoah",
+      "date": "1944",
+      "place": "Auschwitz, Poland",
+      "confidence": "high for the testimony's report",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://collections.yadvashem.org/en/names/1235279",
+          "quote": "Lajos was murdered in the Shoah. Place of death: Auschwitz, Poland."
+        },
+        {
+          "source_id": "S5",
+          "url": "https://collections.yadvashem.org/en/names/9330971",
+          "quote": "Lajos Jusztusz was born, 1889. Lajos was murdered in the Shoah. Place of death: unknown, 1944.",
+          "limitation": "Separate monument-list entry confirms murder year but does not state death place or family details."
+        }
+      ],
+      "notes": "The Yad Vashem Page of Testimony lists son Janos Justus as submitter. The second entry is a separate memorial-list source."
+    },
+    {
+      "id": "friderica_shoah_fate",
+      "subject": "Friderica Justus, née Fridenthal",
+      "predicate": "murdered in the Shoah",
+      "deportation_year": "1944; exact death date not stated",
+      "place": "Auschwitz, Poland",
+      "birth_date_as_yadvashem": "01/05/1889",
+      "birth_place": "Mucsi, Hungary",
+      "confidence": "high for the testimony's report",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://collections.yadvashem.org/en/names/1724006",
+          "quote": "Friderica was murdered in the Shoah. Place of death: Auschwitz, Poland.",
+          "limitation": "Page of Testimony submitted by Janos Justus, identified as son. Date format transcribed as displayed; Yad Vashem also states 1889 birth year."
+        }
+      ]
+    },
+    {
+      "id": "george_parentage_lead",
+      "subject": "George Robert Justus",
+      "predicate": "possible son of Lajos Justus and Friderica Friedenthal",
+      "value": {
+        "birth_date": "1913-08-14",
+        "birth_place": "Hőgyész, Hungary",
+        "reported_death_date": "1995-08-30",
+        "reported_parents_in_derivative_transcript": ["Louis Justus", "Friderika Friedenthal"]
+      },
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "S6",
+          "url": "https://www.docomomo-wewa.org/architect/justus-george-r/",
+          "quote": "Born in Hogyesz, Hungary on August 14, 1913"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/L1LP-74H",
+          "quote": "George Justus", "identifier": "L1LP-WRB", "birthDate": "+1913-08-14", "deathDate": "+1995-08-30", "published": false,
+          "limitation": "Public tree lists George as Lajos's son, but George's profile is unpublished and the child relationship has no source exposed in the profile JSON."
+        },
+        {
+          "source_id": "S7",
+          "url": "https://sortedbyname.com/letter_f/friedenthal/index_2.html",
+          "quote": "FRIEDENTHAL, FRIDERIKA ... and LOUIS JUSTUS ... had a son, GEORGE R JUSTUS, also known as GEORGE ROBERT JUSTUS",
+          "limitation": "Derivative transcript cites an October 1949 SS-5 and index records; original SS-5 not reviewed."
+        }
+      ],
+      "notes": "Same birth date and place, Yad Vashem's separate account of Lajos and Friderica, and the SS-5-derived transcript support the proposed link. No original birth record for George was reviewed."
+    },
+    {
+      "id": "madeleine_birth",
+      "subject": "Madeleine J. Justus",
+      "predicate": "born",
+      "date": "1916-10-02",
+      "place_as_recorded": "Nagyvárad, Transylvania",
+      "modern_place": "Oradea, Bihor County, Romania",
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "S8",
+          "url": "https://www.legacy.com/us/obituaries/seattletimes/name/madeleine-justus-obituary?id=21065023",
+          "quote": "Madeleine J. Justus was born on October 2, 1916 in Transylvania in a town called Nagyvarad. ... Her birthplace is now known as Oradea, Romania."
+        }
+      ],
+      "notes": "The obituary also says she graduated from the University of Cluj in 1936. It does not identify her birth surname, parents, or siblings."
+    },
+    {
+      "id": "madeleine_birth_name_lead",
+      "subject": "Madeleine J. Justus",
+      "predicate": "possible_birth_name",
+      "value": "Magda Johana Schönberger",
+      "confidence": "low",
+      "evidence": [
+        {
+          "source_id": "S9",
+          "url": "https://www.geni.com/people/Magda-Justus/6000000007466071310",
+          "quote": "Magda Johana Justus (Schönberger)"
+        }
+      ],
+      "notes": "User-maintained tree only. No birth, marriage, or naturalization record verified. Madeleine's parents and siblings remain unknown."
+    },
+    {
+      "id": "magda_schonberger_possible_match",
+      "subject": "Magda Schönberger of Oradea",
+      "predicate": "possible_identity_match_to_madeleine",
+      "value": {
+        "birth_year_in_record": 1918,
+        "birth_place": "Oradea, Romania",
+        "mother": "Hani née Berger",
+        "source_description": "List of Jews who were deported from Romania; list prepared, 1945"
+      },
+      "confidence": "unresolved",
+      "evidence": [
+        {
+          "source_id": "S17",
+          "url": "https://collections.yadvashem.org/en/names/12611449",
+          "quote": "Magda Schönberger was born in Oradea, Romania, 1918 to Hani nee Berger.",
+          "limitation": "Record does not identify a husband or link this person to Madeleine. The 1918 birth year differs from the 1916 obituary date for Madeleine."
+        }
+      ],
+      "notes": "A name-and-place lead only. Do not identify this record as Madeleine or use it to assign her parents or wartime fate."
+    },
+    {
+      "id": "madeleine_marta_relationship",
+      "subject": "Madeleine Justus and Marta Justus Foldi",
+      "predicate": "mother and daughter",
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "S8",
+          "url": "https://www.legacy.com/us/obituaries/seattletimes/name/madeleine-justus-obituary?id=21065023",
+          "quote": "pregnant at the time with her daughter Marta"
+        },
+        {
+          "source_id": "S11",
+          "url": "https://bonneywatson.com/obituary/marta-justus-foldi/",
+          "quote": "She is survived by her mother Madeleine"
+        }
+      ]
+    },
+    {
+      "id": "marta_birth_and_emigration",
+      "subject": "Marta Justus Foldi",
+      "predicate": "born and emigrated",
+      "value": {
+        "birth_date": "1937-07-05",
+        "birth_place": "Oradea, Romania",
+        "emigration_year": 1948,
+        "reported_accompanying_parents": ["Madeleine Justus", "George Justus"],
+        "move_to_seattle": 1949,
+        "ship_and_departure_port": null
+      },
+      "confidence": "high for obituary report",
+      "evidence": [
+        {
+          "source_id": "S11",
+          "url": "https://bonneywatson.com/obituary/marta-justus-foldi/",
+          "quote": "Marta Justus Foldi was born July 5, 1937, in Oradea, Romania. She emigrated to the United States in 1948 with her parents Madeleine and George Justus."
+        },
+        {
+          "source_id": "S6",
+          "url": "https://www.docomomo-wewa.org/architect/justus-george-r/",
+          "quote": "As refugees, they arrived in New York in 1948"
+        }
+      ],
+      "notes": "No matching passenger manifest, vessel, departure port, or transit route located. Family relationship wording in an obituary does not establish biological paternity."
+    },
+    {
+      "id": "marta_biological_father",
+      "subject": "Marta Justus Foldi",
+      "predicate": "biological father",
+      "value": null,
+      "confidence": "unresolved",
+      "evidence": [
+        {
+          "source_id": "S8",
+          "url": "https://www.legacy.com/us/obituaries/seattletimes/name/madeleine-justus-obituary?id=21065023",
+          "quote": "pregnant at the time with her daughter Marta"
+        },
+        {
+          "source_id": "S11",
+          "url": "https://bonneywatson.com/obituary/marta-justus-foldi/",
+          "quote": "with her parents Madeleine and George Justus"
+        },
+        {
+          "source_id": "S12",
+          "url": "https://www.findagrave.com/memorial/173752386/madeleine-joan-justus",
+          "quote": "George R Justus ... (m. 1936)",
+          "limitation": "User-maintained family field; marriage year not verified by a certificate."
+        }
+      ],
+      "notes": "George is a plausible biological father, but no reviewed birth, adoption, or court record identifies Marta's father. Do not label George biological, adoptive, or stepfather as established fact."
+    },
+    {
+      "id": "marta_andrew_marriage",
+      "subject": "Marta Justus Hancock and Andrew Harry Foldi",
+      "predicate": "married",
+      "date_recorded": "1977-06-07",
+      "actual_marriage_date": null,
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "S14",
+          "url": "https://digitalarchives.wa.gov/Record/View/F09525CDC8BABA845BA38CD32A16E409",
+          "quote": "Groom's Name: FOLDI ANDREW HARRY; Bride's Name: HANCOCK MARTA JUSTUS; Recording Date: 06/07/1977"
+        },
+        {
+          "source_id": "S15",
+          "url": "https://www.nytimes.com/2007/12/01/arts/01foldi.html",
+          "quote": "he is survived by his wife, Marta"
+        }
+      ],
+      "notes": "Washington index leaves the actual marriage-date field blank. The New York Times identifies Christopher and Gregory Hancock as Andrew's stepsons."
+    },
+    {
+      "id": "oradea_name_variants",
+      "subject": "Oradea",
+      "predicate": "place-name variants",
+      "value": ["Oradea (Romanian)", "Nagyvárad (Hungarian)", "Großwardein (German)", "Groysvardeyn (Yiddish)"],
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "S16",
+          "url": "https://encyclopedia.yivo.org/article/1416",
+          "quote": "Oradea, Nagyvárad, Großwardein"
+        }
+      ],
+      "notes": "These names refer to the same city; the 1916 record's Nagyvárad is not a different birthplace from modern Oradea."
+    }
+  ],
+  "conflicts": [
+    {
+      "issue": "Lajos Justus's parents",
+      "accounts": [
+        {"source_id":"S1","names":["Mor","Regina"]},
+        {"source_id":"S3","names":["Móricz Jusztusz","Nina Guthmann"]}
+      ],
+      "status": "unresolved; do not merge names without a linking record"
+    },
+    {
+      "issue": "Frederika's maiden-name spelling",
+      "accounts": [
+        {"source_id":"S2","names":["Fridenthal","Fridental"]},
+        {"source_id":"S3","names":["Friedenthal"]}
+      ],
+      "status": "likely spelling/recording variants, but original civil record not reviewed"
+    },
+    {
+      "issue": "Marta's biological father",
+      "accounts": [
+        {"source_id":"S11","claim":"George is described as one of Marta's parents in an obituary"},
+        {"source_id":"S8","claim":"Madeleine is named as Marta's mother; father not identified"}
+      ],
+      "status": "unresolved; no direct paternity or adoption record found"
+    }
+  ],
+  "dead_ends_and_next_records": [
+    "FamilySearch's published tree JSON lists civil-registration citations for Lajos and Josef, but logged-out record pages did not expose transcribable details. These citations were not treated as verified civil-register proof.",
+    "No public 1948 passenger manifest, ship, departure port, or transit route was matched. NARA guide points to New York T715 passenger lists and M1417 Soundex index (1944-1948).",
+    "No reliable record found for Madeleine's parents or siblings, or a record proving her proposed Schönberger birth name. A Yad Vashem Magda Schönberger entry from Oradea gives a different birth year and is not linked to Madeleine.",
+    "No direct birth, adoption, or court record identified Marta's biological father.",
+    "Yad Vashem's family-specific testimony records identify Lajos and Friderica, not Madeleine or Marta; no relationship between Madeleine and the Oradea Schönberger records reviewed was established."
+  ],
+  "source_register": [
+    {"id":"S1","url":"https://collections.yadvashem.org/en/names/1235279","type":"Yad Vashem Page of Testimony; submitted by son Janos Justus"},
+    {"id":"S2","url":"https://collections.yadvashem.org/en/names/1724006","type":"Yad Vashem Page of Testimony; submitted by son Janos Justus"},
+    {"id":"S3","url":"https://ancestors.familysearch.org/en/L1LP-74H/lajos-justus-1889-1944","type":"FamilySearch collaborative tree profile and public JSON"},
+    {"id":"S4","url":"https://ancestors.familysearch.org/en/L1LP-WTM/josef-justus-1918-1976","type":"FamilySearch collaborative tree profile and public JSON"},
+    {"id":"S5","url":"https://collections.yadvashem.org/en/names/9330971","type":"Yad Vashem monument-list entry"},
+    {"id":"S6","url":"https://www.docomomo-wewa.org/architect/justus-george-r/","type":"Regional architectural biography"},
+    {"id":"S7","url":"https://sortedbyname.com/letter_f/friedenthal/index_2.html","type":"Derivative family-history transcript citing SS-5/index records"},
+    {"id":"S8","url":"https://www.legacy.com/us/obituaries/seattletimes/name/madeleine-justus-obituary?id=21065023","type":"Seattle Times family obituary"},
+    {"id":"S9","url":"https://www.geni.com/people/Magda-Justus/6000000007466071310","type":"User-maintained family tree"},
+    {"id":"S10","url":"https://www.jewishgen.org/yizkor/oradea/oradea390.html","type":"JewishGen Oradea Yizkor-book memorial list"},
+    {"id":"S11","url":"https://bonneywatson.com/obituary/marta-justus-foldi/","type":"Funeral-home obituary"},
+    {"id":"S12","url":"https://www.findagrave.com/memorial/173752386/madeleine-joan-justus","type":"User-maintained memorial and obituary transcription"},
+    {"id":"S13","url":"https://www.archives.gov/files/research/immigration/port/nyc-1897-1957.pdf","type":"NARA passenger-arrival records guide"},
+    {"id":"S14","url":"https://digitalarchives.wa.gov/Record/View/F09525CDC8BABA845BA38CD32A16E409","type":"Washington State Archives marriage index"},
+    {"id":"S15","url":"https://www.nytimes.com/2007/12/01/arts/01foldi.html","type":"New York Times obituary"},
+    {"id":"S16","url":"https://encyclopedia.yivo.org/article/1416","type":"YIVO city and history reference"},
+    {"id":"S17","url":"https://collections.yadvashem.org/en/names/12611449","type":"Yad Vashem 1945 deportation-list entry; identity match unresolved"}
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "meta": {
+    "line": "Boyer (paternal) / Nunnold (maternal) of Sharon Cecilia Boyer Morton",
+    "project": "HancockFamilyHistory",
+    "compiled": "2026-12-24",
+    "compiler": "Boyer-line genealogist agent session",
+    "confidenceScale": {
+      "HIGH": "direct record evidence (index/census/church record with ark or archive URL) or multiple independent sources in agreement",
+      "MEDIUM": "single detailed secondary source (e.g., one Find a Grave bio or one public FamilySearch tree profile), or family sources in agreement without the underlying record",
+      "LOW": "plausible inference, not yet documented"
+    },
+    "privacy": "No living people contacted; no purchases; no addresses/contact info recorded for living persons. Living siblings' details limited to names + spouses' given names from obituaries.",
+    "keySources": {
+      "findagrave": "https://www.findagrave.com",
+      "familySearchPublicAncestors": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/{PERSON_ID}",
+      "wikitree": "https://www.wikitree.com"
+    }
+  },
+  "persons": [
+    {
+      "id": "P1",
+      "name": "Sharon Cecilia Boyer Morton",
+      "birth": { "date": "1940-08-31", "place": "Toledo, Lucas County, Ohio, USA" },
+      "death": { "date": "2026-01-19", "place": "Toledo, Lucas County, Ohio, USA", "cause": "complications of a stroke suffered early December 2025" },
+      "parents": ["P2", "P3"],
+      "spouse": [{ "name": "Dr. Carl Bernard Morton", "marriage": { "date": "1966" } }],
+      "children": ["Joshua Morton", "Goldie Morton (m. Gregory Hancock)"],
+      "grandchildren": ["Quinn Hancock", "Tate Hancock"],
+      "education": ["St. Ursula Academy, Toledo", "nursing school, completed 1962"],
+      "residences": ["Toledo OH (1940-)", "Michigan (nurse)", "California (nurse)", "Honolulu HI (1966-2000s, 40+ years)", "Toledo OH (return)"],
+      "religion": "Roman Catholic (St. Ursula Academy)",
+      "siblingPosition": "eldest of ten",
+      "confidence": "HIGH",
+      "sources": [
+        { "url": "https://walkerfuneralhomes.com/obituaries/sharon-morton", "quote": "It is with heavy hearts that we announce the passing of Sharon Cecilia Morton (née Boyer) on January 19, 2026... The daughter of Paul and Mary Boyer and the eldest of ten children, Sharon was born and raised in Toledo, Ohio, and was a proud graduate of St. Ursula Academy. After completing nursing school in 1962, she worked as a nurse in Michigan and California before marrying Dr. Carl Morton in 1966.", "type": "obituary" },
+        { "url": "https://www.legacy.com/person/Sharon-Morton-(Boyer)-60488473", "quote": "It is with heavy hearts that we announce the passing of Sharon Cecilia Morton (née Boyer) on January 19, 2026.", "type": "obituaryIndex", "note": "direct fetch 403; text identical to Walker Funeral Homes" }
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "Paul J. Boyer",
+      "birth": { "date": "1910-05-02", "place": "Greencastle, Greencastle Township, Putnam County, Indiana, USA" },
+      "death": { "date": "1971-09-16", "place": "Toledo, Lucas County, Ohio, USA" },
+      "burial": { "place": "Calvary Cemetery, Toledo, Lucas County, Ohio, USA", "plot": "Section 47, Lot 217, Grave 1" },
+      "parents": ["P4", "P5"],
+      "spouse": [{ "id": "P3", "marriage": { "date": "1939-10-07", "place": "Lucas County, Ohio, USA" } }],
+      "children": ["Sharon Cecilia Boyer (1940)", "Michael J. Boyer (1943)", "Patricia Boyer", "Larry Boyer", "Mary Therese Boyer", "Christopher Boyer", "Mark Boyer", "Donald Boyer", "Kevin Boyer", "Martin Boyer"],
+      "residences": [
+        { "year": 1920, "place": "Muncie, Delaware County, Indiana (in father's household)" },
+        { "year": 1930, "place": "Toledo, Lucas County, Ohio" },
+        { "year": "1939-", "place": "Toledo (South End then West Toledo)" }
+      ],
+      "occupation": null,
+      "religion": "Roman Catholic",
+      "confidence": "HIGH",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/90459215/paul-j-boyer", "quote": "Birth 2 May 1910 ... Greencastle, Putnam County, Indiana ... Death 16 Sep 1971 (aged 61) ... Toledo, Lucas County, Ohio ... Plot Section 47, Lot 217, Grave 1 ... Spouse: Mary Catherine Nunnold Boyer 1916-2000 (m. 1939)", "type": "cemeteryMemorial" },
+        { "url": "https://ancestors.familysearch.org/en/PXHN-1KH/paul-j-boyer-1910-1971", "json": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/PXHN-1KH", "quote": "birthDate +1910-05-02 Greencastle ... Marriage 07 Oct 1939, Lucas, Ohio, to Mary C Nunnold ... Death 16 September 1971 Toledo ... Sources: 'Paul Boyer, Ohio, County Marriages, 1789-2016' ark:/61903/1:1:2QWB-TFP; 'Paul Boyer ... United States Census, 1920' ark:/61903/1:1:MFQR-FB6; 'Paul J Boyer, Ohio Death Index' ark:/61903/1:1:VKV8-Z59", "type": "familySearchPublicTree" },
+        { "url": "https://newcomertoledo.com/obituaries/michael-boyer", "quote": "He was born October 14, 1943 to Mary C. (Nunnold) and Paul J. Boyer.", "type": "obituaryOfSon" }
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "Mary Catherine Nunnold (Boyer)",
+      "birth": { "date": "1916-09-18", "place": null },
+      "death": { "date": "2001-08-05", "place": "Toledo, Lucas County, Ohio, USA (aged 84)" },
+      "burial": { "place": "Calvary Cemetery, Toledo, Lucas County, Ohio, USA", "plot": "Section 47, Lot 217, Grave 2" },
+      "parents": ["P6", "P7"],
+      "spouse": [{ "id": "P2", "marriage": { "date": "1939-10-07", "place": "Lucas County, Ohio, USA" } }],
+      "children": "same ten as P2",
+      "confidence": "MEDIUM-HIGH",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/5695501/mary-catherine-boyer", "quote": "Birth 18 Sep 1916 ... Death 5 Aug 2001 (aged 84) ... Plot Section 47, Lot 217, Grave 2 ... Parents: Henry B Nunnold 1870-1952, Mary Catherine Marshall Nunnold 1873-1961 ... Spouse: Paul J Boyer 1910-1971 (m. 1939) ... Sibling: Austin George Nunnold 1901-1986", "type": "cemeteryMemorial" },
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/PXHN-1KH", "quote": "spouse: Mary C Nunnold (GVR6-39W), 1916-09-18 - 2001-08-05, marriage 07 Oct 1939 Lucas Ohio", "type": "familySearchPublicTree" },
+        { "url": "https://newcomertoledo.com/obituaries/michael-boyer", "quote": "born October 14, 1943 to Mary C. (Nunnold) and Paul J. Boyer", "type": "obituaryOfSon" }
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "Charles Abner Boyer",
+      "birth": { "date": "1873-12-17", "place": "Vincennes, Knox County, Indiana, USA" },
+      "death": { "date": "1933-06-26", "place": "Toledo, Lucas County, Ohio, USA", "cause": "asthma and chronic myocarditis", "age": "59y 6m 9d" },
+      "burial": { "place": "Calvary Cemetery, Toledo, Ohio", "plot": "Section 1, Lot #189, Grave #3" },
+      "parents": ["P8", "P9"],
+      "spouse": [{ "id": "P5", "marriage": { "date": "1898-09-14", "place": "St. Francis Xavier Church, Vincennes, Knox County, Indiana" } }],
+      "children": ["Charles Lyle Boyer Sr (1899-1990)", "Ralph Michael Boyer (1901-1975)", "Mary Elizabeth Boyer Boyd (1903-1980)", "Cecelia Catherine Boyer (1906-1912)", "Eleanor C. Boyer Stanfa (1908-1974)", "Paul J. Boyer (1910-1971)", "Agnes Mary Boyer Stoiber (1912-1994)", "Rev. Gerald Francis Boyer (1916-1973; priest, Lansing MI diocese)"],
+      "occupation": "janitor at the parish school (Toledo)",
+      "addresses": ["Eastern Avenue, Toledo (1927)", "528 Eastern Avenue, Toledo (at death, 1933)"],
+      "orphaned": "placed 12 Oct 1875 in St. Vincent's Boys Orphanage ('Highland property'), Vincennes; still there in June 1880 census",
+      "residences": ["Vincennes IN (1873-~1905)", "Sullivan IN (1906)", "Greencastle IN (1910)", "Brazil, Clay Co. IN (1912)", "Muncie IN (1916-1920s)", "Toledo OH (by 1930)"],
+      "military": "WWI draft registration 1917, Delaware County, Indiana",
+      "religion": "Roman Catholic (St. Francis Xavier Vincennes; Immaculate Conception, Toledo South End)",
+      "confidence": "MEDIUM-HIGH",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/90463210/charles-abner-boyer", "quote": "Charles Abner Boyer was born Dec 17, 1873 in Vincennes Indiana. His parents were Charles Boyer and Frances Louise Rassicot Robineau. On Oct 12, 1875 he was placed in the St.Vincent's Boys Orphanage... He married Catherine Elizabeth Fogerty on Sept 14, 1898 in St Francis Xavier Church in Vincennes Indiana... In 1927 they were living on Eastern Ave in Toledo Ohio. Charles was a janitor at the parish school. Charles died on June 26, 1933 of asthma and chronic myocarditis... living at 528 Eastern Avenue.", "type": "cemeteryMemorial", "note": "bio by descendant Rita Boyer Haberman (1930-2020), Sharon's first cousin" },
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/K2DG-P31", "quote": "born +1873-12-17 Vincennes; died +1933-06-26 Toledo; parents Charles Boyer (G9WV-FW6) & Franciscum Louise Robineau (LH8L-B2L), parentMarriage 08 OCT 1872 Vincennes; children with full birth dates/places", "type": "familySearchPublicTree" },
+        { "url": "https://familysearch.org/ark:/61903/1:1:V2X5-T6V", "quote": "Charles A. Boyer, 'Indiana, Births and Christenings, 1773-1933' (record link)", "type": "recordIndexLink" }
+      ],
+      "conflicts": ["middle initial 'M' on death certificate per Find a Grave gravesite detail (vs 'Abner' in all family sources)"]
+    },
+    {
+      "id": "P5",
+      "name": "Catherine Elizabeth Fogerty (Boyer)",
+      "birth": { "date": "1873-04-23", "place": "Vincennes, Knox County, Indiana, USA" },
+      "death": { "date": "1952-06-10", "place": "Toledo, Lucas County, Ohio, USA" },
+      "burial": { "place": "Calvary Cemetery, Toledo, Ohio", "plot": "Section 1, Lot/Rng #189, Grave #4", "inscription": "MOTHER" },
+      "parents": ["P10", "P11"],
+      "spouse": [{ "id": "P4", "marriage": { "date": "1898-09-14", "place": "St. Francis Xavier Church, Vincennes" } }],
+      "siblings": ["Helen Fogerty (1871)", "John Fogety (1877)", "Anna Cecelia Fogerty Wilson (1879-1969)", "Mary 'Mayme' Fogerty (1882-1979)", "William Fogarty (1886)", "John Fogarty (1896)"],
+      "residences": ["Vincennes IN (1873-)", "various Indiana cities", "Toledo OH (by 1930)"],
+      "religion": "Roman Catholic (St. Francis Xavier parish, Vincennes; Immaculate Conception, Toledo South End)",
+      "confidence": "MEDIUM-HIGH",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/90464664/catherine-e-boyer", "quote": "Catherine Fogerty Boyer was born on April 23, 1873 in Vincennes, Knox County, Indiana to Michael J Fogerty and Elizabeth O'Connell Fogerty. Both her paternal and maternal grandparents were born in Ireland but her mother was born in Ohio and her father in Iowa. Her father had served in the U.S.Army during the Civil War... On September 14, 1898 at Saint Francis Xavier Church she married Charles Abner Boyer... Catherine died in June of 1952 shortly after her youngest child, Gerald Francis Boyer, was ordained a Catholic Priest for the Lansing Michigan Diocese.", "type": "cemeteryMemorial" },
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/9MC2-CRG", "quote": "parents Michael John Fogerty (+1842-01-18 - +1932-02-05) & Elizabeth O'Connell (+1849-12-01 - +1924-08-31), parentMarriage 16 Mar 1870 Vincennes; sources: 1880 census ark:/61903/1:1:MH9X-JLK; IN births ark:/61903/1:1:4KT6-DZT2; IN church marriages ark:/61903/1:1:XF3Y-548", "type": "familySearchPublicTree" }
+      ]
+    },
+    {
+      "id": "P6",
+      "name": "Henry B. Nunnold",
+      "birth": { "date": "1870", "place": "Rochester, Monroe County, New York, USA" },
+      "death": { "date": "1952-09-09", "place": "Lucas County, Ohio, USA (aged 81-82)" },
+      "burial": { "place": "Calvary Cemetery, Toledo, Ohio", "plot": "Section 1, Lot 160, S 1/2 of W 1/2" },
+      "parents": ["P12", "P13"],
+      "spouse": [{ "id": "P7", "marriage": { "date": "1900" } }],
+      "children": ["Austin George Nunnold (1901-1986)", "Mary Catherine Nunnold Boyer (1916-2001)", "possibly Harold W. Nunnold (1902-1982) - unproven"],
+      "siblings": ["Jacob Anthony Nunnold (1871-1945)", "John Anthony Nunnold (1873-1943)", "Mary Frances Nunnold Brown (1877-1941)", "Theresa Maria Nunnold (1879-1933)", "Joseph Jacob Nunnold (1881-1881)", "Charles Andrew Nunnold (1885-1960)"],
+      "confidence": "MEDIUM-HIGH",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/249870242/henry_b-nunnold", "quote": "Birth 1870 ... Rochester, Monroe County, New York ... Death 9 Sep 1952 (aged 81-82) ... Lucas County, Ohio ... Plot Section 1, Lot 160, S 1/2 of W 1/2 ... Parents: Henry Nunnold 1841-1896, Mary A. Schneider Nunnold 1848-1932 ... Spouse: Mary Catherine Marshall Nunnold 1873-1961 (m. 1900)", "type": "cemeteryMemorial" }
+      ]
+    },
+    {
+      "id": "P7",
+      "name": "Mary Catherine Marshall (Nunnold)",
+      "birth": { "date": "1873", "place": "Waterloo, Seneca County, New York, USA" },
+      "death": { "date": "1961-02-27", "place": "Toledo, Lucas County, Ohio, USA (aged 87-88)" },
+      "burial": { "place": "Calvary Cemetery, Toledo, Ohio", "plot": "Section 1, Lot 161, S 1/2 of W 1/2" },
+      "parents": ["P14", null],
+      "spouse": [{ "id": "P6", "marriage": { "date": "1900" } }],
+      "children": ["Austin George Nunnold", "Mary Catherine Nunnold Boyer"],
+      "confidence": "MEDIUM-HIGH",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/249870261/mary_catherine-nunnold", "quote": "Birth 1873 ... Waterloo, Seneca County, New York ... Death 27 Feb 1961 (aged 87-88) ... Plot Section 1, Lot 161, S 1/2 of W 1/2 ... Parents: Catherine Mackin Marshall 1838-1914 ... Spouse: Henry B Nunnold 1870-1952 (m. 1900)", "type": "cemeteryMemorial" }
+      ]
+    },
+    {
+      "id": "P8",
+      "name": "Charles Boyer",
+      "birth": { "date": "1831-10-30", "place": "Vincennes, Knox County, Indiana, USA", "christened": "1832-04-22, Vincennes" },
+      "death": { "date": "1887-09-15 (per family bio) / 1873-1880 (per FS estimate)", "place": "Vincennes, Knox County, Indiana, USA", "conflict": "C1" },
+      "parents": ["P15", "P16"],
+      "spouse": [{ "id": "P9", "marriage": { "date": "1872-10-08", "place": "St. Francis Xavier Church, Vincennes" } }],
+      "children": ["Charles Abner Boyer (1873-1933)"],
+      "siblings": ["Charles Boyer (1818-1857)", "Barbara Elizabeth Boyer (1823-1846)", "Marthe Boyer (1825-1867)", "Marcellin Boyer (b. 1828)", "Alexis Hilaire Boyer (1829-1871)", "John Baptist Boyer (1834-1867)", "Nancy Ursula Boyer (1836-1873)", "Francois Boyer (1838-1852)", "Angelique Boyer (1841-1843)"],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/184379751/charles-boyer", "quote": "Charles was born to Gabriel Boyer and Archange Mette' in 1832... Charles married Frances Louise Robineau Rassicot (Rassico) after the death of her first husband. They had one child Charles Abner Boyer... Charles died on September 15, 1887 shortly after taking his son out of the orphanage.", "type": "cemeteryMemorial" },
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/G9WV-FW6", "quote": "birth +1831-10-30 Vincennes; christening +1832-04-22 Vincennes; death +1873/+1880; parents Gabriel Boyer (93SV-P29) & Archangelis Mette (93SK-7MJ)", "type": "familySearchPublicTree" }
+      ]
+    },
+    {
+      "id": "P9",
+      "name": "Frances Louise Robineau (Rassicot) (Boyer)",
+      "birth": { "date": "c.1841-1843", "place": "Illinois, USA" },
+      "death": { "date": "1874-12-17", "place": "Vincennes, Knox County, Indiana, USA (presumed)" },
+      "parents": ["P17", "P18"],
+      "spouses": [
+        { "name": "Louis Rassicot", "marriage": { "date": "1857-08-17", "place": "St. Francis Xavier Church, Vincennes" } },
+        { "id": "P8", "marriage": { "date": "1872-10-08", "place": "St. Francis Xavier Church, Vincennes" } }
+      ],
+      "children": ["Mary Suzanne Rassicot (1858)", "John Baptiste Rassicot (1859)", "Frazina Rosina Rassicot (1861)", "Elizabeth Rassicot (1863-1863)", "Anna Marie Rassicot Flint (1866-1926)", "Sophia Ann Rassicot (1869)", "Ophelia Felicite Rassicot (1869)", "Charles Abner Boyer (1873-1933)"],
+      "note": "After her death the minor children were placed in orphanages: girls at St. Anne's, Terre Haute; Charles Abner at St. Vincent's ('Highlands'), Vincennes",
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/184379513/frances-louise-boyer", "quote": "Frances Louise Robineau Rassicot Boyer was born about 1843. Her parents were John Robineau/Robino and Felicite Lacoste Languedoc. She married Louis Rassicot in Saint Francis Xavier Church in Vincennes Knox County Indiana on August 17, 1857... Her husband Louis died in 1871 and she married Charles Boyer on October 8, 1872 in St Francis Xavier Church. she died at either the birth of her son, Charles Abner Boyer, in 1873 or shortly after.", "type": "cemeteryMemorial" },
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/K2DG-P31", "quote": "parent: Franciscum Louise Robineau (LH8L-B2L), lifespan 1841-1874, i.e. death +1874-12-17", "type": "familySearchPublicTree" }
+      ]
+    },
+    {
+      "id": "P10",
+      "name": "Michael John Fogerty",
+      "birth": { "date": "1842-01-18", "place": "Iowa (per family bio; then Iowa Territory)" },
+      "death": { "date": "1932-02-05", "place": "Vincennes, Knox County, Indiana, USA" },
+      "spouse": [{ "id": "P11", "marriage": { "date": "1870-03-16", "place": "Vincennes, Knox County, Indiana" } }],
+      "military": "U.S. Army, Civil War",
+      "note": "paternal grandparents born Ireland",
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/90464664/catherine-e-boyer", "quote": "Her father had served in the U.S.Army during the Civil War... her father in Iowa", "type": "cemeteryMemorialBioOfDaughter" },
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/9MC2-CRG", "quote": "parent: Michael John Fogerty (9N83-1VW) +1842-01-18 - +1932-02-05", "type": "familySearchPublicTree" }
+      ]
+    },
+    {
+      "id": "P11",
+      "name": "Elizabeth O'Connell (Fogerty)",
+      "birth": { "date": "1849-12-01", "place": "Ohio, USA" },
+      "death": { "date": "1924-08-31", "place": "Vincennes, Knox County, Indiana, USA" },
+      "spouse": [{ "id": "P10", "marriage": { "date": "1870-03-16", "place": "Vincennes" } }],
+      "note": "maternal grandparents born Ireland",
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/9MC2-CRG", "quote": "parent: Elizabeth O'Connell (GBWD-44H) +1849-12-01 - +1924-08-31", "type": "familySearchPublicTree" },
+        { "url": "https://www.findagrave.com/memorial/90464664/catherine-e-boyer", "quote": "to Michael J Fogerty and Elizabeth O'Connell Fogerty. Both her paternal and maternal grandparents were born in Ireland but her mother was born in Ohio", "type": "cemeteryMemorialBioOfDaughter" }
+      ]
+    },
+    {
+      "id": "P12",
+      "name": "Henry Nunnold",
+      "birth": { "date": "1841", "place": "Germany or Rochester NY (not documented)" },
+      "death": { "date": "1896-05-27", "place": "Rochester, Monroe County, New York, USA (aged 54-55)" },
+      "burial": { "place": "Holy Sepulchre Cemetery, Rochester, NY", "plot": "Sec.F, Alphabet Lot/Tier 98, Space 4N" },
+      "parents": ["Anna Maria Nunnold (1813-1896)", null],
+      "spouse": [{ "id": "P13", "marriage": {} }],
+      "children": "Henry B., Jacob Anthony, John Anthony, Mary Frances, Theresa Maria, Joseph Jacob (d. 1881 infancy), Charles Andrew",
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/172767959/henry-nunnold", "quote": "Birth 1841 ... Death 27 May 1896 (aged 54-55) ... Holy Sepulchre Cemetery, Rochester ... Parents: Anna Maria Nunnold 1813-1896 ... Spouse: Mary A. Schneider Nunnold 1848-1932", "type": "cemeteryMemorial" }
+      ]
+    },
+    {
+      "id": "P13",
+      "name": "Mary A. Schneider (Nunnold)",
+      "birth": { "date": "1848", "place": null },
+      "death": { "date": "1932", "place": null },
+      "spouse": [{ "id": "P12" }],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/172767959/henry-nunnold", "quote": "Spouse: Mary A. Schneider Nunnold 1848-1932", "type": "cemeteryMemorial" }
+      ]
+    },
+    {
+      "id": "P14",
+      "name": "Catherine Mackin (Marshall)",
+      "birth": { "date": "1838", "place": "Ireland" },
+      "death": { "date": "1914-05-23", "place": "Waterloo, Seneca County, New York, USA (aged 75-76)" },
+      "burial": { "place": "Saint Mary's Cemetery, Waterloo, Seneca County, New York" },
+      "parents": ["Mr. Mackin (given name unknown)", null],
+      "siblings": ["Bridget Mackin Maher (1830-1901)", "Ellen Mackin Buckner (b. 1840)", "John Mackin (b. 1850)"],
+      "spouse": [{ "name": "Mr. Marshall (not yet identified)" }],
+      "children": ["Mary Catherine Marshall Nunnold (1873-1961)"],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/174227420/catherine-marshall", "quote": "Birth 1838 ... Ireland ... Death 23 May 1914 ... Waterloo, Seneca County, New York ... Burial: Saint Mary's Cemetery, Waterloo ... Parents: Mackin ... Siblings: Bridget Mackin Maher 1830-1901, Ellen Mackin Buckner 1840-unknown, John Mackin 1850-unknown ... Children: Mary Catherine Marshall Nunnold", "type": "cemeteryMemorial" }
+      ]
+    },
+    {
+      "id": "P15",
+      "name": "Gabriel Boyer",
+      "birth": { "date": "1796-05-18", "place": "Vincennes Township, Knox County, Indiana (then Northwest Territory)", "christened": "1796-05-19, St. Francis Xavier, Vincennes" },
+      "death": { "date": "1841-11-30", "place": "Vincennes, Knox County, Indiana, USA" },
+      "parents": ["P19", "P20"],
+      "spouse": [{ "id": "P16", "marriage": { "date": "1824-02-26", "place": "Knox County, Indiana" } }],
+      "military": "War of 1812-era service, 1812, United States (record not yet obtained)",
+      "residences": [{ "year": 1830, "place": "Knox County, Indiana" }],
+      "confidence": "MEDIUM-HIGH",
+      "sources": [
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/93SV-P29", "quote": "born +1796-05-18 Vincennes Township; christened 19 May 1796; died +1841-11-30 Vincennes; parents Francois Boyer (K6HZ-K1R) & Barbe Catherine Seguin (93SL-YLM); parentMarriage 24 Apr 1792; 1812 MilitaryService; sources: 1830 census ark:/61903/1:1:XHPB-DNC; IN births ark:/61903/1:1:4KR2-VMT2; IN marriages ark:/61903/1:1:4123-T23Z", "type": "familySearchPublicTree" },
+        { "url": "https://www.findagrave.com/memorial/184379751/charles-boyer", "quote": "Charles was born to Gabriel Boyer and Archange Mette' in 1832.", "type": "cemeteryMemorialBioOfSon" }
+      ]
+    },
+    {
+      "id": "P16",
+      "name": "Archange Metay / Mette / Motteix / Mellaye",
+      "birth": { "date": "1803-02-03", "place": "Vincennes, Knox County, Indiana Territory", "christened": "1803-02-07, Vincennes" },
+      "death": { "date": "before 1851-03-12", "place": "Knox County, Indiana, USA" },
+      "parents": ["P21", "P22"],
+      "spouse": [{ "id": "P15", "marriage": { "date": "1824-02-26", "place": "Knox County, Indiana" } }],
+      "nameVariants": ["Archangelis Mette", "Archange Metay", "Archange Motteix", "Archange Mellaye"],
+      "confidence": "MEDIUM-HIGH",
+      "sources": [
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/93SK-7MJ", "quote": "birth +1803-02-03 Vincennes; christening +1803-02-07; parents Joseph Metay (9JMN-5GX, 1760-1809) & Marie Charlotte Lafeuillade (K285-878, 1769-1860); parentMarriage 24 Jul 1786 St. Francis Xavier, Vincennes; sources: 'Archange Metay, Indiana Births and Christenings' ark:/61903/1:1:V2XT-66M; 'Archange Motteix in entry for Marcelin Boyer' ark:/61903/1:1:4KR2-MB2M; 'Archange Mellaye in entry for Gabriell Boyer, Indiana Marriages' ark:/61903/1:1:4123-T2W2", "type": "familySearchPublicTree" }
+      ]
+    },
+    {
+      "id": "P17",
+      "name": "John Robineau / Robino",
+      "spouse": [{ "id": "P18" }],
+      "note": "Vincennes French-creole family; origins not yet documented",
+      "confidence": "LOW-MEDIUM",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/184379513/frances-louise-boyer", "quote": "Her parents were John Robineau/ Robino and Felicite Lacoste Languedoc.", "type": "cemeteryMemorialBioOfDaughter" }
+      ]
+    },
+    {
+      "id": "P18",
+      "name": "Felicite Lacoste (Languedoc?)",
+      "spouse": [{ "id": "P17" }],
+      "note": "'Languedoc' may be a second surname, dit-name, or prior marriage - unresolved",
+      "confidence": "LOW-MEDIUM",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/184379513/frances-louise-boyer", "quote": "Her parents were John Robineau/ Robino and Felicite Lacoste Languedoc.", "type": "cemeteryMemorialBioOfDaughter" }
+      ]
+    },
+    {
+      "id": "P19",
+      "name": "Francois Boyer",
+      "birth": { "date": "1766-03-02", "place": "Vincennes Township (then Province of Quebec)", "christened": "1766-03-03, St. Francis Xavier, Vincennes" },
+      "death": { "date": "1806", "place": "Vincennes, Knox County, Indiana, USA" },
+      "parents": ["P23", "P24"],
+      "spouse": [{ "id": "P20", "marriage": { "date": "1792-04-24", "place": "Vincennes" } }],
+      "nameVariant": "Boyee",
+      "children": ["child (1792-1793)", "Louis Boyee (1794)", "Gabriel (1796)", "child (1798)", "child (1800-1803)", "Alexis (1803)", "Barbe (1805)", "Marie (1806)"],
+      "confidence": "MEDIUM-HIGH",
+      "sources": [
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/K6HZ-K1R", "quote": "birth +1766-03-02 Vincennes Township; christening +1766-03-03 'Vincennes, Province of Quebec, British Colonial America'; alternateName 'Boyee'; parents Louis-Hector Boyer (K2DN-XGY) & Marie Anne Gauder (LTTL-LHF); parentMarriage 12 Jan 1758 'St. Francis Xavier Church, Poste Vincennes'; marriage 24 Apr 1792; death +1806; sources ark:/61903/1:1:4KR2-JBT2 (IN births), ark:/61903/1:1:XF3Y-PVW (IN church marriages), ark:/61903/1:1:4KRK-Y7PZ", "type": "familySearchPublicTree" }
+      ]
+    },
+    {
+      "id": "P20",
+      "name": "Barbe Catherine Seguin",
+      "birth": { "date": "1765-06-16", "place": "Vincennes, Province of Quebec", "baptized": "1771-01-30, Vincennes" },
+      "death": { "date": "1808-12-17" },
+      "parents": ["P25", "P26"],
+      "spouse": [{ "id": "P19", "marriage": { "date": "1792-04-24", "place": "Vincennes" } }],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.wikitree.com/wiki/Seguin-1490", "quote": "Barbe, daughter of Alexis Seguin or Laderoute & Agathe Compeau or Campaux, was born on 16 June 1765 and baptized on 30 January 1771 in Vincennes, Province of Quebec... married Francois Boyer on 24 April 1792 in Vincennes... Catherine's son Gabriel Boyer was baptized on 19 May 1796 in Vincennes.", "type": "wikitree", "note": "cites FamilySearch IN Births and Christenings, FHL film 1433363" }
+      ]
+    },
+    {
+      "id": "P21",
+      "name": "Joseph Metay",
+      "birth": { "date": "1760-01-14" },
+      "death": { "date": "1809" },
+      "spouse": [{ "id": "P22", "marriage": { "date": "1786-07-24", "place": "St. Francis Xavier, Vincennes" } }],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/93SK-7MJ", "quote": "parents Joseph Metay (9JMN-5GX) 1760-1809 & Marie Charlotte Lafeuillade (K285-878) 1769-1860; parentMarriage 24 Jul 1786 St. Francis Xavier, Vincennes", "type": "familySearchPublicTree" }
+      ]
+    },
+    {
+      "id": "P22",
+      "name": "Marie Charlotte Lafeuillade",
+      "birth": { "date": "1769-11-12" },
+      "death": { "date": "1809/1860" },
+      "spouse": [{ "id": "P21", "marriage": { "date": "1786-07-24", "place": "St. Francis Xavier, Vincennes" } }],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/93SK-7MJ", "quote": "parents ... Marie Charlotte Lafeuillade (K285-878) 1769-1860", "type": "familySearchPublicTree" }
+      ]
+    },
+    {
+      "id": "P23",
+      "name": "Louis-Hector Boyer",
+      "birth": { "date": "1725-09-17", "place": "Ste-Anne-de-Bellevue (Ste-Anne), near Montreal, Canada, Nouvelle-France", "baptized": "1725-09-17, same day" },
+      "death": { "date": "1786-08-08", "place": "Vincennes area (Vincennes, Northwest Territory; FS lists modernized 'Terre Haute, Harrison Twp, Vigo, Indiana'), aged 60" },
+      "parents": ["P27", "P28"],
+      "spouse": [{ "id": "P24", "marriage": { "date": "1758-01-12", "place": "St. Francis Xavier Church, Poste Vincennes" } }],
+      "military": "American Revolution: 'French-Canadians Rendering Aid'; signer of the Vincennes Oath of Allegiance (1778); DAR Patriot Ancestor #A004154",
+      "children": ["12 children 1756-1781 at Vincennes, incl. Francois (1766) and Therese (Boyer) Ste Marie"],
+      "confidence": "MEDIUM-HIGH",
+      "sources": [
+        { "url": "https://www.wikitree.com/wiki/Boyer-5044", "quote": "Born 17 Sep 1725 in Ste-Anne-de-Bellevue (Ste-Anne), Canada, Nouvelle France. Died 8 Aug 1786 at age 60 in Vincennes, Knox, Northwest Territory, United States. ... Louis Hector Boyer is a DAR Patriot Ancestor, A004154. ... Louis was born on the 17 Sep 1725 and baptized the same day at Ste-Anne-de-Bellevue (Ste-Anne), near Montreal, Nouvelle France. Living in Vincennes, Northwest territory it is there that he would be one of the signers of the Oathe of Allegiance.", "type": "wikitree", "note": "cites Barbara Schull Wolfe, St. Francis Xavier Catholic Church Records 1749-1838 (Heritage Books 2008); DAR databases; DeMarce, Canadian participants in the American Revolution p.68; PRDH" },
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/K6HZ-K1R", "quote": "parents: Louis-Hector Boyer (K2DN-XGY) +1725-09-17 - +1786-08-08 & Marie Anne Gauder (LTTL-LHF); parentMarriage 12 January 1758 St. Francis Xavier Church, Poste Vincennes", "type": "familySearchPublicTree" }
+      ]
+    },
+    {
+      "id": "P24",
+      "name": "Marie Anne Gauder / Goder (also 'Agnes Coder')",
+      "birth": { "date": "1737", "place": "Vincennes (Pays des Illinois / then New France)" },
+      "death": { "date": "1792-05-31", "place": "Vincennes, Knox County, Indiana" },
+      "parents": ["P29", "P30"],
+      "spouse": [{ "id": "P23", "marriage": { "date": "1758-01-12", "place": "St. Francis Xavier Church, Poste Vincennes" } }],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/LTTL-LHF", "quote": "born 1737 Vincennes; died +1792-05-31 Vincennes; alternateName 'Agnes Coder'; parents Francois Emery Coderre (9HDP-CBB) 1700-1755 & Agnes Richard dit LaFleur (KZ5S-7Z8) +1719-05-07 - 1778; parentMarriage about 1735 'Poste Ouiatenon, Pais des Illinois, Quebec'; marriage 12 Jan 1758; 12 children 1756-1781; sources ark:/61903/1:1:XF3B-S29, ark:/61903/1:1:4KYL-C1ZM, ark:/61903/1:1:4KRL-9WN2", "type": "familySearchPublicTree" }
+      ]
+    },
+    {
+      "id": "P25",
+      "name": "Alexis Seguin dit Laderoute",
+      "spouse": [{ "id": "P26" }],
+      "note": "Seguin dit Laderoute is a French-Canadian dit-name family of the Vincennes/Illinois country; also associated with Detroit River communities (collateral; see hypothesis verdict)",
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.wikitree.com/wiki/Seguin-1490", "quote": "daughter of Alexis Seguin or Laderoute & Agathe Compeau or Campaux", "type": "wikitree" }
+      ]
+    },
+    {
+      "id": "P26",
+      "name": "Agathe Compeau (Campaux)",
+      "spouse": [{ "id": "P25" }],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.wikitree.com/wiki/Seguin-1490", "quote": "daughter of Alexis Seguin or Laderoute & Agathe Compeau or Campaux", "type": "wikitree" }
+      ]
+    },
+    {
+      "id": "P27",
+      "name": "Jean Etienne Boyer",
+      "birth": { "date": "1680-08-10", "place": "L'Ancienne-Lorette, Canada, Nouvelle-France" },
+      "death": { "date": "1750-04-21" },
+      "spouse": [{ "id": "P28" }],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.wikitree.com/wiki/Boyer-5044", "quote": "Jean Étienne Boyer 10 Aug 1680 - 21 Apr 1750 L'Ancienne-Lorette, Canada, Nouvelle-France", "type": "wikitree", "note": "PRDH-derived; not independently verified this session" }
+      ]
+    },
+    {
+      "id": "P28",
+      "name": "Barbe Lamoureux",
+      "birth": { "date": "1685-07-25", "place": "Montreal, Canada, Nouvelle-France" },
+      "death": { "date": "about 1770-05-21" },
+      "parents": ["Pierre Lamoureux (abt 1649 Saint-Germain, Confolens, Poitou, France - 1709)", "Barbe Celle (1662 Montreal - 1733)"],
+      "spouse": [{ "id": "P27" }],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.wikitree.com/wiki/Boyer-5044", "quote": "Barbe Lamoureux 25 Jul 1685 - abt 21 May 1770 Montréal, Canada, Nouvelle-France", "type": "wikitree" }
+      ]
+    },
+    {
+      "id": "P29",
+      "name": "Francois Emery Coderre (variants: Coder, Gaudere, Godere)",
+      "birth": { "date": "1700" },
+      "death": { "date": "1754/1755" },
+      "spouse": [{ "id": "P30", "marriage": { "date": "about 1735", "place": "Poste Ouiatenon, Pays des Illinois, Quebec" } }],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/LTTL-LHF", "quote": "parents Francois Emery Coderre (9HDP-CBB) 1700-1755 & Agnes Richard dit LaFleur ... parentMarriage about 1735 Poste Ouiatenon, Pais des Illinois, Quebec", "type": "familySearchPublicTree" }
+      ]
+    },
+    {
+      "id": "P30",
+      "name": "Agnes Richard dit LaFleur",
+      "birth": { "date": "1719-05-07" },
+      "death": { "date": "1778-07-24 (or before)" },
+      "spouse": [{ "id": "P29", "marriage": { "date": "about 1735", "place": "Poste Ouiatenon" } }],
+      "note": "Richard dit LaFleur - founding French family of the Illinois Country",
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/LTTL-LHF", "quote": "Agnes Richard dit LaFleur (KZ5S-7Z8) +1719-05-07 - /+1778-07-24", "type": "familySearchPublicTree" }
+      ]
+    },
+    {
+      "id": "P31",
+      "name": "Etienne Boyer",
+      "birth": { "date": "about 1636", "place": "Fontaine-Milon, Anjou, France" },
+      "death": { "date": "1700-10-03" },
+      "spouse": [{ "id": "P32" }],
+      "note": "French immigrant to New France; earliest documented Boyer ancestor of this line",
+      "parents": ["Claude Boyer (abt 1585 Anjou, France - 1637)", "Sebastienne Raveneau (1597-1639) of Fontaine-Milon"],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.wikitree.com/wiki/Boyer-5044", "quote": "Étienne Boyer abt 1636 - 03 Oct 1700 Fontaine-Milon, Anjou, France", "type": "wikitree", "note": "PRDH-derived; not independently verified this session" }
+      ]
+    },
+    {
+      "id": "P32",
+      "name": "Marie dite Therese Viel",
+      "birth": { "date": "1650-04-04", "place": "Saint-Cande-le-Vieil, Rouen, Normandie, France" },
+      "death": { "date": "after 1700-09" },
+      "parents": ["Charles Viel (abt 1621, Rouen - aft 1671)", "Marguerite Lechevalier (1625, Rouen - aft 1671)"],
+      "spouse": [{ "id": "P31" }],
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.wikitree.com/wiki/Boyer-5044", "quote": "Marie dite Thérèse Viel 04 Apr 1650 - aft Sep 1700 Saint-Cande-le-Vieil, Rouen, Normandie, France", "type": "wikitree" }
+      ]
+    },
+    {
+      "id": "P33",
+      "name": "Heinrich Nunnold",
+      "birth": { "date": "1829-10-18", "place": "Hornbach, Pfalz, Konigreich Bayern (Germany)" },
+      "death": { "date": "1901-03-27", "place": "Rochester, Monroe County, New York, USA" },
+      "parents": ["Johann Heinrich Nunnold (1799, Pfalz - aft 1845)", "Anna Maria Bickel (Kleinsteinhausen, Pfalz)"],
+      "spouse": [{ "name": "Catherine Danenhauer", "marriage": { "date": "1855-09-09", "place": "New York" } }],
+      "children": ["Jacob (1856)", "John (1858)", "Maria Theresa (1857)", "Ludwig E.", "Catharine Frances (1864-1936)", "Mary (Mar 1872)", "others partial"],
+      "note": "Monroe County almshouse inmate 1895; death independently corroborated by almshouse register",
+      "confidence": "MEDIUM",
+      "sources": [
+        { "url": "https://www.wikitree.com/wiki/Nunnold-9", "quote": "Born 18 Oct 1829 in Hornbach, Pfalz, Königreich Bayern. Died 27 Mar 1901 at age 71 in Rochester, Monroe County, New York. Son of Johann Heinrich Nunnold and Anna Maria Bickel. Husband of Catherine Danenhauer — married 9 Sep 1855 in New York.", "type": "wikitree" },
+        { "url": "https://mcnygenealogy.com/vr/almshouse-deaths-1890.htm", "quote": "Henry Nunnold | March 27, 1901, aged 70 | Germany | chronic cystitis | buried by friends", "type": "almshouseRegister", "note": "corroborates German origin and death date" }
+      ],
+      "relationToMainLine": "presumed relative (same rare surname, same city) of Henry Nunnold (P12, 1841-1896); exact relationship NOT established"
+    },
+    {
+      "id": "P34",
+      "name": "Harold W. Nunnold",
+      "birth": { "date": "1902-11-04", "place": "New York, USA" },
+      "death": { "date": "1982-07-28", "place": "Toledo, Lucas County, Ohio, USA" },
+      "spouse": [{ "name": "Thelma K. Sheldon (nee Sheldon; widows of Milton Jacob Book and Joseph Frederick Brinkman)", "marriage": { "date": "1953-10-19" } }],
+      "hypothesis": "possibly another child of Henry B. Nunnold & Mary Catherine Marshall (b. NY 1902 between Austin 1901 and Mary Catherine 1916; died Toledo) - UNPROVEN; Find a Grave sibling links list only Austin and Mary Catherine",
+      "confidence": "LOW (identity HIGH, relationship LOW)",
+      "sources": [
+        { "url": "https://www.wikitree.com/genealogy/NUNNOLD", "quote": "Harold W. Nunnold 04 Nov 1902 New York, United States - 28 Jul 1982 Toledo, Lucas, Ohio, United States", "type": "wikitreeIndex" },
+        { "url": "https://www.wikitree.com/wiki/Sheldon-5459", "quote": "Wife of Harold W. Nunnold — married 19 Oct 1953", "type": "wikitree" }
+      ]
+    },
+    {
+      "id": "P35",
+      "name": "Austin George Nunnold",
+      "birth": { "date": "1901-06-20", "place": "Buffalo, Erie County, New York, USA" },
+      "death": { "date": "1986-11-03", "place": "Toledo, Lucas County, Ohio, USA" },
+      "burial": { "place": "Toledo Memorial Park, Sylvania, Ohio", "plot": "sec 15" },
+      "parents": ["P6", "P7"],
+      "military": "WWII veteran (US Army)",
+      "spouse": [{ "name": "Helen C. Ball (1908-1966)", "marriage": { "date": "1932" }, "note": "divorced before April 1940 census" }],
+      "confidence": "MEDIUM-HIGH",
+      "sources": [
+        { "url": "https://www.findagrave.com/memorial/58859957/austin_george-nunnold", "quote": "Birth 20 Jun 1901 ... Buffalo, Erie County, New York ... Death 3 Nov 1986 (aged 85) ... Toledo, Lucas County, Ohio ... Burial: Toledo Memorial Park, Sylvania ... Plot: sec 15 ... Parents: Henry B Nunnold 1870-1952, Mary Catherine Marshall Nunnold 1873-1961 ... Spouse: Helen C. Ball Edwards 1908-1966 (m. 1932) ... Austin and Helen C Ball were divorced before 9 April 1940 Census.", "type": "cemeteryMemorial" }
+      ]
+    },
+    {
+      "id": "P36",
+      "name": "Michael J. Boyer",
+      "birth": { "date": "1943-10-14", "place": "Toledo, Lucas County, Ohio, USA" },
+      "death": { "date": "2023-07-21", "place": "Ebeid Hospice Center, Toledo (Sylvania?), Ohio" },
+      "burial": { "place": "Toledo Memorial Park, Sylvania, Ohio" },
+      "parents": ["P2", "P3"],
+      "education": ["St. Agnes school, Toledo", "St. Francis DeSales High School (grad. 1961, scholarship)", "John Carroll University (accounting, honors)"],
+      "military": "US Army (ROTC commitment, ~2 years post-graduation)",
+      "occupations": ["CPA", "Arthur Young & Company, Toledo (10 years)", "VP & CFO, Acme Specialty Manufacturing (until retirement)"],
+      "spouses": [{ "name": "Darlene (Olah) Boyer (m. ~; d. after ~40 years of marriage)" }, { "name": "Cathy" }],
+      "children": ["Brian (predeceased)", "Jason (predeceased)", "Rachael (m. Jeff Hunyor)"],
+      "religion": "Catholic; Knight of Columbus; Little Flower Catholic Church, Toledo",
+      "confidence": "HIGH",
+      "sources": [
+        { "url": "https://newcomertoledo.com/obituaries/michael-boyer", "quote": "Michael J. 'Mike' Boyer passed away peacefully at Ebeid Hospice Center on Friday July 21st... born October 14, 1943 to Mary C. (Nunnold) and Paul J. Boyer... [Arthur Young] ... Acme Specialty Manufacturing, as a Vice President and CFO.", "type": "obituary" },
+        { "url": "https://www.toledoblade.com/news/deaths/2023/07/27/michael-j-boyer-cpa-numbers-acumen-helped-role-as-firms-vp/stories/20230726147", "quote": "...14, 1943, to Paul and Mary Boyer, their first son and second [child]...", "type": "newsObituary", "note": "snippet via search; full text paywalled" }
+      ]
+    }
+  ],
+  "relationshipsVerified": [
+    { "relation": "Sharon Cecilia Boyer <- daughter of -> Paul J. Boyer & Mary Catherine Nunnold", "confidence": "HIGH", "evidence": "O1 obituary + E3 Michael obituary + E1/E2 FG" },
+    { "relation": "Paul J. Boyer m. Mary C. Nunnold, 7 Oct 1939, Lucas Co. OH", "confidence": "HIGH", "evidence": "F1 (Ohio County Marriages ark:/61903/1:1:2QWB-TFP) + E1/E2" },
+    { "relation": "Paul J. Boyer <- son of -> Charles Abner Boyer & Catherine E. Fogerty", "confidence": "HIGH", "evidence": "E1 FG + F1/F2 independent FS tree (dates identical)" },
+    { "relation": "Charles Abner Boyer <- son of -> Charles Boyer & Frances Louise Robineau", "confidence": "MEDIUM-HIGH", "evidence": "E4/E6/E7 FG family bios + F2 FS tree parent links + 1872 marriage" },
+    { "relation": "Charles Boyer (1831) <- son of -> Gabriel Boyer & Archange Metay", "confidence": "MEDIUM-HIGH", "evidence": "E6 FG + F4/F5 FS tree" },
+    { "relation": "Gabriel Boyer <- son of -> Francois Boyer & Barbe Catherine Seguin", "confidence": "MEDIUM-HIGH", "evidence": "F5 FS tree (1792 marriage; Gabriel bap. 19 May 1796) + W2 baptism citations" },
+    { "relation": "Francois Boyer <- son of -> Louis-Hector Boyer & Marie Anne Gauder", "confidence": "MEDIUM-HIGH", "evidence": "F7 FS tree parentMarriage 12 Jan 1758 + W1 WikiTree (Wolfe church records)" },
+    { "relation": "Louis-Hector Boyer <- son of -> Jean Etienne Boyer & Barbe Lamoureux", "confidence": "MEDIUM", "evidence": "W1 WikiTree (PRDH-based)" },
+    { "relation": "Jean Etienne Boyer <- son of -> Etienne Boyer (Fontaine-Milon, Anjou, France) & Marie dite Therese Viel (Rouen, Normandie)", "confidence": "MEDIUM", "evidence": "W1 WikiTree (PRDH-based)" },
+    { "relation": "Mary Catherine Nunnold <- daughter of -> Henry B. Nunnold & Mary Catherine Marshall", "confidence": "MEDIUM-HIGH", "evidence": "E2/E8/E9 FG (consistent three-memorial family structure)" },
+    { "relation": "Henry B. Nunnold <- son of -> Henry Nunnold (1841-1896) & Mary A. Schneider", "confidence": "MEDIUM", "evidence": "E8/E10 FG" },
+    { "relation": "Mary Catherine Marshall <- daughter of -> Catherine Mackin (Ireland 1838 - 1914 Waterloo NY) & Mr. Marshall (unidentified)", "confidence": "MEDIUM", "evidence": "E9/E11 FG" }
+  ],
+  "hypothesisVerdicts": [
+    {
+      "hypothesis": "Boyer family connects to French-Canadian families",
+      "verdict": "CONFIRMED",
+      "evidence": "Louis-Hector Boyer bap. 17 Sep 1725 Ste-Anne-de-Bellevue near Montreal (W1); son of Jean Etienne Boyer of L'Ancienne-Lorette (1680); in Vincennes by 1758 marriage (F7); French-creole Vincennes community for 4 generations (Robineau, Rassicot, Seguin, Metay, Lacoste, Coderre, Richard dit LaFleur, Lafeuillade families)."
+    },
+    {
+      "hypothesis": "Boyer family connects specifically to Detroit River families",
+      "verdict": "NOT SUPPORTED for the Boyer surname line; PLAUSIBLE for collateral lines (unproven)",
+      "evidence": "No Detroit River record found for any Boyer in the chain; origin points to Montreal. Allied families Seguin dit Laderoute and Compeau carry names also found in Detroit River French communities; no specific Detroit ancestor documented. Recorded as open question."
+    },
+    {
+      "hypothesis": "Nunnold family is German",
+      "verdict": "SUPPORTED (for the Rochester NY Nunnold cluster)",
+      "evidence": "Heinrich Nunnold b. 1829 Hornbach, Pfalz, Bayern (W3); almshouse register records 'Germany' (mcnygenealogy.com); Henry B. Nunnold b. 1870 Rochester NY (E8). Exact link between Henry B.'s father Henry (1841-1896) and the Hornbach family NOT yet established."
+    }
+  ],
+  "conflicts": [
+    { "id": "C1", "subject": "Death of Charles Boyer (b. 1831)", "values": ["15 Sep 1887 (Find a Grave bio by descendant)", "1873-1880 (FamilySearch tree estimate)"], "status": "unresolved; 1880 census shows son still in orphanage, favoring a later date" },
+    { "id": "C2", "subject": "Middle initial of Charles Abner Boyer", "values": ["'M' on death certificate (per FG gravesite detail)", "'Abner' in family sources"], "status": "unresolved" },
+    { "id": "C3", "subject": "Birth year of Charles Boyer", "values": ["1832 (FG)", "30 Oct 1831 (FS; christened 22 Apr 1832)"], "status": "RESOLVED: 30 Oct 1831; 1832 = christening year" },
+    { "id": "C4", "subject": "Death of Frances Robineau Boyer", "values": ["1873 or shortly after (FG bio)", "17 Dec 1874 (FS profile LH8L-B2L)"], "status": "RESOLVED: 17 Dec 1874" },
+    { "id": "C5", "subject": "Birth year of Frances Robineau", "values": ["about 1843 (FG)", "1841 (FS)"], "status": "minor; recorded as c.1841-43" },
+    { "id": "C6", "subject": "Given-name order of Ralph Boyer (1901-1975)", "values": ["Ralph Michael (FS)", "Michael Ralph (Catherine's FG bio)"], "status": "minor; FS full dates preferred" },
+    { "id": "C7", "subject": "Father of Henry Nunnold (1841-1896)", "values": ["unknown (FG lists only mother Anna Maria Nunnold 1813-1896)"], "status": "open" }
+  ],
+  "negativeSearches": [
+    { "search": "Legacy.com obituary pages (Sharon)", "result": "HTTP 403; identical text from walkerfuneralhomes.com used instead" },
+    { "search": "MyHeritage name pages (mary_boyer etc.)", "result": "JS/paywall; no content; snippets not used as evidence" },
+    { "search": "NARA 1950 census OCR index, Boyer + Lucas County OH (incl. Paul/Sharon/Martin/Kevin/Michael Boyer variants)", "result": "Paul J. Boyer household not found in OCR index (only cousin Lyle C. Boyer household, ED 48-12). Labeled negative; needs logged-in FS/Ancestry index" },
+    { "search": "NARA 1950 census OCR index, Nunnold + Ohio", "result": "no Nunnold-family hits in Lucas County" },
+    { "search": "Toledo Blade online archive (Paul 1971, Mary 2001, Henry Nunnold 1952 obits)", "result": "paywalled; TLCPL obituary service requires library-card email request (not used - no-contact rule)" },
+    { "search": "Free digitized Toledo city directories / St. Ursula Academy yearbooks", "result": "none freely available; e-yearbook vendors paywalled" },
+    { "search": "DuckDuckGo HTML search", "result": "bot challenge/captcha presented; not solved per rules; Google (user's browser) used instead" },
+    { "search": "FamilySearch published profile for Frances Robineau (LH8L-B2L)", "result": "HTTP 404 (not published); data from E7 + F2 instead" },
+    { "search": "Paul J. Boyer (1895-1953) Fairfield County OH as candidate father", "result": "ruled out: different spouse (Mary Marguerite Mason), children b. 1921-1933, died 1953" },
+    { "search": "websearch tool", "result": "rate-limited (Exa free MCP limit) mid-session; switched to direct fetches + user's browser" }
+  ],
+  "openQuestions": [
+    "Paul J. Boyer's occupation (city directories / 1971 Blade obit / 1940 draft card)",
+    "Paul J. Boyer household in 1940 and 1950 censuses (addresses, children at home)",
+    "Father and Pfalz-link of Henry Nunnold (1841-1896) - Rochester censuses 1850/1860",
+    "Identity of Mary Catherine Marshall's father (Catherine Mackin's husband, Waterloo NY)",
+    "Whether Harold W. Nunnold (1902-1982) was a child of Henry B. & Mary Catherine Nunnold",
+    "Death record of Charles Boyer (b. 1831): 1887 family date vs FS 1873-1880 estimate",
+    "Independent verification of pre-1725 Quebec generations (Jean Etienne Boyer b. 1680; Etienne Boyer of Anjou) against PRDH/Wolfe church records",
+    "Origins of John Robineau/Robino & Felicite Lacoste (Vincennes); meaning of 'Languedoc' surname element",
+    "Possible Detroit River links of allied Seguin dit Laderoute / Compeau lines (Assumption Sandwich ON / Ste-Anne Detroit records)"
+  ],
+  "cemeteries": {
+    "calvaryToledo": { "url": "https://findagrave.com/cemetery/40149/calvary-cemetery", "boyerPlots": { "sec1Lot189": "Charles Abner Boyer (G3) + Catherine Fogerty Boyer (G4) + linked: Charles Abner's parents' generation memorials", "sec47Lot217": "Paul J Boyer (G1) + Mary Catherine Nunnold Boyer (G2)" }, "nunnoldPlots": { "sec1Lot160": "Henry B Nunnold", "sec1Lot161": "Mary Catherine Marshall Nunnold" } },
+    "toledoMemorialPark": "Michael J. Boyer (2023); Austin George Nunnold (1986)",
+    "holySepulchreRochester": "Henry Nunnold (1841-1896)",
+    "stMarysWaterlooNY": "Catherine Mackin Marshall (1838-1914)",
+    "mountCalvaryVincennes": "John Baptist Boyer (1834-1867) [brother of Charles b. 1831]"
+  }
+}

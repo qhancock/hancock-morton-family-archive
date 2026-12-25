@@ -1,0 +1,152 @@
+/* ═══════════════════════════════════════════════════════════════
+   01 · TREE — rail, fan chart, pedigree grid, tooltip
+   ═══════════════════════════════════════════════════════════════ */
+
+.tree-shell{height:100%; display:grid; grid-template-columns:352px minmax(0,1fr); min-height:0}
+.tree-rail{position:relative; z-index:5; padding:36px 10px 116px 42px; overflow-y:auto; min-height:0}
+.rail-inner{max-width:298px}
+.tree-title{font-family:var(--serif); font-weight:500; font-size:50px; line-height:.98; letter-spacing:-.02em; color:var(--ink); margin-top:16px}
+.tree-title em{font-style:italic; font-weight:500; color:var(--forest)}
+.tree-lead{font-family:var(--serif); font-weight:500; font-size:19.5px; line-height:1.4; color:var(--ink-2); margin-top:21px}
+.tree-lead strong{font-weight:600; color:var(--ink)}
+.tree-hint{font-size:11px; line-height:1.75; color:var(--ink-3); margin-top:17px; padding-left:14px; border-left:2px solid var(--brass-soft)}
+.stat-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:25px; padding:15px 0 14px; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair)}
+.stat-grid > div{display:flex; flex-direction:column; gap:3px; min-width:0}
+.stat-grid > div + div{padding-left:11px; border-left:1px solid var(--hair-soft)}
+.stat-grid dt{font-family:var(--sans); font-weight:700; font-size:8.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3); order:2}
+.stat-grid dd{font-family:var(--serif); font-weight:500; font-size:31px; line-height:.9; color:var(--ink); letter-spacing:-.01em; order:1}
+.legend{display:grid; grid-template-columns:1fr 1fr; gap:6px 8px; margin-top:21px}
+.legend-btn{display:flex; align-items:center; gap:8px; min-width:0; padding:7px 8px; border:1px solid transparent; border-radius:4px; text-align:left; color:var(--ink-2); background:transparent; transition:background .2s, border-color .2s, opacity .2s}
+.legend-btn:hover,.legend-btn.is-active{background:var(--card); border-color:var(--hair)}
+.legend-btn.is-active{box-shadow:inset 0 0 0 1px var(--lc)}
+.legend-swatch{flex:none; width:12px; height:12px; border-radius:50%; background:var(--lc); box-shadow:0 0 0 3px var(--ls)}
+.legend-name{font-family:var(--sans); font-weight:700; font-size:9.5px; letter-spacing:.045em; line-height:1.25; color:var(--ink-2)}
+.legend-count{margin-left:auto; font-family:var(--serif); font-size:15px; font-style:italic; color:var(--ink-3); flex:none}
+.rail-link{display:inline-flex; align-items:center; gap:8px; margin-top:20px; font-family:var(--sans); font-weight:600; font-size:10.5px; letter-spacing:.03em; color:var(--forest); border-bottom:1px solid rgba(34,61,49,.3); padding-bottom:3px; transition:color .2s, border-color .2s}
+.rail-link svg{transition:transform .22s}
+.rail-link:hover{color:var(--terracotta-deep); border-color:var(--terracotta)}
+.rail-link:hover svg{transform:translateX(3px)}
+
+/* viewport */
+.tree-viewport{position:relative; min-width:0; min-height:0; overflow:hidden; cursor:grab; touch-action:none; user-select:none; -webkit-user-select:none}
+.tree-viewport.is-dragging{cursor:grabbing}
+.tree-viewport::before{content:""; position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse 62% 62% at 50% 48%, rgba(255,252,245,.95) 0%, rgba(250,246,236,.55) 48%, rgba(238,230,214,.42) 100%)}
+.tree-viewport::after{content:""; position:absolute; inset:20px 20px 18px 6px; pointer-events:none; border:1px solid rgba(31,28,24,.055); border-radius:2px}
+.tree-canvas{position:absolute; left:50%; top:50%; transform-origin:center center; transform:translate(-50%,-50%); will-change:transform}
+.fan-wrap{width:1100px; height:1100px}
+#fanSvg{width:1100px; height:1100px; overflow:visible; display:block}
+.tree-viewport.is-dragging .fan-arc{cursor:grabbing}
+
+/* Fan SVG */
+.fan-arc{cursor:pointer; transition:opacity .28s ease, filter .28s ease; shape-rendering:geometricPrecision}
+.fan-arc.is-known:hover{filter:brightness(1.055) saturate(1.04)}
+.fan-arc.is-known:focus-visible{outline:none; filter:brightness(1.08) saturate(1.06)}
+.fan-arc.is-unknown{cursor:help}
+.fan-arc.is-unknown:hover{filter:brightness(1.015)}
+.fan-svg.has-emphasis .fan-arc.is-known:not(.is-ember){opacity:.2}
+.fan-svg.has-emphasis .fan-arc.is-unknown{opacity:.55}
+.fan-svg.has-emphasis .fan-label{opacity:.18; transition:opacity .28s}
+.fan-label{transition:opacity .28s; pointer-events:none; user-select:none}
+.fan-label.is-ember{opacity:1}
+.fan-guide{pointer-events:none}
+.fan-hub{cursor:pointer}
+.fan-hub .hub-disc{transition:filter .25s, transform .25s; transform-box:fill-box; transform-origin:center}
+.fan-hub:hover .hub-disc,.fan-hub:focus-visible .hub-disc{filter:brightness(1.12)}
+.fan-hub:focus-visible{outline:none}
+.fan-hub:focus-visible .hub-ring{stroke:#b08a4a; stroke-width:3}
+.fan-svg.has-emphasis .fan-hub:not(.is-ember) .hub-disc{filter:saturate(.55) brightness(.9); opacity:.62}
+.fan-hub{transition:opacity .28s, filter .28s}
+.fan-quadrant-label{font-family:var(--sans); font-weight:700; font-size:10px; letter-spacing:.2em; pointer-events:none; user-select:none; transition:opacity .25s}
+
+/* tooltip */
+.fan-tip{position:absolute; left:0; top:0; z-index:12; min-width:190px; max-width:280px; padding:13px 15px 12px; background:var(--card); border:1px solid var(--hair); border-radius:3px; box-shadow:0 22px 46px -22px rgba(25,20,14,.55), 0 2px 6px rgba(25,20,14,.08); pointer-events:none; opacity:0; transform:translateY(5px); transition:opacity .16s ease, transform .16s ease}
+.fan-tip.is-visible{opacity:1; transform:none}
+.fan-tip .tip-top{display:flex; align-items:center; gap:7px; font-family:var(--sans); font-weight:700; font-size:8.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-3); margin-bottom:4px}
+.fan-tip .tip-dot{width:7px; height:7px; border-radius:50%; background:var(--tip-line,var(--brass)); flex:none}
+.fan-tip .tip-gen{margin-left:auto; letter-spacing:.08em; color:var(--muted)}
+.fan-tip .tip-name{font-family:var(--serif); font-weight:600; font-size:23px; line-height:1.05; letter-spacing:-.01em; color:var(--ink)}
+.fan-tip .tip-dates{font-family:var(--sans); font-weight:500; font-size:10.5px; color:var(--ink-2); margin-top:4px}
+.fan-tip .tip-place{font-family:var(--serif); font-style:italic; font-size:15px; line-height:1.25; color:var(--ink-3); margin-top:3px}
+.fan-tip .tip-note{font-family:var(--sans); font-size:9.5px; line-height:1.55; color:var(--ink-3); margin-top:9px; padding-top:8px; border-top:1px solid var(--hair-soft)}
+.fan-tip .tip-note b{color:var(--ink-2); font-weight:700}
+
+.tree-readout{position:absolute; left:24px; bottom:84px; z-index:4; padding:8px 12px 7px; background:rgba(252,249,242,.8); border:1px solid var(--hair-soft); border-radius:2px; font-family:var(--sans); font-weight:600; font-size:9px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-3); pointer-events:none; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px)}
+.tree-ornament{position:absolute; width:76px; height:76px; pointer-events:none; opacity:.55; z-index:2}
+.tree-ornament::before,.tree-ornament::after{content:""; position:absolute; background:var(--brass)}
+.tree-ornament-nw{top:32px; left:32px}
+.tree-ornament-nw::before{left:0; top:0; width:1px; height:64px}
+.tree-ornament-nw::after{left:0; top:0; width:64px; height:1px}
+.tree-ornament-se{right:34px; bottom:32px}
+.tree-ornament-se::before{right:0; bottom:0; width:1px; height:64px}
+.tree-ornament-se::after{right:0; bottom:0; width:64px; height:1px}
+
+/* Pedigree / Ahnentafel card grid */
+.pedigree-wrap{position:relative; display:none}
+.pedigree-wrap.is-visible{display:block}
+.pedigree-grid{position:relative}
+.pedigree-head{position:absolute; left:60px; top:12px; right:60px; display:flex; justify-content:space-between; align-items:baseline; font-family:var(--sans); font-size:8.5px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3); padding-bottom:8px; border-bottom:1px solid var(--hair-soft)}
+.pedigree-head em{font-family:var(--serif); font-weight:500; font-style:italic; font-size:14px; letter-spacing:0; text-transform:none; color:var(--ink-3)}
+.pedigree-links{position:absolute; inset:0; overflow:visible; pointer-events:none}
+.pedigree-row-label{position:absolute; left:14px; width:36px; transform:translateY(-50%); font-family:var(--sans); font-weight:700; font-size:8.5px; letter-spacing:.12em; color:var(--muted); text-align:left}
+.poly-line{fill:none; stroke-width:1.35; stroke-linecap:round; opacity:.55; transition:opacity .25s}
+.p-card{position:absolute; height:64px; display:flex; align-items:center; gap:10px; padding:0 10px 0 11px; background:var(--card); border:1px solid var(--hair); border-left:4px solid var(--pc,var(--brass)); border-radius:2px; text-align:left; box-shadow:0 10px 20px -17px rgba(30,23,15,.5); transition:transform .2s ease, box-shadow .2s ease, opacity .25s ease, border-color .2s; cursor:pointer; overflow:hidden}
+.p-card:hover{transform:translateY(-2px); box-shadow:0 15px 26px -16px rgba(30,23,15,.52); z-index:2}
+.p-card.is-root{background:var(--forest); border-color:var(--forest); color:#fbf7ee; border-left-color:var(--brass)}
+.p-card.is-dim{opacity:.22}
+.p-card.is-ember{border-color:var(--pc); box-shadow:0 0 0 2px var(--pc), 0 14px 24px -16px rgba(30,23,15,.5)}
+.p-avatar{flex:none; width:33px; height:33px; border-radius:50%; display:grid; place-items:center; background:var(--ps,var(--paper-2)); color:var(--pd,var(--forest)); font-family:var(--sans); font-weight:700; font-size:9px; letter-spacing:.03em}
+.p-card.is-root .p-avatar{background:rgba(255,255,255,.12); color:var(--brass-soft)}
+.p-text{min-width:0; display:flex; flex-direction:column; gap:3px}
+.p-name{display:block; font-family:var(--serif); font-weight:600; font-size:17.5px; line-height:1; letter-spacing:-.005em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:inherit}
+.p-life{display:block; font-family:var(--sans); font-weight:600; font-size:8.5px; letter-spacing:.035em; color:var(--ink-3); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.p-card.is-root .p-life{color:rgba(251,247,238,.72)}
+.p-empty-dot{position:absolute; height:6px; width:6px; border-radius:50%; border:1px dashed var(--muted); opacity:.45; pointer-events:none}
+.pedigree-foot{position:absolute; left:60px; right:60px; bottom:8px; font-family:var(--serif); font-style:italic; font-size:14px; color:var(--ink-3); text-align:center}
+
+@media (max-width:1240px){
+  .tree-shell{grid-template-columns:318px minmax(0,1fr)}
+  .tree-rail{padding:28px 8px 100px 28px}
+  .tree-title{font-size:44px}
+  .tree-lead{font-size:18px; margin-top:16px}
+}
+@media (max-width:980px){
+  .tree-shell{grid-template-columns:1fr; grid-template-rows:auto minmax(0,1fr)}
+  .tree-rail{padding:16px 20px 6px; overflow:visible}
+  .rail-inner{max-width:none; display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:22px; align-items:end}
+  .tree-rail .eyebrow{grid-column:1 / -1}
+  .tree-title{grid-column:1 / -1; font-size:36px; margin-top:8px}
+  .tree-title br{display:none}
+.tree-title em::before{content:" "}
+  .tree-lead,.tree-hint{display:none}
+  .stat-grid{grid-column:1 / -1; margin-top:12px; padding:10px 0 9px; max-width:none}
+  .stat-grid dd{font-size:25px}
+  .legend{grid-column:1 / -1; display:flex; flex-wrap:wrap; gap:4px 6px; margin-top:10px}
+  .legend-btn{padding:5px 8px 5px 6px; flex:none}
+  .legend-name{font-size:9px}
+  .rail-link{display:none}
+  .tree-ornament-nw{top:18px; left:18px; width:48px; height:48px}
+  .tree-ornament-nw::before{height:42px}.tree-ornament-nw::after{width:42px}
+  .tree-ornament-se{display:none}
+  .tree-readout{display:none}
+  .tree-viewport::after{inset:8px}
+}
+@media (max-width:560px){
+  .tree-rail{padding:12px 16px 4px}
+  .tree-title{font-size:29px; margin-top:7px; line-height:1.02}
+  .tree-rail .eyebrow{font-size:8.5px; letter-spacing:.17em}
+  .stat-grid{margin-top:9px; padding:8px 0 7px}
+  .stat-grid dd{font-size:22px}
+  .stat-grid dt{font-size:7.5px; letter-spacing:.1em}
+  .stat-grid > div + div{padding-left:8px}
+  .legend{margin-top:8px; gap:3px 4px; flex-wrap:nowrap; overflow-x:auto; padding-bottom:2px; scrollbar-width:none}
+  .legend::-webkit-scrollbar{display:none}
+  .legend-btn{padding:4px 6px 4px 5px; gap:5px; flex:none}
+  .legend-name{font-size:8px; letter-spacing:.02em}
+  .legend-count{font-size:12px}
+  .legend-swatch{width:9px; height:9px; box-shadow:0 0 0 2px var(--ls)}
+}
+
+.fan-arc.is-located{filter:brightness(1.09) drop-shadow(0 0 7px rgba(176,138,74,.9));}
+.fan-hub.is-located .hub-disc{filter:brightness(1.16);}
+
+.fan-label.is-label-hidden{display:none;}

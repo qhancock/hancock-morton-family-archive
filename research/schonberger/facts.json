@@ -1,0 +1,477 @@
+{
+  "project": "Schonberger / Berger family of Nagyvarad (Oradea): Madeleine Joan Justus research",
+  "researched_on": "2026-12-24/25",
+  "scope": "Public sources only; no living people contacted; no accounts created; no records purchased. Files written only under research/schonberger.",
+  "confidence_guide": {
+    "high": "A named record or two independent sources directly support the fact. For Yad Vashem/Yizkor entries this means high confidence in what the testimony says, not that it is a contemporaneous civil record.",
+    "medium": "A credible secondary, derivative, user-posted or chain-of-evidence source supports the fact; or the direct record was not reviewed.",
+    "medium-high": "Several independent records form a strong chain but one link (e.g. a birth register naming the person directly) is missing.",
+    "low": "Family tradition or an unverified same-name match; a research lead only.",
+    "unresolved": "The reviewed evidence does not settle the question."
+  },
+  "facts": [
+    {
+      "id": "madeleine_birth_identity",
+      "subject": "Madeleine Joan Justus (Magda / Magdalena Schonberger)",
+      "predicate": "born; birth name",
+      "value": {
+        "birth_date": "1916-10-02",
+        "birth_place": "Nagyvarad (Hungarian), now Oradea, Romania",
+        "birth_name_variants": ["Magdalena Schonberger", "Magda Schonberger", "Magdolna Schonberger"],
+        "names_used_in_US": ["Madeleine Krausz", "Magda Justus", "Madeleine Joan Justus"]
+      },
+      "confidence": "high for date and place; high for Schonberger as birth surname",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://mrs-justus.muchloved.com/timeline",
+          "quote": "Mrs. Justus was born on October 02, 1916 in Nagyvrad, Hungary which was in Transylvania in the Carpathian Mountains."
+        },
+        {
+          "source_id": "S3",
+          "url": "https://www.govinfo.gov/content/pkg/STATUTE-65/pdf/STATUTE-65-PgB32.pdf",
+          "quote": "A-6989540, Justus, Madeleine or Magda, formerly Madeleine Krausz (nee Magdalena Schonberger)."
+        }
+      ],
+      "notes": "The 1951 federal list is the strongest documentary source for all three name forms in one place. 'Nagyvrad' in the family memorial is a typo for Nagyvarad."
+    },
+    {
+      "id": "parents_names",
+      "subject": "Madeleine Justus; Gabriela Ela Stern",
+      "predicate": "parents",
+      "value": {
+        "father": "Jeno (Jeno) Schonberger",
+        "mother": "Janka Schonberger, nee Berger",
+        "residence": "Nagyvarad (Oradea), Bihor"
+      },
+      "confidence": "high for Gabriela's parents as stated in her Page of Testimony; medium-high that these are also Madeleine's parents",
+      "evidence": [
+        {
+          "source_id": "S8",
+          "url": "https://collections.yadvashem.org/en/names/3916937",
+          "quote": "Gabriela Ela Stern nee Schonberger was born in Nagyvarad, Romania, 1918 to Jeno and Janka."
+        },
+        {
+          "source_id": "S4",
+          "url": "https://collections.yadvashem.org/en/names/7701924",
+          "quote": "Janka Schonberger nee Berger. She was married to Jeno. Prior to WWII she lived in Nagyvarad, Romania. Janka was murdered in the Shoah."
+        },
+        {
+          "source_id": "S5",
+          "url": "https://collections.yadvashem.org/en/names/9476940",
+          "quote": "Jeno Schoenberger. He was married to Janka. Prior to WWII he lived in Nagyvarad, Romania. Jeno was murdered in the Shoah."
+        },
+        {
+          "source_id": "S6",
+          "url": "https://collections.yadvashem.org/en/names/9476941",
+          "quote": "Janka Schoenberger nee Berger. She was married to Jeno. Prior to WWII she lived in Nagyvarad, Romania. Janka was murdered in the Shoah."
+        },
+        {
+          "source_id": "S7",
+          "url": "https://www.jewishgen.org/yizkor/oradea/oradea390.html",
+          "quote": "SCHONBERGER JENO SCHONBERGER JENONE, NEE BERGER JANKA"
+        },
+        {
+          "source_id": "S10",
+          "url": "https://www.youtube.com/watch?v=knDKyQYpoz8",
+          "quote": "a Jewish family upper-middle-class with loving parents two sisters and two brothers"
+        }
+      ],
+      "notes": "The chain is: 1951 record says Madeleine is 'nee Magdalena Schonberger'; family sources say her sister was Gabriela; Gabriela's PoT names parents Jeno and Janka; the Oradea Yizkor/Yad Vashem lists have exactly one couple Jeno + Janka (nee Berger) Schonberger. No reviewed record names Madeleine directly as their daughter; a birth register is still needed."
+    },
+    {
+      "id": "parents_death",
+      "subject": "Jeno Schonberger and Janka Schonberger nee Berger",
+      "predicate": "murdered in the Shoah",
+      "value": {
+        "death_date": null,
+        "death_place": null,
+        "deportation": null
+      },
+      "confidence": "high for the testimony that both were murdered; unresolved for dates and places",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://collections.yadvashem.org/en/names/7701924",
+          "quote": "Janka was murdered in the Shoah."
+        },
+        {
+          "source_id": "S5",
+          "url": "https://collections.yadvashem.org/en/names/9476940",
+          "quote": "Jeno was murdered in the Shoah."
+        }
+      ],
+      "notes": "Janka's entry is a digital Page of Testimony submitted by researcher Xavier Messalati; no date or place. Jeno's entry is only in the Nagyvarad Yizkor book list (Tel Aviv 1984). No civil death record located."
+    },
+    {
+      "id": "parents_vitals_marriage",
+      "subject": "Jeno Schonberger and Janka Berger",
+      "predicate": "birth dates, parents, marriage",
+      "value": null,
+      "confidence": "unresolved",
+      "evidence": [],
+      "notes": "No record located. Do not import the vitals of the other Jeno Schonberger (b. 18 May 1891, parents Szamuel and Johanna nee Bleier, wife Hanni nee Berger)."
+    },
+    {
+      "id": "gabriela_stern",
+      "subject": "Gabriela Ela Stern, nee Schonberger",
+      "predicate": "born; marriage; Holocaust fate",
+      "value": {
+        "birth_year": 1918,
+        "birth_place": "Nagyvarad, Bihor, Romania",
+        "father": "Jeno",
+        "mother": "Janka",
+        "husband": "Tibor Stern (Tibor Shtern Stern)",
+        "age_in_PoT": 26,
+        "wartime_place": "Nagyvarad ghetto",
+        "death_place": "Auschwitz, Poland",
+        "death_year": 1945,
+        "cause_of_death": "Death march",
+        "submitter": "Tibor Shtern Stern, husband"
+      },
+      "confidence": "high for the Page of Testimony report; high for sister relationship to Madeleine",
+      "evidence": [
+        {
+          "source_id": "S8",
+          "url": "https://collections.yadvashem.org/en/names/3916937",
+          "quote": "Gabriela Ela Stern nee Schonberger was born in Nagyvarad, Romania, 1918 to Jeno and Janka. ... During the war she was in Nagyvarad, Romania. Gabriela Ela was murdered in the Shoah. Place of death: Auschwitz, Poland, 1945."
+        },
+        {
+          "source_id": "S8",
+          "url": "https://collections.yadvashem.org/en/names/3916937",
+          "quote": "Cause of Death: Death march ... Submitter Name: Tibor Shtern Stern ... Relationship to Victim: Husband"
+        },
+        {
+          "source_id": "S9",
+          "url": "https://collections.yadvashem.org/en/names/9477422",
+          "quote": "Gabriella Stern nee Schoenberger. She was married to Tibor. Prior to WWII she lived in Nagyvarad, Romania. Gabriella was murdered in the Shoah."
+        },
+        {
+          "source_id": "S10",
+          "url": "https://www.youtube.com/watch?v=knDKyQYpoz8",
+          "quote": "prisoners including Madeline and her sister Gabriella were taken to Upper Silesia ... two days before their liberation ... Madeleine tragically lost her sister Gabriella"
+        }
+      ],
+      "notes": "Documentary says Gabriella died in March 1945, two days before liberation; Yad Vashem gives only the year 1945. A memorial list transcription of the documentary ('the Waukee' etc.) is garbled."
+    },
+    {
+      "id": "tibor_stern",
+      "subject": "Tibor Stern",
+      "predicate": "husband of Gabriella; likely b. 1925 Oradea, Holocaust survivor; parents Edmund Stern and Juliana Gruber",
+      "value": {
+        "birth_year": 1925,
+        "birth_place": "Oradea",
+        "parents_in_forum_post": ["Edmund Stern", "Juliana Gruber"],
+        "parents_marriage_about": "1922/1923"
+      },
+      "confidence": "high that Tibor Stern was Gabriella's husband (Yad Vashem submitter); medium that the forum-post Tibor Stern b. 1925 is the same man",
+      "evidence": [
+        {
+          "source_id": "S8",
+          "url": "https://collections.yadvashem.org/en/names/3916937",
+          "quote": "Submitter Name: Tibor Shtern Stern; Relationship to Victim: Husband"
+        },
+        {
+          "source_id": "S17",
+          "url": "http://www.oradeajc.com/features_forum.htm",
+          "quote": "My father in law, Tibor Stern, b. 1925, is a Holocaust survivor who was born in Oradea. I have his birth certificate and would like to find his parents marriage record. His parents were Edmund Stern and Juliana Gruber who married about 1922/1923."
+        }
+      ],
+      "notes": "Forum post by Terri Stern Fuchs, 2/14/2009, is user-generated. No Yad Vashem testimony or survivor registration for Tibor Stern himself was retrieved."
+    },
+    {
+      "id": "krausz_name",
+      "subject": "Madeleine Justus",
+      "predicate": "formerly known as Madeleine/Magda Krausz",
+      "value": {
+        "case_number": "A-6989540",
+        "legal_name_in_1951": "Justus, Madeleine or Magda, formerly Madeleine Krausz (nee Magdalena Schonberger)",
+        "instrument": "Concurrent resolution favoring permanent residence, 65 Stat. B28-B32, passed 4 May 1951; printed in Congressional Record 6 Mar 1951"
+      },
+      "confidence": "high for the legal name record; medium-high that Krausz was a former married surname",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://www.govinfo.gov/content/pkg/STATUTE-65/pdf/STATUTE-65-PgB32.pdf",
+          "quote": "A-6989540, Justus, Madeleine or Magda, formerly Madeleine Krausz (nee Magdalena Schonberger)."
+        },
+        {
+          "source_id": "S3",
+          "url": "https://www.congress.gov/82/crecb/1951/03/06/GPO-CRECB-1951-02-8-2.pdf",
+          "quote": "Justus, Madeleine or Magda, formerly Madeleine Krausz (nee Magdalena Schonberger)."
+        }
+      ],
+      "notes": "The brief's citation to 65 Stat. 996 could not be retrieved; the verified text is at 65 Stat. B28-B32 (concurrent resolution 'Granting of Permanent Residence to Certain Aliens'), also in the Senate Journal 1951. Exact-phrase govinfo searches found no other federal document. The record proves the name Krausz was used before Justus; it does not identify Mr. Krausz or prove a marriage."
+    },
+    {
+      "id": "first_husband_krausz",
+      "subject": "Madeleine Schonberger / Krausz",
+      "predicate": "first husband, likely a Mr. Krausz",
+      "value": null,
+      "confidence": "unresolved",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://www.govinfo.gov/content/pkg/STATUTE-65/pdf/STATUTE-65-PgB32.pdf",
+          "quote": "formerly Madeleine Krausz"
+        },
+        {
+          "source_id": "S10",
+          "url": "https://www.youtube.com/watch?v=knDKyQYpoz8",
+          "quote": "Madeleine now a divorced single mother in her early 20s"
+        }
+      ],
+      "notes": "No first name, marriage record, divorce record or death record found. Family oral history says she was divorced by the early 1940s and that she told the Nazis her ex-husband took Marta at the divorce. No evidence that Krausz was an alias rather than a married name."
+    },
+    {
+      "id": "marta_justus",
+      "subject": "Marta Justus (later Hancock, then Foldi)",
+      "predicate": "born; mother; biological father",
+      "value": {
+        "birth_date": "1937-07-05",
+        "birth_place": "Oradea, Romania",
+        "mother": "Madeleine Justus, nee Schonberger",
+        "biological_father": null
+      },
+      "confidence": "high for birth date/place and mother per prior project's obituary quotes; unresolved for biological father",
+      "evidence": [
+        {
+          "source_id": "S19",
+          "url": "https://bonneywatson.com/obituary/marta-justus-foldi/",
+          "quote": "Marta Justus Foldi was born July 5, 1937, in Oradea, Romania."
+        },
+        {
+          "source_id": "S12",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6X1W-35ZV",
+          "quote": "Martha E Justus, Daughter, F, 12 years, Romania"
+        },
+        {
+          "source_id": "S10",
+          "url": "https://www.youtube.com/watch?v=knDKyQYpoz8",
+          "quote": "she told them that her ex-husband took Marta when they divorced"
+        }
+      ],
+      "notes": "Prior project notes a Find a Grave family field 'George R Justus (m. 1936)' and a Seattle Times obituary saying Madeleine was pregnant with Marta in 1937. Neither establishes Marta's biological father; the 1951 name record suggests Krausz. Direct Oradea birth register (1937) is the key next record."
+    },
+    {
+      "id": "siblings_count_and_fredi",
+      "subject": "Schonberger siblings",
+      "predicate": "siblings of Madeleine",
+      "value": {
+        "family_tradition_count": "two sisters and two brothers (five children including Madeleine)",
+        "identified_sister": "Gabriela Ela Stern, nee Schonberger",
+        "family_tradition_brother": "Fredi Schonberger, said to be in Brazil in the 1990s",
+        "unidentified_siblings": 2
+      },
+      "confidence": "high for Gabriella; low (family tradition only) for Fredi; unresolved for the remaining two",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "url": "https://www.youtube.com/watch?v=knDKyQYpoz8",
+          "quote": "a Jewish family upper-middle-class with loving parents two sisters and two brothers"
+        },
+        {
+          "source_id": "S8",
+          "url": "https://collections.yadvashem.org/en/names/3916937",
+          "quote": "Gabriela Ela Stern nee Schonberger was born in Nagyvarad, Romania, 1918 to Jeno and Janka."
+        }
+      ],
+      "notes": "Fredi Schonberger: no record located in Yad Vashem first-name searches (Fredi/Frigyes/Ferenc/Alfred + Schonberger), Google, or Oradea lists; Brazilian records not searched. The Yizkor-list Schoenbergers (Lajos, Erno, Martin, Aleksander; Bandi/Andor; etc.) belong to Marton & Miriam nee Izsak and Armin & Juliska nee Munk."
+    },
+    {
+      "id": "different_jeno_and_magda",
+      "subject": "Jeno Schonberger b. 1891 and Magda Schonberger b. 1918",
+      "predicate": "distinct family from Madeleine's parents",
+      "value": {
+        "jeno": {
+          "birth_date": "1891-05-18",
+          "birth_place": "Nagyvarad",
+          "parents": ["Szamuel", "Johanna nee Bleier"],
+          "wife": "Hanni (Hani) nee Berger",
+          "daughter": "Magda, b. 1918",
+          "occupation": "traveller",
+          "deported": 1944,
+          "death": "1945-02-09, Wille, Germany, wounds from air attack on transport train",
+          "yadvashem_id": "17492892"
+        },
+        "magda_1918": {
+          "birth_year": 1918,
+          "birth_place": "Oradea",
+          "mother": "Hani nee Berger",
+          "status": "deported from Oradea",
+          "source": "List of Jews who were deported from Romania; list prepared 1945",
+          "yadvashem_id": "12611449"
+        }
+      },
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "S13",
+          "url": "https://collections.yadvashem.org/en/names/17492892",
+          "quote": "Jeno Schonberger was born in Nagyvarad, Romania, 1891. ... Place of death: Wille, Germany, 09/02/1945."
+        },
+        {
+          "source_id": "S14",
+          "url": "https://collections.yadvashem.org/en/names/12611449",
+          "quote": "Magda Schonberger was born in Oradea, Romania, 1918 to Hani nee Berger."
+        }
+      ],
+      "notes": "Do not attribute this Jeno's parents (Szamuel and Johanna nee Bleier), dates, wife Hanni or death to Madeleine's father Jeno (married to Janka). Whether the two Jenos were related is unproved."
+    },
+    {
+      "id": "immigration_1948",
+      "subject": "Madeleine, George and Marta Justus",
+      "predicate": "arrived in the United States in 1948",
+      "value": {
+        "year": 1948,
+        "ship": null,
+        "departure_port": null,
+        "arrival_port": "New York (family accounts)",
+        "manifest_names": null,
+        "arrival_date": null
+      },
+      "confidence": "medium for 1948 arrival; unresolved for ship, date, port and manifest names",
+      "evidence": [
+        {
+          "source_id": "S11",
+          "url": "https://lawfilesext.leg.wa.gov/Biennium/2001-02/Pdf/Bills/Senate%20Resolutions/8700-Madeleine%20Justus.pdf",
+          "quote": "Madeleine's career began in Europe as a Montessori trained educator in the 1930s, and she arrived in the United States in 1948 after fleeing communist persecution in Transylvania"
+        },
+        {
+          "source_id": "S19",
+          "url": "https://bonneywatson.com/obituary/marta-justus-foldi/",
+          "quote": "She emigrated to the United States in 1948 with her parents Madeleine and George Justus."
+        }
+      ],
+      "notes": "No passenger manifest located. Likely index names: Krausz (Madeleine/Magda and Marta) or Justus. Peter was born in New York about 1948 (1950 census), so if the family arrived in 1948 it was probably before March 1948 (or late 1947) - timing conflict noted."
+    },
+    {
+      "id": "census_1950",
+      "subject": "Justus household, Seattle, King County, Washington",
+      "predicate": "residence on 14 April 1950",
+      "value": {
+        "address": "2827 30th Ave W, Seattle",
+        "enumeration_district": "11-40-274",
+        "household": [
+          {"name": "George R Justus", "relation": "Head", "age": 36, "birth": "1914 Hungary", "occupation": "Proprietor, food business", "citizenship": "no"},
+          {"name": "Madeline J Justus", "relation": "Wife", "age": 33, "birth": "1917 Hungary"},
+          {"name": "Martha E Justus", "relation": "Daughter", "age": 12, "birth": "Romania"},
+          {"name": "Peter G Justus", "relation": "Son", "age": 2, "birth": "New York"},
+          {"name": "Hedwig Renyi", "relation": "Maid", "age": 61, "birth": "Austria"}
+        ]
+      },
+      "confidence": "high for the indexed transcription; original image not reviewed",
+      "evidence": [
+        {
+          "source_id": "S12",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6X1W-35ZV",
+          "quote": "George R Justus ... Age 36 years ... Census 14 April 1950 ... Seattle, King, Washington ... Road 30th Ave W ... House Number 2827 ... Enumeration District 11-40-274 ... Birth 1914 ... Hungary ... Occupation Proprietor ... Citizenship Status no"
+        },
+        {
+          "source_id": "S12",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6X1W-35ZK",
+          "quote": "Peter G Justus ... Birth 1948 ... New York ... Parents George R Justus, Madeline J Justus ... Siblings Martha E Justus"
+        }
+      ],
+      "notes": "No Robert Justus in the household in April 1950. George's indexed occupation industry reads 'Operator Forgon Foods', probably OCR for 'Foreign Foods', unverified. This confirms presence in Seattle by April 1950, consistent with the family's stated 1949 move."
+    },
+    {
+      "id": "george_justus_context",
+      "subject": "George Robert Justus",
+      "predicate": "husband of Madeleine; father figure; 1950 census head",
+      "value": {
+        "birth": "1913-08-14, Hogyesz, Hungary (prior project)",
+        "death": "1995-08-30 (prior project)",
+        "census_1950_occupation": "Proprietor (food business)",
+        "naturalized_by_april_1950": false
+      },
+      "confidence": "high for 1950 census; medium for other prior-project facts",
+      "evidence": [
+        {
+          "source_id": "S12",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6X1W-35ZV",
+          "quote": "George R Justus ... Age 36 years ... Birth 1914 ... Hungary ... Citizenship Status no"
+        },
+        {
+          "source_id": "S19",
+          "url": "https://www.docomomo-wewa.org/architect/justus-george-r/",
+          "quote": "Born in Hogyesz, Hungary on August 14, 1913"
+        }
+      ],
+      "notes": "Prior project: Yad Vashem Pages of Testimony for Lajos Justus (1235279) and Friderica Justus nee Fridenthal (1724006); derivative SS-5 transcript naming Louis Justus and Friderika Friedenthal. Not independently re-verified here. George's 1950 census citizenship 'no' is direct evidence he was still an alien in April 1950."
+    }
+  ],
+  "conflicts": [
+    {"issue": "Madeleine as daughter of Jeno and Janka", "status": "Strong chain via sister Gabriella's Page of Testimony and the 1951 'nee Magdalena Schonberger' record, but no direct record naming Madeleine as their child. Keep as medium-high, not proved by birth register."},
+    {"issue": "Two Jeno Schonbergers", "accounts": [{"source_id": "S4-S8", "details": "Our Jeno: wife Janka nee Berger, daughter Gabriella b. 1918"}, {"source_id": "S13-S14", "details": "Other Jeno: b. 18 May 1891, parents Szamuel and Johanna nee Bleier, wife Hanni nee Berger, daughter Magda b. 1918"}], "status": "Resolved as distinct; do not merge. Relationship to each other unknown."},
+    {"issue": "Magda Schonberger b. 1918 Oradea (Yad Vashem 12611449)", "status": "Resolved as daughter of the other Jeno and Hanni née Berger; not Madeleine Justus."},
+    {"issue": "Marriage year to George Justus", "accounts": [{"source_id": "S19", "details": "Find a Grave user field 'George R Justus (m. 1936)'"}, {"source_id": "S3", "details": "1951 record calls her 'formerly Madeleine Krausz'"}], "status": "1936 marriage date unreliable/unverified. Likely a Krausz marriage c. 1934-1936, divorce by early 1940s, Justus marriage before the 1948 US arrival."},
+    {"issue": "Arrival year vs Peter's New York birth", "accounts": [{"source_id": "S11", "details": "Arrived in the US in 1948"}, {"source_id": "S12", "details": "Peter G Justus born about 1948 in New York"}], "status": "Unresolved timing. Either arrival was late 1947-Feb 1948 or Peter's birth date/place is inaccurately remembered."},
+    {"issue": "Cause of emigration in WA Senate Resolution 8700", "accounts": [{"source_id": "S11", "details": "fleeing communist persecution in Transylvania"}, {"source_id": "S10", "details": "Holocaust survivor; Auschwitz and death marches; hidden child; parents and sister murdered"}], "status": "Not a factual contradiction about year; resolution is a 2001 honorific with a Cold War framing. Do not cite it for Holocaust history."},
+    {"issue": "Location of the 1951 name list in the Statutes at Large", "accounts": [{"source_id": "brief", "details": "vol. 65, p. 996 (private law list)"}, {"source_id": "S3", "details": "vol. 65, B28-B32, concurrent resolution 'Granting of Permanent Residence to Certain Aliens', passed 4 May 1951"}], "status": "Verified text is B28-B32; p. 996 was not retrieved. Govinfo exact-phrase searches show no separate private law. Treat the names as a DP-relief concurrent resolution, not a private law."}
+  ],
+  "negative_searches": [
+    {"target": "Madeleine/Magda/Marta/Krausz survivor testimony or Yad Vashem testifier entry", "sources": ["Yad Vashem names search: Schonberger/Schoenberger with place Oradea/Nagyvarad (70 results; victim lists inspected)", "Yad Vashem first-name searches Fredi/Frigyes/Ferenc/Alfred + Schonberger"], "result": "No entry found for Madeleine, Magda (except the unrelated 1918 Magda), Marta, or a Krausz first husband."},
+    {"target": "Fredi Schonberger in Brazil / any record of Fredi", "sources": ["Google/Chrome queries: \"Fredi Schonberger\", \"Fred Schonberger\" Brazil, \"Schonberger\" Fredi Oradea", "Yad Vashem first-name searches"], "result": "No Oradea or Brazil match. Brazilian immigration, cemetery and death records NOT searched."},
+    {"target": "Krausz marriage/divorce and Marta's birth record", "sources": ["Google queries \"Magda Krausz\" Oradea, \"Krausz\" \"Schonberger\" Oradea, \"Madeleine Krausz\"", "FamilySearch record search Krausz Magda/Magdolna/Madeleine/Marta (fuzzy, dominated by US 1950 census)", "Arcanum newspaper snippet showed a 'Krausz Magda' in a school-year list but not tied to our person and paywalled"], "result": "No marriage, divorce or birth record identified. Open."},
+    {"target": "1948 passenger manifest (Justus or Krausz)", "sources": ["Google queries for George Justus 1948 ship, Magda Krausz 1948 New York, Marta Krausz 1948 passenger, Ellis Island Justus 1948", "FamilySearch record search"], "result": "No manifest found. Ellis Island/Statue of Liberty passenger search and NARA T715/M1417 NOT done."},
+    {"target": "JewishGen Hungary Database vital records for Schonberger/Schoenberger/Schonberger", "sources": ["https://www.jewishgen.org/databases/Hungary/ search for Schonberger, Schoenberger, Schönberger"], "result": "Site returns 'Log in to see results'; no account created. Public Yizkor necrology page was reviewed. Database is unexamined and is a priority next step."},
+    {"target": "Other federal records naming Madeleine Justus/Krausz", "sources": ["govinfo search API exact phrases: \"formerly Madeleine Krausz\", \"Madeleine or Magda\", \"A-6989540\", \"Magdalena Schonberger\", \"Madeleine Krausz\", \"Magda Justus\""], "result": "Only the 1951 concurrent resolution and reprints; \"Magda Justus\" 0. Broad Justus/Krausz searches not completed because DEMO_KEY rate limit was reached."},
+    {"target": "Marta Krausz / Madeleine Justus in NYC or Oradea civil records", "sources": ["FamilySearch logged-out record search", "Google"], "result": "Nothing relevant surfaced. Not searched: NYC birth index 1948, NYC marriage index 1947-48, Oradea/Romanian civil registers."},
+    {"target": "USC Shoah Foundation, USHMM, Arolsen Archives, DEGOB protocols, compensation claims", "sources": [], "result": "NOT searched in this session. No evidence either way."},
+    {"target": "Oradea cemetery/graves for Jeno/Janka Schonberger or earlier generations", "sources": [], "result": "NOT searched."},
+    {"target": "Bing/DuckDuckGo/Brave/Startpage", "sources": ["headless Bing helper, DuckDuckGo HTML, Brave, Startpage"], "result": "Bing returned unrelated spam for family queries (unusable); DuckDuckGo empty; Brave and Startpage blocked. All successful web search was done through Google in the real Chrome session."}
+  ],
+  "next_records": [
+    "Oradea/Nagyvarad civil registration: birth of Magdalena Schonberger 2 Oct 1916; marriage of Jeno Schonberger and Janka Berger; births of siblings c. 1908-1925 (Hungarian registers 1895-1920; Romanian Bihor registers 1920+; FamilySearch catalog; JewishGen Hungary Database; Bihor National Archives).",
+    "Oradea marriage/divorce registers 1930s-1940s and Marta's 5 July 1937 birth register to identify Mr. Krausz.",
+    "Passenger manifest for late 1947/early 1948: Ellis Island/Statue of Liberty passenger search, NARA T715 and M1417, names Justus/Krausz; NYC birth index for Peter Justus (1948); NYC marriage index for George Justus and Madeleine Krausz.",
+    "Immigration A-file for A-6989540; naturalization records for Madeleine and George Justus (King County).",
+    "USC Shoah Foundation VHA, USHMM collections, Arolsen Archives, DEGOB protocols, Claims Conference claims for Magda/Madeleine Krausz/Schonberger/Justus and Tibor Stern.",
+    "Original images of Yad Vashem Pages of Testimony 7701924 (Janka) and 3916937 (Gabriela) for untranscribed handwritten details.",
+    "Nagyvarad Yizkor book (Tel Aviv 1984) original Hebrew/Hungarian memorial pages - possible family-submitted page naming all five children.",
+    "Brazilian immigration cards (FamilySearch 'Brazil, Immigration Cards, 1900-1965'), Sao Paulo/Rio foreigner registers, cemeteries for Fredi/Frederico/Frigyes Schonberger.",
+    "Hungarian/Romanian newspapers (Arcanum) 1934-1941 for Schonberger/Krausz marriage and divorce notices."
+  ],
+  "source_register": [
+    {"id": "S1", "url": "https://mrs-justus.muchloved.com/timeline", "type": "Family-authored memorial timeline and lifestories", "captures": ["captures/muchloved_timeline.txt", "captures/muchloved_lifestories.txt", "captures/muchloved_home.txt"]},
+    {"id": "S2", "url": "https://www.legacy.com/us/obituaries/seattletimes/name/madeleine-justus-obituary?id=21065023", "type": "Seattle Times obituary via prior project; current direct access Cloudflare-blocked"},
+    {"id": "S3", "url": "https://www.govinfo.gov/content/pkg/STATUTE-65/pdf/STATUTE-65-PgB32.pdf", "type": "Statutes at Large vol. 65, B28-B32, concurrent resolution passed 4 May 1951; also Congressional Record 6 Mar 1951 pp. 2032-2033", "captures": ["captures/STATUTE-65-PgB32.pdf", "captures/STATUTE-65-PgB32.txt", "captures/CR-1951-03-06-House.pdf", "captures/CR-1951-03-06-Senate.pdf", "captures/CR-1951-03-06-Senate.txt", "captures/CR-1951-03-06-House.txt"]},
+    {"id": "S4", "url": "https://collections.yadvashem.org/en/names/7701924", "type": "Yad Vashem Page of Testimony (digital), submitter Xavier Messalati, researcher"},
+    {"id": "S5", "url": "https://collections.yadvashem.org/en/names/9476940", "type": "Yad Vashem Yizkor-book list (Nagyvarad, Tel Aviv 1984)"},
+    {"id": "S6", "url": "https://collections.yadvashem.org/en/names/9476941", "type": "Yad Vashem Yizkor-book list (Nagyvarad, Tel Aviv 1984)"},
+    {"id": "S7", "url": "https://www.jewishgen.org/yizkor/oradea/oradea390.html", "type": "JewishGen Oradea Yizkor necrology pp. 388-429; also http://www.oradeajc.com/projects_list.htm", "captures": ["captures/yizkor_oradea390.html", "captures/oradeajc_projects_list.html"]},
+    {"id": "S8", "url": "https://collections.yadvashem.org/en/names/3916937", "type": "Yad Vashem Page of Testimony, submitter Tibor Shtern Stern (husband)", "captures": ["captures/yadvm-schonberger-details.txt", "captures/yadvm-parsed.txt"]},
+    {"id": "S9", "url": "https://collections.yadvashem.org/en/names/9477422", "type": "Yad Vashem Yizkor-book list (Nagyvarad, Tel Aviv 1984)"},
+    {"id": "S10", "url": "https://www.youtube.com/watch?v=knDKyQYpoz8", "type": "Quinn Hancock, 2018 National History Day documentary (family oral history); transcript tools/doc-transcript.txt"},
+    {"id": "S11", "url": "https://lawfilesext.leg.wa.gov/Biennium/2001-02/Pdf/Bills/Senate%20Resolutions/8700-Madeleine%20Justus.pdf", "type": "Washington State Senate Resolution 8700 (2001)", "captures": ["captures/WA_Senate_Resolution_8700_Madeleine_Justus.pdf", "captures/WA_Senate_Resolution_8700.txt"]},
+    {"id": "S12", "url": "https://www.familysearch.org/ark:/61903/1:1:6X1W-35ZV", "type": "FamilySearch, United States Census 1950, George R Justus household (index); Peter G Justus https://www.familysearch.org/ark:/61903/1:1:6X1W-35ZK", "captures": ["captures/familysearch_1950_census_justus.txt"]},
+    {"id": "S13", "url": "https://collections.yadvashem.org/en/names/17492892", "type": "Yad Vashem Page of Testimony (digital), other Jeno Schonberger", "captures": ["captures/yadvm-parsed.txt"]},
+    {"id": "S14", "url": "https://collections.yadvashem.org/en/names/12611449", "type": "Yad Vashem 1945 list of deported Romanian Jews, Magda Schonberger b. 1918", "captures": ["captures/yadvm-parsed.txt"]},
+    {"id": "S15", "url": "http://www.oradeajc.com/projects_list.htm", "type": "Oradea Jewish Community deportation-dead list", "captures": ["captures/oradeajc_projects_list.html"]},
+    {"id": "S16", "url": "https://collections.yadvashem.org/en/names/1727235", "type": "Yad Vashem records for other Nagyvarad Schonberger households: 1727235, 1715807, 1698823, 1740277, 16820672, 664099, 3934788, 796809, 13744178, 6936268", "captures": ["captures/yadvm_key_records_summary.txt"]},
+    {"id": "S17", "url": "http://www.oradeajc.com/features_forum.htm", "type": "Oradea Jewish Community forum, post by Terri Stern Fuchs 14 Feb 2009 (user-generated)", "captures": ["captures/oradeajc_features_forum.htm"]},
+    {"id": "S18", "url": "https://collections.yadvashem.org/en/names/7914179", "type": "Yad Vashem survivor/testimony entries: 7914179 (Ilona Schoenberger), 7904359 (Pal Schoenberger), 9573744 (Jozsef Scheinberger); unrelated"},
+    {"id": "S19", "url": "https://bonneywatson.com/obituary/marta-justus-foldi/", "type": "Prior project sources (not re-retrieved here): Marta Justus Foldi obituary; Docomomo George Justus; Find a Grave 173752386; sortedbyname Friedenthal transcript; Yad Vashem 1235279 and 1724006"}
+  ],
+  "captures_inventory": {
+    "dossier": "research/schonberger/dossier.md",
+    "facts": "research/schonberger/facts.json",
+    "key_captures": [
+      "captures/STATUTE-65-PgB32.pdf/.txt",
+      "captures/CR-1951-03-06-House.pdf",
+      "captures/CR-1951-03-06-Senate.pdf/.txt",
+      "captures/yadvm-schonberger-details.txt",
+      "captures/yadvm-parsed.txt",
+      "captures/yadvm_key_records_summary.txt",
+      "captures/yizkor_oradea390.html",
+      "captures/familysearch_1950_census_justus.txt",
+      "captures/WA_Senate_Resolution_8700_Madeleine_Justus.pdf/.txt",
+      "captures/muchloved_timeline.txt",
+      "captures/muchloved_lifestories.txt",
+      "captures/oradeajc_projects_list.html",
+      "captures/oradeajc_features_forum.htm",
+      "captures/yad-batch1.txt"
+    ]
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "metadata": {
+    "title": "Hancock paternal-line research",
+    "researchDate": "2026-12-24",
+    "scope": "Gregory Robert Hancock's paternal Hancock line",
+    "documentaryLimit": "Robert S. Hancock is established as Marta Justus's husband in 1956. His parents and death are unidentified. Sidney Hancock is family-reported as Robert's father but is not independently established. No generation before Sidney is documented.",
+    "confidenceScale": {
+      "high": "Direct primary record or strong near-contemporary family obituary supports the stated fact.",
+      "medium": "Credible secondary evidence or an inference with clear limits.",
+      "low": "Family report, unsourced derivative tree, or weakly sourced public page; not independently verified."
+    }
+  },
+  "sources": [
+    {
+      "id": "S0",
+      "type": "family-reported starting brief",
+      "title": "Hancock family starting information supplied for this project",
+      "url": null,
+      "accessed": "2026-12-24",
+      "quotation": null,
+      "notes": "Non-public user-supplied lead. Includes full name Robert Sidney Hancock, alleged father Sidney Hancock, and the reported Robert-to-Gregory link. Not independent proof."
+    },
+    {
+      "id": "S1",
+      "type": "primary civil record and archive index",
+      "title": "King County Marriage Records, 1855-2017: Robert S Hancock and Marta Justus",
+      "url": "https://digitalarchives.wa.gov/Record/View/475CD6BCBFB2476D803DACCE36875534",
+      "imageUrl": "https://digitalarchives.wa.gov/DigitalObject/Download/2a64e749-0fee-4293-96c3-373a91fd4834",
+      "accessed": "2026-12-24",
+      "recordNumber": "kingcoarchmc214502",
+      "quotation": "The certificate names Robert S. Hancock, birthplace Seattle, Wash., age 22, and Marta Justus, birthplace Oradea, Romania, age 19; it states they were joined in lawful wedlock on 31 August 1956. Filed 4 September 1956.",
+      "notes": "Scanned image is a handwritten marriage certificate. Index fields agree on names and marriage date."
+    },
+    {
+      "id": "S2",
+      "type": "funeral-home obituary",
+      "title": "Marta Foldi",
+      "url": "https://bonneywatson.com/obituary/marta-justus-foldi",
+      "accessed": "2026-12-24",
+      "quotation": "Marta Justus Foldi was born July 5, 1937, in Oradea, Romania. ... December 1, 2009. ... sons Gregory and Christopher ... husband, opera singer Andrew Foldi.",
+      "notes": "Near-contemporary family obituary, useful for family relationships and reported vital dates; not a civil certificate."
+    },
+    {
+      "id": "S3",
+      "type": "primary archive index",
+      "title": "Snohomish County Auditor Marriage Records: Andrew Harry Foldi and Marta Justus Hancock",
+      "url": "https://digitalarchives.wa.gov/Record/View/F09525CDC8BABA845BA38CD32A16E409",
+      "accessed": "2026-12-24",
+      "recordNumber": "7706074059-0",
+      "quotation": "Groom's Name: FOLDI ANDREW HARRY; Bride's Name: HANCOCK MARTA JUSTUS; Recording Date: 06/07/1977. Marriage Date field is blank.",
+      "notes": "Supports spouse identity and the bride's Hancock surname. Recording date is not treated as ceremony date."
+    },
+    {
+      "id": "S4",
+      "type": "secondary reference page",
+      "title": "Gregory R. Hancock",
+      "url": "https://en.wikipedia.org/wiki/Gregory_R._Hancock",
+      "accessed": "2026-12-24",
+      "quotation": "Gregory Robert Hancock (born April 18, 1963 in Seattle, Washington, USA).",
+      "notes": "No useful citation for this birth detail was visible in the page reviewed. Low confidence; family brief independently supplies the same claim."
+    },
+    {
+      "id": "S5",
+      "type": "institutional biography",
+      "title": "Gregory R. Hancock — University of Maryland",
+      "url": "https://education.umd.edu/directory/gregory-r-hancock",
+      "accessed": "2026-12-24",
+      "quotation": "Identifies Gregory R. Hancock as a professor and program director.",
+      "notes": "Confirms professional identity only; not a genealogy source."
+    },
+    {
+      "id": "S6",
+      "type": "funeral-home obituary",
+      "title": "Carl Morton",
+      "url": "https://www.walkerfuneralhomes.com/obituaries/carl-morton",
+      "accessed": "2026-12-24",
+      "quotation": "His daughter, Goldie Morton, and son-in-law, Gregory Hancock; his grandsons, Quinn Morton Hancock and Tate Morton Hancock.",
+      "notes": "Family obituary published in September 2026; supports Goldie-Gregory and Quinn/Tate relationships."
+    },
+    {
+      "id": "S7",
+      "type": "collection description",
+      "title": "Department of Health, Divorce Index, 1969-2017",
+      "url": "https://digitalarchives.wa.gov/Collections/TitleInfo/2245",
+      "accessed": "2026-12-24",
+      "quotation": "Index to divorce certificates held by the Washington State Department of Health from 1969-2017; index does not include images.",
+      "notes": "Collection coverage/methodology only, not a result for the Hancock-Justus couple."
+    },
+    {
+      "id": "S8",
+      "type": "derivative genealogy page / search-result lead",
+      "title": "Marta Justus name page",
+      "url": "https://www.myheritage.es/names/marta_justus",
+      "accessed": "2026-12-24",
+      "quotation": "Robert S. Hancock se casó con Marta J. Hancock. Se divorciaron el 11 de Diciembre de 1975, en King, Washington, United States.",
+      "notes": "Search-result excerpt says the couple divorced 11 December 1975 in King County. No underlying decree or source citation was verified. Low confidence; do not treat as established."
+    },
+    {
+      "id": "S9",
+      "type": "public genealogy search interface",
+      "title": "FamilySearch Ancestor Search",
+      "url": "https://ancestors.familysearch.org/en/search",
+      "accessed": "2026-12-24",
+      "quotation": "Queries Robert Sidney / Hancock and Sidney / Hancock displayed no plausible Seattle-area match; results included unrelated Hancocks, such as a Robert Sidney born 1889 in Tennessee and a Sidney Hancock born 1869 in Texas.",
+      "notes": "Negative search note only. Quick search is not an exhaustive search of all FamilySearch records. FamilySearch record/tree search redirected to sign-in during this session."
+    },
+    {
+      "id": "S10",
+      "type": "collection description",
+      "title": "Department of Health, Marriage Index, 1969-2022",
+      "url": "https://digitalarchives.wa.gov/Collections/TitleInfo/2208",
+      "accessed": "2026-12-24",
+      "quotation": "The statewide index has no electronic records before 1969; pre-1969 marriage records are held by the county auditor where the license was filed or recorded.",
+      "notes": "Explains why the county-level 1956 marriage record, S1, is the appropriate source."
+    }
+  ],
+  "people": [
+    {
+      "id": "P1",
+      "names": ["Marta Justus", "Marta Justus Hancock", "Marta Justus Foldi"],
+      "birth": {
+        "date": "1937-07-05",
+        "place": "Oradea, Romania",
+        "confidence": "high",
+        "sourceIds": ["S2"]
+      },
+      "death": {
+        "date": "2009-12-01",
+        "place": null,
+        "confidence": "high",
+        "sourceIds": ["S2"],
+        "notes": "Obituary gives date; no exact death place stated in the evidence reviewed."
+      },
+      "occupation": {
+        "value": "Director of Community Relations at Spring Valley Montessori School",
+        "confidence": "medium",
+        "sourceIds": ["S2"]
+      },
+      "notes": "Obituary says she later traveled with opera singer Andrew Foldi."
+    },
+    {
+      "id": "P2",
+      "names": ["Robert S. Hancock", "Robert Sidney Hancock (family-reported expansion of S.)"],
+      "birth": {
+        "date": null,
+        "place": "Seattle, Washington",
+        "confidence": "high",
+        "sourceIds": ["S1"],
+        "notes": "Marriage certificate records age 22 on 1956-08-31. This implies, but does not directly state, a birth between 1933-09-01 and 1934-08-31."
+      },
+      "death": null,
+      "occupation": null,
+      "notes": "The primary marriage certificate gives middle initial S only. No death, occupation, or parents identified. User supplied Sidney as the expansion of S, but this was not independently verified."
+    },
+    {
+      "id": "P3",
+      "names": ["Gregory Robert Hancock", "Gregory R. Hancock"],
+      "birth": {
+        "date": "1963-04-18",
+        "place": "Seattle, Washington",
+        "confidence": "low",
+        "sourceIds": ["S0", "S4"],
+        "notes": "Reported by family and stated by Wikipedia; no birth record or source supporting the date was obtained."
+      },
+      "death": null,
+      "occupation": {
+        "value": "Professor and program director",
+        "confidence": "high",
+        "sourceIds": ["S5"]
+      },
+      "notes": "Marta's obituary identifies Gregory as her son. The identity of his father is not established by that obituary or the 1956 marriage certificate."
+    },
+    {
+      "id": "P4",
+      "names": ["Christopher Hancock"],
+      "birth": null,
+      "death": null,
+      "notes": "Marta's obituary names Christopher as her son; no dates or additional details were researched."
+    },
+    {
+      "id": "P5",
+      "names": ["Andrew Harry Foldi", "Andrew Foldi"],
+      "birth": null,
+      "death": null,
+      "occupation": {
+        "value": "Opera singer",
+        "confidence": "medium",
+        "sourceIds": ["S2"]
+      },
+      "notes": "Named as Marta's husband in her obituary and as groom in the 1977 Snohomish County index."
+    },
+    {
+      "id": "P6",
+      "names": ["Sidney Hancock"],
+      "birth": null,
+      "death": null,
+      "occupation": null,
+      "notes": "Family-reported as Robert's father only. No independent record or reliable profile tied to this family was identified."
+    },
+    {
+      "id": "P7",
+      "names": ["Goldie Morton", "Goldie Melissa Morton (middle name family-reported)"],
+      "birth": null,
+      "death": null,
+      "notes": "Carl Morton's obituary names Goldie Morton as his daughter and Gregory Hancock as her husband. Middle name Melissa was supplied by family, not verified here."
+    },
+    {
+      "id": "P8",
+      "names": ["Quinn Morton Hancock"],
+      "birth": null,
+      "death": null,
+      "notes": "Named as Carl Morton's grandson in his obituary."
+    },
+    {
+      "id": "P9",
+      "names": ["Tate Morton Hancock"],
+      "birth": null,
+      "death": null,
+      "notes": "Named as Carl Morton's grandson in his obituary."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R1",
+      "person1": "P2",
+      "person2": "P1",
+      "type": "spouse",
+      "eventDate": "1956-08-31",
+      "place": "King County, Washington",
+      "confidence": "high",
+      "sourceIds": ["S1"]
+    },
+    {
+      "id": "R2",
+      "person1": "P1",
+      "person2": "P3",
+      "type": "mother",
+      "confidence": "high",
+      "sourceIds": ["S2"]
+    },
+    {
+      "id": "R3",
+      "person1": "P1",
+      "person2": "P4",
+      "type": "mother",
+      "confidence": "high",
+      "sourceIds": ["S2"]
+    },
+    {
+      "id": "R4",
+      "person1": "P2",
+      "person2": "P3",
+      "type": "alleged father",
+      "confidence": "low",
+      "status": "family-reported; not independently proved",
+      "sourceIds": ["S0"],
+      "notes": "The marriage to Marta plus her naming Gregory as her son does not directly prove Robert's paternity."
+    },
+    {
+      "id": "R5",
+      "person1": "P6",
+      "person2": "P2",
+      "type": "alleged father",
+      "confidence": "low",
+      "status": "family-reported; not independently proved",
+      "sourceIds": ["S0"]
+    },
+    {
+      "id": "R6",
+      "person1": "P1",
+      "person2": "P5",
+      "type": "spouse",
+      "eventDate": null,
+      "place": null,
+      "confidence": "high",
+      "sourceIds": ["S2", "S3"],
+      "notes": "S3 records their certificate on 1977-06-07; its marriage-date field is blank."
+    },
+    {
+      "id": "R7",
+      "person1": "P3",
+      "person2": "P7",
+      "type": "spouse",
+      "confidence": "high",
+      "sourceIds": ["S6"]
+    },
+    {
+      "id": "R8",
+      "person1": "P7",
+      "person2": "P8",
+      "type": "mother",
+      "confidence": "high",
+      "sourceIds": ["S6"],
+      "notes": "S6 calls Quinn a grandson of Carl Morton, Goldie's father."
+    },
+    {
+      "id": "R9",
+      "person1": "P7",
+      "person2": "P9",
+      "type": "mother",
+      "confidence": "high",
+      "sourceIds": ["S6"],
+      "notes": "S6 calls Tate a grandson of Carl Morton, Goldie's father."
+    }
+  ],
+  "events": [
+    {
+      "id": "E1",
+      "personId": "P2",
+      "type": "birth",
+      "date": null,
+      "place": "Seattle, Washington",
+      "confidence": "high",
+      "sourceIds": ["S1"],
+      "notes": "Place comes directly from marriage certificate. Age 22 on 1956-08-31 yields an inferred birth interval of 1933-09-01 through 1934-08-31."
+    },
+    {
+      "id": "E2",
+      "personId": "P2",
+      "type": "marriage",
+      "date": "1956-08-31",
+      "place": "King County, Washington",
+      "confidence": "high",
+      "sourceIds": ["S1"]
+    },
+    {
+      "id": "E3",
+      "personId": "P1",
+      "type": "marriage-recorded",
+      "date": "1977-06-07",
+      "place": "Snohomish County, Washington",
+      "confidence": "high",
+      "sourceIds": ["S3"],
+      "notes": "This is the recording date, not a stated marriage date."
+    },
+    {
+      "id": "E4",
+      "personId": "P2",
+      "type": "possible divorce",
+      "date": "1975-12-11",
+      "place": "King County, Washington",
+      "confidence": "low",
+      "sourceIds": ["S8"],
+      "notes": "Derivative MyHeritage search result only; not confirmed in an official record. Official-index search attempt returned no results."
+    }
+  ],
+  "negativeSearches": [
+    {
+      "query": "Robert Sidney Hancock; Robert Sidney Hancock Seattle; Robert Sidney Hancock obituary",
+      "result": "No reliable record establishing Robert's parents, exact vital dates, occupation, or obituary was found."
+    },
+    {
+      "query": "Sidney Hancock Seattle Washington; Sidney Hancock Robert S Hancock; Sidney Hancock Marta Justus",
+      "result": "No reliable record tied to this family was located; same-name people were not merged."
+    },
+    {
+      "query": "FamilySearch public Ancestor Search: Robert Sidney / Hancock; Sidney / Hancock",
+      "result": "No plausible Seattle-area Robert or father-age Sidney profile in displayed results. Unrelated profiles appeared; see S9."
+    },
+    {
+      "query": "Washington State Archives Department of Health Divorce Index: Robert Hancock and Marta Hancock, decree years 1974-1976",
+      "result": "No search results found. This is not conclusive proof that no divorce record exists."
+    },
+    {
+      "query": "WikiTree, Geni, Find a Grave, Washington Digital Archives, web exact-name searches",
+      "result": "No independently sourced profile or record proving Sidney's family, Robert's parents/death, or a generation before Sidney was found."
+    }
+  ]
+}

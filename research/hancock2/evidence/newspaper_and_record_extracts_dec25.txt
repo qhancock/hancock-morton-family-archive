@@ -1,0 +1,156 @@
+# Verbatim extracts and captured text — 25 December 2026 follow-up pass
+
+This file holds exact quotations/OCR/captured text for sources used in `followup_dec25.md` and `followup_findings.json`. Image previews and crops cited below are in this `evidence/` folder.
+
+## 1. John A. Hancock death certificate (Ancestry 5437/734577)
+
+Image preview: `john_a_hancock_mt_death_certificate_1909_ancestry_5437_734577.jpg` (740x600; captured via public Ancestry media preview endpoint `https://www.ancestry.com/api/media/retrieval/v2/thumbnail/namespaces/5437/media/47791_1220706333_0139-00124.jpg?MaxHeight=4000`). Crops: `crop_john_hancock_1909_dc_top.png`, `crop_john_hancock_1909_dc_parents.png`, `crop_john_hancock_1909_dc_lower.png`, `crop_john_hancock_1909_dc_medical.png`.
+
+Transcribed fields:
+- Form V. S. No. 3, Commonwealth of Montana, Bureau of Vital Statistics, Certificate of Death. File No. 120; Registered No. 16.
+- Place of death: County "Lewis & Clark"; Registration District No. 1; City "Helena"; at "St. Johns Hospital".
+- Full name: "John A. Hancock".
+- Sex "Male"; color "White"; age "47 years"; married.
+- Birthplace: "Boston Mass."
+- Name of father: "Do not know"; birthplace of father: "Do not know"; maiden name of mother: ditto marks (i.e. Do not know); birthplace of mother: ditto marks.
+- Occupation: "Miner"; how long resident of Montana: "about 30 years".
+- Informant: "Clara Hancock", address "533 S. Rodney".
+- Filed "Jan 18th 1909" (registrar's signature not fully legible).
+- Date of death: "Jan 16th 1909"; attended deceased from Jan 6 1909 to Jan 16 1909; cause: "Traumatic fracture of skull"; contributory blank.
+- Place of burial or removal: "Forest Vale"; date of burial "Jan 18 1909".
+- Undertaker: "Jacobs & Co." (?) "129 Broadway" (reading of the name uncertain).
+- Special information: usual residence "533 So. Rodney"; how long at place of death "12 hours".
+
+## 2. Montana county death register (Ancestry 61255/404314)
+
+Image preview: `john_a_hancock_mt_county_death_61255_404314.jpg` (849x600; public preview `.../namespaces/61255/media/47429_550778-00211.jpg?MaxHeight=4000`). It is a two-page spread titled "RECORD OF DEATHS", left page rows. Row 6 (about the 7th entry):
+- Place of death: "St. John Hosp"; Full name: "Hancock John A"; sex/color/condition: "Male White Married"; age "47"; occupation "Miner"; birthplace "Boston Mass"; name of father "do not know"; birthplace of father "do not know"; mother's columns (right edge, partly trimmed) read "do not know" / "do not know". (Crops: `work/crops/hancock_row_L.png`, `hancock_row_R.png`, `reg_mothers.png`.)
+
+A second county record, Ancestry 61255/329561, image 47429_550804-00787 (`john_a_hancock_mt_county_death_61255_329561.jpg`), is another copy of the state certificate with the same content.
+
+## 3. Forestvale Cemetery burial index (RootsWeb transcription, Lewis & Clark County Genealogical Society)
+
+URL: https://sites.rootsweb.com/~mtlcgs/Forestvale/forestvale-h.html (page loaded in Chrome relay; 125,732 characters of text).
+Columns: LAST NAME | FIRST NAME | MIDDLE | BIRTH PLACE | LATE RESIDENCE | DEATH DATE | CAUSE OF DEATH | AGE | UNDERTAKER | LOT OWNER | LOT NO. | BLOCK | REMARKS
+
+Quoted rows (tab-separated as shown on page):
+- "HANCOCH	JOHN	A.	MASSACHUTEES	HELENA	01/16/1909	MURDERED	47	HERRMANN & CO.	MRS. JOHN HANCOCK	64	LAKESIDE"
+- "HANCOCK	CHARLES	H	PEYSON UTAH	HELENA	06/19/1942	CORONARY THROMBOSIS	56	OPP & CONRAD	DECEASED	4248	LAKEVIEW" (unrelated)
+- "HANCOCK	ROBERT	C.	MISSOURI	HELENA	02/08/1899	HEART FAILURE	63	HERRMANN & CO.	MRS. L. J. HENSLEY	388	GLENDALE" (unrelated)
+- "HANCOCK	STONEWALL		WALLA WALLA WA	WARM SPRINGS MT	09/24/1944	CEREBRAL HEMORRHAGE	75	OPP & CONRAD		1219	ASHGROVE" (unrelated)
+- "HANCOCKS	JOHN		ENGLAND	CITY	01/04/1891	CONGESTION OF BOWLS		HERRMANN & CO.		113	GLENDALE" (unrelated)
+
+## 4. Find a Grave — John A. Hancock (memorial 105657082)
+
+URL: https://www.findagrave.com/memorial/105657082/john-a-hancock (page text captured 2026-12-25).
+- Name: "John A. Hancock"; BIRTH "1858", "Nova Scotia, Canada"; DEATH "16 Jan 1909 (aged 50–51)", "Helena, Lewis and Clark County, Montana, USA"; BURIAL "Forestvale Cemetery, Helena, Lewis and Clark County, Montana, USA"; PLOT "LAKESIDE 64"; MEMORIAL ID 105657082; note: "According to cemetery records, he was murdered."
+- Family Members — Parents: "Thomas Tyley Hancock 1799–1869". Siblings: "Sidney Hancock 1838–1922"; "Sarah Jane Hancock Hinkley 1847–1920"; "Martha Emily \"Mattie\" Hancock Thompson 1848–1948"; "Charles Albert Hancock 1850–1930".
+- Created by "Dianne & Ron Armstrong", added 22 Feb 2013. Photos (4): a portrait; a headstone photograph (added by "Margie", 22 Aug 2015); a scrapbook clipping of the Butte Miner/Register article; and a scrapbook clipping captioned "January 28, 1909 - Anaconda Standard" (both clippings added by "Allen John Maurice Tyley Hancock" on 28 Aug 2017).
+- Images downloaded: `fag_john_a_hancock_photo1.jpg` (portrait, 426x585), `fag_john_a_hancock_photo2.jpg` (headstone, 1224x1632), `fag_john_a_hancock_photo3.jpg` (clipping "Kings County Man Murdered in Helena, Montana", 2523x3246), `fag_john_a_hancock_photo4_anaconda_standard_19090128.jpg` (Anaconda Standard clipping with local obituaries, 2447x3167).
+
+Headstone inscription (photo2): "HANCOCK / JOHN A. / DEC. 14, 1860 / JAN. 16, 1909".
+
+Clipping photo3 (quoted text, line breaks normalized; printed page head "102 COLONIAL HOUSE", "1909" handwritten):
+- Headline: "Kings County Man Murdered in Helena, Montana." Subhead: "John Hancock Lured to His Death by a Note Ostensibly From a Sick Friend."
+- "The following account of the murder of John Hancock is from the 'Butte Miner' of Jan 17th. Mr. Hancock is a brother of Thomas Hancock, Greenwich and Charles Hancock of White Rock. He left home about 30 years ago and found his way to Montana and engaged in mining. He was home about 22 years ago and his relatives here have had no word from him for eighteen years. He was 51 years of age:"
+- "(Special Dispatch to the Miner.) HELENA, Jan 16—Responding to a message purporting to be from George Sutherland, secretary of the Mount Helena Miners' Union, an old friend, requesting him to come immediately to St. John's Hospital, where he (Sutherland) was sick, John Hancock, a miner, who has lived here for the past 20 years, left his residence at South Rodney street about 10.30 o'clock last night, and was found this morning at 5:00 o'clock lying on the sidewalk 10 feet from the front door of the hospital in a dying condition. His head was smashed with some blunt instrument. He died this evening without regaining consciousness. It was found today the message was a decoy to lure Hancock to his death."
+- "COLD-BLOODED DEED. Subsequent details have proven the murder to be the most deliberate and cold-blooded committed here for two decades. It was the topic of the day on Helena streets and members of the local miners' union, judging by their mood and conversation, may take the law into their own hands if the murderer or murderers are apprehended."
+- "RECEIVED THREATENING LETTERS. ... two persons today stated that during the past three months he received threatening letters. One of these persons is Mrs Hancock, the wife of the murdered man, and the other is L. L. Grisson, a colored barber ... 'About 10 days ago Hancock came into my shop for a shave' said Grisson today, and while in the chair he told me he had received letters threatening him with death unless he ceased meddling with certain ore. Across the top of one of the letters was a skull and cross-bones, according to Hancock. He told me he had not meddled with anyone's ore. I asked him why he didn't turn the letter over to the sheriff and he said: No! To hell with them; they're a lot of bluffers. Then someone else came in and the conversation ceased."
+- "THE MESSENGER. 'My little boy Sidney, Mary Carter, one of my neighbor's daughters, my husband and myself were at home between 10.00 and 11.00 las evening when the bell rang, and answered it,' said Mrs Hancock today. 'A boy was there, wearing a brown hat with a broad brim, and he shoved a note into my hand and told me to give it to my husband. Jack was sitting in the parlor playing solitaire. I handed him the note and he read it. It informed him that George Sutherland was sick at St John's hospital and that Mr Sutherland wanted to see him right away. The note was signed Nurse. He arose, threw the note in the fire and remarked he was going to the hospital to see George. I helped him put on his wraps, and as near as I can remember he left the house about 10.30 o'clock.' ..."
+- "DISCOVERY OF DEED. When Sister Calariscio threw open the doors of the hospital this morning she saw a dark blotch on the walk which at first she thought was a dog. A second look showed it was the body of a man. Assistance was called. Hancock lay on his face in ..." (clipping ends)
+
+Clipping photo4 (Anaconda Standard, dateline/date per Find a Grave caption "January 28, 1909 - Anaconda Standard"; the left column continues the Jan 16 dispatch; quoted legible passages):
+- "...a pool of blood. Brains and gore spattered the snow and icy sidewalk. The back of his head had been crushed in by some blunt instrument. The blows were struck, either sufficient to cause death, according to the attending physician, Dr. Brooke. When struck from behind he had fallen forward on his face and it was bruised. His watch and money were found in his pockets."
+- "Hancock was carried into the hospital, where his life slowly ebbed. When it was learned what had brought Hancock to the premises and that Sutherland was not at the hospital, and had not been there, the officers began to work on the theory that the assault was the result of a plot."
+- "No trace could be secured of the messenger who delivered the note, none of the telegraph messengers having been sent out on the run. Search was made for the note until Mrs Hancock informed the officers that it had been burned by Hancock. Then the search for the plotters had been taken up from angles and upon the details so secured the police were working."
+- "NO KNOWN BITTER ENEMIES. Hancock was president of the Mount Helena Miners' Union in 1905 and was the leader of one faction in the union, but the differences never became intense. His most intimate friends declare he never had a bitter enemy and the theory that the murder might have resulted from differences among members of the union has been dissipated."
+- "Hancock has worked about Helena off and on for the last 25 years. Last summer he was one of the leasers at the Whitlatch mine and struck a very rich pocket of ore. Recently he has been working near York, but since Christmas has been in Helena with his wife and his nine year old boy. He has lived in Montana 32 years, and was married in Butte, June 8th, 1898. His life was insured for $3,000 in favor of his wife in the Modern Brotherhood of America."
+
+## 5. Other newspapers
+
+### 5.1 The Tacoma Times (Tacoma, Wash.), 16 January 1909, Image 1
+URL: https://www.loc.gov/resource/sn88085187/1909-01-16/ed-1/?sp=1&st=text (LCCN sn88085187; OCR text read from the Library of Congress page in the Chrome relay).
+Quoted OCR (uncorrected):
+"PHONE CALLS MAN TO DEATH / ritOMINENT HELENA CITIZEN i ANSWEHS SUMMONS TO HOS 'PI?AI#--FOUND DYING IN KXOWIUUIT. (nfitlnHed Press leased Wire.) HELENA, Mont., Jan. 16. —The Helena police are today working on v. mysterious case, which has proved most baffling. Early this morning John Hancock, well known mining man and former president of the miners' union, .was found lying unconscious in the front yard of the St. Jothn'e Catholic hospital. Last night he received a note purporting to be from the secretary of the miners' union, stating that he was In the hospital and desired very much to see Hancock. He responded and his body was found lying in a snowdrift at 6 o'clock this morning within a few fe«t of the hospital doors. He was still living and was tak en (ntp the hospital, but lived on ly a few tours. It is supposed by the police that the author of the note was not at the hospital and is In entire Ig norance of the affair. There is no clew to the perpetrators."
+
+### 5.2 The Oregon Daily Journal (Portland, Or.), 16 January 1909, page 1
+URL: https://oregonnews.uoregon.edu/lccn/sn85042444/1909-01-16/ed-1/seq-1/ocr/
+Quoted OCR:
+"CifU IS I MEM WIELDED THE AX / LABOR LEADER ASSASSINATED / John Hancock, Former President of Miners' Union, De coyed by Appealing Letter and He Is Mortally "Wounded No Clue to the Assassin. / (Sperts! !! patch to The Tsonial.) -. Helena, Mont., Jan. H. The Helena police are today working on a mysteri ous murder rtnm which has proved most baffling. Early this morning John Han rock, a' Wfll known mining man and former president .of the Miners' union, was found lying unconcclnu In the front yard at St. John's Cathollo hos pital. ... Last right be received a not pur porting to be from the secretary of the Miners union stating ' he : was in the hospital and asking Hancock to come to- him. Hancock responded and his body found lying in a snowdrift at G o'clock Mil morning near the hos pital door. He died a few hours later. The supposed sulhor of the note waa not at the hospital and was in entire Ignorance of the affair. Tlwe Is ab solutely no clue lo ths perpetrator of the crime."
+
+### 5.3 The Billings Gazette (Billings, Mont.), 22 January 1909, page 2
+URL: https://www.loc.gov/resource/sn84036008/1909-01-22/ed-1/?sp=2&st=text (LCCN sn84036008; OCR text from LOC page).
+Quoted OCR:
+"HANCOCK MURDER CASE. Authorities Are Completely at Sea Over It. (Special to The Gazette.) HE-LENA, Jan. 19.-After holding two night sessions of the coroner's inquest, the last of which lasted until nearly midnight, the authorities in the John Hancock murder case appear to be as much at sea as they were when the inquest began and adjournment was taken until Friday night in order to give Attorney Hepner time to make further investigation. A sensation was sprung when, after 'Mrs. Hancock had made charges against him, calling him her husband's enemy, the prosecution attempted 'to' show that a well known citizen was implicated and this was further inten sified when he stated that he did not know what he had done between the hours of 9 in ,the evening and until 1 the next morning, 'but three witnesses were called who testified that he had 'been lying in a saloon so badly intoxi cated that he could not move during that time. Richard Holt, who has been under arrest several days, scored a point last night The clerk at the hotel where he is alleged to have asked for a room was unable to identify him as the one who called for a room, but the prosecution showed that he had left a heavy piece of cedar in a saloon for several days after taking it from his pocket and afterwards called for it. The proprietor of the saloon could not tell the date it was taken or the time when Holt called for it. Another witness told of Holt leaving a saloon at 10 o'clock and after that time Holt has been unable to explain where he spent the time. More than a score of witnesses were called including Rev. Charles Miller of St Paul's M. E. church, who saw some one skulking in an alley near where the murder occurred."
+
+### 5.4 The Billings Gazette, 29 January 1909, page 3
+URL: https://www.loc.gov/resource/sn84036008/1909-01-29/ed-1/?sp=3&st=text
+Quoted OCR (opening):
+"IIANCOUI MURDER MYSTERY UNSOLVED / HELENA, Mont., Jan. 28.-The cor oners inquest in the John Hancock murder case was concluded last night shortly before midnight. But little has been learned regarding the brutal murder of the man who was lured to his death 'by a decoy note, which stated that a friend was ill in St. Johns hospital and wanted Hancock to come to him. The verdict of the jury follows: "We, the jury, duly impanneled by the coroner of Lewis and Clark county state of Montana, to hold an inquest over the body of John Hancock find that the said John Hancock died from the effect of wounds inflicted on his..." (next column begins another story).
+
+### 5.5 The Daily Missoulian (Missoula, Mont.), 18 January 1909, page 1
+URL: https://www.loc.gov/resource/sn83025316/1909-01-18/ed-1/?sp=1&st=text
+Quoted OCR:
+"MAN MURDERED IN HELENA IS KNOWN IN GARDEN CITY / John Hancock, the man who was lured to death in the yard of St. John's hospital in Helena Friday night, is said to be well known to a number of Missoula residents. Hancock was, until recently, employed as foreman at the French Bar mine, located near Helena, which is owned by the Lacasse brothers and several other prominent Missoula residents, including C. M. Van Leuven and A. C. Davis. He was engaged in driving tunnels and sinking shafts for nearly four months, and only a few days ago wrote the proprietors of the mine acknowledging receipt of the last check in payment of his services. Missoula friends and acquaintances of Hancock have no words but those of praise for the man now dead, and say that his character was-above reproach. Hancock's wife and one child live in Helena. Helena, Jan. 17.-Three rewards have been offered in the Hancock murder case. The miners' union, of which the ..." (cut).
+
+## 6. Nova Scotia family (derivative and tree sources)
+
+### 6.1 Find a Grave — Thomas Tyley Hancock (memorial 155784032)
+URL: https://www.findagrave.com/memorial/155784032/thomas_tyley-hancock. Captured text: "BIRTH 21 Sep 1799 Somerset, England; DEATH 21 May 1869 (aged 69) Wolfville, Kings County, Nova Scotia, Canada; BURIAL Oak Grove Cemetery, Kentville, Kings County, Nova Scotia, Canada; MEMORIAL ID 155784032."
+Bio (quoted): "Thomas Tyley Hancock was born in 1799 in Somerset, England. He was the son of John Hancock (1772–1849) and Sarah Tyley (1779–1864). He was a sea captain and owner of at least two ships, the Schooner \"Trial\" and the Schooner \"Rifleman,\" out of Nova Scotia. ... Thomas married Maria Catherine Salsman (daughter of Casper Salsman/Salzmann and Catherine Barbara Tanner) on October 28, 1837, at St. Paul's Church in Halifax, Nova Scotia. Thomas and Maria had five sons (Sidney, Robert Edwin, Charles Albert, Thomas Tyley, and John) and three daughters (Anna Maria, Sarah Jane \"Jennie,\" and Martha Emily \"Mattie\"). Thomas went on to become a Justice of the Peace."
+Children listed: Sidney Hancock 1838–1922; Sarah Jane Hancock Hinkley 1847–1920; Martha Emily "Mattie" Hancock Thompson 1848–1948; Charles Albert Hancock 1850–1930; John A. Hancock 1858–1909.
+
+### 6.2 Find a Grave — Charles Albert Hancock (155815699) and other siblings
+- Charles Albert Hancock: BIRTH 25 Jul 1850, Kings County, NS; DEATH 26 Feb 1930, Kings County, NS; BURIAL Black River Cemetery, Black River, Kings County, NS; spouses Mary Ann DeWolfe (m. 1873) and Julia Amanda Schofield Hancock; children incl. Clarence Clinton "Cad" Hancock, Hattie Reta Hancock Terris, Tiley Lawson Hancock, Robert Lawrence Hancock.
+- Sidney Hancock (155813379): BIRTH 4 Jul 1838 Nova Scotia; DEATH 23 Jul 1922 Victoria, Australia; burial Beaufort Cemetery, Beaufort, Victoria.
+- Sarah Jane Hancock Hinkley (116161266): 5 Feb 1847 Wolfville – 18 Apr 1920 Oak Park, Cook County, Illinois; buried Forest Home Cemetery.
+- Martha Emily "Mattie" Hancock Thompson (158093274): 4 Jan 1848 (baptismal record; death record says 1851) – 23 Sep 1948 Evanston, Cook County, Illinois; buried Forest Home Cemetery.
+
+### 6.3 FamilySearch Tree (public ancestor pages; collaborative tree data)
+- https://ancestors.familysearch.org/en/LWSZ-B7W/john-a.-hancock-1858-1909 — "John A. Hancock, Male, 4 December 1858–15 January 1909"; "When John A. Hancock was born on 4 December 1858, in Nova Scotia, Canada, his father, Thomas Tyley Hancock, was 59 and his mother, Maria Catherine Salsman, was 40. He married Clara Ahnfeldt on 8 June 1898, in Butte, Silver Bow, Montana, United States. He lived in Wolfville, Kings, Nova Scotia, Canada in 1871. He died on 15 January 1909, in Helena, Lewis and Clark, Montana, United States, at the age of 50, and was buried in Forest Vale Cemetery, Helena, Lewis and Clark, Montana, United States."
+  - Parents: Thomas Tyley Hancock (1799–1869), Maria Catherine Salsman (1818–1894). Spouse: Clara Ahnfeldt (1876–1930); Marriage 8 June 1898.
+  - Sources (5) listed by name include: "John Hancock in household of Charles A Hancock, 'Canada Census, 1871'"; "John A Hancock, 'Montana, County Births and Deaths, 1840-2004'"; "John Hancock, 'Montana, County Marriages, 1865-1950'".
+- https://ancestors.familysearch.org/en/G7BD-RF5/sidney-tyley-thomas-hancock-1838-1922 — Sidney Tyley Thomas Hancock (about 1838–21 Jul 1922, Beaufort, Victoria, Australia), parents Thomas Tyley Hancock and Maria Catherine Salsman.
+- https://ancestors.familysearch.org/en/LV12-56K (Thomas Tyley Hancock) / LV12-TSV (Maria Catherine Salsman) referenced as parents.
+
+### 6.4 Nova Scotia Roots (novascotiaroots.ca/individual/3102) — "HANCOCK, Thomas Tyley (3102)"
+- Born 21 Sep 1799 Somerset, England; died 21 May 1869 Wolfville, Kings Co., NS; buried Oak Grove Cemetery, Kentville; married SALSMAN, Maria Catherine on 28 Oct 1837 Halifax Co.; Occupation: Ship Captain/Ship Owner/Justice of Peace. Text repeats the five sons (Sidney, Robert Edwin, Charles Albert, Thomas Tyley and John) and three daughters (Anna Maria, Sarah Jane "Jennie", Martha Emily "Mattie"). Sources listed: Kings Cemetery Records: Oak Grove Cemetery.
+
+### 6.5 WikiTree
+- https://www.wikitree.com/wiki/Hancock-12143 — Thomas Tyley Hancock (1799–1869), born 21 Sep 1799 Wedmore, Somerset; died 21 May 1869 Wolfville, Greenwich, Kings, NS; married Maria Catherine Salsman 28 Oct 1837 St Paul's Church, Halifax. Biography lists "5 sons (Sidney, Robert Edwin, Charles Albert, Thomas Tyley and John), and three daughters (Anna Maria, Sarah Jane 'Jennie' and Martha Emily 'Mattie')." Linked children on WikiTree: Charles Albert Hancock only.
+- https://www.wikitree.com/wiki/Salsman-185 — Maria Catherine (Salsman) Hancock, 1818–8 Jul 1894 Wolfville, Greenwich, Kings, NS; children list as above.
+
+## 7. Nova Scotia Archives vital statistics (search in Chrome relay, 2026-12-25)
+
+Search: https://archives.novascotia.ca/vital-statistics/results/?First=&FirstS=&Last=Hancock&Place=&County=Kings&sYear=1855&eYear=1877&B=birth&M=marriage&D=death
+Result text: "Results 1 to 3 of 3 from your search: Hancock Kings 1855 1877"
+- "John w. Manning and Annie Maria Hancock — Kings County — 1864-07-12 — view marriage record"
+- "Robert S Thompson and Mattie E. Hancock — Kings County — 1870 — view marriage record"
+- "Charles Hancock and Annie DeWolf — Kings County — 1873 — view marriage record"
+No birth or death entry for any Hancock in Kings County 1855–1877; no John Hancock birth registration in this index (births registered 1864–1877; delayed registrations included in site coverage table).
+
+## 8. DDSS / Riksarkivet open data (CC0) — Clara Elise birth, Riseberga 1876
+
+Source: Riksarkivet downloadable dataset "Födelse- och dopregister" (DDSS), https://filer.riksarkivet.se/registerdata/DDS/Fodda/Fodelse_csv.zip (CC0; downloaded 25 Dec 2026; record located in Kristianstad_fodelse.csv).
+
+Record fields (Postid 1576461):
+- Forsamling: Riseberga; Lan: Kristianstads län; SCBKOD 116605; Datum 1876-02-17; Datum_avser födelse; Dopdatum NULL; Fornamn "Clara Elise"; Fornamn_mod "Klara Elisabet"; Kon K; Aktenskaplig_bord "utom äktenskapet" (illegitimate); Fodelseort NULL; Far_* all NULL (no father named); Mor_fornamn "Anna"; Mor_efternamn "Andersson"; Mor_fodelsear_alder 40; Mor_yrke "jungfru"; Mor_ort "Barkåkra S-n"; Dopvittne "Susc. Handl. G. Larssons i Riseberga H. Johanna Larsson Test. Handl. G. Larsson Riseberga Tp. Anders Månsson Riseberga."; Anm "Avis till Past. Emb-tet i Barkåkra afgången den 23/2 1876."; Sida 297; Referenskod SE/LLA/13313; Volym C I:9; Bildnr 1; BildID 00135609_00001; DDSS_FoddID 886751; DDSS_VolID SE/LLA/13313/C I/9.
+
+Other DDSS searches (all counties in the three zips):
+- Births 1794–1914 (Blekinge, Kristianstad, Malmöhus, Västernorrland, Halland, Jämtland): no child registered with father named Carl Ahnfeldt in the period 1874–1878; the only southern-Sweden adult "Carl ... Ahnfeldt" found is Carl Viktor Gustafsson Ahnfeldt (b. 1864, Tving, Blekinge; married Alfrida Svensdotter 1886; children Sven Gustaf Fritiof b. 1888 and Anna Ruth b. 1890 in Tving) — not Clara's father (too young, wrong county).
+- Marriages (all counties): Ahnfeldt/Ahnfelt entries are 18th–19th century, none for a Carl Ahnfeldt.
+- Deaths (all counties): no Carl Ahnfeldt; an Anna Andersson/Ahnfeldt death in Barkåkra 1876–1895 not identified (only Anna Andersdotter, 1887, poorhouse, unmarried — not matched).
+
+## 9. Ancestry search rows (public search pages, 2026-12-25)
+
+- "Sweden, Emigrants Registered in Church Books, 1783-1991" collection 61085, record 600034: Name "Clara Elise Ahnfeldt"; source county "Kristianstad (Skåne)"; destination "Amerika (USA)". (Other fields veiled by Ancestry.)
+- "Sweden, Emigrants Registered in Church Books, 1783-1991" collection 61085, search for surname Ahnfeldt: 13 rows; only Clara Elise Ahnfeldt for Amerika; others include Inga Linnéa Ahnfeldt (Stockholm → Nordamerika), Ola Olsson Ahnfeldt (Malmöhus → Amerika), Frans August Ahnfeldt (Malmöhus → Danmark), etc.
+- "Montana, U.S., County Marriages, 1865-1987" collection 61578, record 90580530 (image 48279_555436-00102): "Clara Belle Hancock ... Lewis and Clark ... [spouse] H. C. ..." Also indexed as "Carl Ahnfeldt" (record 135580530, same image).
+- Same collection, record 90310964 (image 48279_555242-00219): "Clara Ahnfeldt ... Silver Bow, Montana"; and "Carl Ahnfeldt" (record 135310964, same image). Collection 61375 record 900191389: "Clara Ahnfeldt ... Silver Bow, Montana, USA" (index-only).
+- "Washington, U.S., Marriage Records" collection 2378, record 6456764 (image 45654_B283975-01619): "Harry C Steinbock ... Marriage: Whatcom, Washington, USA"; also indexed under "Carl Ahnfeldt" (record 1356456764, same image); another row 2045820 shows "Harry L Steinbock" (image 33629223_f861701d-3725-4656-aab1-5a8dc36594ac).
+- 1910 U.S. Census, collection 7884: record 30057172, image 4454887_00798 — "Harry Steinbach", spouse "Clara B", Spokane, Washington, birth 1881. Record 15270380, image 31111_4330821-00436 — "Sydney Hancock", Lewis and Clark, Montana, birth 1900.
+- 1920 U.S. Census, collection 6061: record 13593315, image 4390968_00620 — "Harry C Steinbock", spouse "Clara B", King, Washington, abt 1881. Record 13593317, same image — "Sidney Hancock", King, Washington, abt 1900.
+- 1871 Census of Canada, collection 1578, record 489458, image 4396322_00255 — "John Hancock", Kings, Nova Scotia, 1859.
+- 1900 U.S. Census, collection 7602, record 44782703, image 4120363_00104 — "John A Hancock", parent/spouse "Clara C", Lewis and Clark, Montana, 1862 (Dec 1862 per dossier context). Son Sidney A record 44782705.
+- Washington death index (collection 6716): Clara B Steinbock, King, Washington, 1930, record 7042651 (image i2284706-00741); also 3538851. Harry C Steinbock, Snohomish, 1949, record 1192224 (image i2284802-03104).
+- New Jersey births/christenings index, collection 61556, record 942956, image 48180_548664-00049: "Harry C Steinbock", birth 1880-1885, residence Gloucester, New Jersey.

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f7f2e7">
+<title>The Hancocks &amp; Mortons — Family History</title>
+<meta name="description" content="Family tree, photographs, documents, timeline and sources for the Hancock, Morton, Justus and Boyer families.">
+<style>
+/*__FONTS_CSS__*/
+/*__STYLE_CSS__*/
+</style>
+</head>
+<body data-view="tree">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ══════════ Persistent top chrome ══════════ -->
+<header class="topbar" id="topbar">
+  <button class="brand" type="button" data-go="tree" aria-label="The Hancocks and Mortons. Return to the family tree.">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 52 52" width="52" height="52">
+        <circle cx="26" cy="26" r="24.6" fill="none" stroke="currentColor" stroke-opacity=".32" stroke-width="1"/>
+        <circle cx="26" cy="26" r="21.5" fill="none" stroke="currentColor" stroke-opacity=".14" stroke-width=".7"/>
+        <path d="M26 41V23M26 23c0-6-5-9-10-9M26 23c0-6 5-9 10-9M26 30c-4 0-7-2-9-5M26 30c4 0 7-2 9-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="16" cy="14" r="2.6" fill="#6f8fa8"/><circle cx="36" cy="14" r="2.6" fill="#c3875d"/>
+        <circle cx="16.6" cy="25" r="2.2" fill="#9b7084"/><circle cx="35.4" cy="25" r="2.2" fill="#73917a"/>
+        <circle cx="26" cy="42" r="2.8" fill="currentColor"/>
+      </svg>
+    </span>
+    <span class="brand-text">
+      <span class="brand-title">The Hancocks <em>&amp;</em> Mortons</span>
+    </span>
+  </button>
+  <div class="top-actions">
+    <button class="search-trigger" id="searchOpen" type="button" aria-label="Search people, places and records (Ctrl or Command K)">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.6 15.6 21 21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span class="search-label">Search</span>
+      <kbd id="searchKbd">Ctrl K</kbd>
+    </button>
+    <button class="evidence-trigger" id="evidenceOpen" type="button" aria-label="Open sources and evidence">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 4.5h10.2L19 8.3V19.5H5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M15 4.5v4h4M8.2 11.6h7.6M8.2 15.2h5.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      <span class="evidence-label">Sources</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ══════════ 1 · TREE ══════════ -->
+  <section class="view view-tree is-active" id="view-tree" data-view="tree" aria-label="Interactive ancestor tree">
+    <div class="tree-shell">
+      <aside class="tree-rail" aria-label="Family tree">
+        <div class="rail-inner">
+          <h1 class="tree-title" id="treeTitle">Family tree</h1>
+          <p class="tree-hint">Click a name to open it. Pale branches are unknown ancestors.</p>
+          <dl class="stat-grid" id="treeStats" aria-label="Archive totals"></dl>
+          <div class="legend" id="treeLegend" role="group" aria-label="Filter by family line"></div>
+        </div>
+      </aside>
+      <div class="tree-viewport" id="treeViewport" aria-label="Fan chart. Drag to pan, scroll to zoom, or use the controls at bottom right.">
+        <div class="tree-canvas" id="treeCanvas">
+          <div class="fan-wrap" id="fanWrap">
+            <svg id="fanSvg" viewBox="0 0 1100 1100" role="group" aria-label="Seven-generation ancestor fan chart for Quinn Morton Hancock"></svg>
+          </div>
+          <div class="pedigree-wrap" id="pedigreeWrap" hidden></div>
+        </div>
+        <div class="fan-tip" id="fanTip" role="status" aria-live="polite"></div>
+        <div class="tree-readout" id="treeReadout" aria-live="polite"></div>
+        <div class="tree-ornament tree-ornament-nw" aria-hidden="true"></div>
+        <div class="tree-ornament tree-ornament-se" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ 2 · ARTIFACTS ══════════ -->
+  <section class="view view-artifacts" id="view-artifacts" data-view="artifacts" aria-label="Artifacts and photographs">
+    <div class="view-scroll" id="artifactsScroll">
+      <div class="page-wrap">
+        <header class="editorial-head">
+          <div class="editorial-head-main">
+            <h1>Artifacts</h1>
+          </div>
+        </header>
+
+        <div class="artifact-toolbar" aria-label="Filter artifacts">
+          <div class="filter-row">
+            <span class="filter-label">Type</span>
+            <div class="chip-set" id="artKindChips" role="group" aria-label="Filter by kind"></div>
+          </div>
+          <div class="filter-row filter-row-lines">
+            <span class="filter-label">Line</span>
+            <div class="chip-set chip-set-lines" id="artLineChips" role="group" aria-label="Filter by family line"></div>
+            <label class="person-select-wrap" for="artPerson">
+              <span class="filter-label">Person</span>
+              <select id="artPerson" class="person-select" aria-label="Filter by person"></select>
+            </label>
+          </div>
+          <div class="filter-status">
+            <span id="artifactCount" aria-live="polite"></span>
+            <button class="text-btn" id="artReset" type="button" hidden>Clear filters</button>
+          </div>
+        </div>
+
+        <div class="artifact-grid" id="artifactGrid"></div>
+        <div class="empty-state" id="artifactEmpty" hidden>
+          <h3>No matches.</h3>
+          <button class="btn btn-outline" type="button" data-art-reset>Clear filters</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ 3 · TIMELINE ══════════ -->
+  <section class="view view-timeline" id="view-timeline" data-view="timeline" aria-label="Family timeline">
+    <div class="view-scroll" id="timelineScroll">
+      <div class="page-wrap page-wrap-narrow">
+        <header class="editorial-head">
+          <div class="editorial-head-main">
+            <h1>Timeline</h1>
+          </div>
+          <div class="editorial-head-side">
+            <p class="head-note"><span class="dot" style="background:#2f5141"></span><span id="timelineSummary"></span></p>
+          </div>
+        </header>
+
+        <div class="timeline-toolbar">
+          <span class="filter-label">Line</span>
+          <div class="chip-set chip-set-lines" id="timelineLineChips" role="group" aria-label="Filter timeline by family line"></div>
+        </div>
+
+        <div class="timeline" id="timelineList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ 4 · PLACES ══════════ -->
+  <section class="view view-places" id="view-places" data-view="places" aria-label="Places of memory map">
+    <div class="places-layout">
+      <div class="map-wrap" id="mapWrap">
+        <div class="map-viewport" id="mapViewport" aria-label="World map of family places. Drag to pan, scroll to zoom, click a marker to read about a place.">
+          <div class="map-stage" id="mapStage">
+            <svg class="world-svg" id="worldSvg" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"></svg>
+          </div>
+          <div class="map-markers" id="mapMarkers"></div>
+        </div>
+        <div class="map-head">
+          <h1>Places</h1>
+        </div>
+        <div class="map-legend" id="mapLegend" aria-label="Map legend"></div>
+        <div class="map-tip" id="mapTip" role="status"></div>
+        <div class="map-readout" id="mapReadout"></div>
+      </div>
+      <aside class="place-panel" id="placePanel" aria-live="polite" aria-label="Place details"></aside>
+    </div>
+  </section>
+
+  <!-- ══════════ 5 · STORY ══════════ -->
+  <section class="view view-story" id="view-story" data-view="story" aria-label="The family book">
+    <div class="story-layout" id="storyLayout">
+      <button class="story-scrim" id="storyScrim" type="button" aria-label="Close contents" tabindex="-1"></button>
+      <aside class="story-rail" id="storyRail" aria-label="Book contents">
+        <div class="story-rail-inner">
+          <div class="rail-book">
+            <span class="book-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="38" height="38"><path d="M8 9.5c4-1.7 8-1.2 12 1.2 4-2.4 8-2.9 12-1.2v21c-4-1.7-8-1.2-12 1.2-4-2.4-8-2.9-12-1.2z" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/><path d="M20 10.7v21.4" stroke="currentColor" stroke-width="1"/><path d="M11.5 15.2c2.2-.5 4-.3 5.8.5M11.5 19.3c2.2-.5 4-.3 5.8.5M22.8 15.7c1.8-.8 3.6-1 5.7-.5M22.8 19.8c1.8-.8 3.6-1 5.7-.5" fill="none" stroke="currentColor" stroke-width=".9" opacity=".7"/></svg>
+            </span>
+            <div>
+              <p class="rail-title">The Hancocks <em>&amp;</em> Mortons</p>
+            </div>
+          </div>
+          <nav class="toc" id="storyToc" aria-label="Chapters"></nav>
+          <a class="btn btn-dark rail-book-btn" href="book.html" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M6 4h12v16H6zM9 8h6M9 11.5h6M9 15h4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+            <span>Printable book</span>
+          </a>
+          <button class="rail-close" id="storyTocClose" type="button">Close contents</button>
+        </div>
+      </aside>
+      <div class="story-main">
+        <div class="reader-progress" aria-hidden="true"><span id="readerProgressBar"></span></div>
+        <header class="mobile-story-head">
+          <button class="toc-toggle" id="storyTocOpen" type="button" aria-label="Open contents">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <span>Contents</span>
+          </button>
+          <span class="mobile-book-title">The Hancocks &amp; Mortons</span>
+          <a class="mobile-book-link" href="book.html" target="_blank" rel="noopener">Book</a>
+        </header>
+        <article class="story-reader" id="storyReader" tabindex="-1"></article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══════════ Floating bottom pill navigation ══════════ -->
+<nav class="bottom-nav" id="bottomNav" aria-label="Archive sections">
+  <button class="nav-btn is-active" type="button" data-go="tree" aria-current="page">
+    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="12" cy="5.2" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="5.4" cy="17.2" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18.6" cy="17.2" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.6v3.6M12 11.2c0 2.4-4.1 1.7-5.6 4; M12 11.2c0 2.4 4.1 1.7 5.6 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <span>Tree</span>
+  </button>
+  <button class="nav-btn" type="button" data-go="artifacts">
+    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><rect x="4" y="5.5" width="16" height="13" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="9" cy="10.2" r="1.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m5.5 17 4.2-4.2 2.9 2.7 2.7-2.8 3.2 3.1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <span>Artifacts</span>
+  </button>
+  <button class="nav-btn" type="button" data-go="timeline">
+    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M12 3.5v17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="7" r="2.2" fill="var(--nav-pill-bg, #fbf8f1)" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12.2" r="2.2" fill="var(--nav-pill-bg, #fbf8f1)" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="17.4" r="2.2" fill="var(--nav-pill-bg, #fbf8f1)" stroke="currentColor" stroke-width="1.6"/></svg>
+    <span>Timeline</span>
+  </button>
+  <button class="nav-btn" type="button" data-go="places">
+    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M12 21s6.4-5.7 6.4-10.7A6.4 6.4 0 0 0 5.6 10.3C5.6 15.3 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="10.2" r="2.2" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    <span>Places</span>
+  </button>
+  <button class="nav-btn" type="button" data-go="story">
+    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M4.5 5.7c2.6-1 5.2-.7 7.5.8 2.3-1.5 4.9-1.8 7.5-.8v13.1c-2.6-1-5.2-.7-7.5.8-2.3-1.5-4.9-1.8-7.5-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.5v13.1" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+    <span>Story</span>
+  </button>
+</nav>
+
+<!-- ══════════ Contextual bottom-right controls ══════════ -->
+<div class="context-dock" id="contextDock" aria-label="View controls">
+  <div class="dock-set" data-dock="tree">
+    <div class="dock-gens" id="genSeg" role="group" aria-label="Generations to show">
+      <span class="dock-label">Generations</span>
+    </div>
+    <span class="dock-divider" aria-hidden="true"></span>
+    <button class="dock-btn dock-btn-text" id="treeLayoutToggle" type="button" title="Switch between fan chart and pedigree grid">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 6h7v5H4zM13 13h7v5h-7zM14.5 6h4.2M11 15.5H6.8M11 8.5h2.2v7h1.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <span id="treeLayoutLabel">Fan</span>
+    </button>
+    <span class="dock-divider" aria-hidden="true"></span>
+    <button class="dock-btn dock-icon" id="treeZoomOut" type="button" aria-label="Zoom tree out" title="Zoom out">−</button>
+    <button class="dock-btn dock-icon" id="treeZoomIn" type="button" aria-label="Zoom tree in" title="Zoom in">+</button>
+    <button class="dock-btn dock-btn-text" id="treeFit" type="button" title="Fit tree to screen">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Fit</span>
+    </button>
+  </div>
+  <div class="dock-set" data-dock="artifacts">
+    <span class="dock-note" id="dockArtifactNote"></span>
+    <span class="dock-divider" aria-hidden="true"></span>
+    <a class="dock-btn dock-btn-text" href="book.html" target="_blank" rel="noopener" title="Open the printable family book">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M6 4h12v16H6zM9 8h6M9 11.5h6M9 15h4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <span>Book</span>
+    </a>
+  </div>
+  <div class="dock-set" data-dock="timeline">
+    <span class="dock-note" id="dockTimelineNote"></span>
+    <span class="dock-divider" aria-hidden="true"></span>
+    <a class="dock-btn dock-btn-text" href="book.html" target="_blank" rel="noopener" title="Open the printable family book">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M6 4h12v16H6zM9 8h6M9 11.5h6M9 15h4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <span>Book</span>
+    </a>
+  </div>
+  <div class="dock-set" data-dock="places">
+    <button class="dock-btn dock-btn-text" id="mapFitBtn" type="button" title="Fit all places in view">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Places</span>
+    </button>
+    <button class="dock-btn dock-btn-text" id="mapWorldBtn" type="button" title="Zoom out to the whole world">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4.3 12h15.4M12 4c2.6 2.4 3.7 5 3.7 8s-1.1 5.6-3.7 8c-2.6-2.4-3.7-5-3.7-8S9.4 6.4 12 4Z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      <span>World</span>
+    </button>
+    <span class="dock-divider" aria-hidden="true"></span>
+    <button class="dock-btn dock-icon" id="mapZoomOut" type="button" aria-label="Zoom map out" title="Zoom out">−</button>
+    <button class="dock-btn dock-icon" id="mapZoomIn" type="button" aria-label="Zoom map in" title="Zoom in">+</button>
+  </div>
+  <div class="dock-set" data-dock="story">
+    <span class="dock-note" id="dockStoryNote"></span>
+    <span class="dock-divider" aria-hidden="true"></span>
+    <a class="dock-btn dock-btn-text" href="book.html" target="_blank" rel="noopener" title="Open the printable family book">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M6 4h12v16H6zM9 8h6M9 11.5h6M9 15h4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <span>Book</span>
+    </a>
+  </div>
+</div>
+
+<!-- ══════════ Scrim and drawers ══════════ -->
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="person-drawer" id="personDrawer" role="dialog" aria-modal="true" aria-label="Person" aria-hidden="true" tabindex="-1">
+  <div class="drawer-inner" id="personDrawerInner"></div>
+</aside>
+
+<aside class="evidence-drawer" id="evidenceDrawer" role="dialog" aria-modal="true" aria-label="Sources and evidence" aria-hidden="true" tabindex="-1">
+  <div class="evidence-inner" id="evidenceInner"></div>
+</aside>
+
+<!-- ══════════ Artifact viewer ══════════ -->
+<div class="artifact-modal" id="artifactModal" role="dialog" aria-modal="true" aria-label="Artifact viewer" aria-hidden="true" hidden>
+  <div class="am-backdrop" data-artifact-close></div>
+  <div class="am-topbar">
+    <button class="am-close" type="button" data-artifact-close aria-label="Close artifact viewer">
+      <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <span>Close</span>
+    </button>
+    <div class="am-counter"><span id="amIndex">01</span><span class="am-slash">/</span><span id="amTotal">29</span></div>
+    <div class="am-kind" id="amKind">Photograph</div>
+  </div>
+  <button class="am-nav am-prev" id="amPrev" type="button" aria-label="Previous artifact">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 4.5 7.5 12 15 19.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button class="am-nav am-next" id="amNext" type="button" aria-label="Next artifact">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 4.5 16.5 12 9 19.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <div class="am-layout">
+    <div class="am-stage" id="amStage">
+      <div class="am-image-wrap" id="amImageWrap">
+        <img id="amImage" alt="" draggable="false">
+      </div>
+      <div class="am-zoom" role="group" aria-label="Image zoom">
+        <button type="button" id="amZoomOut" aria-label="Zoom image out">−</button>
+        <button type="button" id="amZoomReset" aria-label="Reset image zoom" title="Reset zoom"><span id="amZoomLabel">100%</span></button>
+        <button type="button" id="amZoomIn" aria-label="Zoom image in">+</button>
+      </div>
+      <p class="am-hint" id="amHint">Click to zoom</p>
+    </div>
+    <aside class="am-info" id="amInfo" aria-label="Artifact details"></aside>
+  </div>
+</div>
+
+<!-- ══════════ Search palette ══════════ -->
+<div class="search-palette" id="searchPalette" role="dialog" aria-modal="true" aria-label="Search the archive" hidden>
+  <div class="sp-scrim" data-search-close></div>
+  <div class="sp-panel" id="spPanel">
+    <div class="sp-input-row">
+      <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.6 15.6 21 21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="Search names, places, records" aria-label="Search" aria-controls="searchResults">
+      <button class="sp-clear" id="searchClear" type="button" aria-label="Clear search" hidden>Clear</button>
+      <kbd class="sp-esc">Esc</kbd>
+    </div>
+    <div class="sp-results" id="searchResults" role="listbox" aria-label="Search results"></div>
+    <div class="sp-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span>
+    </div>
+  </div>
+</div>
+
+<!-- Footnote popover -->
+<div class="cite-pop" id="citePop" role="dialog" aria-label="Source note" hidden></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+window.__WORLD__ = /*__WORLD_JSON__*/;
+window.__DATA__ = /*__DATA_JSON__*/;
+</script>
+<script>
+/*__APP_JS__*/
+</script>
+</body>
+</html>

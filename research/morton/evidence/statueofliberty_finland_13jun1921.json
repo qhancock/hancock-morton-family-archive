@@ -1,0 +1,34 @@
+{
+  "captured": "2026-12-25",
+  "source": "Statue of Liberty-Ellis Island Foundation, Arrival Records Collection",
+  "search_url": "https://www.statueofliberty.org/arrival-result/?last_name=Goldstein&arrival_year_from=1921&arrival_year_to=1921&ship_name=Finland",
+  "voyage": {
+    "ship": "Finland",
+    "arrival_date": "13 June 1921",
+    "departure_port": "Antwerp via Southampton",
+    "arrival_location": "Ellis Island, New York City, New York, United States",
+    "film_number": "T715-2981",
+    "frame": "745",
+    "familysearch_image_ark": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95R-ZSBQ-Y"
+  },
+  "family_group_lines_15_to_23": [
+    {"statue_id": "J6PS-W66", "line": "0015", "name": "Chana Goldstein", "sex_index": "Female", "age": "42", "birth_year_index": "1879", "marital_status": "Married", "residence": "Ozestovlow, Poland", "likely_identity": "Hannah Goldstein (mother), manifest age/ birth-year disagrees with 10 Jul 1883"},
+    {"statue_id": "J6PS-W6X", "line": "0016", "name": "Abram Goldstein", "sex_index": "Male", "age": "17", "birth_year_index": "1904", "marital_status": "Single", "residence": "Ozestovlow, Poland", "likely_identity": "Arthur Goldstein (later Arthur A. Gould), b. 1904"},
+    {"statue_id": "J6PS-W6F", "line": "0017", "name": "Szyja Goldstein", "sex_index": "Female", "age": "16", "birth_year_index": "1905", "marital_status": "Single", "residence": "Ozestovlow, Poland", "likely_identity": "Seymour J. Morton, b. 25 Jan 1906 (recorded sex 'Female' is an index/transcription error)"},
+    {"statue_id": "J6PS-W6N", "line": "0018", "name": "Mordka Goldstein", "sex_index": "Male", "age": "14", "birth_year_index": "1907", "marital_status": "Single", "residence": "Ozestovlow, Poland", "likely_identity": "David G. Morton, b. 15 Nov 1907; Hebrew name Mordka/Mordechai David"},
+    {"statue_id": "J6PS-W6J", "line": "0019", "name": "Chaim Goldstein", "sex_index": "Male", "age": "11", "birth_year_index": "1910", "marital_status": "Single", "residence": "Ozestovlow, Poland", "likely_identity": "Herman Goldstein, b. 28 Mar 1910"},
+    {"statue_id": "J6PS-W6V", "line": "0020", "name": "Sura Goldstein", "sex_index": "Female", "age": "9", "birth_year_index": "1912", "marital_status": "Single", "residence": "Ozestovlow, Poland", "likely_identity": "Rose Sarah Goldstein Jacobs, b. 23 Feb 1912"},
+    {"statue_id": "J6PS-W6K", "line": "0021", "name": "Kopel Goldstein", "sex_index": "Male", "age": "4", "birth_year_index": "1917", "marital_status": "Single", "residence": "Ozestovlow, Poland", "likely_identity": "Carl Goldstein, b. 1917"},
+    {"statue_id": "J6PS-W62", "line": "0022", "name": "Moszek Goldstein", "sex_index": "Male", "age": "1", "birth_year_index": "1920", "marital_status": "Single", "residence": "Ozestovlow, Poland", "likely_identity": "Morris A. Morton, b. 16 Jul 1920"},
+    {"statue_id": "J6PS-W6L", "line": "0023", "name": "Jonas Goldstein", "sex_index": "Male", "age": "18", "birth_year_index": "1903", "marital_status": "Single", "residence": "Ozestovlow, Poland", "likely_identity": "Jonas Goldstein, b. 27 Feb 1903"}
+  ],
+  "ancestry_new_york_passenger_index_cross_refs": [
+    {"record": "7488/4025543464", "name": "Chana Goldstein", "birth_year": "abt 1879", "arrival": "13 Jun 1921", "port": "Antwerp, Belgium", "ship": "Finland"},
+    {"record": "7488/4025543467", "name": "Mordka Goldstein", "birth_year": "abt 1907", "arrival": "13 Jun 1921", "port": "Antwerp, Belgium", "ship": "Finland"},
+    {"record": "7488/4025543468", "name": "Chaim Goldstein", "birth_year": "abt 1910", "arrival": "13 Jun 1921", "port": "Antwerp, Belgium", "ship": "Finland"},
+    {"record": "7488/4025543472", "name": "Jonas Goldstein", "birth_year": "abt 1903", "arrival": "13 Jun 1921", "port": "Antwerp, Belgium", "ship": "Finland"},
+    {"record": "7488/4025543478", "name": "Chana Goldstein", "birth_year": "abt 1913", "arrival": "13 Jun 1921", "port": "Antwerp, Belgium", "ship": "Finland"},
+    {"record": "7488/4025544185", "name": "Chaim Goldstein", "birth_year": "abt 1904", "arrival": "13 Jun 1921", "port": "Antwerp, Belgium", "ship": "Finland"}
+  ],
+  "notes": "Father Israel Goldstein is not among lines 15-23. Statue of Liberty detail pages are https://www.statueofliberty.org/arrival-details/?id=<statue_id>. Data obtained from the site's public detail AJAX endpoint (action=passenger_details_page)."
+}

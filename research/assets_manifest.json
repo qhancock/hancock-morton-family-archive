@@ -1,0 +1,25 @@
+﻿{
+  "source": "MuchLoved memorial tribute to Madeleine Justus ('Nano'), https://mrs-justus.muchloved.com (public memorial created by family, 2016)",
+  "photos": [
+    {"file":"madeleine_portrait.jpg","caption":"Mrs. Justus","date":"undated portrait","personIds":["madeleine_justus"]},
+    {"file":"nanos_family_1920s.jpg","caption":"1920s Nano's family","date":"1920s","note":"Family group photograph; individual identities not yet confirmed."},
+    {"file":"nano_1930s.jpg","caption":"1930s Nano","date":"1930s","personIds":["madeleine_justus"]},
+    {"file":"nano_marta_apu_1940s.jpg","caption":"1940s Nano, Marta, Apu","date":"1940s","personIds":["madeleine_justus","marta_justus","george_justus"]},
+    {"file":"marta_nano_1948.jpg","caption":"1948 Marta and Nano","date":"1948","personIds":["madeleine_justus","marta_justus"]},
+    {"file":"nano_peter_1948.jpg","caption":"1948 Nano and Peter","date":"1948","personIds":["madeleine_justus","peter_justus"]},
+    {"file":"marta_nano_apu_1950s.jpg","caption":"1950s Marta, Nano, Apu","date":"1950s","personIds":["madeleine_justus","marta_justus","george_justus"]},
+    {"file":"nano_greg_1960s.jpg","caption":"1960s Nano and Greg","date":"1960s","personIds":["madeleine_justus","gregory_hancock"]},
+    {"file":"greg_chris_nano_1970s.jpg","caption":"1970s Greg, Chris, Nano","date":"1970s","personIds":["madeleine_justus","gregory_hancock","christopher_hancock"]},
+    {"file":"justus_family_1985.jpg","caption":"1985 Justus Family","date":"1985"},
+    {"file":"hungary_1985.jpg","caption":"1985 In Hungary: Chris, Jutka, Apu, Feri (Ferenc), Nano, Magda, Aniko","date":"1985"},
+    {"file":"nano_fredi_brazil_1990s.jpg","caption":"1990s Nano and Fredi (the Schonbergers) in Brasil","date":"1990s","personIds":["madeleine_justus"],"note":"Identifies Madeleine's brother Fredi and his family in Brazil."},
+    {"file":"fredi_marta_nano_2000s.jpg","caption":"2000s Fredi, Marta, Nano","date":"2000s","personIds":["madeleine_justus","marta_justus"]},
+    {"file":"goldie_nano_2000s.jpg","caption":"2000s Goldie and Nano","date":"2000s","personIds":["goldie_morton","madeleine_justus"]},
+    {"file":"family_2002.jpg","caption":"2002 April: Julia, Marta, Fredi, Nate, Susan, Nano","date":"2002-04","personIds":["madeleine_justus","marta_justus"]},
+    {"file":"hawaii_2003_nano_julia_sydney.jpg","caption":"2003 January: Hawaii with Nano, Julia, Sydney (Nano's great-granddaughters)","date":"2003-01","personIds":["madeleine_justus","sydney_hancock"]},
+    {"file":"greg_goldie_wedding_2003.jpg","caption":"2003 June: Greg and Goldie's Wedding","date":"2003-06","personIds":["gregory_hancock","goldie_morton","madeleine_justus"]},
+    {"file":"justus_family_2005.jpg","caption":"2005 July: Justus Family","date":"2005-07"},
+    {"file":"nano_2006.jpg","caption":"2006 Christmas Eve: Nano","date":"2006-12-24","personIds":["madeleine_justus"]},
+    {"file":"school_mourns.jpg","caption":"Nano's school (Montessori Academy at Spring Valley) mourns her loss","date":"2016","personIds":["madeleine_justus"]}
+  ]
+}

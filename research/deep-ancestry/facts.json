@@ -1,0 +1,2760 @@
+{
+  "meta": {
+    "title": "Hancock-Boyer deep ancestry expansion (Boyer, Lamoureux, Celle, Gauder/Coderre, Richard, You, Seguin, Campeau, Marshall/Marsal, Mackin, Nunnold and allied lines)",
+    "project": "HancockFamilyHistory",
+    "folder": "research/deep-ancestry",
+    "compiled": "2026-12-24",
+    "compiler": "Deep-ancestry expansion session (subagent), building on research/boyer/dossier.md and facts.json",
+    "root": "Quinn Morton Hancock (generation 1); charted lines are the maternal/ancestral lines through Goldie Morton -> Sharon Cecilia Boyer Morton",
+    "coverage": "Quinn (gen 1) through documented generations 13-15 on selected branches. Paternal Hancock/Morton ancestry is outside this dossier (see research/hancock, research/morton).",
+    "confidenceScale": {
+      "HIGH": "Primary record or index with record identifier, or several independent sources agreeing",
+      "MEDIUM-HIGH": "Strong convergence of a cited record/derivative plus one independent index or transcription",
+      "MEDIUM": "One detailed secondary source (WikiTree profile with cited records, published biography, community tree) or strong circumstantial convergence not yet confirmed by the underlying record",
+      "MEDIUM-LOW": "Single compiled/community source (e.g., GEDCOM-derived WikiTree family block) without individual citations",
+      "LOW": "Named only in a GEDCOM/community tree or family-block tradition; treat as lead, not proof"
+    },
+    "usageNotes": [
+      "ancestry[] is fan-chart ready: father/mother hold the id of the parent person in the same array (null if unknown).",
+      "generation 1 = Quinn; 2 = parents; 3 = grandparents; 4 = great-grandparents; etc.",
+      "Place strings give birth (b.), death (d.) and burial (bur.) summarised; full quotes are in sources[].",
+      "Source IDs S01-S23 are inherited from research/boyer (re-verified only where cited again); S30-S68 were added this session.",
+      "Living people carry no dates; the paternal Hancock line (Gregory Hancock) is only linked, not expanded here."
+    ],
+    "methodSummary": [
+      "Re-verified and extended the French-Canadian Boyer chain by reading WikiTree profiles (Boyer-5044, Boyer-659, Lamoureux-40, Boyer-643, Viel-6, Boyer-639, Raveneau-1, Viel-5, Lechevalier-9, Lamoureux-42, Celle-5, Celles-2, Poisson-1, Poisson-2, Broust-1) whose biographies cite Fichier Origine, Jetté (DGFQ 1730), PRDH, BAnQ notarial acts, Drouin parish registers and French departmental archives.",
+      "Extended the Gauder/Coderre and Richard-dit-LaFleur lines using WikiTree Goder-31, Eymery-1, Richard-1628, You-14, two Ancestor Biographies blog articles (citing BAnQ, Rapport de l'Archiviste 1930, parish registers), NosOrigines, Généalogie Québec and the Dictionary of Canadian Biography entry for Guillaume Richard dit Lafleur.",
+      "Extended the Seguin-dit-Laderoute/Campeau line from Alexis Seguin (b. 1733 Detroit) back through Joseph Seguin and Françoise Sauvage (WikiTree Seguin-521, citing Denissen GFFDRR) to their parents (WikiTree family block, LOW-MEDIUM).",
+      "Solved the Marshall father question circumstantially: Christian Marshall/Marsal (b. 1841 Wingen, Alsace), cooper at Waterloo NY, wife Catherine Mackin - supported by the 1894 Boyd directory of Waterloo, the SS-5 application of son Frederick G. Marshall (index snippet), WikiTree Marshall-9323/Marshall-7585, and the Dentzel/Schantz tree of Wingen (genealogie.ott.fr).",
+      "Nunnold extended only to the parents given on Heinrich Nunnold's WikiTree profile (Nunnold-9: Johann Heinrich Nunnold & Anna Maria Bickel; grandparents Nunnold/Strempel and Bickel/Homberg), flagged LOW because the profile carries no record citations and the link of our Henry Nunnold (1841) to that family remains unproven."
+    ]
+  },
+  "summaryStats": {
+    "totalPersons": 119,
+    "maxGeneration": 15,
+    "byGeneration": {
+      "1": 1,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 4,
+      "6": 8,
+      "7": 8,
+      "8": 6,
+      "9": 6,
+      "10": 8,
+      "11": 14,
+      "12": 26,
+      "13": 25,
+      "14": 5,
+      "15": 2
+    },
+    "byConfidence": {
+      "HIGH": 6,
+      "MEDIUM-HIGH": 25,
+      "MEDIUM": 41,
+      "LOW-MEDIUM": 10,
+      "LOW": 31,
+      "MEDIUM-LOW": 6
+    }
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Walker Funeral Homes obituary, Sharon Morton (1940-2026)",
+      "url": "https://walkerfuneralhomes.com/obituaries/sharon-morton",
+      "type": "obituary",
+      "quote": "The daughter of Paul and Mary Boyer and the eldest of ten children, Sharon was born and raised in Toledo, Ohio..."
+    },
+    {
+      "id": "S02",
+      "title": "Find a Grave 90459215, Paul J. Boyer (1910-1971)",
+      "url": "https://www.findagrave.com/memorial/90459215/paul-j-boyer",
+      "type": "cemeteryMemorial",
+      "quote": "Birth 2 May 1910 ... Greencastle, Putnam County, Indiana ... Death 16 Sep 1971 ... Toledo, Lucas County, Ohio ... Plot: Section 47, Lot 217, Grave 1"
+    },
+    {
+      "id": "S03",
+      "title": "Find a Grave 5695501, Mary Catherine Nunnold Boyer (1916-2001)",
+      "url": "https://www.findagrave.com/memorial/5695501/mary-catherine-boyer",
+      "type": "cemeteryMemorial",
+      "quote": "Parents: Henry B Nunnold 1870-1952, Mary Catherine Marshall Nunnold 1873-1961 ... Plot: Section 47, Lot 217, Grave 2"
+    },
+    {
+      "id": "S04",
+      "title": "Find a Grave 90463210, Charles Abner Boyer (1873-1933)",
+      "url": "https://www.findagrave.com/memorial/90463210/charles-abner-boyer",
+      "type": "cemeteryMemorial",
+      "quote": "Charles Abner Boyer was born Dec 17, 1873 in Vincennes Indiana. His parents were Charles Boyer and Frances Louise Rassicot Robineau... He married Catherine Elizabeth Fogerty on Sept 14, 1898 in St Francis Xavier Church..."
+    },
+    {
+      "id": "S05",
+      "title": "Find a Grave 90464664, Catherine E. Fogerty Boyer (1873-1952)",
+      "url": "https://www.findagrave.com/memorial/90464664/catherine-e-boyer",
+      "type": "cemeteryMemorial",
+      "quote": "Catherine Fogerty Boyer was born on April 23, 1873 in Vincennes, Knox County, Indiana to Michael J Fogerty and Elizabeth O'Connell Fogerty."
+    },
+    {
+      "id": "S06",
+      "title": "Find a Grave 184379751, Charles Boyer (1832-unknown)",
+      "url": "https://www.findagrave.com/memorial/184379751/charles-boyer",
+      "type": "cemeteryMemorial",
+      "quote": "Charles was born to Gabriel Boyer and Archange Mette' in 1832... Charles died on September 15, 1887 shortly after taking his son out of the orphanage."
+    },
+    {
+      "id": "S07",
+      "title": "Find a Grave 184379513, Frances Louise Robineau Rassicot Boyer",
+      "url": "https://www.findagrave.com/memorial/184379513/frances-louise-boyer",
+      "type": "cemeteryMemorial",
+      "quote": "Her parents were John Robineau/ Robino and Felicite Lacoste Languedoc... she married Charles Boyer on October 8, 1872 in St Francis Xavier Church."
+    },
+    {
+      "id": "S08",
+      "title": "Find a Grave 249870242, Henry B Nunnold (1870-1952)",
+      "url": "https://www.findagrave.com/memorial/249870242/henry_b-nunnold",
+      "type": "cemeteryMemorial",
+      "quote": "Birth 1870 ... Rochester, Monroe County, New York ... Parents: Henry Nunnold 1841-1896, Mary A. Schneider Nunnold 1848-1932 ... Spouse: Mary Catherine Marshall Nunnold 1873-1961 (m. 1900)"
+    },
+    {
+      "id": "S09",
+      "title": "Find a Grave 249870261, Mary Catherine Marshall Nunnold (1873-1961)",
+      "url": "https://www.findagrave.com/memorial/249870261/mary_catherine-nunnold",
+      "type": "cemeteryMemorial",
+      "quote": "Birth 1873 ... Waterloo, Seneca County, New York ... Death 27 Feb 1961 ... Parents: Catherine Mackin Marshall 1838-1914"
+    },
+    {
+      "id": "S10",
+      "title": "Find a Grave 172767959, Henry Nunnold (1841-1896)",
+      "url": "https://www.findagrave.com/memorial/172767959/henry-nunnold",
+      "type": "cemeteryMemorial",
+      "quote": "Parents: Anna Maria Nunnold 1813-1896 ... Spouse: Mary A. Schneider Nunnold 1848-1932"
+    },
+    {
+      "id": "S11",
+      "title": "Find a Grave 174227420, Catherine Mackin Marshall (1838-1914)",
+      "url": "https://www.findagrave.com/memorial/174227420/catherine-marshall",
+      "type": "cemeteryMemorial",
+      "quote": "Birth 1838 ... Ireland ... Death 23 May 1914 ... Waterloo, Seneca County, New York ... Siblings: Bridget Mackin Maher 1830-1901, Ellen Mackin Buckner 1840-unknown, John Mackin 1850-unknown"
+    },
+    {
+      "id": "S13",
+      "title": "Newcomer Toledo obituary, Michael J. Boyer (2023)",
+      "url": "https://newcomertoledo.com/obituaries/michael-boyer",
+      "type": "obituary",
+      "quote": "He was born October 14, 1943 to Mary C. (Nunnold) and Paul J. Boyer."
+    },
+    {
+      "id": "S14",
+      "title": "FamilySearch public Ancestors profile PXHN-1KH, Paul J. Boyer",
+      "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/PXHN-1KH",
+      "type": "familySearchPublicTree",
+      "quote": "birthDate +1910-05-02 Greencastle ... Marriage 07 Oct 1939, Lucas, Ohio, to Mary C Nunnold ... Death 16 September 1971 Toledo"
+    },
+    {
+      "id": "S15",
+      "title": "FamilySearch public Ancestors profile K2DG-P31, Charles Abner Boyer",
+      "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/K2DG-P31",
+      "type": "familySearchPublicTree",
+      "quote": "parents Charles Boyer (G9WV-FW6) & Franciscum Louise Robineau (LH8L-B2L), parentMarriage 08 OCT 1872 Vincennes"
+    },
+    {
+      "id": "S16",
+      "title": "FamilySearch public Ancestors profile 9MC2-CRG, Catherine E Fogerty",
+      "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/9MC2-CRG",
+      "type": "familySearchPublicTree",
+      "quote": "parents Michael John Fogerty (+1842-01-18 - +1932-02-05) & Elizabeth O'Connell (+1849-12-01 - +1924-08-31), parentMarriage 16 Mar 1870 Vincennes"
+    },
+    {
+      "id": "S17",
+      "title": "FamilySearch public Ancestors profile G9WV-FW6, Charles Boyer",
+      "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/G9WV-FW6",
+      "type": "familySearchPublicTree",
+      "quote": "birth +1831-10-30 Vincennes; christening +1832-04-22 Vincennes; death +1873/+1880; parents Gabriel Boyer (93SV-P29) & Archangelis Mette (93SK-7MJ)"
+    },
+    {
+      "id": "S18",
+      "title": "FamilySearch public Ancestors profile 93SV-P29, Gabriel Boyer",
+      "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/93SV-P29",
+      "type": "familySearchPublicTree",
+      "quote": "born +1796-05-18 Vincennes Township; christened 19 May 1796; died +1841-11-30 Vincennes; parents Francois Boyer (K6HZ-K1R) & Barbe Catherine Seguin (93SL-YLM); parentMarriage 24 Apr 1792"
+    },
+    {
+      "id": "S19",
+      "title": "FamilySearch public Ancestors profile 93SK-7MJ, Archangelis Mette (Archange Metay)",
+      "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/93SK-7MJ",
+      "type": "familySearchPublicTree",
+      "quote": "birth +1803-02-03 Vincennes; christening +1803-02-07; parents Joseph Metay (9JMN-5GX, 1760-1809) & Marie Charlotte Lafeuillade (K285-878, 1769-1860); parentMarriage 24 Jul 1786 St. Francis Xavier, Vincennes"
+    },
+    {
+      "id": "S20",
+      "title": "FamilySearch public Ancestors profile K6HZ-K1R, Francois Boyer",
+      "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/K6HZ-K1R",
+      "type": "familySearchPublicTree",
+      "quote": "birth +1766-03-02 Vincennes Township; christening +1766-03-03 Vincennes; parents Louis-Hector Boyer (K2DN-XGY) & Marie Anne Gauder (LTTL-LHF); parentMarriage 12 Jan 1758 St. Francis Xavier Church, Poste Vincennes; death +1806"
+    },
+    {
+      "id": "S21",
+      "title": "FamilySearch public Ancestors profile LTTL-LHF, Marie Anne Gauder",
+      "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/LTTL-LHF",
+      "type": "familySearchPublicTree",
+      "quote": "born 1737 Vincennes; died +1792-05-31 Vincennes; parents Francois Emery Coderre (9HDP-CBB) 1700-1755 & Agnes Richard dit LaFleur (KZ5S-7Z8) +1719-05-07 - 1778; parentMarriage about 1735 Poste Ouiatenon"
+    },
+    {
+      "id": "S22",
+      "title": "FamilySearch public Ancestors profile GMTS-52V, Charles Lyle Boyer Jr (provenance of Haberman memorial bios)",
+      "url": "https://ancestors.familysearch.org/service/tree/tree-data/published/persons/GMTS-52V",
+      "type": "familySearchPublicTree",
+      "quote": "Rita Marie Boyer 1930-2020; father Charles Lyle Boyer (1899-1990)"
+    },
+    {
+      "id": "S23",
+      "title": "Hancock line dossier (research/hancock/dossier.md) - Quinn Morton Hancock, Gregory Hancock, Goldie Morton, Carl Morton",
+      "url": "https://walkerfuneralhomes.com",
+      "type": "projectDossier",
+      "quote": "Carl Morton obituary names daughter Goldie Morton, son-in-law Gregory Hancock, and grandsons Quinn Morton Hancock and Tate Morton Hancock."
+    },
+    {
+      "id": "S30",
+      "title": "WikiTree Boyer-5044, Louis Hector Boyer (1725-1786)",
+      "url": "https://www.wikitree.com/wiki/Boyer-5044",
+      "type": "wikitree",
+      "quote": "Son of Jean Étienne Boyer and Barbe Lamoureux... Grandparents: Étienne Boyer abt 1636 - 03 Oct 1700 Fontaine-Milon...; Pierre Lamoureux abt 1649 - 25 Sep 1709; Barbe Celle 21 Sep 1662 - 21 Sep 1733 Montréal. Great-grandparents: Claude Boyer, Sébastienne Raveneau, Charles Viel, Marguerite Lechevalier, Jean Gabriel Lamoureux, Marie Madeleine De Vienne, Gabriel Celles de Sailly, Barbe Poisson.",
+      "note": "Cites Wolfe, St. Francis Xavier Catholic Church Records 1749-1838; DAR A004154; PRDH."
+    },
+    {
+      "id": "S31",
+      "title": "WikiTree Boyer-659, Jean Étienne Boyer (1680-1750)",
+      "url": "https://www.wikitree.com/wiki/Boyer-659",
+      "type": "wikitree",
+      "quote": "Jean Étienne Boyer est baptisé le 10 août 1680 à L'Ancienne-Lorette, fils d'Étienne Boyer et de Marie Thérèse Viele... Il épouse Barbe Lamoureux vers 1706 à Sainte-Anne du bout de l'île (Ste-Anne-de-Bellevue), ni acte religieux ni contrat ne nous sont parvenus... Il décède le 21 avril 1750 et est inhumé le 22 à Lachine à environ 80 ans selon l'acte.",
+      "note": "Cites Jetté DGFQ p.161-162; Drouin baptism/burial; PRDH Individu 2398."
+    },
+    {
+      "id": "S32",
+      "title": "WikiTree Lamoureux-40, Barbe Lamoureux (1685-1770)",
+      "url": "https://www.wikitree.com/wiki/Lamoureux-40",
+      "type": "wikitree",
+      "quote": "Barbe Lamoureux est baptisée le 25 juillet 1685 à Montréal (ND), fille de Pierre Lamoureux et de Barbe Celle; son parrain fut Antoine Forestier, chirurgien, sa marraine Barbe Poisson (sa grand-mère)... Selon le PRDH, mariée avant 1707.",
+      "note": "Cites Drouin; PRDH Famille 5458."
+    },
+    {
+      "id": "S33",
+      "title": "WikiTree Boyer-643, Étienne Boyer dit Lafontaine (abt. 1636-1700)",
+      "url": "https://www.wikitree.com/wiki/Boyer-643",
+      "type": "wikitree",
+      "quote": "Étienne est né à Fontaine-Milon en Anjou (Maine-et-Loire) vers 1636, fils de Claude Bouyer (ou Le Bouvier) et de Sébastienne Raveneau... Le 20 octobre 1671 est fait un contrat de mariage devant le notaire Romain Becquet entre Étienne Bouyer... fils de défunt Claude Bouyer... et de Bastienne Ravenau... et Théraize Viel... fille du sieur Charles Vyel, marchand droguiste en la ville de Rouen, et de Marguerite Le Chevallier... Étienne est décédé le 3 octobre 1700 à l'Hôtel-Dieu de Québec, le registre lui donne 50 ans.",
+      "note": "Cites Fichier Origine 16005; Jetté DGFQ p.161; PRDH Famille 3710; BAnQ notaire Becquet; Drouin; Dumas."
+    },
+    {
+      "id": "S34",
+      "title": "WikiTree Viel-6, Marie dite Thérèse Viel (1650-aft. 1710)",
+      "url": "https://www.wikitree.com/wiki/Viel-6",
+      "type": "wikitree",
+      "quote": "Fille de Charles Viel et de Marguerite Le Chevallier, elle est baptisée Marie le 4 avril 1650 à Saint-Candé-le-Vieux (Saint-Cande-le-Vieil) de Rouen... Elle arrive à Québec le 30 juillet 1671 à bord du vaisseau Le Prince-Maurice comme Fille du Roi... Selon Jetté elle est décédée après le 28 juillet 1710.",
+      "note": "Cites AD Seine-Maritime 3 E 1 (Saint-Cande-le-Vieux); Fichier Origine 244071; Jetté p.161; PRDH Famille 3710."
+    },
+    {
+      "id": "S35",
+      "title": "WikiTree Boyer-639, Claude (Boyer) Le Bouvier (abt. 1585-1637)",
+      "url": "https://www.wikitree.com/wiki/Boyer-639",
+      "type": "wikitree",
+      "quote": "Claude LE BOUVIER married Sébastienne Raveneau, daughter of Gilles Raveneau and Marguerite Françoys... Buried 20 Nov 1637; Fontaine-Milon (Notre-Dame)... Ses grands-parents maternels sont Gilles Raveneau et Marguerite Françoys, dont 3 enfants: Sébastienne (mère du pionnier), b. 03-04-1597, s. 09-11-1639; Gilles, b. 26-02-1600 et Élisabeth, b. 28-10-1602.",
+      "note": "Cites Fichier Origine 16005 (2017)."
+    },
+    {
+      "id": "S36",
+      "title": "WikiTree Raveneau-1, Sébastienne Raveneau (1597-1639)",
+      "url": "https://www.wikitree.com/wiki/Raveneau-1",
+      "type": "wikitree",
+      "quote": "Sébastienne Raveneau b. 03-04-1597, s. 09-11-1639; Gilles Raveneau, b. 26-02-1600; Elizabeth Raveneau, b. 28-10-1602... Ses grands-parents maternels sont Gilles Raveneau et Marguerite Françoys.",
+      "note": "Cites Fichier Origine 16005."
+    },
+    {
+      "id": "S37",
+      "title": "WikiTree Viel-5, Charles Viel (abt. 1621-aft. 1671)",
+      "url": "https://www.wikitree.com/wiki/Viel-5",
+      "type": "wikitree",
+      "quote": "Charles Viel, of the parish of St-Candé-le-Vieil, married Marguerite Lechevallier on 26 November 1646 in St-Herbland parish of Rouen... En juin 1671, il passe un acte à Hâvre-de-Grâce, promettant de donner une dot de 300 livres à sa fille Marie-Thérèse... marchand droguiste.",
+      "note": "Cites AD Seine-Maritime 4E 02048 (Saint-Herbland marriages 1640-1646)."
+    },
+    {
+      "id": "S38",
+      "title": "WikiTree Lechevalier-9, Marguerite Lechevalier (1625-aft. 1671)",
+      "url": "https://www.wikitree.com/wiki/Lechevalier-9",
+      "type": "wikitree",
+      "quote": "Born 1625 in Rouen, Saint-Herbland, Normandie, France... Wife of Charles Viel — married 29 Nov 1646 in Saint-Herbland, Rouen... Died after 1671.",
+      "note": "Cites AD Seine-Maritime 4E 02048; Drouin."
+    },
+    {
+      "id": "S39",
+      "title": "WikiTree Lamoureux-42, Pierre Lamoureux dit Saint-Germain (abt. 1649-1709)",
+      "url": "https://www.wikitree.com/wiki/Lamoureux-42",
+      "type": "wikitree",
+      "quote": "PIERRE LAMOUREUX dit ST-GERMAIN ... Naissance / Birth: circa 1649, St-Germain, év. Limoges, Poitou (auj. St-Germain-de-Confolens)... Contrat de mariage de Pierre Lamoureux sr de St-Germain... fils de Jean Gabriel Lamoureux et de Marie de Vienne... et Barbe Lescel fille de défunt Gabriel Lescel sr Duclos et de Barbe Poisson... (5 avril 1685). Notaire Hilaire Bourgine... Le 2 octobre 1684 à Notre-Dame de Montréal, Pierre Lamoureux, fils de Jean Lamoureux et de Marie Madeleine de Vienne, épouse Barbe Celle, veuve de Louis Charbonnier... inhumé le 25 septembre 1709 à Montréal (ND), l'acte lui donne environ 65 ans.",
+      "note": "Cites PRDH Famille 5458; BAnQ notaire Bourgine; Drouin; 1681 census."
+    },
+    {
+      "id": "S40",
+      "title": "WikiTree Celle-5, Barbe Celle dite Duclos (1662-1733)",
+      "url": "https://www.wikitree.com/wiki/Celle-5",
+      "type": "wikitree",
+      "quote": "Barbe est baptisée le 21 septembre 1662 à Montréal (ND), fille de Gabriel Sailli et de Barbe Poisson... Louis Charbonnier... épousa Barbe Selles dite Duclos, fille de feu Gabriel Selles dit Duclos et de Barbe Posson, le 25 novembre 1680... Barbe de Selle, veuve St-Germain, décède le 21 septembre 1733 et est inhumée le 22 à Montréal (ND), l'acte lui donne 72 ans.",
+      "note": "Cites Drouin; 1666 & 1681 censuses; PRDH Famille 5458."
+    },
+    {
+      "id": "S41",
+      "title": "WikiTree Lamoureux-41, Jean Gabriel Lamoureux (1623-1686)",
+      "url": "https://www.wikitree.com/wiki/Lamoureux-41",
+      "type": "wikitree",
+      "quote": "Contrat de mariage de Pierre Lamoureux sr de St-Germain... fils de Jean Gabriel Lamoureux et de Marie de Vienne... (5 avril 1685)... Jean was born in Rennes, Ille-et-Vilaine, Bretagne, France in January 1623... FamilySearch France, Bretagne, registres paroissiaux et état-civil 1521-1896, ark:/61903/1:1:QP9W-QZL4: Jean Lamoureux, 16 Jan 1623; citing Birth, Rennes.",
+      "note": "Only the son's marriage records establish the parents; the Rennes baptism is a single FamilySearch index entry."
+    },
+    {
+      "id": "S42",
+      "title": "WikiTree De_Vienne-19, Marie Madeleine de Vienne",
+      "url": "https://www.wikitree.com/wiki/De_Vienne-19",
+      "type": "wikitree",
+      "quote": "Marie de Vienne sur le contrat de mariage, Marie Madeleine de Vienne sur l'acte de mariage de son fils en octobre 1684.",
+      "note": "No parents named."
+    },
+    {
+      "id": "S43",
+      "title": "WikiTree Celles-2, Gabriel Celles de Sailly dit Duclos (abt. 1623-1671)",
+      "url": "https://www.wikitree.com/wiki/Celles-2",
+      "type": "wikitree",
+      "quote": "Fichier origine CELLES (DE) / SCELLES / DUCLOS, Gabriel 370013 ... Date de naissance: Vers 1623; Lieu d'origine: Nonant (St-Martin) (Calvados); Parents: Jean SCELLES et Colette Pagnot; Métier du père: Écuyer; Date de mariage: 19-11-1651; Lieu du mariage: Montréal (Notre-Dame); Conjointe: Barbe Poisson; Décès ou inhumation: Montréal, 15-11-1671... Une soeur et trois frères sont baptisés à Nonant (St-Martin), sous Scelles: Alliet, 23-07-1606; Raphaël, 22-06-1615; Claude, 20-10-1627 et Roulland, 09-12-1629. Son grand-père paternel est Jacques Scelles.",
+      "note": "Cites Jetté DGFQ p.212; Fichier Origine 370013; Drouin."
+    },
+    {
+      "id": "S44",
+      "title": "WikiTree Poisson-1, Barbe Poisson (abt. 1631-1711)",
+      "url": "https://www.wikitree.com/wiki/Poisson-1",
+      "type": "wikitree",
+      "quote": "Fille de Jean Poisson et Barbe Broust, Barbe Poisson est née en France vers 1631. Elle est originaire de la parroisse Saint-Jean de Mortagne... Elle épousa en premières noces le Limousin Léonard Lucas dit Barbot... le 12 octobre 1648... elle épousa en deuxièmes noces le pionnier Normand Gabriel Celle dit Duclos... le 19 novembre 1651 à Montréal... Elle fut inhumée le 7 janvier 1711 à Montréal (ND).",
+      "note": "Cites Fichier Origine 243353; PREFEN; PRDH; Tanguay."
+    },
+    {
+      "id": "S45",
+      "title": "WikiTree Poisson-2, Jean Poisson (abt. 1591-1650)",
+      "url": "https://www.wikitree.com/wiki/Poisson-2",
+      "type": "wikitree",
+      "quote": "Il épousa Barbe Broust à Mortagne au Perche dans la paroisse de Saint-Jean, le 23 avril 1611... Le vingt trois'm jour du m. d'apvril aud. an Jehan Poisson & Barbe Broust tous deux de cette paroisse ont esté espousés... Décès: Le vingt deux'm Jean Poisson fut enterré au cimetière (juin 1650)... Fils de père et mère inconnus.",
+      "note": "Cites AD Orne 3NUMECRP293/AC293_24 (Mortagne St-Jean); PREFEN fiche 32285. Family block naming parents \"Jean Poisson & Piette Thienotte\" is GEDCOM-derived and contradicts the biography."
+    },
+    {
+      "id": "S46",
+      "title": "WikiTree Broust-1, Barbe Broust (abt. 1591-1654)",
+      "url": "https://www.wikitree.com/wiki/Broust-1",
+      "type": "wikitree",
+      "quote": "Ses parents ne sont pas connus avec certitude, son mariage étant non-filiatif. Selon le PrEfen: Barbe Broust est fille de Jacques et de Jeanne Souefne... Le neuf'm septembre an 1654 la veuf Jean Poisson enterrAce d. le cimetiA\"re.",
+      "note": "Cites AD Orne 3NUMECRP293/AC293_24 (burial 1654)."
+    },
+    {
+      "id": "S47",
+      "title": "WikiTree Seguin-521, Alexis Seguin dit Laderoute (1733-abt. 1778)",
+      "url": "https://www.wikitree.com/wiki/Seguin-521",
+      "type": "wikitree",
+      "quote": "Born 22 Mar 1733 in Détroit, Pays-d'en-Haut, Nouvelle-France... Son of Joseph Seguin and Marie Françoise Sauvage... Husband of Marie Agathe Campeau — married 30 Jan 1758 in Détroit (Ste-Anne-de-Détroit)... Alexis Seguin is a DAR Patriot Ancestor, A207743.",
+      "note": "Cites Denissen, Genealogy of the French Families of the Detroit River Region, p.201. Family block (grandparents and earlier) is GEDCOM/PRDH-derived, no individual citations: use LOW confidence beyond parents."
+    },
+    {
+      "id": "S48",
+      "title": "WikiTree Seguin-1490, Barbe Catherine Seguin Boyer (1765-1808)",
+      "url": "https://www.wikitree.com/wiki/Seguin-1490",
+      "type": "wikitree",
+      "quote": "Barbe, daughter of Alexis Seguin or Laderoute & Agathe Compeau or Campaux, was born on 16 June 1765 and baptized on 30 January 1771 in Vincennes, Province of Quebec and died on 17 December 1808... Barbe Seguin or Laderoute marriage to Francois Boyer on 24 Apr 1792 in Vincennes.",
+      "note": "Cites FamilySearch Indiana Births and Christenings / Indiana Marriages (FHL film 1433363)."
+    },
+    {
+      "id": "S49",
+      "title": "WikiTree Goder-31, René (Goder) Codere (abt. 1736-1793) - family block",
+      "url": "https://www.wikitree.com/wiki/Goder-31",
+      "type": "wikitree",
+      "quote": "Son of François (Goder) Emery dit Coderre and Agnès (Richard) Godere... Grandparents: Thony Eymery 06 Aug 1643 - bef Apr 1715; Marie Anne Favreau abt 1672 - 03 Apr 1737; Jean Baptiste Richard 18 Mar 1682 - abt 1735; Marie Anne You abt 1694 - abt 12 Jul 1779. Great-grandparents: Meimy Eymery abt 1605 - bef Apr 1674; Marguerite Pascaud; Pierre Favreau abt 1636 - 26 May 1708; Marie Benoit abt 1653 - 11 Dec 1733; Guillaume Richard abt 1641 - 02 Jul 1690; Agnès Tessier 23 Mar 1659 - 24 Jan 1733; Pierre You abt 1655 - 28 Aug 1718; Élisabeth Miami abt 1665 - bef Apr 1697... René married Catherine Campeau (1744-1796) of Detroit, the daughter of Nicolas Campeau dit Niagra (1710-1756) and Agathe Casse dite St. Aubin (1716-1808) on 31 March 1761.",
+      "note": "Family block is GEDCOM-derived; biography cites Denissen GFFDRR p.800; DAR A214420. 2nd-great-grandparents listed: Unknown Pascaud abt 1580; Martin Favreau abt 1610 & Marguerite Lecours abt 1615; Jean Richard 1621-1641 & Anne Meunier abt 1621; Urbain Tessier 10 Feb 1626-21 Mar 1689 & Marie Archambault 24 Feb 1636-16 Aug 1719."
+    },
+    {
+      "id": "S50",
+      "title": "Ancestor Biographies blog: Raising a Family at a Trading Post - François Godere",
+      "url": "http://ancestorbios.blogspot.com/2018/04/leaving-quebec-for-frontier-francois.html",
+      "type": "blog",
+      "quote": "B. about 1700 in (probably) Contrecœur, New France... François' father was Antoine Emery dit Coderre, a Carignan-Sallières Regiment soldier born in 1643, and his mother was Antoine's second wife, Marie-Anne Favreau... On April 29, 1720, \"François Émery\" was hired by Jean Quesnel for an expedition from Montreal to the Great Lakes. The following year, on August 6th, Alphonse de Tonty hired a \"François Émery dit Coderre of Contrecoeur\" for a trip to Detroit. The only Emery dit Coderre family in Contrecœur was Antoine's... D. between 1752 and 1756 in Illinois Territory, New France... M. about 1735 in (probably) Ouiatenon.",
+      "note": "Cites Rapport de l'Archiviste de la Province de Québec 1930, pp. 221, 232, 288; Quebec parish registers; BAnQ; online trees."
+    },
+    {
+      "id": "S51",
+      "title": "Ancestor Biographies blog: Bridging a French and Indian Culture - Agnes Richard",
+      "url": "http://ancestorbios.blogspot.com/2018/05/bridging-french-and-indian-culture.html",
+      "type": "blog",
+      "quote": "B. 5 May 1719 in Pointe-aux-Trembles, New France... Agnes was born in Pointe-aux-Trembles, New France on May 5, 1719 to Jean-Baptiste Richard and Marie-Anne You... her mother was half-French and half-Native American... M. (1) about 1735... Husband: François Godere M. (2) 8 Aug 1756 in Post Vincennes... Husband: Jean-Baptiste Vaudry D. before 24 Jul 1778 in Post Vincennes.",
+      "note": "Cites Quebec Catholic Parish Registers (FamilySearch); Indiana Church Marriages; Records of St. Francis Xavier (1901) p.54; DCB."
+    },
+    {
+      "id": "S52",
+      "title": "Ancestor Biographies blog: One of the First French in Indiana - Jean-Baptiste Richard",
+      "url": "http://ancestorbios.blogspot.com/2017/11/one-of-first-french-settlers-in-indiana.html",
+      "type": "blog",
+      "quote": "B. 19 Mar 1681 in Pointe-aux-Trembles, New France... M. 15 Aug 1718 in Montreal, New France... Wife: Marie-Anne You... D. after 10 Dec 1731 in (probably) Illinois Country... born March 18, 1681 in Pointe-aux-Trembles, New France to Guillaume Richard and Agnes Tessier.",
+      "note": "Snippet via search; birthdate conflicts with WikiTree (18 Mar 1682)."
+    },
+    {
+      "id": "S53",
+      "title": "WikiTree Richard-1628, Jean Baptiste Richard dit LaFleur (1682-abt. 1735)",
+      "url": "https://www.wikitree.com/wiki/Richard-1628",
+      "type": "wikitree",
+      "quote": "Born 18 Mar 1682 in Pointe-aux-Trembles de Montréal... Son of Guillaume Richard and Agnès (Tessier) Tessier dite Lavigne... Husband of Marie Anne You — married 15 Aug 1718 in Montréal.",
+      "note": "Profile text seen via search result; born 1681/1682 conflict."
+    },
+    {
+      "id": "S54",
+      "title": "Dictionary of Canadian Biography: RICHARD dit Lafleur, GUILLAUME",
+      "url": "https://www.biographi.ca/en/bio/richard_guillaume_1E.html",
+      "type": "dictionary",
+      "quote": "b. 1641, son of Jean Richard, seedsman, and his wife, Anne Meusnier, of Saint-Léger, bishopric of Saintes, France; d. 1690... On 26 Nov. 1675 Richard had married Agnesse Tese at Montreal. His son, Jean-Baptiste, an interpreter, married Marie-Anne, the daughter of Pierre You de La Découverte – an associate of La Salle in his discoveries on the Mississippi River – and of Élisabeth, a Miami woman.",
+      "note": "Author H. C. (Dictionary of Canadian Biography, University of Toronto/Université Laval)."
+    },
+    {
+      "id": "S55",
+      "title": "WikiTree You-14, Marie Anne You (abt. 1694-abt. 1779)",
+      "url": "https://www.wikitree.com/wiki/You-14",
+      "type": "wikitree",
+      "quote": "Daughter of Pierre (You) You de La Découverte and Élisabeth Miami... Wife of Jean Baptiste (Richard) Richard dit LaFleur — married 15 Aug 1718 in Montréal... Marie Anne You (de Ladecouverte a Miamis), was born in an Indian encampment south of today's Chicago, Illinois... c.1694.",
+      "note": "Snippet/result text; cites Drouin and BAnQ permission of 3 Sep 1722."
+    },
+    {
+      "id": "S56",
+      "title": "WikiTree Eymery-1, Thony (Antoine) Émery dit Coderre (1643-bef. 1715)",
+      "url": "https://www.wikitree.com/wiki/Eymery-1",
+      "type": "wikitree",
+      "quote": "Thony est baptisé le 6 août 1643 à Sarrazac (St-Hilaire) en Périgord, Guyenne (Dordogne), fils de Meimy Eymery et de Marguerite Pascaut... Antoine arrive à Québec le 19 août 1665 à bord du navire La Paix comme soldat dans le régiment Carignan-Salières, la compagnie du sieur de Contrecoeur... Devant le notaire Michel Moreau le 5 juin 1688, Anthoine Hémery dit Codaire et Marie Anne Favraux font un contrat de mariage... Fichier origine 241455 EMERY / CODERRE, Antoine ... Parents Mégny EMERY et Marguerite Pasquau... Conjoint Marie Devault ou Desvaux... Décès ou inhumation Contrecoeur, 1715.",
+      "note": "Snippet via search; cites Fichier Origine 241455, Jetté DGFQ p.403, BAnQ."
+    },
+    {
+      "id": "S57",
+      "title": "NosOrigines biography: Emery Antoine",
+      "url": "https://www.nosorigines.qc.ca/biography.aspx?id=6436&name=Emery_Antoine",
+      "type": "nostalgia/communityTree",
+      "quote": "Bapt: 16 AUG 1643, Saint-Hilaire, Sarrazac, Dordogne - France... \"Anthony EYMERY (Émery)\" fils de \"Meimy EYMERY et Margaricte Pascaut\"... Le 13 avril 1674, il épouse \"Marie Devault\"... À l'âge de 44 ans, Antoine épouse le samedi 5 juin 1688, \"Marie-Anne Favreau\", âgée de 18 ans, née vers 1672, fille d'un compagnon de régiment, Pierre Favreau et de Marie Benoît."
+    },
+    {
+      "id": "S58",
+      "title": "Généalogie Québec (Marchi): Antoine Émery dit Coderre (1643-1716)",
+      "url": "https://www.genealogie.quebec/stemma4web/info/14667",
+      "type": "communityTree",
+      "quote": "Il est le fils de Mégny Coderre et Marguerite Pasquau... baptisé le 6 août 1643 à Saint-Hilaire, Sarrazac, Nontron, Dordogne, France... épouse Marie-Anne Favreau fille de Marie Benoît et Pierre Favreau dit Deslauriers le 5 juin 1688 à Boucherville... décède le 10 février 1716 à Sainte-Trinité, Contrecoeur."
+    },
+    {
+      "id": "S59",
+      "title": "WikiTree Marshall-9323, Frederick G Marshall (1865-1945)",
+      "url": "https://www.wikitree.com/wiki/Marshall-9323",
+      "type": "wikitree",
+      "quote": "Son of Christian (Marshall) Marsal and Catherin (Mackin) Marshall... Grandparents: Carl Marsal 22 Feb 1810 - 02 Sep 1887 Wingen, Alsace, France; Frances Schantz 28 Jan 1810 - Wingen, Alsace, France... 1900 US census, Fayette Township Waterloo, Seneca, New York (ark:/61903/1:1:MSGZ-SJV).",
+      "note": "Created by Chuck Keenan (Marshall family researcher)."
+    },
+    {
+      "id": "S60",
+      "title": "WikiTree Marshall-7585, Francis Christian Marshall (1894-1976)",
+      "url": "https://www.wikitree.com/wiki/Marshall-7585",
+      "type": "wikitree",
+      "quote": "Son of Frederick G Marshall and Margaret Jane (Donahue) Marshall... Christian Marshall 09 Jun 1841 - 16 Nov 1899 Wingen, Alsace, France; Catherin Mackin abt 1840 - abt 1914 Ireland; Carl Marsal 22 Feb 1810 - 02 Sep 1887; Frances Schantz 28 Jan 1810 - Wingen, Alsace, France."
+    },
+    {
+      "id": "S61",
+      "title": "Boyd Directory of Waterloo Village, Seneca County, NY, 1894 (transcribed PDF, pp. 447-536)",
+      "url": "https://www.tcpl.org/sites/default/files/content/archive/Directory_Seneca_1894_p447to536.pdf",
+      "type": "cityDirectory",
+      "quote": "Marshall Christian, b 1841 in France, w Catharine, cooper, owns factory and res Washington cor Lincoln... Marshall Anna F. Miss, woolen weaver, dau of Christian, Washington... Marshall Frederick G., b 1865, w Margaret J., meat market, Washington... Marshall George L., b 1871, cooper, son of Christian, Washington... Marshall John, b 1877, laborer, son of Christian, Washington... Marshall Kate L. Miss, mill operative, home with her father Christian, Washington cor Lincoln.",
+      "note": "Quote taken from search-result snippet of the digitized directory (direct PDF text not re-extracted)."
+    },
+    {
+      "id": "S62",
+      "title": "sortedbyname.com index entry, Catherine Mackin (SS-5 index extract)",
+      "url": "https://sortedbyname.com/letter_m/mackin/catherine_mackin_1.html",
+      "type": "recordIndex",
+      "quote": "MACKIN, CATHERINE, (mother); and CHRISTIAN MARSHALL, had a son, FREDERICK G MARSHALL, Social Security number 115-12-5297 (indicating New York), who was born 15 July 1865, in WATERLOO NEW [York]... Source: 1. Form SS-5 65224820086 dated May 1937.",
+      "note": "Direct fetch blocked by Cloudflare challenge; snippet only. SS-5 is the Social Security application form naming parents."
+    },
+    {
+      "id": "S63",
+      "title": "Genealogy of the Dentzel family of Wingen, Alsace (genealogie.ott.fr)",
+      "url": "https://genealogie.ott.fr/ged2web/p000009x.htm",
+      "type": "communityTree",
+      "quote": "Marguerite DENTZEL ... Father: Christian DENTZEL; Mother: Françoise Éléonore HELBLING; Birth: 28 JAN 1780, Wingen; Death: 28 MAR 1853, Wingen; Partnership with: Jean-Georges Frédéric SCHANTZ Marriage: 20 JUN 1803, Wingen ... Françoise SCHANTZ Birth: 28 JAN 1810, Wingen ... Françoise SCHANTZ = François Charles MARSAL Marriage: 22 SEP 1834, Wingen ... Child: Christian MARSHALL = Catherine MACKIN Marriage: 28 MAR 1889.",
+      "note": "Unsourced GEDCOM-derived tree; the 1889 marriage date attached to Christian Marshall is contradicted by US evidence (it is son Frederick's marriage date, 28 Mar 1889)."
+    },
+    {
+      "id": "S64",
+      "title": "Genealogy.com forum (1998): \"Marshall family from Seneca Co\" (Chuck Keenan)",
+      "url": "https://www.genealogy.com/forum/surnames/topics/marshall/572/",
+      "type": "forum",
+      "quote": "The 1915 NYS census indicated that Frederick's father was born in Germany... the marriage announcement of Frederick and Margaret; 3/28/1889 listed Frederick's father as Xtrni [truncated/OCR]."
+    },
+    {
+      "id": "S65",
+      "title": "Genealogy.com forum (1999): \"MARSHALL family, Seneca Co, NY\"",
+      "url": "https://www.genealogy.com/forum/surnames/topics/marshall/1111/",
+      "type": "forum",
+      "quote": "Christian Marshall;b. 1841;France married Catherine Mackin; b. abt. 1840, IRL. Frederick G. Marshall; b. 7/15/1865;NY..."
+    },
+    {
+      "id": "S66",
+      "title": "Early French Families of Detroit (transcribed from Legends of Le Detroit, 1889)",
+      "url": "https://www.oocities.org/histmich/frenchfamilys.html",
+      "type": "transcription",
+      "quote": "The 4th child was Nicolas born in 1707 and married in 1733 to Agathe Casse St. Aubin. He died in 1756 leaving 4 daughters: Agathe (married 1758 to Alexis Seguin Laderoute); Marianne...; Angelique...; Cecile...",
+      "note": "Compiled family notes; not a primary record."
+    },
+    {
+      "id": "S67",
+      "title": "NosOrigines: Généalogie Alexis Seguin (b. 1760 Detroit)",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Seguin_Alexis&pid=1928529",
+      "type": "communityTree",
+      "quote": "Alexis Seguin Ladéroute, Naissance: 22 mai 1760, Paroisse/ville: Detroit... Décès: 15 juillet 1833, Sandwich... Père Alexis Séguin, Mère Agathe Campeau",
+      "note": "Son Alexis's baptism record confirms the parents' names."
+    },
+    {
+      "id": "S68",
+      "title": "WikiTree Nunnold-9, Heinrich Nunnold (1829-1901)",
+      "url": "https://www.wikitree.com/wiki/Nunnold-9",
+      "type": "wikitree",
+      "quote": "Son of Johann Heinrich Nunnold and Anna Maria Bickel... Grandparents: Heinrich Nunnold (-aft 1824) & Anna Maria Strempel (abt 1775-aft 1824); Georg Bickel (-aft 1824) & Anna Barbara Homberg (-aft 1824)... Bio: \"He was the son of Henricus Nunnold and Anna Bickel. He passed away before 1829.\"",
+      "note": "Only cited source is \"First-hand information as remembered by Eric Winchell\" - LOW reliability; not a proven relative of Henry Nunnold (1841)."
+    }
+  ],
+  "ancestry": [
+    {
+      "id": "I001",
+      "name": "Quinn Morton Hancock",
+      "sex": "M",
+      "birth": "living (private)",
+      "death": "living (private)",
+      "place": "Ohio, USA (private)",
+      "father": "I002",
+      "mother": "I003",
+      "sourceIds": [
+        "S23"
+      ],
+      "confidence": "HIGH",
+      "generation": 1,
+      "notes": "Root person for the fan chart (generation 1). Paternal ancestry is covered in research/hancock."
+    },
+    {
+      "id": "I002",
+      "name": "Gregory Hancock",
+      "sex": "M",
+      "birth": "living (private)",
+      "death": "living (private)",
+      "place": "Ohio, USA (private)",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S23"
+      ],
+      "confidence": "HIGH",
+      "generation": 2,
+      "notes": "Father of Quinn; Hancock/Morton paternal lines not expanded here."
+    },
+    {
+      "id": "I003",
+      "name": "Goldie Morton (Hancock)",
+      "sex": "F",
+      "birth": "living (private)",
+      "death": "living (private)",
+      "place": "Ohio, USA (private)",
+      "father": "I004",
+      "mother": "I005",
+      "sourceIds": [
+        "S23",
+        "S01"
+      ],
+      "confidence": "HIGH",
+      "generation": 2,
+      "notes": "Mother of Quinn; daughter of Carl Morton and Sharon Boyer (named in Carl Morton obituary and Sharon Morton obituary)."
+    },
+    {
+      "id": "I004",
+      "name": "Dr. Carl Bernard Morton",
+      "sex": "M",
+      "birth": "private",
+      "death": "2026-09-07",
+      "place": "Toledo, Ohio area",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S23"
+      ],
+      "confidence": "HIGH",
+      "generation": 3,
+      "notes": "Husband of Sharon Boyer (m. 1966); Morton ancestry outside the scope of this dossier."
+    },
+    {
+      "id": "I005",
+      "name": "Sharon Cecilia Boyer Morton",
+      "sex": "F",
+      "birth": "1940-08-31",
+      "death": "2026-01-19",
+      "place": "b. Toledo, Lucas Co., Ohio; d. Toledo, Lucas Co., Ohio",
+      "father": "I006",
+      "mother": "I007",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "confidence": "HIGH",
+      "generation": 3,
+      "notes": "Eldest of ten children; m. Dr. Carl Morton 1966."
+    },
+    {
+      "id": "I006",
+      "name": "Paul J. Boyer",
+      "sex": "M",
+      "birth": "1910-05-02",
+      "death": "1971-09-16",
+      "place": "b. Greencastle, Putnam Co., Indiana; d. Toledo, Lucas Co., Ohio; bur. Calvary Cemetery, Toledo (Sec 47, Lot 217, Grave 1)",
+      "father": "I008",
+      "mother": "I009",
+      "sourceIds": [
+        "S02",
+        "S14",
+        "S15",
+        "S13"
+      ],
+      "confidence": "HIGH",
+      "generation": 4,
+      "notes": "m. Mary Catherine Nunnold 7 Oct 1939, Lucas Co., Ohio."
+    },
+    {
+      "id": "I007",
+      "name": "Mary Catherine Nunnold (Boyer)",
+      "sex": "F",
+      "birth": "1916-09-18",
+      "death": "2001-08-05",
+      "place": "d. Toledo, Lucas Co., Ohio; bur. Calvary Cemetery, Toledo (Sec 47, Lot 217, Grave 2)",
+      "father": "I010",
+      "mother": "I011",
+      "sourceIds": [
+        "S03",
+        "S14",
+        "S08",
+        "S09"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 4,
+      "notes": "Birth date from Find a Grave / FamilySearch; m. Paul J. Boyer 1939."
+    },
+    {
+      "id": "I008",
+      "name": "Charles Abner Boyer",
+      "sex": "M",
+      "birth": "1873-12-17",
+      "death": "1933-06-26",
+      "place": "b. Vincennes, Knox Co., Indiana; d. Toledo, Lucas Co., Ohio; bur. Calvary Cemetery, Toledo (Sec 1, Lot 189, Grave 3)",
+      "father": "I012",
+      "mother": "I013",
+      "sourceIds": [
+        "S04",
+        "S15",
+        "S16",
+        "S22"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 5,
+      "notes": "Orphaned; placed 12 Oct 1875 in St. Vincent's Boys Orphanage, Vincennes; m. Catherine E. Fogerty 14 Sep 1898, St. Francis Xavier, Vincennes."
+    },
+    {
+      "id": "I009",
+      "name": "Catherine Elizabeth Fogerty (Boyer)",
+      "sex": "F",
+      "birth": "1873-04-23",
+      "death": "1952-06-10",
+      "place": "b. Vincennes, Knox Co., Indiana; d. Toledo, Lucas Co., Ohio; bur. Calvary Cemetery, Toledo (Sec 1, Lot 189, Grave 4)",
+      "father": "I014",
+      "mother": "I015",
+      "sourceIds": [
+        "S05",
+        "S16"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 5,
+      "notes": "Parents Michael J. Fogerty (1842-1932) and Elizabeth O'Connell (1849-1924); their parents (Ireland) not identified."
+    },
+    {
+      "id": "I010",
+      "name": "Henry B. Nunnold",
+      "sex": "M",
+      "birth": "1870",
+      "death": "1952-09-09",
+      "place": "b. Rochester, Monroe Co., New York; d. Lucas Co., Ohio; bur. Calvary Cemetery, Toledo (Sec 1, Lot 160)",
+      "father": "I016",
+      "mother": "I017",
+      "sourceIds": [
+        "S08",
+        "S09"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 5,
+      "notes": "m. Mary Catherine Marshall 1900; children Austin George (1901-1986) and Mary Catherine (1916-2001)."
+    },
+    {
+      "id": "I011",
+      "name": "Mary Catherine Marshall (Nunnold)",
+      "sex": "F",
+      "birth": "1873",
+      "death": "1961-02-27",
+      "place": "b. Waterloo, Seneca Co., New York; d. Toledo, Lucas Co., Ohio; bur. Calvary Cemetery, Toledo (Sec 1, Lot 161)",
+      "father": "I018",
+      "mother": "I019",
+      "sourceIds": [
+        "S09",
+        "S08",
+        "S59",
+        "S61",
+        "S62"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 5,
+      "notes": "NEW FINDING: father identified as Christian Marshall/Marsal (b. 1841 Alsace), cooper of Waterloo NY, by convergence of (1) 1894 village directory listing his children as born 1860s-1877, (2) SS-5 of her brother Frederick G. Marshall naming parents Catherine Mackin and Christian Marshall, (3) the Mackin/Marshall family tree. Direct 1880 census household entry not yet read - see open gaps."
+    },
+    {
+      "id": "I012",
+      "name": "Charles Boyer",
+      "sex": "M",
+      "birth": "1831-10-30",
+      "death": "1887-09-15 (family bio; FamilySearch estimate 1873-1880)",
+      "place": "b. Vincennes, Knox Co., Indiana (chr. 22 Apr 1832); d. Vincennes, Knox Co., Indiana",
+      "father": "I020",
+      "mother": "I021",
+      "sourceIds": [
+        "S06",
+        "S17",
+        "S15"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 6,
+      "notes": "m. (2) Frances Louise Robineau 8 Oct 1872, St. Francis Xavier, Vincennes; one son Charles Abner (1873)."
+    },
+    {
+      "id": "I013",
+      "name": "Frances Louise Robineau (Rassicot, Boyer)",
+      "sex": "F",
+      "birth": "c. 1841-1843",
+      "death": "1874-12-17",
+      "place": "b. Illinois; d. Vincennes, Knox Co., Indiana (presumed)",
+      "father": "I024",
+      "mother": "I025",
+      "sourceIds": [
+        "S07",
+        "S15"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 6,
+      "notes": "Widow of Louis Rassicot (m. 17 Aug 1857; d. 1871); m. Charles Boyer 8 Oct 1872."
+    },
+    {
+      "id": "I014",
+      "name": "Michael John Fogerty",
+      "sex": "M",
+      "birth": "1842-01-18",
+      "death": "1932-02-05",
+      "place": "b. Iowa (per family bio); d. Vincennes, Knox Co., Indiana",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S16",
+        "S05"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 6,
+      "notes": "Civil War U.S. Army veteran; parents born Ireland (not named)."
+    },
+    {
+      "id": "I015",
+      "name": "Elizabeth O'Connell (Fogerty)",
+      "sex": "F",
+      "birth": "1849-12-01",
+      "death": "1924-08-31",
+      "place": "b. Ohio; d. Vincennes, Knox Co., Indiana",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S16",
+        "S05"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 6,
+      "notes": "Parents born Ireland (not named)."
+    },
+    {
+      "id": "I016",
+      "name": "Henry Nunnold",
+      "sex": "M",
+      "birth": "1841",
+      "death": "1896-05-27",
+      "place": "b. Germany or New York (undocumented); d. Rochester, Monroe Co., New York; bur. Holy Sepulchre Cemetery, Rochester (Sec F, Lot 98, Space 4N)",
+      "father": null,
+      "mother": "I026",
+      "sourceIds": [
+        "S10",
+        "S08"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 6,
+      "notes": "Father not identified. Mother listed on Find a Grave as Anna Maria Nunnold (1813-1896). m. Mary A. Schneider."
+    },
+    {
+      "id": "I017",
+      "name": "Mary A. Schneider (Nunnold)",
+      "sex": "F",
+      "birth": "1848",
+      "death": "1932",
+      "place": "Rochester, Monroe Co., New York",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S10",
+        "S08"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 6,
+      "notes": "Parents not identified."
+    },
+    {
+      "id": "I018",
+      "name": "Christian Marshall (Marsal)",
+      "sex": "M",
+      "birth": "1841-06-09",
+      "death": "1899-11-16",
+      "place": "b. Wingen, Bas-Rhin, Alsace; d. 16 Nov 1899 (Find-a-Grave/WikiTree say Wingen, Alsace; last US record 1894 Waterloo, NY)",
+      "father": "I027",
+      "mother": "I028",
+      "sourceIds": [
+        "S59",
+        "S60",
+        "S61",
+        "S62",
+        "S64",
+        "S65"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 6,
+      "notes": "Alsace-born cooper of Waterloo village, Seneca Co., NY; surname Marsal in Alsace, Marshall in America. Wife Catherine Mackin."
+    },
+    {
+      "id": "I019",
+      "name": "Catherine Mackin (Marshall)",
+      "sex": "F",
+      "birth": "c. 1838-1840",
+      "death": "1914-05-23",
+      "place": "b. Ireland; d. Waterloo, Seneca Co., New York; bur. Saint Mary's Cemetery, Waterloo",
+      "father": "I029",
+      "mother": null,
+      "sourceIds": [
+        "S11",
+        "S62",
+        "S61"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 6,
+      "notes": "Siblings per Find a Grave: Bridget Mackin Maher (1830-1901), Ellen Mackin Buckner (b. 1840), John Mackin (b. 1850, or b. 1844 per 1894 directory). Her parents' names not recorded."
+    },
+    {
+      "id": "I020",
+      "name": "Gabriel Boyer",
+      "sex": "M",
+      "birth": "1796-05-18",
+      "death": "1841-11-30",
+      "place": "b. Vincennes Twp., Knox Co., Indiana Territory (chr. 19 May 1796); d. Vincennes, Knox Co., Indiana",
+      "father": "I030",
+      "mother": "I031",
+      "sourceIds": [
+        "S18",
+        "S20",
+        "S06",
+        "S30"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 7,
+      "notes": "m. Archange Metay 26 Feb 1824, Knox Co., Indiana."
+    },
+    {
+      "id": "I021",
+      "name": "Archange Metay (Mette, Motteix, Mellaye)",
+      "sex": "F",
+      "birth": "1803-02-03",
+      "death": "before 1851-03-12",
+      "place": "b. Vincennes, Indiana Territory (chr. 7 Feb 1803); d. Knox Co., Indiana",
+      "father": "I022",
+      "mother": "I023",
+      "sourceIds": [
+        "S19"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 7,
+      "notes": "Daughter of Joseph Metay and Marie Charlotte Lafeuillade; their origins not found."
+    },
+    {
+      "id": "I024",
+      "name": "John Robineau / Robino",
+      "sex": "M",
+      "birth": null,
+      "death": null,
+      "place": "Vincennes, Knox Co., Indiana (French-creole community)",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S07"
+      ],
+      "confidence": "LOW-MEDIUM",
+      "generation": 7,
+      "notes": "Only named in descendant Haberman memorial bio; origins not documented."
+    },
+    {
+      "id": "I025",
+      "name": "Felicite Lacoste (Languedoc?)",
+      "sex": "F",
+      "birth": null,
+      "death": null,
+      "place": "Vincennes, Knox Co., Indiana (French-creole community)",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S07"
+      ],
+      "confidence": "LOW-MEDIUM",
+      "generation": 7,
+      "notes": "\"Languedoc\" may be a dit name or prior marriage; unresolved."
+    },
+    {
+      "id": "I026",
+      "name": "Anna Maria Nunnold",
+      "sex": "F",
+      "birth": "1813",
+      "death": "1896",
+      "place": "Rochester, Monroe Co., New York (per Find a Grave)",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S10"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 7,
+      "notes": "Listed as mother of Henry Nunnold (1841-1896); relationship to the Hornbach/Pfalz Nunnolds unproven."
+    },
+    {
+      "id": "I027",
+      "name": "François Charles Marsal",
+      "sex": "M",
+      "birth": "1810-02-22",
+      "death": "1887-09-02",
+      "place": "Wingen, Bas-Rhin, Alsace, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S59",
+        "S60",
+        "S63"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 7,
+      "notes": "Father of Christian Marshall/Marsal; parents not found in sources consulted."
+    },
+    {
+      "id": "I028",
+      "name": "Françoise Schantz",
+      "sex": "F",
+      "birth": "1810-01-28",
+      "death": null,
+      "place": "Wingen, Bas-Rhin, Alsace, France",
+      "father": "I032",
+      "mother": "I033",
+      "sourceIds": [
+        "S63",
+        "S59",
+        "S60"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 7,
+      "notes": "m. François Charles Marsal 22 Sep 1834, Wingen."
+    },
+    {
+      "id": "I029",
+      "name": "Mr. Mackin (given name unknown)",
+      "sex": "M",
+      "birth": null,
+      "death": null,
+      "place": "Ireland",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S11"
+      ],
+      "confidence": "LOW",
+      "generation": 7,
+      "notes": "Father of Catherine Mackin; not named in any record found."
+    },
+    {
+      "id": "I022",
+      "name": "Joseph Metay",
+      "sex": "M",
+      "birth": "1760-01-14",
+      "death": "1809",
+      "place": "Vincennes, Knox Co., Indiana",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S19"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 8,
+      "notes": "Parents and origin not found; m. Marie Charlotte Lafeuillade 24 Jul 1786, St. Francis Xavier, Vincennes (FamilySearch profile 93SK-7MJ)."
+    },
+    {
+      "id": "I023",
+      "name": "Marie Charlotte Lafeuillade",
+      "sex": "F",
+      "birth": "1769-11-12",
+      "death": "1809-1860",
+      "place": "Vincennes, Knox Co., Indiana",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S19"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 8,
+      "notes": "Parents and origin not found."
+    },
+    {
+      "id": "I030",
+      "name": "Francois Boyer",
+      "sex": "M",
+      "birth": "1766-03-02",
+      "death": "1806",
+      "place": "b. Vincennes Twp. (then Province of Quebec; chr. 3 Mar 1766); d. Vincennes, Knox Co., Indiana",
+      "father": "I034",
+      "mother": "I035",
+      "sourceIds": [
+        "S20",
+        "S30"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 8,
+      "notes": "m. Barbe Catherine Seguin 24 Apr 1792, Vincennes."
+    },
+    {
+      "id": "I031",
+      "name": "Barbe Catherine Seguin (Boyer)",
+      "sex": "F",
+      "birth": "1765-06-16",
+      "death": "1808-12-17",
+      "place": "b. Vincennes (chr. 30 Jan 1771); d. Vincennes",
+      "father": "I036",
+      "mother": "I037",
+      "sourceIds": [
+        "S48",
+        "S18",
+        "S30"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 8,
+      "notes": "Also recorded as \"Seguin or Laderoute\"."
+    },
+    {
+      "id": "I032",
+      "name": "Jean-Georges Frédéric Schantz",
+      "sex": "M",
+      "birth": null,
+      "death": null,
+      "place": "Wingen, Bas-Rhin, Alsace, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S63"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 8,
+      "notes": "m. Marguerite Dentzel 20 Jun 1803, Wingen."
+    },
+    {
+      "id": "I033",
+      "name": "Marguerite Dentzel",
+      "sex": "F",
+      "birth": "1780-01-28",
+      "death": "1853-03-28",
+      "place": "Wingen, Bas-Rhin, Alsace, France",
+      "father": "I038",
+      "mother": "I039",
+      "sourceIds": [
+        "S63"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 8,
+      "notes": "Daughter of Christian Dentzel and Françoise Éléonore Helbling."
+    },
+    {
+      "id": "I034",
+      "name": "Louis-Hector Boyer",
+      "sex": "M",
+      "birth": "1725-09-17",
+      "death": "1786-08-08",
+      "place": "b./bap. Ste-Anne-de-Bellevue, Île de Montréal, Nouvelle-France; d. Vincennes, Northwest Territory",
+      "father": "I040",
+      "mother": "I041",
+      "sourceIds": [
+        "S30",
+        "S20",
+        "S33"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 9,
+      "notes": "DAR Patriot Ancestor A004154; signer of Vincennes Oath of Allegiance 1778; m. Marie Anne Gauder 12 Jan 1758, St. Francis Xavier, Poste Vincennes."
+    },
+    {
+      "id": "I035",
+      "name": "Marie Anne Gauder (Goder, Coderre)",
+      "sex": "F",
+      "birth": "1737",
+      "death": "1792-05-31",
+      "place": "b. Ouiatenon / Illinois country or Vincennes (FamilySearch says Vincennes 1737; biography says about 1738 at Ouiatenon); d. Vincennes",
+      "father": "I042",
+      "mother": "I043",
+      "sourceIds": [
+        "S21",
+        "S30",
+        "S49",
+        "S51"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 9,
+      "notes": "Daughter of François Émery dit Coderre (Gauder/Godere) and Agnès Richard dit LaFleur."
+    },
+    {
+      "id": "I036",
+      "name": "Alexis Seguin dit Laderoute",
+      "sex": "M",
+      "birth": "1733-03-22",
+      "death": "c. 1778-12-15 (uncertain)",
+      "place": "b. Détroit (Ste-Anne-de-Détroit), Pays-d'en-Haut; d. reportedly Virginia / Vincennes area",
+      "father": "I044",
+      "mother": "I045",
+      "sourceIds": [
+        "S47",
+        "S48"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 9,
+      "notes": "DAR Patriot A207743; signer of Vincennes Oath of Allegiance 20 Jul 1778; m. Agathe Campeau 30 Jan 1758, Ste-Anne-de-Détroit. Death date/place not verified."
+    },
+    {
+      "id": "I037",
+      "name": "Agathe Campeau (Compeau)",
+      "sex": "F",
+      "birth": null,
+      "death": null,
+      "place": "Détroit (Ste-Anne-de-Détroit), Pays-d'en-Haut; later Vincennes",
+      "father": "I046",
+      "mother": "I047",
+      "sourceIds": [
+        "S47",
+        "S66",
+        "S67",
+        "S48"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 9,
+      "notes": "m. Alexis Seguin 30 Jan 1758 at Ste-Anne-de-Détroit. Daughter of Nicolas Campeau and Agathe Casse dit St-Aubin."
+    },
+    {
+      "id": "I038",
+      "name": "Christian Dentzel",
+      "sex": "M",
+      "birth": null,
+      "death": null,
+      "place": "Wingen, Bas-Rhin, Alsace, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S63"
+      ],
+      "confidence": "LOW-MEDIUM",
+      "generation": 9,
+      "notes": "Father of Marguerite Dentzel; only source consulted is the ott.fr Dentzel tree."
+    },
+    {
+      "id": "I039",
+      "name": "Françoise Éléonore Helbling",
+      "sex": "F",
+      "birth": null,
+      "death": null,
+      "place": "Wingen, Bas-Rhin, Alsace, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S63"
+      ],
+      "confidence": "LOW-MEDIUM",
+      "generation": 9,
+      "notes": "Mother of Marguerite Dentzel; one community tree only."
+    },
+    {
+      "id": "I040",
+      "name": "Jean Étienne Boyer",
+      "sex": "M",
+      "birth": "1680-08-10",
+      "death": "1750-04-21",
+      "place": "b./bap. L'Ancienne-Lorette, Nouvelle-France; d. Lachine (buried 22 Apr 1750)",
+      "father": "I048",
+      "mother": "I049",
+      "sourceIds": [
+        "S31",
+        "S32",
+        "S30"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 10,
+      "notes": "Married Barbe Lamoureux c.1706/1707 at Ste-Anne-de-Bellevue (no marriage act or contract survives); buried Lachine."
+    },
+    {
+      "id": "I041",
+      "name": "Barbe Lamoureux (Boyer)",
+      "sex": "F",
+      "birth": "1685-07-25",
+      "death": "c. 1770-05-21",
+      "place": "b./bap. Montréal (Notre-Dame); d. Lachine (date uncertain)",
+      "father": "I050",
+      "mother": "I051",
+      "sourceIds": [
+        "S32",
+        "S40",
+        "S30"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 10,
+      "notes": "Godmother at her baptism was her grandmother Barbe Poisson. Married before 1707 per PRDH."
+    },
+    {
+      "id": "I042",
+      "name": "François Émery dit Coderre (Gauder, Godere)",
+      "sex": "M",
+      "birth": "c. 1700",
+      "death": "c. 1752-1754",
+      "place": "b. probably Contrecœur, Canada, Nouvelle-France; d. Illinois country (Ouiatenon/Vincennes)",
+      "father": "I052",
+      "mother": "I053",
+      "sourceIds": [
+        "S50",
+        "S49",
+        "S51",
+        "S21"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 10,
+      "notes": "Identity as son of Antoine Émery dit Coderre rests on 1720 & 1721 western engagement contracts (\"François Émery dit Coderre of Contrecoeur\") and absence of any other Emery dit Coderre family there. m. Agnès Richard c.1735 at Ouiatenon."
+    },
+    {
+      "id": "I043",
+      "name": "Agnès Richard dit LaFleur (Godere)",
+      "sex": "F",
+      "birth": "1719-05-05",
+      "death": "before 1778-07-24",
+      "place": "b./bap. Pointe-aux-Trembles, Île de Montréal; d. Post Vincennes, Illinois Territory",
+      "father": "I054",
+      "mother": "I055",
+      "sourceIds": [
+        "S51",
+        "S49",
+        "S52"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 10,
+      "notes": "Daughter of Jean-Baptiste Richard dit LaFleur and Marie-Anne You (Miami/Wea descent through her mother). m1 François Godere c.1735; m2 Jean-Baptiste Vaudry 8 Aug 1756, Vincennes."
+    },
+    {
+      "id": "I044",
+      "name": "Joseph Seguin",
+      "sex": "M",
+      "birth": "1694-09-13",
+      "death": "1753-04-29",
+      "place": "b. Boucherville, Canada, Nouvelle-France; d. place not stated in source (Boucherville)",
+      "father": "I056",
+      "mother": "I057",
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 10,
+      "notes": "Parents and dates from WikiTree Seguin-521 family block; not independently checked against PRDH."
+    },
+    {
+      "id": "I045",
+      "name": "Marie Françoise Sauvage (Seguin)",
+      "sex": "F",
+      "birth": "1700-02-02",
+      "death": "1792-07-31",
+      "place": "b. Champlain / Charlesbourg area, Canada, Nouvelle-France; d. Champlain, Province of Quebec",
+      "father": "I058",
+      "mother": "I059",
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 10,
+      "notes": "WikiTree Seguin-521 family block only."
+    },
+    {
+      "id": "I046",
+      "name": "Nicolas Campeau (dit Niagara)",
+      "sex": "M",
+      "birth": "c. 1707-1710",
+      "death": "1756",
+      "place": "b. Montréal; d. Detroit",
+      "father": "I060",
+      "mother": "I061",
+      "sourceIds": [
+        "S49",
+        "S66"
+      ],
+      "confidence": "MEDIUM-LOW",
+      "generation": 10,
+      "notes": "b. 1707 per Legends of Le Detroit transcription; 1710-1756 per WikiTree Goder-31. m. Agathe Casse dit St-Aubin c.1733."
+    },
+    {
+      "id": "I047",
+      "name": "Agathe Casse dit St-Aubin (Campeau)",
+      "sex": "F",
+      "birth": "c. 1716 (per WikiTree Goder-31)",
+      "death": "c. 1808 (per WikiTree Goder-31)",
+      "place": "Détroit / Montréal",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S49",
+        "S66"
+      ],
+      "confidence": "MEDIUM-LOW",
+      "generation": 10,
+      "notes": "Wife of Nicolas Campeau, mother of Agathe Campeau (m. Alexis Seguin 1758). Parents not identified."
+    },
+    {
+      "id": "I048",
+      "name": "Étienne Boyer dit Lafontaine (Le Bouvier)",
+      "sex": "M",
+      "birth": "c. 1636",
+      "death": "1700-10-03",
+      "place": "b. Fontaine-Milon, Anjou, France; d. Hôtel-Dieu de Québec (buried same day)",
+      "father": "I062",
+      "mother": "I063",
+      "sourceIds": [
+        "S33",
+        "S34",
+        "S30"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 11,
+      "notes": "Carignan-Salières soldier (compagnie La Fouille; arrived Québec 12 Sep 1665 on Saint-Sébastien/Le Justice); m. Marie Thérèse Viel 26 Oct 1671, Notre-Dame de Québec (contract 20 Oct 1671, notary Romain Becquet)."
+    },
+    {
+      "id": "I049",
+      "name": "Marie dite Thérèse Viel (Vyel)",
+      "sex": "F",
+      "birth": "1650-04-04",
+      "death": "after 1710-07-28",
+      "place": "b./bap. Saint-Candé-le-Vieil, Rouen, Normandie, France; d. Canada (date/place unknown)",
+      "father": "I064",
+      "mother": "I065",
+      "sourceIds": [
+        "S34",
+        "S33"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 11,
+      "notes": "Fille du Roi; arrived Québec 30 Jul 1671 on Le Prince-Maurice; signed \"Marie Vyel\"."
+    },
+    {
+      "id": "I050",
+      "name": "Pierre Lamoureux dit Saint-Germain",
+      "sex": "M",
+      "birth": "c. 1649",
+      "death": "1709-09-25",
+      "place": "b. Saint-Germain-de-Confolens, Poitou, France; bur. Montréal (Notre-Dame)",
+      "father": "I066",
+      "mother": "I067",
+      "sourceIds": [
+        "S39",
+        "S40"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 11,
+      "notes": "Carignan-Salières soldier (compagnie La Fouille); m1 Marguerite Pigarouiche (PNE); m2 Barbe Celle 2 Oct 1684, Montréal (widow of Louis Charbonnier)."
+    },
+    {
+      "id": "I051",
+      "name": "Barbe Celle dite Duclos (de Selle)",
+      "sex": "F",
+      "birth": "1662-09-21",
+      "death": "1733-09-21",
+      "place": "b./bap. Montréal (Notre-Dame); bur. Montréal 22 Sep 1733",
+      "father": "I068",
+      "mother": "I069",
+      "sourceIds": [
+        "S40",
+        "S39"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 11,
+      "notes": "m1 Louis Charbonnier dit Lafleur 25 Nov 1680; m2 Pierre Lamoureux 2 Oct 1684."
+    },
+    {
+      "id": "I052",
+      "name": "Antoine (Thony) Émery dit Coderre",
+      "sex": "M",
+      "birth": "1643-08-06",
+      "death": "c. 1715 (before Apr 1715; buried Contrecœur)",
+      "place": "b./bap. Sarrazac (Saint-Hilaire), Périgord (Dordogne), France; d./bur. Contrecœur, Canada",
+      "father": "I070",
+      "mother": "I071",
+      "sourceIds": [
+        "S56",
+        "S57",
+        "S58",
+        "S50"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 11,
+      "notes": "Carignan-Salières soldier, compagnie de Contrecœur (arrived 19 Aug 1665 on La Paix); m1 Marie Devault (contract 13 Apr 1674); m2 Marie-Anne Favreau 5 Jun 1688, Boucherville."
+    },
+    {
+      "id": "I053",
+      "name": "Marie-Anne Favreau",
+      "sex": "F",
+      "birth": "c. 1672",
+      "death": "1737-04-03",
+      "place": "b. Canada (Boucherville/Contrecœur area); bur. Contrecœur",
+      "father": "I072",
+      "mother": "I073",
+      "sourceIds": [
+        "S56",
+        "S57",
+        "S50"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 11,
+      "notes": "Daughter of Pierre Favreau dit Deslauriers and Marie Benoît; m. Antoine Émery 5 Jun 1688."
+    },
+    {
+      "id": "I054",
+      "name": "Jean-Baptiste Richard dit LaFleur",
+      "sex": "M",
+      "birth": "1682-03-18",
+      "death": "after 1731-12-10 (c. 1735)",
+      "place": "b./bap. Pointe-aux-Trembles, Île de Montréal; d. Illinois country (probably)",
+      "father": "I074",
+      "mother": "I075",
+      "sourceIds": [
+        "S53",
+        "S52",
+        "S54",
+        "S55"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 11,
+      "notes": "Interpreter and blacksmith; among the men who built Fort Ouiatenon 1717; m. Marie-Anne You 15 Aug 1718, Montréal."
+    },
+    {
+      "id": "I055",
+      "name": "Marie-Anne You (Ladécouverte)",
+      "sex": "F",
+      "birth": "c. 1694",
+      "death": "c. 1779-07-12",
+      "place": "b. Illinois country (Miami/Wea villages south of modern Chicago); d. place unknown (Illinois country)",
+      "father": "I076",
+      "mother": "I077",
+      "sourceIds": [
+        "S55",
+        "S54",
+        "S53"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 11,
+      "notes": "Daughter of Pierre You de La Découverte and Élisabeth, a Miami/Wea woman; mother of Agnès Richard at Pointe-aux-Trembles 1719."
+    },
+    {
+      "id": "I056",
+      "name": "François Séguin",
+      "sex": "M",
+      "birth": "1644-07-04",
+      "death": "c. 1701",
+      "place": "b. Saint-Aubin-en-Bray, Picardie, France; d. Canada",
+      "father": "I078",
+      "mother": "I079",
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "MEDIUM-LOW",
+      "generation": 11,
+      "notes": "WikiTree family block only (PRDH-derived, not independently checked)."
+    },
+    {
+      "id": "I057",
+      "name": "Jeanne Petit",
+      "sex": "F",
+      "birth": "c. 1644",
+      "death": "1733-03-29",
+      "place": "b. La Rochelle (Sainte-Marguerite), Aunis, France; d. Canada",
+      "father": "I080",
+      "mother": "I081",
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "MEDIUM-LOW",
+      "generation": 11,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I058",
+      "name": "Jacques Sauvage",
+      "sex": "M",
+      "birth": "1655",
+      "death": "c. 1724",
+      "place": "b. Saint-Sauveur, Paris, France; d. Canada",
+      "father": "I082",
+      "mother": "I083",
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "MEDIUM-LOW",
+      "generation": 11,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I059",
+      "name": "Marie Catherine Jean",
+      "sex": "F",
+      "birth": "1676-08-31",
+      "death": "1767-06",
+      "place": "b. Charlesbourg, Canada, Nouvelle-France; d. Canada",
+      "father": "I084",
+      "mother": "I085",
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "MEDIUM-LOW",
+      "generation": 11,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I060",
+      "name": "Jacques Campeau",
+      "sex": "M",
+      "birth": "1677",
+      "death": null,
+      "place": "b. Montréal; settled at Detroit c.1710",
+      "father": "I086",
+      "mother": "I087",
+      "sourceIds": [
+        "S66"
+      ],
+      "confidence": "LOW-MEDIUM",
+      "generation": 11,
+      "notes": "Legends of Le Detroit transcription: \"Jacques born in 1677 and married in 1699 to Cecile Catin\"; father of Nicolas Campeau (b. 1707)."
+    },
+    {
+      "id": "I061",
+      "name": "Cécile Catin (Campeau)",
+      "sex": "F",
+      "birth": null,
+      "death": null,
+      "place": "Montréal / Detroit",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S66"
+      ],
+      "confidence": "LOW-MEDIUM",
+      "generation": 11,
+      "notes": "Wife of Jacques Campeau."
+    },
+    {
+      "id": "I062",
+      "name": "Claude Le Bouvier (Boyer)",
+      "sex": "M",
+      "birth": "c. 1585",
+      "death": "1637-11-20",
+      "place": "b. Anjou, France; bur. Fontaine-Milon (Notre-Dame), Anjou",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S35",
+        "S33"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 12,
+      "notes": "Merchant butcher (\"boucher\") of Fontaine-Milon; named (deceased) in son Étienne's 1671 marriage contract; Fichier Origine 16005."
+    },
+    {
+      "id": "I063",
+      "name": "Sébastienne Raveneau",
+      "sex": "F",
+      "birth": "1597-04-03",
+      "death": "1639-11-09",
+      "place": "b./bap. Fontaine-Milon, Anjou, France; bur. Fontaine-Milon",
+      "father": "I088",
+      "mother": "I089",
+      "sourceIds": [
+        "S36",
+        "S35"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 12,
+      "notes": "Living at Fontaine-Milon when named in son Étienne's 1671 marriage contract; Fichier Origine 16005."
+    },
+    {
+      "id": "I064",
+      "name": "Charles Viel (Vyel)",
+      "sex": "M",
+      "birth": "c. 1621",
+      "death": "after 1671",
+      "place": "b. Rouen (Saint-Candé-le-Vieil), Normandie; d. Rouen",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S37",
+        "S34"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 12,
+      "notes": "Merchant druggist (\"marchand droguiste\") of Rouen; promised 300 livres dowry to daughter Thérèse, June 1671; m. Marguerite Lechevallier 26 Nov 1646, Saint-Herbland, Rouen."
+    },
+    {
+      "id": "I065",
+      "name": "Marguerite Lechevalier (Le Chevallier)",
+      "sex": "F",
+      "birth": "c. 1625",
+      "death": "after 1671",
+      "place": "b. Rouen (Saint-Herbland), Normandie; d. Rouen",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S38",
+        "S37"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 12,
+      "notes": "Named in daughter Thérèse's 1671 marriage contract as of Saint-Candé-le-Vieil."
+    },
+    {
+      "id": "I066",
+      "name": "Jean Gabriel Lamoureux",
+      "sex": "M",
+      "birth": "1623-01-16",
+      "death": "1686-01-21",
+      "place": "b. Rennes, Ille-et-Vilaine, Bretagne, France; d. place not stated",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S41",
+        "S42"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 12,
+      "notes": "Living at Confolens, Poitou in 1685; parents of Pierre Lamoureux (named in Pierre's 1684 marriage act and 1685 contract). Rennes baptism: single FamilySearch index."
+    },
+    {
+      "id": "I067",
+      "name": "Marie Madeleine de Vienne",
+      "sex": "F",
+      "birth": "1620-07-06",
+      "death": "1712-03-13",
+      "place": "Poitou, France (per WikiTree)",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S42",
+        "S41"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 12,
+      "notes": "Named in son Pierre's 1684 marriage act (as Marie Madeleine de Vienne) and 1685 contract (as Marie de Vienne)."
+    },
+    {
+      "id": "I068",
+      "name": "Gabriel Celles de Sailly dit Duclos (Scelles)",
+      "sex": "M",
+      "birth": "c. 1623",
+      "death": "1671-11-15",
+      "place": "b. Nonant (Saint-Martin), Calvados, Normandie, France; bur. Montréal (Notre-Dame)",
+      "father": "I090",
+      "mother": "I091",
+      "sourceIds": [
+        "S43",
+        "S40"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 12,
+      "notes": "Sieur de Sailly; lawyer/écuyer; civil and criminal judge at Montréal; m. Barbe Poisson 19 Nov 1651, Notre-Dame, Montréal; Fichier Origine 370013."
+    },
+    {
+      "id": "I069",
+      "name": "Barbe Poisson (Celle)",
+      "sex": "F",
+      "birth": "c. 1631",
+      "death": "1711-01-07",
+      "place": "b. Mortagne-au-Perche (Saint-Jean), Perche, France; bur. Montréal (Notre-Dame)",
+      "father": "I092",
+      "mother": "I093",
+      "sourceIds": [
+        "S44",
+        "S43"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 12,
+      "notes": "m1 Léonard Lucas dit Barbot 12 Oct 1648, Montréal; m2 Gabriel Celle 19 Nov 1651; Fichier Origine 243353."
+    },
+    {
+      "id": "I070",
+      "name": "Mégny (Meimy) Émery",
+      "sex": "M",
+      "birth": "c. 1605",
+      "death": "before 1674-04",
+      "place": "Sarrazac (Saint-Hilaire), Périgord, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S56",
+        "S57"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 12,
+      "notes": "Named in son Antoine's 1643 baptism (Thony, son of Meimy Eymery and Marguerite Pascaut); Fichier Origine 241455."
+    },
+    {
+      "id": "I071",
+      "name": "Marguerite Pascaud (Pasquau)",
+      "sex": "F",
+      "birth": "c. 1605",
+      "death": null,
+      "place": "Sarrazac (Saint-Hilaire), Périgord, France",
+      "father": "I094",
+      "mother": null,
+      "sourceIds": [
+        "S56",
+        "S57"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 12,
+      "notes": "Named in son Antoine's 1643 baptism; her father's name is unknown (WikiTree shows \"Unknown Pascaud\")."
+    },
+    {
+      "id": "I072",
+      "name": "Pierre Favreau dit Deslauriers",
+      "sex": "M",
+      "birth": "c. 1636",
+      "death": "1708-05-26",
+      "place": "France / Île Saint-Joseph (Boucherville), Canada",
+      "father": "I095",
+      "mother": "I096",
+      "sourceIds": [
+        "S56",
+        "S57"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 12,
+      "notes": "Carignan-Salières comrade of Antoine Émery; father of Marie-Anne Favreau."
+    },
+    {
+      "id": "I073",
+      "name": "Marie Benoît",
+      "sex": "F",
+      "birth": "c. 1653",
+      "death": "1733-12-11",
+      "place": "Canada",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S56",
+        "S57"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 12,
+      "notes": "Wife of Pierre Favreau, mother of Marie-Anne Favreau."
+    },
+    {
+      "id": "I074",
+      "name": "Guillaume Richard dit Lafleur",
+      "sex": "M",
+      "birth": "c. 1641",
+      "death": "1690-07-02",
+      "place": "b. Saint-Léger, Saintonge, France; killed by Iroquois at Coulée Grou, Pointe-aux-Trembles, near Montréal",
+      "father": "I097",
+      "mother": "I098",
+      "sourceIds": [
+        "S54",
+        "S53"
+      ],
+      "confidence": "MEDIUM-HIGH",
+      "generation": 12,
+      "notes": "Carignan-Salières soldier; lieutenant of Montreal garrison; m. Agnès Tessier 26 Nov 1675, Montréal; DCB entry by H. C."
+    },
+    {
+      "id": "I075",
+      "name": "Agnès Tessier dite Lavigne (Richard)",
+      "sex": "F",
+      "birth": "1659-03-23",
+      "death": "1733-01-24",
+      "place": "Montréal, Canada, Nouvelle-France",
+      "father": "I099",
+      "mother": "I100",
+      "sourceIds": [
+        "S54",
+        "S53",
+        "S49"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 12,
+      "notes": "m. Guillaume Richard 26 Nov 1675, Montréal."
+    },
+    {
+      "id": "I076",
+      "name": "Pierre You de La Découverte",
+      "sex": "M",
+      "birth": "c. 1655",
+      "death": "1718-08-28",
+      "place": "b. La Rochelle (Saint-Sauveur), Aunis, France; d. place uncertain (Montréal or France)",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S55",
+        "S54"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 12,
+      "notes": "Fur trader, associate of La Salle on the 1682 Mississippi expedition; partner of Élisabeth, a Miami/Wea woman; later married Madeleine Just 1697."
+    },
+    {
+      "id": "I077",
+      "name": "Élisabeth (Miami / Wea woman)",
+      "sex": "F",
+      "birth": "c. 1665",
+      "death": "before 1697-04",
+      "place": "Northern Illinois country / Wabash valley",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S55",
+        "S54"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 12,
+      "notes": "Indigenous (Miami/Wea) partner of Pierre You; mother of Marie-Anne You. Parents unknown/not recorded."
+    },
+    {
+      "id": "I078",
+      "name": "Laurent Séguin",
+      "sex": "M",
+      "birth": "1621",
+      "death": "1706-11-22",
+      "place": "Saint-Aubin-en-Bray, Beauvaisis, Île-de-France, France",
+      "father": "I101",
+      "mother": "I102",
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW-MEDIUM",
+      "generation": 12,
+      "notes": "WikiTree Seguin-521 family block only."
+    },
+    {
+      "id": "I079",
+      "name": "Marie Massieu",
+      "sex": "F",
+      "birth": "1622",
+      "death": "1672-10-25",
+      "place": "Picardie, France",
+      "father": "I103",
+      "mother": "I104",
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW-MEDIUM",
+      "generation": 12,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I080",
+      "name": "Jean Petit",
+      "sex": "M",
+      "birth": "c. 1615",
+      "death": "1673",
+      "place": "La Rochelle, Aunis, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 12,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I081",
+      "name": "Jeanne Gaudreau",
+      "sex": "F",
+      "birth": "c. 1620",
+      "death": "after 1672",
+      "place": "La Rochelle, Aunis, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 12,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I082",
+      "name": "Jacques Sauvage",
+      "sex": "M",
+      "birth": "1615",
+      "death": null,
+      "place": "Saint-Sauveur, Paris, France",
+      "father": "I105",
+      "mother": "I106",
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 12,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I083",
+      "name": "Marie Fageau",
+      "sex": "F",
+      "birth": "c. 1618",
+      "death": null,
+      "place": "Saint-Sauveur, Paris, France",
+      "father": "I107",
+      "mother": "I108",
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 12,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I084",
+      "name": "Vivien Jean",
+      "sex": "M",
+      "birth": "1648-10-18",
+      "death": "before 1703-08-06",
+      "place": "b. Écoyeux, Aunis, France; d. Canada",
+      "father": "I109",
+      "mother": "I110",
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 12,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I085",
+      "name": "Catherine Gateau",
+      "sex": "F",
+      "birth": "c. 1651",
+      "death": "1726-04-21",
+      "place": "b. Paris, Île-de-France; d. Canada",
+      "father": "I111",
+      "mother": "I112",
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 12,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I086",
+      "name": "Étienne Campeau",
+      "sex": "M",
+      "birth": null,
+      "death": null,
+      "place": "France / Montréal",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S66"
+      ],
+      "confidence": "LOW",
+      "generation": 12,
+      "notes": "Per Legends of Le Detroit transcription: first Campeau in Canada, m. 1663 at Montréal Catherine Paulo; father of Jacques (b. 1677)."
+    },
+    {
+      "id": "I087",
+      "name": "Catherine Paulo",
+      "sex": "F",
+      "birth": null,
+      "death": null,
+      "place": "Montréal",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S66"
+      ],
+      "confidence": "LOW",
+      "generation": 12,
+      "notes": "Wife of Étienne Campeau (m. 1663)."
+    },
+    {
+      "id": "I088",
+      "name": "Gilles Raveneau",
+      "sex": "M",
+      "birth": null,
+      "death": null,
+      "place": "Fontaine-Milon, Anjou, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S35",
+        "S36"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 13,
+      "notes": "Named in Fichier Origine 16005 (via son's file) as father of Sébastienne, Gilles (b. 26 Feb 1600) and Élisabeth (b. 28 Oct 1602)."
+    },
+    {
+      "id": "I089",
+      "name": "Marguerite Françoys",
+      "sex": "F",
+      "birth": null,
+      "death": null,
+      "place": "Fontaine-Milon, Anjou, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S35",
+        "S36"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 13,
+      "notes": "Named in Fichier Origine 16005."
+    },
+    {
+      "id": "I090",
+      "name": "Jean Scelles (Celles)",
+      "sex": "M",
+      "birth": "c. 1593",
+      "death": "1671-12-15",
+      "place": "Normandie, France; bur. Nonant (Saint-Martin), Calvados",
+      "father": "I113",
+      "mother": null,
+      "sourceIds": [
+        "S43",
+        "S36"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 13,
+      "notes": "Named as father in Fichier Origine 370013 (Gabriel's file). Fichier Origine says Gabriel's paternal grandfather was Jacques Scelles. CONFLICT: WikiTree DeCelles-11 makes Jean son of Samuel Duclos & Marie Petijen (unverified GEDCOM import) - see conflicts."
+    },
+    {
+      "id": "I091",
+      "name": "Colette Pagnot (Roguer)",
+      "sex": "F",
+      "birth": "c. 1595",
+      "death": null,
+      "place": "Nonant, Calvados, Normandie, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S43"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 13,
+      "notes": "Named in Fichier Origine 370013; called \"Colette Roquer ou Roquet\" in 1651 marriage record; Fichier Origine gives \"Colette Pagnot\"."
+    },
+    {
+      "id": "I092",
+      "name": "Jean Poisson",
+      "sex": "M",
+      "birth": "c. 1591",
+      "death": "1650-06-22",
+      "place": "b. Mortagne-au-Perche (Saint-Jean), Perche, France; bur. Mortagne (Saint-Jean)",
+      "father": "I114",
+      "mother": "I115",
+      "sourceIds": [
+        "S45",
+        "S44"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 13,
+      "notes": "Served Samuel de Champlain (named in Champlain's will 17 Nov 1635); m. Barbe Broust 23 Apr 1611, Mortagne. His biography states his parentage is unknown - the parents shown here come only from the GEDCOM-derived family block (LOW confidence)."
+    },
+    {
+      "id": "I093",
+      "name": "Barbe Broust (Poisson)",
+      "sex": "F",
+      "birth": "c. 1591",
+      "death": "1654-09-09",
+      "place": "b. Mortagne-au-Perche (Saint-Jean), Perche; bur. Mortagne",
+      "father": "I116",
+      "mother": "I117",
+      "sourceIds": [
+        "S46",
+        "S45"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 13,
+      "notes": "Married 23 Apr 1611, Mortagne; her parentage is \"not known with certainty\" (marriage non-filiative); PREFEN suggests Jacques (Provost/Broust) & Jeanne Souefve (LOW confidence)."
+    },
+    {
+      "id": "I094",
+      "name": "Unknown Pascaud",
+      "sex": "M",
+      "birth": "c. 1580",
+      "death": null,
+      "place": "France (probably Sarrazac, Périgord)",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S49"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "Placeholder from WikiTree Goder-31 family block (father of Marguerite Pascaud); given name unknown."
+    },
+    {
+      "id": "I095",
+      "name": "Martin Favreau",
+      "sex": "M",
+      "birth": "c. 1610",
+      "death": null,
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S49"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree Goder-31 family block only."
+    },
+    {
+      "id": "I096",
+      "name": "Marguerite Lecours",
+      "sex": "F",
+      "birth": "c. 1615",
+      "death": null,
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S49"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree Goder-31 family block only."
+    },
+    {
+      "id": "I097",
+      "name": "Jean Richard",
+      "sex": "M",
+      "birth": "c. 1621",
+      "death": "before 1675 (floruit 1641)",
+      "place": "Saint-Léger, bishopric of Saintes, Saintonge, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S54",
+        "S49"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 13,
+      "notes": "Seedsman (\"laborer/seed merchant\") of Saint-Léger, named as father of Guillaume in the Dictionary of Canadian Biography."
+    },
+    {
+      "id": "I098",
+      "name": "Anne Meusnier",
+      "sex": "F",
+      "birth": "c. 1621",
+      "death": null,
+      "place": "Saint-Léger, bishopric of Saintes, Saintonge, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S54",
+        "S49"
+      ],
+      "confidence": "MEDIUM",
+      "generation": 13,
+      "notes": "Named as mother of Guillaume in the Dictionary of Canadian Biography."
+    },
+    {
+      "id": "I099",
+      "name": "Urbain Tessier dit Lavigne",
+      "sex": "M",
+      "birth": "1626-02-10",
+      "death": "1689-03-21",
+      "place": "France / Montréal, Canada",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S49"
+      ],
+      "confidence": "LOW-MEDIUM",
+      "generation": 13,
+      "notes": "WikiTree Goder-31 family block only (well-known Montréal pioneer; direct record check pending)."
+    },
+    {
+      "id": "I100",
+      "name": "Marie Archambault",
+      "sex": "F",
+      "birth": "1636-02-24",
+      "death": "1719-08-16",
+      "place": "France / Montréal, Canada",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S49"
+      ],
+      "confidence": "LOW-MEDIUM",
+      "generation": 13,
+      "notes": "WikiTree Goder-31 family block only."
+    },
+    {
+      "id": "I101",
+      "name": "Pierre Séguin",
+      "sex": "M",
+      "birth": "c. 1601",
+      "death": "c. 1638-02-06",
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree Seguin-521 family block only."
+    },
+    {
+      "id": "I102",
+      "name": "Françoise Demeslier",
+      "sex": "F",
+      "birth": "c. 1600",
+      "death": "c. 1650",
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I103",
+      "name": "Adrien Massieu",
+      "sex": "M",
+      "birth": "1595",
+      "death": null,
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I104",
+      "name": "Louise Landry",
+      "sex": "F",
+      "birth": "c. 1600",
+      "death": null,
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I105",
+      "name": "Claude Sauvage",
+      "sex": "M",
+      "birth": null,
+      "death": "before 1638-11-29",
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I106",
+      "name": "Thomasse Groult",
+      "sex": "F",
+      "birth": null,
+      "death": "after 1638-11-29",
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I107",
+      "name": "Allot Sajot",
+      "sex": "M",
+      "birth": "c. 1595",
+      "death": "before 1638-11-29",
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I108",
+      "name": "Jeanne Dubourg",
+      "sex": "F",
+      "birth": "c. 1595",
+      "death": "after 1638-11-29",
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I109",
+      "name": "Vivien Jean",
+      "sex": "M",
+      "birth": "c. 1620",
+      "death": "before 1664-04-04",
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I110",
+      "name": "Suzanne Herault",
+      "sex": "F",
+      "birth": "c. 1620",
+      "death": "before 1684-04-03",
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I111",
+      "name": "Odart Gateau",
+      "sex": "M",
+      "birth": "1621",
+      "death": "before 1671-11-29",
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I112",
+      "name": "Genevieve Doucet",
+      "sex": "F",
+      "birth": "1630",
+      "death": "before 1671-11-29",
+      "place": "France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S47"
+      ],
+      "confidence": "LOW",
+      "generation": 13,
+      "notes": "WikiTree family block only."
+    },
+    {
+      "id": "I113",
+      "name": "Jacques Scelles",
+      "sex": "M",
+      "birth": "c. 1560-1570",
+      "death": null,
+      "place": "Normandie (Nonant area), France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S43"
+      ],
+      "confidence": "LOW",
+      "generation": 14,
+      "notes": "Named in Fichier Origine 370013 as Gabriel (de) Celles's paternal grandfather (\"Son grand-père paternel est Jacques Scelles\")."
+    },
+    {
+      "id": "I114",
+      "name": "Jean Poisson (elder)",
+      "sex": "M",
+      "birth": "c. 1578",
+      "death": "c. 1678",
+      "place": "Mortagne-au-Perche, Perche, France",
+      "father": "I118",
+      "mother": "I119",
+      "sourceIds": [
+        "S40",
+        "S45"
+      ],
+      "confidence": "LOW",
+      "generation": 14,
+      "notes": "WikiTree Celle-5 block names him father of Jean Poisson (1591-1650); biography of Jean Poisson (1591-1650) contradicts this (\"parents unknown\")."
+    },
+    {
+      "id": "I115",
+      "name": "Piette Thienotte",
+      "sex": "F",
+      "birth": "c. 1561",
+      "death": "c. 1661",
+      "place": "Mortagne-au-Perche, Perche, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S40",
+        "S45"
+      ],
+      "confidence": "LOW",
+      "generation": 14,
+      "notes": "WikiTree Celle-5 block only."
+    },
+    {
+      "id": "I116",
+      "name": "Jacques Provost (Broust)",
+      "sex": "M",
+      "birth": "c. 1562",
+      "death": null,
+      "place": "Mortagne-au-Perche, Perche, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S46",
+        "S40"
+      ],
+      "confidence": "LOW",
+      "generation": 14,
+      "notes": "Suggested by PREFEN as father of Barbe Broust (not certain)."
+    },
+    {
+      "id": "I117",
+      "name": "Jeanne Souefve",
+      "sex": "F",
+      "birth": "c. 1565",
+      "death": null,
+      "place": "Mortagne-au-Perche, Perche, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S46",
+        "S40"
+      ],
+      "confidence": "LOW",
+      "generation": 14,
+      "notes": "Suggested by PREFEN as mother of Barbe Broust (not certain)."
+    },
+    {
+      "id": "I118",
+      "name": "Brice Poisson",
+      "sex": "M",
+      "birth": "c. 1560",
+      "death": "c. 1660",
+      "place": "Mortagne-au-Perche, Perche, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S40"
+      ],
+      "confidence": "LOW",
+      "generation": 15,
+      "notes": "WikiTree Celle-5 2nd-great-grandparent block only (GEDCOM-level)."
+    },
+    {
+      "id": "I119",
+      "name": "Jehane Chocquet",
+      "sex": "F",
+      "birth": "c. 1560",
+      "death": "c. 1660",
+      "place": "Mortagne-au-Perche, Perche, France",
+      "father": null,
+      "mother": null,
+      "sourceIds": [
+        "S40"
+      ],
+      "confidence": "LOW",
+      "generation": 15,
+      "notes": "WikiTree Celle-5 2nd-great-grandparent block only."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "X1",
+      "subject": "Father of Mary Catherine Marshall (1873-1961)",
+      "candidates": [
+        "Christian Marshall / Marsal (b. 1865? no: b. 9 Jun 1841 Wingen, Alsace - d. 1899), cooper of Waterloo NY",
+        "unnamed \"Mr. Marshall\" (previous working assumption)"
+      ],
+      "resolution": "ADOPTED: Christian Marshall, MEDIUM-HIGH circumstantial. Basis: 1894 Waterloo directory lists Christian's children (Anna F., Frederick G. b.1865, George L. b.1871, John b.1877, Kate L.); SS-5 of Frederick G. Marshall (born 15 Jul 1865 Waterloo) names parents Catherine Mackin and Christian Marshall; Mary Catherine b. 1873 Waterloo. Direct 1880 census household page not yet read."
+    },
+    {
+      "id": "X2",
+      "subject": "Death place of Christian Marshall",
+      "candidates": [
+        "Wingen, Alsace, France, 16 Nov 1899 (WikiTree Marshall-9323/7585)",
+        "Waterloo, Seneca Co., NY (where he appears in the 1894 directory)"
+      ],
+      "resolution": "UNRESOLVED; he was a Waterloo cooper in 1894. WikiTree gives 16 Nov 1899 at Wingen; not verified."
+    },
+    {
+      "id": "X3",
+      "subject": "Marriage date of Christian Marshall and Catherine Mackin",
+      "candidates": [
+        "28 Mar 1889 (genealogie.ott.fr tree)",
+        "before 1865 (birth of son Frederick 15 Jul 1865; children from c.1867)"
+      ],
+      "resolution": "The 28 Mar 1889 date is the marriage date of son Frederick G. Marshall and Margaret Jane Donahue (Genealogy.com forum 1998; WikiTree says 28 May 1890), wrongly attached to the parents in the ott.fr tree. Christian and Catherine married before 1865; exact date not found."
+    },
+    {
+      "id": "X4",
+      "subject": "Birth year of Catherine Mackin",
+      "candidates": [
+        "1838 (Find a Grave 174227420)",
+        "about 1840 (WikiTree Marshall-9323; Genealogy.com 1999 forum)"
+      ],
+      "resolution": "UNRESOLVED; recorded c. 1838-1840. Sister Bridget b. 1830, brother John b. 1850 (or 1844)."
+    },
+    {
+      "id": "X5",
+      "subject": "Parents of Jean Scelles (father of Gabriel Celles de Sailly)",
+      "candidates": [
+        "Jacques Scelles (Fichier Origine 370013: \"Son grand-père paternel est Jacques Scelles\" - via WikiTree Celles-2)",
+        "Samuel Duclos (1589-1654) & Marie Petijen (WikiTree DeCelles-11, auto-generated GEDCOM, no citations)"
+      ],
+      "resolution": "Prefer Fichier Origine (Jacques Scelles) for now, LOW confidence; DeCelles-11 appears to be an uncited GEDCOM import."
+    },
+    {
+      "id": "X6",
+      "subject": "Parents of Jean Poisson (c.1591-1650)",
+      "candidates": [
+        "Parents unknown (WikiTree Poisson-2 biography: \"Fils de père et mère inconnus\")",
+        "Jean Poisson (1578-1678) & Piette Thienotte (WikiTree Celle-5 and Poisson-2 family blocks)"
+      ],
+      "resolution": "UNRESOLVED; parents entered with LOW confidence only because the family block names them."
+    },
+    {
+      "id": "X7",
+      "subject": "Parents of Barbe Broust",
+      "candidates": [
+        "unknown / \"not known with certainty\" (WikiTree Broust-1 biography)",
+        "Jacques Provost/Broust & Jeanne Souefve (PREFEN, via Broust-1)"
+      ],
+      "resolution": "Entered as LOW-confidence possibility only."
+    },
+    {
+      "id": "X8",
+      "subject": "Death of Agnès Richard (Godere)",
+      "candidates": [
+        "before 24 Jul 1778, Post Vincennes (Ancestor Biographies, citing Records of St. Francis Xavier 1901 p.54 where she is called deceased)",
+        "12 Jul 1779 (WikiTree Goder-31 family block - apparently conflated with her mother Marie-Anne You, d. abt 12 Jul 1779)"
+      ],
+      "resolution": "ADOPTED: before 24 Jul 1778."
+    },
+    {
+      "id": "X9",
+      "subject": "Death of François Goder (Gauder/Coderre)",
+      "candidates": [
+        "between 1752 and 1756 (Ancestor Biographies)",
+        "about September 1754 (WikiTree Goder-31 block)"
+      ],
+      "resolution": "Recorded c. 1752-1754; no burial record found."
+    },
+    {
+      "id": "X10",
+      "subject": "Birth year/age of Étienne Boyer dit Lafontaine",
+      "candidates": [
+        "born c. 1636 at Fontaine-Milon (Fichier Origine 16005; Jetté)",
+        "Hôtel-Dieu de Québec register 3 Oct 1700 gives him 50 years (implies b. c.1650)"
+      ],
+      "resolution": "UNRESOLVED discrepancy; c. 1636 is the standard scholarly estimate (Fichier Origine, Jetté) and is adopted; the hospital register age is routinely unreliable."
+    },
+    {
+      "id": "X11",
+      "subject": "Birth date of Jean-Baptiste Richard dit LaFleur",
+      "candidates": [
+        "18 Mar 1682, Pointe-aux-Trembles (WikiTree Richard-1628)",
+        "19 Mar 1681, Pointe-aux-Trembles (Ancestor Biographies)"
+      ],
+      "resolution": "Minor one-year discrepancy; 1682 adopted (WikiTree)."
+    },
+    {
+      "id": "X12",
+      "subject": "Birth year of Nicolas Campeau / death dates of Agathe Casse",
+      "candidates": [
+        "Nicolas b. 1707, m. 1733, d. 1756 (Legends of Le Detroit transcription)",
+        "Nicolas 1710-1756, Agathe Casse 1716-1808 (WikiTree Goder-31 block)"
+      ],
+      "resolution": "Recorded as approximations, MEDIUM-LOW."
+    },
+    {
+      "id": "X13",
+      "subject": "Nunnold parentage",
+      "candidates": [
+        "Henry Nunnold (1841-1896) as son of Johann Heinrich Nunnold (1799-aft.1845) & Anna Maria Bickel (hypothesis, connects to Heinrich Nunnold 1829-1901)",
+        "Henry Nunnold as son only of Anna Maria Nunnold (1813-1896) as Find a Grave 172767959 states"
+      ],
+      "resolution": "UNRESOLVED wall. Anna Maria Nunnold (1813-1896) on the memorial is not the same as Anna Maria Bickel (b. before 1802, Kleinsteinhausen)."
+    },
+    {
+      "id": "X14",
+      "subject": "Date of birth of Barbe Poisson vs her parents",
+      "candidates": [
+        "b. c.1631, daughter of Jean Poisson & Barbe Broust of Mortagne (Fichier Origine 243353; WikiTree)",
+        "consistent with Jean Poisson & Barbe Broust children list ending 1622 plus Barbe ~1631"
+      ],
+      "resolution": "Accepted MEDIUM-HIGH."
+    },
+    {
+      "id": "X15",
+      "subject": "Birth/death dates of Jean Gabriel Lamoureux and Marie Madeleine de Vienne",
+      "candidates": [
+        "16 Jan 1623 Rennes - 21 Jan 1686; 6 Jul 1620 - 13 Mar 1712 (WikiTree Lamoureux-41 / De_Vienne-19)",
+        "only their names and Poitou residence are in the 1684/1685 records"
+      ],
+      "resolution": "Parental relationship is solid; the specific dates rest on WikiTree (Rennes baptism indexed in FamilySearch), MEDIUM."
+    },
+    {
+      "id": "X16",
+      "subject": "Maiden name / dit name of Catherine Seguin",
+      "candidates": [
+        "Barbe Catherine Seguin (Boyer)",
+        "also recorded as \"Seguin or Laderoute\" in Vincennes records (WikiTree Seguin-1490)"
+      ],
+      "resolution": "Seguin is the birth surname; Laderoute is the father's dit name."
+    }
+  ],
+  "negativeSearches": [
+    {
+      "search": "FamilySearch public Ancestors search endpoint from server (Node fetch) for Etienne Boyer",
+      "result": "HTTP 429 rate-limited from data-center IP; via the user's Chrome (browse tool) the endpoint returned 200/204; \"given=Etienne&surname=Boyer\" returned 204 (no profiles)."
+    },
+    {
+      "search": "WikiTree API api.wikitree.com and plus.wikitree.com from server",
+      "result": "HTTP 429 \"Limit exceeded\"/IP-blocked; switched to wikitree.com/wiki pages via Playwright, which loaded normally."
+    },
+    {
+      "search": "sortedbyname.com Catherine Mackin records page (direct fetch)",
+      "result": "Cloudflare security verification page (blocked); search-result snippets and the SS-5 index extract used instead with that caveat."
+    },
+    {
+      "search": "1880 US census household of Christian Marshall, Waterloo, Seneca Co., NY",
+      "result": "NOT RETRIEVED (FamilySearch/Ancestry census image and index require login/session; Access Genealogy notes free images via FamilySearch but time ran out)."
+    },
+    {
+      "search": "Parents of Catherine Mackin (Ireland) / Mackin family in Ireland",
+      "result": "No record found; WikiTree Marshall-9323 shows \"[Mackin grandfather? please help]\"; Find a Grave lists siblings only."
+    },
+    {
+      "search": "Parents of Archange Metay (Joseph Metay & Marie Charlotte Lafeuillade) beyond the couple",
+      "result": "No records found in this session; remains at FamilySearch F5b level only."
+    },
+    {
+      "search": "Parents of John Robineau/Robino & Felicite Lacoste (\"Languedoc\")",
+      "result": "No records found; remains a one-line family-bio statement (Haberman)."
+    },
+    {
+      "search": "Hornbach/Pfalz parish records for Nunnold (parents of Anna Maria Nunnold 1813-1896; father of Henry Nunnold 1841)",
+      "result": "Not found in open web sources; no Lutheran/Katholisch Hornbach register images retrieved; Nunnold-9 has no record citations."
+    },
+    {
+      "search": "Parents of François Charles Marsal (b. 1810 Wingen)",
+      "result": "Not found; ott.fr Dentzel tree lists his wife and children only."
+    },
+    {
+      "search": "Parents of Charles Viel and Marguerite Lechevalier (Rouen)",
+      "result": "Not found in open sources; AD Seine-Maritime registers cited by WikiTree not searched directly."
+    },
+    {
+      "search": "Parents of Claude Le Bouvier, Gilles Raveneau, Jean Gabriel Lamoureux, Marie Madeleine de Vienne, Pierre You de La Découverte",
+      "result": "Not found; no parent names appear in any source consulted."
+    }
+  ],
+  "openGaps": [
+    "Direct record of Mary Catherine Marshall (b. 1873) as daughter of Christian Marshall & Catherine Mackin: obtain the 1880 US census household (Waterloo Village, Seneca Co., NY) or St. Mary's Waterloo baptism; and Mary Catherine's 1900 marriage record to Henry B. Nunnold.",
+    "Parents of Catherine Mackin (Ireland; siblings Bridget, Ellen, John); her arrival and marriage record to Christian Marshall (likely Waterloo, Seneca Co., NY, c.1860s).",
+    "Parents of François Charles Marsal (Wingen) and of Christian Dentzel / Françoise Éléonore Helbling; Wingen civil/parish registers (Bas-Rhin, France) not searched.",
+    "Parents and origin of Henry Nunnold (1841-1896); link to Heinrich Nunnold (1829-1901, Hornbach) family unproven; Anna Maria Nunnold (1813-1896) vs Anna Maria Bickel unidentified.",
+    "Parents and origins of Joseph Metay (1760-1809) and Marie Charlotte Lafeuillade (1769-1860); parents/origins of John Robineau & Felicite Lacoste (\"Languedoc\").",
+    "Parents of Gilles Raveneau & Marguerite Françoys (Fontaine-Milon), Claude Le Bouvier (Anjou), Charles Viel & Marguerite Lechevalier (Rouen), Jean Gabriel Lamoureux & Marie Madeleine de Vienne (Poitou), and Pierre You de La Découverte (La Rochelle). These are the next-generation walls.",
+    "Independent PRDH / Jetté / Fichier Origine verification for the WikiTree-only generations 13-15 (Seguin/Sauvage/Poisson/Celle/Pascaud lines) - PRDH is subscription-only and was not accessed; Fichier Origine entries are cited through WikiTree.",
+    "Confirm Alexis Seguin dit Laderoute's death date/place (c. 15 Dec 1778, \"Virginia\") and Agathe Campeau's dates; confirm Nicolas Campeau/Agathe Casse with PRDH or Denissen.",
+    "Verify the exact places/dates forJean Gabriel Lamoureux and Marie Madeleine de Vienne (Rennes baptism index ark:/61903/1:1:QP9W-QZL4; death 1686)."
+  ],
+  "researchWalls": [
+    {
+      "generation": 13,
+      "wall": "Parents of Gilles Raveneau, Marguerite Françoys, Claude Le Bouvier, Charles Viel, Marguerite Lechevalier, Jean Gabriel Lamoureux, Marie Madeleine de Vienne, Pierre You de La Découverte",
+      "note": "No parent names in any source consulted; further work requires French parish/notarial records (Anjou, Rouen, Rennes/Poitou, La Rochelle) or PRDH/Fichier Origine dossiers."
+    },
+    {
+      "generation": 15,
+      "wall": "WikiTree-only GEDCOM-level data (Seguin/Sauvage/Poisson/Celle/Pascaud families, gens 13-15) not individually sourced",
+      "note": "Only a lead; do not treat as verified without PRDH/parish checks."
+    },
+    {
+      "generation": 6,
+      "wall": "Mackin origins in Ireland",
+      "note": "No parent names, no parish; Irish civil/parish registers not searched."
+    },
+    {
+      "generation": 5,
+      "wall": "Nunnold in Hornbach/Pfalz",
+      "note": "Hornbach church records not accessible in this session."
+    }
+  ]
+}

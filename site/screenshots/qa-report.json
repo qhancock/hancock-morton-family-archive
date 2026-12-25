@@ -1,0 +1,687 @@
+{
+  "startedAt": "2026-12-25T18:09:50.464Z",
+  "browsers": {
+    "desktop": {
+      "version": "161.0.8219.4",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    "mobile": {
+      "version": "161.0.8219.4",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  },
+  "screenshots": [
+    {
+      "name": "desktop-tree",
+      "path": "site/screenshots/desktop-tree.png"
+    },
+    {
+      "name": "desktop-tree-all-generations",
+      "path": "site/screenshots/desktop-tree-all-generations.png"
+    },
+    {
+      "name": "desktop-tree-pedigree",
+      "path": "site/screenshots/desktop-tree-pedigree.png"
+    },
+    {
+      "name": "desktop-artifacts",
+      "path": "site/screenshots/desktop-artifacts.png"
+    },
+    {
+      "name": "desktop-viewer",
+      "path": "site/screenshots/desktop-viewer.png"
+    },
+    {
+      "name": "desktop-timeline",
+      "path": "site/screenshots/desktop-timeline.png"
+    },
+    {
+      "name": "desktop-places",
+      "path": "site/screenshots/desktop-places.png"
+    },
+    {
+      "name": "desktop-places-panel",
+      "path": "site/screenshots/desktop-places-panel.png"
+    },
+    {
+      "name": "desktop-story",
+      "path": "site/screenshots/desktop-story.png"
+    },
+    {
+      "name": "desktop-drawer",
+      "path": "site/screenshots/desktop-drawer.png"
+    },
+    {
+      "name": "desktop-drawer-family",
+      "path": "site/screenshots/desktop-drawer-family.png"
+    },
+    {
+      "name": "desktop-evidence",
+      "path": "site/screenshots/desktop-evidence.png"
+    },
+    {
+      "name": "desktop-search",
+      "path": "site/screenshots/desktop-search.png"
+    },
+    {
+      "name": "desktop-book",
+      "path": "site/screenshots/desktop-book.png"
+    },
+    {
+      "name": "mobile-tree",
+      "path": "site/screenshots/mobile-tree.png"
+    },
+    {
+      "name": "mobile-tree-all-generations",
+      "path": "site/screenshots/mobile-tree-all-generations.png"
+    },
+    {
+      "name": "mobile-tree-pedigree",
+      "path": "site/screenshots/mobile-tree-pedigree.png"
+    },
+    {
+      "name": "mobile-artifacts",
+      "path": "site/screenshots/mobile-artifacts.png"
+    },
+    {
+      "name": "mobile-viewer",
+      "path": "site/screenshots/mobile-viewer.png"
+    },
+    {
+      "name": "mobile-timeline",
+      "path": "site/screenshots/mobile-timeline.png"
+    },
+    {
+      "name": "mobile-places",
+      "path": "site/screenshots/mobile-places.png"
+    },
+    {
+      "name": "mobile-places-panel",
+      "path": "site/screenshots/mobile-places-panel.png"
+    },
+    {
+      "name": "mobile-story",
+      "path": "site/screenshots/mobile-story.png"
+    },
+    {
+      "name": "mobile-drawer",
+      "path": "site/screenshots/mobile-drawer.png"
+    },
+    {
+      "name": "mobile-drawer-family",
+      "path": "site/screenshots/mobile-drawer-family.png"
+    },
+    {
+      "name": "mobile-evidence",
+      "path": "site/screenshots/mobile-evidence.png"
+    },
+    {
+      "name": "mobile-search",
+      "path": "site/screenshots/mobile-search.png"
+    },
+    {
+      "name": "mobile-book",
+      "path": "site/screenshots/mobile-book.png"
+    }
+  ],
+  "checks": [
+    {
+      "name": "desktop: tree shows known ancestor arcs",
+      "ok": true,
+      "detail": "known=67, unknown=374, labels=47"
+    },
+    {
+      "name": "desktop: tree renders root hub and fan",
+      "ok": true,
+      "detail": "{\"hub\":true,\"gens\":[\"5\",\"7\",\"10\",\"12\",\"All\"],\"active\":\"7\"}"
+    },
+    {
+      "name": "desktop: generation selector includes 5/7/10/All family",
+      "ok": true,
+      "detail": "5,7,10,12,All"
+    },
+    {
+      "name": "desktop: tree is the active view",
+      "ok": true,
+      "detail": "view-tree"
+    },
+    {
+      "name": "desktop: \"All\" generations renders",
+      "ok": true,
+      "detail": "known 67 → 153, active=All"
+    },
+    {
+      "name": "desktop: pedigree layout toggle shows cards",
+      "ok": true,
+      "detail": "{\"cards\":68,\"pedVisible\":true,\"fanHidden\":true}"
+    },
+    {
+      "name": "desktop: clicking a fan tile opens the person drawer",
+      "ok": true,
+      "detail": "{\"open\":true,\"hash\":\"#person=I001\",\"name\":\"Quinn Morton Hancock\",\"wantId\":\"I002\"}"
+    },
+    {
+      "name": "desktop: Escape closes the drawer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: artifacts gallery renders cards",
+      "ok": true,
+      "detail": "count=47, imgs=47"
+    },
+    {
+      "name": "desktop: artifact kind filters exist",
+      "ok": true,
+      "detail": "All 47 | Photographs 25 | Documents 22"
+    },
+    {
+      "name": "desktop: artifacts view has no page-level horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "name": "desktop: artifact kind filter narrows the grid",
+      "ok": true,
+      "detail": "photographs=25 of 47"
+    },
+    {
+      "name": "desktop: artifact viewer opens as a modal",
+      "ok": true,
+      "detail": "{\"open\":true,\"counter\":\"01/47\",\"title\":\"Madeleine Justus, “Nano”\",\"img\":true,\"hash\":\"#artifact=a_madeleine_portrait\"}"
+    },
+    {
+      "name": "desktop: viewer ArrowRight advances to the next artifact",
+      "ok": true,
+      "detail": "01/47 → 02/47"
+    },
+    {
+      "name": "desktop: Escape closes the viewer and returns to #artifacts",
+      "ok": true,
+      "detail": "{\"open\":false,\"hash\":\"#artifacts\"}"
+    },
+    {
+      "name": "desktop: timeline renders event cards",
+      "ok": true,
+      "detail": "events=69, eras=6"
+    },
+    {
+      "name": "desktop: timeline line filters exist",
+      "ok": true,
+      "detail": "All 69 | Hancock 25 | Justus 20 | Morton 21 | Boyer & Nunnold 12"
+    },
+    {
+      "name": "desktop: timeline has no page-level horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "name": "desktop: timeline line filter narrows the events",
+      "ok": true,
+      "detail": "filtered=25 of 69"
+    },
+    {
+      "name": "desktop: places map renders world paths and markers",
+      "ok": true,
+      "detail": "markers=9, paths=177"
+    },
+    {
+      "name": "desktop: places has no page-level horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "name": "desktop: selecting a place opens its side panel",
+      "ok": true,
+      "detail": "{\"open\":true,\"text\":\"Places 21 01 Oradea / Nagyvárad ROMANIA · BIHOR / TRANSYLVANIA 14 02 Hőgyész HUNGARY · TOL\",\"hash\":\"#places\"}"
+    },
+    {
+      "name": "desktop: story opens with a chapter",
+      "ok": true,
+      "detail": "For the Hancocks& the Mortons"
+    },
+    {
+      "name": "desktop: story lists chapters in the TOC rail",
+      "ok": true,
+      "detail": "toc buttons=9"
+    },
+    {
+      "name": "desktop: story has no page-level horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "name": "desktop: story pager moves to the next chapter",
+      "ok": true,
+      "detail": "For the Hancocks& the Mortons → The Painter from Montana (#story/ch1)"
+    },
+    {
+      "name": "desktop: deep link #person= opens the drawer",
+      "ok": true,
+      "detail": "{\"open\":true,\"name\":\"Madeleine Joan Justus\"}"
+    },
+    {
+      "name": "desktop: drawer has Story / Family / Sources / Gallery tabs",
+      "ok": true,
+      "detail": "Story | Family 9 | Sources 10 | Gallery 19"
+    },
+    {
+      "name": "desktop: no horizontal overflow with drawer open",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "name": "desktop: desktop drawer is ~440px wide",
+      "ok": true,
+      "detail": "width=470"
+    },
+    {
+      "name": "desktop: drawer family tab renders content",
+      "ok": true,
+      "detail": "{\"active\":\"family\",\"textLen\":994,\"cards\":9}"
+    },
+    {
+      "name": "desktop: drawer sources tab renders content",
+      "ok": true,
+      "detail": "{\"active\":\"sources\",\"textLen\":3930,\"cards\":10}"
+    },
+    {
+      "name": "desktop: drawer gallery tab renders content",
+      "ok": true,
+      "detail": "{\"active\":\"gallery\",\"textLen\":1050,\"cards\":19}"
+    },
+    {
+      "name": "desktop: \"View in tree\" returns to the tree and closes the drawer",
+      "ok": true,
+      "detail": "{\"hash\":\"#tree\",\"view\":\"view-tree\",\"drawerOpen\":false,\"highlighted\":1}"
+    },
+    {
+      "name": "desktop: Evidence modal opens",
+      "ok": true,
+      "detail": "Sources"
+    },
+    {
+      "name": "desktop: Sources panel explains the confidence labels and lists sources",
+      "ok": true,
+      "detail": "sources≈149, groups=11"
+    },
+    {
+      "name": "desktop: Escape closes the Evidence modal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: Ctrl+K opens the search palette",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: search returns results for \"Oradea\"",
+      "ok": true,
+      "detail": "{\"n\":25,\"first\":\"Janka Schonberger Dates not yet found / 2× great-grandparents / Justus line PERS\"}"
+    },
+    {
+      "name": "desktop: Escape closes search",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: deep link #story/ch3 opens a chapter directly",
+      "ok": true,
+      "detail": "{\"view\":\"view-story\",\"h1\":\"What Was Hidden, What Endured\",\"hash\":\"#story/ch3\"}"
+    },
+    {
+      "name": "desktop: deep link #story=ch3 (equals form) opens the same chapter",
+      "ok": true,
+      "detail": "{\"view\":\"view-story\",\"h1\":\"What Was Hidden, What Endured\",\"hash\":\"#story=ch3\"}"
+    },
+    {
+      "name": "desktop: deep link #person=H_Sidney opens Sidney A. Hancock",
+      "ok": true,
+      "detail": "{\"open\":true,\"name\":\"Sidney A. Hancock\"}"
+    },
+    {
+      "name": "desktop: deep link #artifact= opens the statute artifact",
+      "ok": true,
+      "detail": "{\"open\":true,\"counter\":\"24/47\"}"
+    },
+    {
+      "name": "desktop: book.html renders",
+      "ok": true,
+      "detail": "{\"title\":\"The Hancocks & Mortons — Printable Edition\",\"h\":12,\"textLen\":158072,\"imgs\":9,\"broken\":0,\"overflowX\":0}"
+    },
+    {
+      "name": "desktop: zero console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: zero uncaught page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: zero failed network requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: tree shows known ancestor arcs",
+      "ok": true,
+      "detail": "known=67, unknown=374, labels=47"
+    },
+    {
+      "name": "mobile: tree renders root hub and fan",
+      "ok": true,
+      "detail": "{\"hub\":true,\"gens\":[\"5\",\"7\",\"10\",\"12\",\"All\"],\"active\":\"7\"}"
+    },
+    {
+      "name": "mobile: generation selector includes 5/7/10/All family",
+      "ok": true,
+      "detail": "5,7,10,12,All"
+    },
+    {
+      "name": "mobile: tree is the active view",
+      "ok": true,
+      "detail": "view-tree"
+    },
+    {
+      "name": "mobile: \"All\" generations renders",
+      "ok": true,
+      "detail": "known 67 → 153, active=All"
+    },
+    {
+      "name": "mobile: pedigree layout toggle shows cards",
+      "ok": true,
+      "detail": "{\"cards\":68,\"pedVisible\":true,\"fanHidden\":true}"
+    },
+    {
+      "name": "mobile: clicking a fan tile opens the person drawer",
+      "ok": true,
+      "detail": "{\"open\":true,\"hash\":\"#person=H_Robert\",\"name\":\"Robert S. Hancock\",\"wantId\":\"H_Robert\"}"
+    },
+    {
+      "name": "mobile: Escape closes the drawer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: artifacts gallery renders cards",
+      "ok": true,
+      "detail": "count=47, imgs=47"
+    },
+    {
+      "name": "mobile: artifact kind filters exist",
+      "ok": true,
+      "detail": "All 47 | Photographs 25 | Documents 22"
+    },
+    {
+      "name": "mobile: artifacts view has no page-level horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "name": "mobile: artifact kind filter narrows the grid",
+      "ok": true,
+      "detail": "photographs=25 of 47"
+    },
+    {
+      "name": "mobile: artifact viewer opens as a modal",
+      "ok": true,
+      "detail": "{\"open\":true,\"counter\":\"01/47\",\"title\":\"Madeleine Justus, “Nano”\",\"img\":true,\"hash\":\"#artifact=a_madeleine_portrait\"}"
+    },
+    {
+      "name": "mobile: viewer ArrowRight advances to the next artifact",
+      "ok": true,
+      "detail": "01/47 → 02/47"
+    },
+    {
+      "name": "mobile: Escape closes the viewer and returns to #artifacts",
+      "ok": true,
+      "detail": "{\"open\":false,\"hash\":\"#artifacts\"}"
+    },
+    {
+      "name": "mobile: timeline renders event cards",
+      "ok": true,
+      "detail": "events=69, eras=6"
+    },
+    {
+      "name": "mobile: timeline line filters exist",
+      "ok": true,
+      "detail": "All 69 | Hancock 25 | Justus 20 | Morton 21 | Boyer & Nunnold 12"
+    },
+    {
+      "name": "mobile: timeline has no page-level horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "name": "mobile: timeline line filter narrows the events",
+      "ok": true,
+      "detail": "filtered=25 of 69"
+    },
+    {
+      "name": "mobile: places map renders world paths and markers",
+      "ok": true,
+      "detail": "markers=4, paths=177"
+    },
+    {
+      "name": "mobile: places has no page-level horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "name": "mobile: selecting a place opens its side panel",
+      "ok": true,
+      "detail": "{\"open\":true,\"text\":\"Places 21 01 Oradea / Nagyvárad ROMANIA · BIHOR / TRANSYLVANIA 14 02 Hőgyész HUNGARY · TOL\",\"hash\":\"#places\"}"
+    },
+    {
+      "name": "mobile: story opens with a chapter",
+      "ok": true,
+      "detail": "For the Hancocks& the Mortons"
+    },
+    {
+      "name": "mobile: story lists chapters in the TOC rail",
+      "ok": true,
+      "detail": "toc buttons=9"
+    },
+    {
+      "name": "mobile: story has no page-level horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "name": "mobile: story pager moves to the next chapter",
+      "ok": true,
+      "detail": "For the Hancocks& the Mortons → The Painter from Montana (#story/ch1)"
+    },
+    {
+      "name": "mobile: deep link #person= opens the drawer",
+      "ok": true,
+      "detail": "{\"open\":true,\"name\":\"Madeleine Joan Justus\"}"
+    },
+    {
+      "name": "mobile: drawer has Story / Family / Sources / Gallery tabs",
+      "ok": true,
+      "detail": "Story | Family 9 | Sources 10 | Gallery 19"
+    },
+    {
+      "name": "mobile: no horizontal overflow with drawer open",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "name": "mobile: drawer family tab renders content",
+      "ok": true,
+      "detail": "{\"active\":\"family\",\"textLen\":994,\"cards\":9}"
+    },
+    {
+      "name": "mobile: drawer sources tab renders content",
+      "ok": true,
+      "detail": "{\"active\":\"sources\",\"textLen\":3930,\"cards\":10}"
+    },
+    {
+      "name": "mobile: drawer gallery tab renders content",
+      "ok": true,
+      "detail": "{\"active\":\"gallery\",\"textLen\":1050,\"cards\":19}"
+    },
+    {
+      "name": "mobile: \"View in tree\" returns to the tree and closes the drawer",
+      "ok": true,
+      "detail": "{\"hash\":\"#tree\",\"view\":\"view-tree\",\"drawerOpen\":false,\"highlighted\":1}"
+    },
+    {
+      "name": "mobile: Evidence modal opens",
+      "ok": true,
+      "detail": "Sources"
+    },
+    {
+      "name": "mobile: Sources panel explains the confidence labels and lists sources",
+      "ok": true,
+      "detail": "sources≈149, groups=11"
+    },
+    {
+      "name": "mobile: Escape closes the Evidence modal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: Ctrl+K opens the search palette",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: search returns results for \"Oradea\"",
+      "ok": true,
+      "detail": "{\"n\":25,\"first\":\"Janka Schonberger Dates not yet found / 2× great-grandparents / Justus line\"}"
+    },
+    {
+      "name": "mobile: Escape closes search",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: deep link #story/ch3 opens a chapter directly",
+      "ok": true,
+      "detail": "{\"view\":\"view-story\",\"h1\":\"What Was Hidden, What Endured\",\"hash\":\"#story/ch3\"}"
+    },
+    {
+      "name": "mobile: deep link #story=ch3 (equals form) opens the same chapter",
+      "ok": true,
+      "detail": "{\"view\":\"view-story\",\"h1\":\"What Was Hidden, What Endured\",\"hash\":\"#story=ch3\"}"
+    },
+    {
+      "name": "mobile: deep link #person=H_Sidney opens Sidney A. Hancock",
+      "ok": true,
+      "detail": "{\"open\":true,\"name\":\"Sidney A. Hancock\"}"
+    },
+    {
+      "name": "mobile: deep link #artifact= opens the statute artifact",
+      "ok": true,
+      "detail": "{\"open\":true,\"counter\":\"24/47\"}"
+    },
+    {
+      "name": "mobile: book.html renders",
+      "ok": true,
+      "detail": "{\"title\":\"The Hancocks & Mortons — Printable Edition\",\"h\":12,\"textLen\":158049,\"imgs\":9,\"broken\":0,\"overflowX\":0}"
+    },
+    {
+      "name": "mobile: zero console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: zero uncaught page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: zero failed network requests",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "failures": [],
+  "consoleIssues": [
+    {
+      "label": "desktop",
+      "console": [],
+      "pageerror": [],
+      "requestfailed": [],
+      "httpErrors": []
+    },
+    {
+      "label": "mobile",
+      "console": [],
+      "pageerror": [],
+      "requestfailed": [],
+      "httpErrors": []
+    }
+  ],
+  "pages": {
+    "desktop-tree": {
+      "known": 67,
+      "unknown": 374,
+      "hub": true,
+      "title": "Family tree",
+      "gens": [
+        "5",
+        "7",
+        "10",
+        "12",
+        "All"
+      ],
+      "activeGen": "7",
+      "labels": 47,
+      "activeView": "view-tree",
+      "navActive": "Tree"
+    },
+    "desktop-artifacts": {
+      "count": 47,
+      "imgs": 47,
+      "active": "view-artifacts",
+      "kinds": [
+        "All 47",
+        "Photographs 25",
+        "Documents 22"
+      ],
+      "overflowX": 0
+    },
+    "mobile-tree": {
+      "known": 67,
+      "unknown": 374,
+      "hub": true,
+      "title": "Family tree",
+      "gens": [
+        "5",
+        "7",
+        "10",
+        "12",
+        "All"
+      ],
+      "activeGen": "7",
+      "labels": 47,
+      "activeView": "view-tree",
+      "navActive": "Tree"
+    },
+    "mobile-artifacts": {
+      "count": 47,
+      "imgs": 47,
+      "active": "view-artifacts",
+      "kinds": [
+        "All 47",
+        "Photographs 25",
+        "Documents 22"
+      ],
+      "overflowX": 0
+    }
+  },
+  "finishedAt": "2026-12-25T18:10:54.560Z",
+  "ok": true
+}

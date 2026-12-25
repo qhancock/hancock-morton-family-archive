@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "line": "Morton",
+    "project": "Hancock Family History",
+    "compiled": "2026-12-24",
+    "dossier": "research/morton/dossier.md",
+    "confidence_scale": ["Confirmed", "High", "Probable", "Possible", "Unresolved"],
+    "notes": "All facts carry source refs (S#) defined in 'sources'. No living-person contact details recorded; Hannah Morton Martin and Bill Martin are living and only obituary-level facts are kept for them."
+  },
+  "persons": {
+    "carl_bernard_morton": {
+      "name": "Carl Bernard Morton",
+      "titles": ["M.D."],
+      "sex": "M",
+      "birth": { "date": "1938-04-17", "place": "Detroit, Wayne County, Michigan, USA", "confidence": "Confirmed", "sources": ["S1", "S3"] },
+      "death": { "date": "2026-09-07", "place": "Toledo, Lucas County, Ohio, USA", "age": 88, "confidence": "Confirmed", "sources": ["S1", "S2", "S3"] },
+      "burial": { "disposition": "Cremated", "confidence": "Confirmed", "sources": ["S3"] },
+      "residences": [
+        { "place": "18317 Sorrento, Detroit, Michigan, USA", "date": "1960", "evidence": "Home address printed in his U-M senior directory entry", "confidence": "Confirmed (as home of record)", "sources": ["S7"] },
+        { "place": "Detroit, Michigan", "date": "1938", "evidence": "Birthplace; 'son of Detroit'", "confidence": "Confirmed", "sources": ["S1", "S3"] },
+        { "place": "Ann Arbor, Michigan", "date": "c.1956-1960", "evidence": "U-M student (B.A. June 1960)", "confidence": "High", "sources": ["S6", "S7"] },
+        { "place": "Honolulu, Hawaii, USA", "date": "1972-2019+", "evidence": "Moved 1972; practiced until 2019", "confidence": "Confirmed", "sources": ["S1"] },
+        { "place": "Toledo, Ohio, USA", "date": "c.2020s-2026", "evidence": "Death place; wife died there Jan 2026", "confidence": "High", "sources": ["S1", "S3", "S4"] }
+      ],
+      "education": [
+        { "degree": "B.A. in Pre-Professional", "school": "University of Michigan, College of Literature, Science, and the Arts", "date": "1960-06", "confidence": "Confirmed", "sources": ["S6", "S7"] },
+        { "degree": "M.D.", "school": "Wayne State University School of Medicine", "date": "1965", "confidence": "High", "sources": ["S1"] },
+        { "training": "Internship, Sinai Hospital of Detroit", "confidence": "High", "sources": ["S1"] },
+        { "training": "Residency, Obstetrics & Gynecology, William Beaumont Hospital, Royal Oak, Michigan", "date_completed": "1969", "confidence": "High", "sources": ["S1"] }
+      ],
+      "military": { "branch": "U.S. Army", "rank": "Major", "service": "c.1969-1971", "discharge": "honorable, 1971", "confidence": "High", "sources": ["S1"] },
+      "occupation": [
+        { "role": "Obstetrician-Gynecologist", "places": ["Kapi'olani Medical Center for Women & Children, Honolulu"], "years": "1972-2006", "confidence": "Confirmed", "sources": ["S1", "S5"] },
+        { "role": "Co-founder and owner, Pacific In Vitro Fertilization Institute", "years": "1985-2019", "confidence": "Confirmed", "sources": ["S1"] },
+        { "role": "Associate Clinical Professor of OB-GYN, John A. Burns School of Medicine, University of Hawai'i", "confidence": "Confirmed", "sources": ["S1"] },
+        { "role": "Chief of Staff and Vice Chief of Staff, Kapi'olani Medical Center", "confidence": "Confirmed", "sources": ["S1"] }
+      ],
+      "civic": [
+        "Commissioner, Hawai'i State Ethics Commission (8 years)",
+        "Member, ACOG Ethics Committee, Washington D.C. (3 years)",
+        "Founding member, HAPI (Hawai'i Association of Physicians for Indemnification); Board of Trustees 35+ years; Chair of the Board"
+      ],
+      "practice_registry": { "npi_org": "1528237658", "npi_individual": "1306889696", "address": "1319 Punahou Street Suite 525, Honolulu, HI 96826", "confidence": "Confirmed", "sources": ["S5"] },
+      "findagrave": { "memorial_id": 306740365, "url": "https://www.findagrave.com/memorial/306740365/carl-morton", "veteran_badge": true },
+      "sources": ["S1", "S2", "S3", "S5", "S6", "S7"]
+    },
+    "sharon_cecilia_boyer": {
+      "name": "Sharon Cecilia Boyer",
+      "married_name": "Morton",
+      "sex": "F",
+      "birth": { "date": "1940-08-31", "place": "Toledo, Lucas County, Ohio, USA", "confidence": "Confirmed", "sources": ["S4"] },
+      "death": { "date": "2026-01-19", "place": "Toledo, Lucas County, Ohio, USA", "age": 85, "cause": "complications of a stroke (Dec 2025)", "confidence": "Confirmed", "sources": ["S4"] },
+      "burial": { "disposition": "Cremated", "confidence": "Confirmed", "sources": ["S4"] },
+      "education": [{ "school": "St. Ursula Academy, Toledo", "note": "graduate" }, { "training": "Nursing school, completed 1962" }],
+      "occupation": [{ "role": "Registered nurse (Michigan and California, early 1960s)" }, { "role": "SIDS counselor (Hawai'i); community volunteer" }],
+      "parents": { "father": "Paul Boyer", "mother": "Mary Boyer", "note": "Sharon 'the eldest of t— children' (word partially truncated in capture; consistent with 'ten')", "confidence": "High (names); Unresolved (count)", "sources": ["S4"] },
+      "findagrave": { "memorial_id": 291799990, "url": "https://www.findagrave.com/memorial/291799990/sharon-cecilia-morton" },
+      "sources": ["S4"]
+    },
+    "joshua_morton": {
+      "name": "Joshua Morton",
+      "sex": "M",
+      "military": "Master Sergeant, U.S. Army (Ret.)",
+      "note": "Infant son brought to Honolulu in 1972",
+      "confidence": "Confirmed (as Carl's son)",
+      "sources": ["S1"]
+    },
+    "goldie_morton": {
+      "name": "Goldie Morton",
+      "sex": "F",
+      "note": "Full name Goldie Melissa Morton per project brief; 'expecting their daughter, Goldie' at the 1972 move; married Gregory Hancock",
+      "confidence": "Confirmed (as Carl's daughter; middle name from brief, not independently sourced)",
+      "sources": ["S1"]
+    },
+    "gregory_hancock": { "name": "Gregory Hancock", "note": "son-in-law of Carl Morton", "confidence": "Confirmed", "sources": ["S1"] },
+    "quinn_morton_hancock": { "name": "Quinn Morton Hancock", "note": "grandson of Carl Morton", "confidence": "Confirmed", "sources": ["S1"] },
+    "tate_morton_hancock": { "name": "Tate Morton Hancock", "note": "grandson of Carl Morton", "confidence": "Confirmed", "sources": ["S1"] },
+    "marian_morton": {
+      "name": "Marian Morton",
+      "sex": "F",
+      "death": { "date": "1978", "cause": "breast cancer", "confidence": "Confirmed (year only)", "sources": ["S1"] },
+      "education": { "school": "University of Michigan", "date": "c.1958-1962", "evidence": "Michiganensian 1960 index lists 'Morton, Marian E. — 205' (underclass section), while 'Morton, Carl B. — 435' is a senior", "middle_initial_probable": "E.", "confidence": "Probable", "sources": ["S7"] },
+      "note": "No married surname known; no Find a Grave memorial found (d. 1978). Michigan death index 1971-1996 would give her parents' names (needs login).",
+      "sources": ["S1", "S7"]
+    },
+    "hannah_morton_martin": {
+      "name": "Hannah Morton",
+      "married_name": "Martin",
+      "spouse": "Bill Martin",
+      "status": "living (listed among survivors in Sep 2026 obituary)",
+      "confidence": "Confirmed",
+      "sources": ["S1"],
+      "privacy_note": "Living person: no contact details or residence recorded."
+    },
+    "bill_martin": { "name": "Bill Martin", "status": "living", "note": "married Hannah Morton", "confidence": "Confirmed", "sources": ["S1"], "privacy_note": "Living person." },
+    "paul_boyer": { "name": "Paul Boyer", "note": "father of Sharon (Boyer) Morton; in-law context only", "confidence": "High", "sources": ["S4"] },
+    "mary_boyer": { "name": "Mary Boyer", "note": "mother of Sharon (Boyer) Morton; in-law context only; maiden name unknown", "confidence": "High", "sources": ["S4"] },
+    "parents_of_carl_UNRESOLVED": {
+      "name": "Unknown (father and mother of Carl Bernard Morton)",
+      "status": "UNIDENTIFIED",
+      "what_is_known": [
+        "Resided in Detroit at the time of Carl's birth (Apr 1938)",
+        "Family home of record 18317 Sorrento, Detroit, Michigan in 1960 (Carl's U-M senior directory address)",
+        "Had at least three children who reached adulthood: Marian (by 1978 deceased), Carl (b. 1938), Hannah (living 2026)"
+      ],
+      "hypotheses": [
+        { "hypothesis": "Carl's middle name 'Bernard' honors his father or grandfather", "confidence": "Possible (naming-pattern speculation, not evidence)" },
+        { "hypothesis": "The adult 'Carl Morton' household (wife Dorothy, daughter Linda) in 1950 census Detroit ED 82-276 is an uncle or cousin", "confidence": "Possible (unverified)" },
+        { "hypothesis": "The Inkster (ED 82-25) Morton cluster (Milton R., Sarah, Ruby F., Marion A.) is unrelated", "confidence": "Unresolved; probably unrelated" }
+      ]
+    }
+  },
+  "relationships": [
+    { "subject": "carl_bernard_morton", "relation": "spouse", "object": "sharon_cecilia_boyer", "date": "1966", "evidence": "obituary 'wife of 59 years'; Find a Grave '(m. 1966)'", "confidence": "Confirmed", "sources": ["S1", "S4"] },
+    { "subject": "carl_bernard_morton", "relation": "son", "object": "parents_of_carl_UNRESOLVED", "confidence": "Confirmed (relation exists, names unknown)", "sources": [] },
+    { "subject": "marian_morton", "relation": "sister", "object": "carl_bernard_morton", "evidence": "obituary: 'his sister, Marian'", "confidence": "Confirmed", "sources": ["S1"] },
+    { "subject": "hannah_morton_martin", "relation": "sister", "object": "carl_bernard_morton", "evidence": "obituary: 'his sister and brother-in-law, Hannah and Bill Martin'", "confidence": "Confirmed", "sources": ["S1"] },
+    { "subject": "joshua_morton", "relation": "son", "object": "carl_bernard_morton", "confidence": "Confirmed", "sources": ["S1"] },
+    { "subject": "goldie_morton", "relation": "daughter", "object": "carl_bernard_morton", "confidence": "Confirmed", "sources": ["S1"] },
+    { "subject": "quinn_morton_hancock", "relation": "grandson", "object": "carl_bernard_morton", "confidence": "Confirmed", "sources": ["S1"] },
+    { "subject": "tate_morton_hancock", "relation": "grandson", "object": "carl_bernard_morton", "confidence": "Confirmed", "sources": ["S1"] },
+    { "subject": "gregory_hancock", "relation": "son-in-law", "object": "carl_bernard_morton", "confidence": "Confirmed", "sources": ["S1"] },
+    { "subject": "sharon_cecilia_boyer", "relation": "daughter", "object": "paul_boyer", "confidence": "High", "sources": ["S4"] },
+    { "subject": "sharon_cecilia_boyer", "relation": "daughter", "object": "mary_boyer", "confidence": "High", "sources": ["S4"] }
+  ],
+  "events": [
+    { "date": "1938-04-17", "event": "Birth of Carl Bernard Morton, Detroit", "confidence": "Confirmed", "sources": ["S1", "S3"] },
+    { "date": "1940-08-31", "event": "Birth of Sharon Cecilia Boyer, Toledo", "confidence": "Confirmed", "sources": ["S4"] },
+    { "date": "1960-06", "event": "Carl B. Morton graduates University of Michigan (B.A., Pre-Professional, LSA); home address listed 18317 Sorrento, Detroit", "confidence": "Confirmed", "sources": ["S6", "S7"] },
+    { "date": "1965", "event": "M.D., Wayne State University School of Medicine", "confidence": "High", "sources": ["S1"] },
+    { "date": "1966", "event": "Marriage of Carl Morton and Sharon Boyer", "confidence": "Confirmed", "sources": ["S1", "S4"] },
+    { "date": "1969", "event": "Completion of OB-GYN residency, William Beaumont Hospital, Royal Oak MI", "confidence": "High", "sources": ["S1"] },
+    { "date": "1971", "event": "Honorable discharge from U.S. Army (rank Major)", "confidence": "High", "sources": ["S1"] },
+    { "date": "1972", "event": "Morton family moves to Honolulu with infant Joshua; Goldie expected", "confidence": "Confirmed", "sources": ["S1"] },
+    { "date": "1978", "event": "Death of Marian Morton (breast cancer)", "confidence": "Confirmed (year and cause only)", "sources": ["S1"] },
+    { "date": "1985", "event": "Carl begins IVF practice; co-founds Pacific In Vitro Fertilization Institute", "confidence": "Confirmed", "sources": ["S1"] },
+    { "date": "2006", "event": "End of Carl's OB-GYN hospital practice (continued IVF practice)", "confidence": "Confirmed", "sources": ["S1"] },
+    { "date": "2019", "event": "Carl's retirement", "confidence": "Confirmed", "sources": ["S1"] },
+    { "date": "2026-01-19", "event": "Death of Sharon (Boyer) Morton, Toledo", "confidence": "Confirmed", "sources": ["S4"] },
+    { "date": "2026-09-07", "event": "Death of Carl Bernard Morton, Toledo", "confidence": "Confirmed", "sources": ["S1", "S3"] }
+  ],
+  "negative_searches": [
+    { "id": "N1", "search": "Obituaries naming Carl's parents", "where": "S1 walkerfuneralhomes.com; S2 legacy.com", "result": "No parents named in either version" },
+    { "id": "N2", "search": "Find a Grave parent links on Carl's memorial", "where": "findagrave.com memorial 306740365", "result": "Only spouse link present" },
+    { "id": "N3", "search": "'Marian Morton' died 1978", "where": "findagrave.com all states", "result": "No memorial found" },
+    { "id": "N4", "search": "'Carl B Morton' with 1938/2026 year filters", "where": "findagrave.com", "result": "0 matches via name search (memorial 306740365 found only via spouse link, indexed as 'Carl Morton')" },
+    { "id": "N5", "search": "1950 census name search 'carl morton' state=MI", "where": "https://1950census.archives.gov/", "result": "10,000 fuzzy hits; no Detroit-family match in reviewed results; only Michigan 'Carl Morton' on early pages was a Missaukee County farm household (not Detroit)" },
+    { "id": "N6", "search": "1950 census 'hannah morton'/'marian morton' Wayne Co MI, page-level intersection", "where": "NARA 1950 census internal API (/api/search)", "result": "181/545 fuzzy page hits; 133 pages matched both searches; none a plausible Morton household with the three siblings" },
+    { "id": "N7", "search": "1950 census tri-county (Wayne/Oakland/Macomb) pages containing Carl-like AND Hannah-like AND Marian-like extracted names", "where": "NARA API", "result": "5 coincidental non-Morton pages; 0 plausible hits. Caveat: AI OCR is noisy; absence from index is not proof of absence from images" },
+    { "id": "N8", "search": "1950 census ED 82-25 (Inkster village, Wayne Co) all 99 pages for Morton households", "where": "NARA API schedule fetches", "result": "Morton cluster found (Milton R., Sarah, Ruby F., Marion A. Morton) - composition and location inconsistent with Carl's family; presumed unrelated" },
+    { "id": "N9", "search": "'Carl Bernard Morton' person profile", "where": "wikitree.com person search", "result": "No profile found" },
+    { "id": "N10", "search": "'Carl Bernard Morton' people search", "where": "geni.com", "result": "'No results found'" },
+    { "id": "N11", "search": "Full-text 'carl bernard morton' / 'morton, carl b' / 'carl b morton'", "where": "archive.org advancedsearch API", "result": "0 hits" },
+    { "id": "N12", "search": "Detroit city directories 1940s-1960s", "where": "archive.org", "result": "Only 1937 (and 19th-century) Detroit directories digitized; mid-century R.L. Polk volumes not freely available" },
+    { "id": "N13", "search": "Michigan death record for Marian Morton 1978", "where": "michiganology.org / Preservica", "result": "Death Certificates collection ends 1952; 1971-1996 index requires Ancestry/FamilySearch login" },
+    { "id": "N14", "search": "Michigan Chronicle digitization", "where": "archive.org", "result": "Not freely digitized" },
+    { "id": "N15", "search": "SSDI free mirrors for Carl Morton (d. 2026)", "where": "various free mirrors", "result": "2026 death not yet present in free SSDI mirrors" },
+    { "id": "N16", "search": "Google Books 'Carl Bernard Morton'", "where": "books.google.com", "result": "Only U-M Regents Proceedings p.1310; no Directory of Medical Specialists snippet obtainable" },
+    { "id": "N17", "search": "June 1966 wedding announcement", "where": "newspapers.com and other newspaper archives", "result": "Paywalled/login required; not retrieved this pass" },
+    { "id": "N18", "search": "FamilySearch / Ancestry record and tree searches", "where": "familysearch.org; ancestry.com", "result": "Both require login; browser not authenticated; no public-tree data retrievable this pass" },
+    { "id": "N19", "search": "1951 'Directory of members' HathiTrust hit for 'Carl B. Morton'", "where": "catalog.hathitrust.org Record 001589963", "result": "Identified as Electrochemical Society directory - irrelevant dead end" },
+    { "id": "N20", "search": "1940 census name search", "where": "-", "result": "Not attempted: no free name index without login; deferred to address/ED method (lead L3)" }
+  ],
+  "open_leads": [
+    { "id": "L1", "priority": 1, "lead": "1956-1960 Detroit city directories: 'Morton' at 18317 Sorrento", "why": "Names the head of household (Carl's father) with occupation; may list Marian/Hannah at same address", "how": "Ancestry (login) or Detroit Public Library/Burton Historical Collection Polk directories" },
+    { "id": "L2", "priority": 1, "lead": "Marian Morton's Michigan death record (1978)", "why": "Death certificate names parents - likely solves the parents in one document", "how": "FamilySearch/Ancestry Michigan Death Records 1971-1996 (login) or Michigan vital records order" },
+    { "id": "L3", "priority": 2, "lead": "1940 census via address-to-ED conversion", "why": "Would show parents, ages, occupations, and young siblings in 1940 Detroit", "how": "Steve Morse One-Step ED finder + NARA Catalog 1940 images (free); locate Morton households via 1937/1940 directories first" },
+    { "id": "L4", "priority": 2, "lead": "June 1966 wedding announcement (Detroit/Toledo papers)", "why": "Wedding notices conventionally name the groom's parents and their address", "how": "Detroit Free Press, Detroit News, Michigan Chronicle via newspapers.com or DPL; Toledo Blade via Toledo-Lucas County PL" },
+    { "id": "L5", "priority": 2, "lead": "SAR membership: 'Carl B. Morton' appears in HathiTrust full-text matches of SAR Membership Directories 1993 and 1998 alongside 'Honolulu'", "why": "If our Carl was an SAR member, his application papers document the Morton line to a Revolutionary patriot - potential deep-ancestry unlock", "how": "SAR Genealogical Research Library (Louisville KY) or SAR membership records; 34 fuzzy page-hits in 1993 volume are consistent with a member entry but unverified", "confidence": "Possible" },
+    { "id": "L6", "priority": 3, "lead": "Marian E. Morton's page in Michiganensian 1960 (printed p.205; OCR page not yet located in scan sequence)", "why": "Would confirm her class year and probable Detroit address (likely 18317 Sorrento)", "how": "HathiTrust reader paging of mdp.39015012412683 junior-class section" },
+    { "id": "L7", "priority": 3, "lead": "U-M Alumni Association Directory of Members 1997 vol.2 contains 'Morton, Carl Bernard' (full-text hit)", "why": "May give degrees/address; other U-M Mortons (Martha F. '60, Perry W.) may be cousins", "how": "HathiTrust limited view; U-M Alumni Association" },
+    { "id": "L8", "priority": 4, "lead": "Pacific Reporter 2d v.514/v.524 full-text matches for 'Carl B. Morton' + Honolulu", "why": "Possible Hawai'i court matter involving Dr. Morton (context)", "how": "Law library / Google Scholar" },
+    { "id": "L9", "priority": 3, "lead": "Once parents named (L1/L2/L4): their obituaries, Find a Grave memorials, marriage record", "why": "Full parent vitals and burial", "how": "Standard sources" },
+    { "id": "L10", "priority": 3, "lead": "Highland Park Public Library obituary index (1874-2009), surname Morton", "why": "Free citations for Detroit-area Morton obituaries (parents, Marian)", "how": "hplibrary.org/obituary-index" }
+  ],
+  "sources": [
+    { "id": "S1", "type": "obituary", "title": "Carl Morton obituary, Walker Funeral Homes & Crematory (Toledo/Sylvania Township)", "url": "https://www.walkerfuneralhomes.com/obituaries/carl-morton", "accessed": "2026-12" },
+    { "id": "S2", "type": "obituary", "title": "Carl Morton obituary, Legacy.com (Toledo Blade syndication), id 62392824", "url": "https://www.legacy.com/us/obituaries/name/carl-morton-obituary?id=62392824", "accessed": "2026-12" },
+    { "id": "S3", "type": "cemetery", "title": "Find a Grave memorial 306740365 - 'M.D. Carl Morton' (1938-2026), cremated, veteran", "url": "https://www.findagrave.com/memorial/306740365/carl-morton", "accessed": "2026-12" },
+    { "id": "S4", "type": "cemetery+obituary", "title": "Find a Grave memorial 291799990 - 'Sharon Cecilia Boyer Morton' (1940-2026), with obituary text naming Paul and Mary Boyer", "url": "https://www.findagrave.com/memorial/291799990/sharon-cecilia-morton", "accessed": "2026-12" },
+    { "id": "S5", "type": "registry", "title": "NPPES NPI registry - Carl Morton M.D. (NPI 1528237658; individual NPI 1306889696, last updated 2026-09-13)", "url": "https://npiregistry.cms.hhs.gov/provider-view/1528237658", "accessed": "2026-12" },
+    { "id": "S6", "type": "university-record", "title": "Proceedings of the Board of Regents / University of Michigan, 1957/60 - June Meeting 1960 degree list, College of Literature, Science, and the Arts, printed p.1310 (HathiTrust seq 1360): 'Carl Bernard Morton'", "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015003101806", "mirror": "https://books.google.com/books?id=Y6EqAQAAMAAJ&pg=PA1310", "accessed": "2026-12" },
+    { "id": "S7", "type": "yearbook", "title": "Michiganensian 1960 (University of Michigan yearbook) v.64 - senior directory p.435: 'Carl B. Morton; B.A. in Pre-Professional; 18317 Sorrento, Detroit, Mich.'; index: 'Morton, Carl B. 435', 'Morton, Marian E. 205', 'Morton, Martha F. 435', 'Morton, Perry W. 239,351'", "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015012412683", "accessed": "2026-12" },
+    { "id": "S8", "type": "census", "title": "NARA 1950 Census official search site (searches + internal API, state=MI, county=Wayne/Oakland/Macomb)", "url": "https://1950census.archives.gov/", "accessed": "2026-12" },
+    { "id": "S9", "type": "society-directory", "title": "SAR Membership Directory 1993 (HathiTrust limited view, catalog 008553862) and 1998 - full-text match for 'Carl B. Morton' + 'Honolulu'", "url": "https://babel.hathitrust.org/cgi/pt?id=wu.89076727627", "url2": "https://babel.hathitrust.org/cgi/pt?id=wu.89076727593", "accessed": "2026-12" },
+    { "id": "S10", "type": "alumni-directory", "title": "U-M Alumni Association Directory of Members 1997 vol.2 (HathiTrust limited view; full-text hit 'Morton, Carl Bernard')", "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015071506763", "accessed": "2026-12" }
+  ],
+  "summary": {
+    "parents_identified": false,
+    "earlier_ancestry_established": false,
+    "key_new_anchors": [
+      "Family home 1960: 18317 Sorrento, Detroit, Michigan (Michiganensian 1960 senior directory)",
+      "Sister Marian probably = 'Marian E. Morton', University of Michigan c. 1960-62 (Michiganensian 1960 index)",
+      "Possible SAR (Sons of the American Revolution) membership by Carl B. Morton of Honolulu, per 1993/1998 SAR directory full-text matches (unverified)"
+    ],
+    "fastest_paths_to_parents": ["L1 city directory at 18317 Sorrento", "L2 Marian's 1978 Michigan death record", "L4 June 1966 wedding announcement", "L3 1940 census by address/ED"]
+  }
+}

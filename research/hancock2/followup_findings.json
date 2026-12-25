@@ -1,0 +1,533 @@
+{
+  "metadata": {
+    "title": "Hancock–Ahnfeldt follow-up findings: John A. Hancock's origins and death; Clara's marriages and Swedish roots",
+    "researchDate": "2026-12-25",
+    "scope": "John A. Hancock (d. 1909 Helena, MT) origins, death and burial; Clara B. Ahnfeldt's second marriage, remarriage, census households and Swedish parentage",
+    "companionDocument": "research/hancock2/followup_dec25.md",
+    "quotationFile": "research/hancock2/evidence/newspaper_and_record_extracts_dec25.txt",
+    "confidenceScale": {
+      "high": "Directly inspected primary record (or clear image/OCR of it) explicitly states the fact, or an index entry is unambiguous.",
+      "medium": "Inference from converging records or a clear but derivative source (family tree, memorial, newspaper clipping without independent record).",
+      "low": "Unverified derivative snippet, tentative reading, or weak lead."
+    },
+    "keyFindings": [
+      "John A. Hancock's 1909 Montana death certificate (Ancestry 5437/734577) gives age 47, married, birthplace Boston, Mass., occupation miner, resident of Montana about 30 years; father and mother fields all 'Do not know'; died 16 Jan 1909 at St. John's Hospital, Helena, of traumatic fracture of skull; buried Forest Vale 18 Jan 1909; informant Clara Hancock, 533 S. Rodney.",
+      "Forestvale Cemetery burial index (RootsWeb transcription) lists 'HANCOCH JOHN A. MASSACHUTEES HELENA 01/16/1909 MURDERED 47 HERRMANN & CO. MRS. JOHN HANCOCK 64 LAKESIDE'.",
+      "A 1909 Kings County, Nova Scotia clipping of the Butte Miner (17 Jan 1909) calls the murdered man 'a brother of Thomas Hancock, Greenwich and Charles Hancock of White Rock', saying he left home about 30 years earlier. This matches the family of Thomas Tyley Hancock (1799–1869) and Maria Catherine Salsman (1818–1894) of Wolfville/Greenwich, Kings County, Nova Scotia.",
+      "John was lured from his home at South Rodney Street, Helena, on the night of 15–16 Jan 1909 by a decoy note purportedly from George Sutherland, secretary of the Mount Helena Miners' Union; he was found dying outside St. John's Hospital; the coroner's inquest ended 27–28 Jan 1909 without an arrest reported in the digitized press.",
+      "John was president of the Mount Helena Miners' Union in 1905, had been a leaser at the Whitlatch mine (1908) and a foreman at the French Bar mine; he married Clara in Butte on 8 June 1898 and had a son Sidney (aged 9 in Jan 1909).",
+      "On 17 Aug 1909 in Helena, Lewis and Clark County, Montana, H. C. Steinbock (28, of New York City, born Woodbury, New Jersey, son of Ford Steinbock and Margaret Kutz) married Clara Belle Hancock (33, of Helena, born Sweden, widow, daughter of Carl Ahnfeldt and Anna Anderson).",
+      "On 17 June 1918 at Bellingham, Whatcom County, Washington, Harry C. Steinbock (39, of Seattle, born New Jersey, second marriage) remarried Mrs. Clara B. Steinbock (of Seattle, born Sweden, third marriage, maiden name Clara Belle Hancock, daughter of Carl Ahnfeldt and Anna Anderson).",
+      "Both original marriage records name Clara's mother as Anna Anderson, not Anna Lindquist as in derivative MyHeritage snippets. Riksarkivet DDSS open data records Clara Elise, born 17 Feb 1876 in Riseberga parish, Kristianstads län, illegitimate, mother Anna Andersson (age 40, maid, of Barkåkra); no father named.",
+      "Ancestry's Sweden, Emigrants Registered in Church Books index has Clara Elise Ahnfeldt, source county Kristianstad (Skåne), destination Amerika (USA).",
+      "John's birth date is unresolved: headstone Dec 14, 1860; 1900 census Dec 1862; death certificate age 47 implies c. 1861; Find a Grave and FamilySearch Tree give 1858 (FS: 4 Dec 1858)."
+    ]
+  },
+  "sources": [
+    {
+      "id": "F1",
+      "type": "primary death certificate (image preview inspected)",
+      "title": "Montana death certificate: John A. Hancock, 16 Jan 1909",
+      "repository": "Ancestry, Montana, U.S., State Deaths, 1907-2024, collection 5437, record 734577, image 47791_1220706333_0139-00124",
+      "url": "https://www.ancestry.com/search/collections/5437/records/734577",
+      "localPath": "research/hancock2/evidence/john_a_hancock_mt_death_certificate_1909_ancestry_5437_734577.jpg",
+      "accessed": "2026-12-25",
+      "quotation": "John A. Hancock; Male; White; 47 years; Married; Birthplace Boston Mass.; Name of Father Do not know; Birthplace of Father Do not know; Maiden Name of Mother [ditto] Do not know; Occupation Miner; How long resident of Montana about 30 years; Informant Clara Hancock, 533 S. Rodney; Death Jan 16th 1909 at St. Johns Hospital, Helena, Lewis & Clark County; cause Traumatic fracture of skull; Place of burial Forest Vale; Date of burial Jan 18 1909; Filed Jan 18th 1909; File No. 120, Registered No. 16.",
+      "notes": "740x600 public preview obtained from Ancestry media preview endpoint; enlarged crops in evidence/crops/crop_john_hancock_1909_dc_*.png. Undertaker name read tentatively as Jacobs & Co., 129 Broadway."
+    },
+    {
+      "id": "F2",
+      "type": "primary county death register (image preview inspected)",
+      "title": "Montana county death register: Hancock, John A. (records 61255/404314 and 61255/329561)",
+      "repository": "Ancestry, Montana, U.S., County Births and Deaths, 1830-2011, collection 61255",
+      "url": "https://www.ancestry.com/search/collections/61255/records/404314",
+      "localPath": "research/hancock2/evidence/john_a_hancock_mt_county_death_61255_404314.jpg",
+      "accessed": "2026-12-25",
+      "quotation": "Row: St. John Hosp | Hancock John A | Male White Married | 47 | Miner | Boston Mass | do not know | do not know | mother columns do not know.",
+      "notes": "404314 is the Record of Deaths register spread; 329561 (image 47429_550804-00787, file john_a_hancock_mt_county_death_61255_329561.jpg) is another copy of the state certificate."
+    },
+    {
+      "id": "F3",
+      "type": "cemetery index transcription (web page viewed)",
+      "title": "Forestvale Cemetery Burial Index — H (Lewis & Clark County, Montana)",
+      "repository": "RootsWeb (Lewis & Clark County Genealogical Society transcription)",
+      "url": "https://sites.rootsweb.com/~mtlcgs/Forestvale/forestvale-h.html",
+      "accessed": "2026-12-25",
+      "quotation": "HANCOCH JOHN A. MASSACHUTEES HELENA 01/16/1909 MURDERED 47 HERRMANN & CO. MRS. JOHN HANCOCK 64 LAKESIDE",
+      "notes": "No other Hancock in lot 64 Lakeside. Other Hancock rows (Charles H., Robert C., Stonewall, John d. 1891) are in other lots/blocks and are not shown to be related."
+    },
+    {
+      "id": "F4",
+      "type": "memorial with period photographs and newspaper clippings (derivative host; images inspected)",
+      "title": "Find a Grave Memorial 105657082 — John A. Hancock (1858–1909), Forestvale Cemetery, Helena, Montana",
+      "url": "https://www.findagrave.com/memorial/105657082/john-a-hancock",
+      "accessed": "2026-12-25",
+      "quotation": "John A. Hancock; BIRTH 1858 Nova Scotia, Canada; DEATH 16 Jan 1909 (aged 50–51) Helena, Lewis and Clark County, Montana, USA; BURIAL Forestvale Cemetery; PLOT LAKESIDE 64; 'According to cemetery records, he was murdered.' Parents: Thomas Tyley Hancock 1799–1869. Siblings: Sidney Hancock 1838–1922; Sarah Jane Hancock Hinkley 1847–1920; Martha Emily 'Mattie' Hancock Thompson 1848–1948; Charles Albert Hancock 1850–1930.",
+      "localPaths": [
+        "research/hancock2/evidence/fag_john_a_hancock_photo1.jpg",
+        "research/hancock2/evidence/fag_john_a_hancock_photo2.jpg",
+        "research/hancock2/evidence/fag_john_a_hancock_photo3.jpg",
+        "research/hancock2/evidence/fag_john_a_hancock_photo4_anaconda_standard_19090128.jpg"
+      ],
+      "notes": "Headstone photo reads 'JOHN A. / DEC. 14, 1860 / JAN. 16, 1909'. Clippings and portrait added by contributor Allen John Maurice Tyley Hancock (a Tyley Hancock descendant); headstone photo added by 'Margie'. Memorial created by Dianne & Ron Armstrong."
+    },
+    {
+      "id": "F5",
+      "type": "period newspaper text as scrapbook clipping (image inspected)",
+      "title": "Butte Miner, 17 Jan 1909, reprinted as 'Kings County Man Murdered in Helena, Montana' (Kings County, N.S. scrapbook clipping)",
+      "repository": "Photograph on Find a Grave memorial 105657082 (photo 3)",
+      "localPath": "research/hancock2/evidence/fag_john_a_hancock_photo3.jpg",
+      "quotation": "The following account of the murder of John Hancock is from the 'Butte Miner' of Jan 17th. Mr. Hancock is a brother of Thomas Hancock, Greenwich and Charles Hancock of White Rock. He left home about 30 years ago and found his way to Montana and engaged in mining. He was home about 22 years ago and his relatives here have had no word from him for eighteen years. He was 51 years of age.",
+      "notes": "Also contains: decoy note purportedly from George Sutherland, secretary of the Mount Helena Miners' Union; body found on sidewalk 10 feet from hospital door, head smashed with blunt instrument; witnessed threatening letters about 'meddling with certain ore' per barber L. L. Grisson; Mrs. Hancock's account naming 'my little boy Sidney'; Sister Calariscio finding the body. Unclear which Nova Scotia paper printed the clipping."
+    },
+    {
+      "id": "F6",
+      "type": "period newspaper text as scrapbook clipping (image inspected)",
+      "title": "Anaconda Standard clipping, contributor caption date 28 January 1909",
+      "repository": "Photograph on Find a Grave memorial 105657082 (photo 4)",
+      "localPath": "research/hancock2/evidence/fag_john_a_hancock_photo4_anaconda_standard_19090128.jpg",
+      "quotation": "Hancock was president of the Mount Helena Miners' Union in 1905 and was the leader of one faction in the union, but the differences never became intense... Hancock has worked about Helena off and on for the last 25 years. Last summer he was one of the leasers at the Whitlatch mine and struck a very rich pocket of ore. Recently he has been working near York, but since Christmas has been in Helena with his wife and his nine year old boy. He has lived in Montana 32 years, and was married in Butte, June 8th, 1898. His life was insured for $3,000 in favor of his wife in the Modern Brotherhood of America.",
+      "notes": "Also: back of head crushed with blunt instrument; attending physician Dr. Brooke; watch and money in pockets; note burned by Hancock; search for plotters; blood and brains on sidewalk. The same scrapbook page includes unrelated Wolfville-area obituaries."
+    },
+    {
+      "id": "F7",
+      "type": "primary newspaper (OCR read in browser)",
+      "title": "The Tacoma Times (Tacoma, Wash.), 16 January 1909, Image 1, 'Phone Calls Man to Death'",
+      "url": "https://www.loc.gov/resource/sn88085187/1909-01-16/ed-1/?sp=1&st=text",
+      "accessed": "2026-12-25",
+      "quotation": "Early this morning John Hancock, well known mining man and former president of the miners' union, was found lying unconscious in the front yard of the St. John's Catholic hospital. Last night he received a note purporting to be from the secretary of the miners' union, stating that he was in the hospital and desired very much to see Hancock. He responded and his body was found lying in a snowdrift at 6 o'clock this morning within a few feet of the hospital doors. He was still living and was taken into the hospital, but lived only a few hours."
+    },
+    {
+      "id": "F8",
+      "type": "primary newspaper (OCR read in browser)",
+      "title": "The Oregon Daily Journal (Portland, Or.), 16 January 1909, page 1, 'Labor Leader Assassinated'",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042444/1909-01-16/ed-1/seq-1/ocr/",
+      "accessed": "2026-12-25",
+      "quotation": "John Hancock, Former President of Miners' Union, Decoyed by Appealing Letter and He Is Mortally Wounded. No Clue to the Assassin. ... found lying unconscious in the front yard at St. John's Catholic hospital ... body found lying in a snowdrift at 6 o'clock this morning near the hospital door. He died a few hours later."
+    },
+    {
+      "id": "F9",
+      "type": "primary newspaper (OCR read in browser)",
+      "title": "The Billings Gazette (Billings, Mont.), 22 January 1909, page 2, 'Hancock Murder Case'",
+      "url": "https://www.loc.gov/resource/sn84036008/1909-01-22/ed-1/?sp=2&st=text",
+      "accessed": "2026-12-25",
+      "quotation": "After holding two night sessions of the coroner's inquest ... A sensation was sprung when, after Mrs. Hancock had made charges against him, calling him her husband's enemy, the prosecution attempted to show that a well known citizen was implicated ... Richard Holt, who has been under arrest several days ... More than a score of witnesses were called including Rev. Charles Miller of St Paul's M. E. church, who saw some one skulking in an alley near where the murder occurred."
+    },
+    {
+      "id": "F10",
+      "type": "primary newspaper (OCR read in browser)",
+      "title": "The Billings Gazette (Billings, Mont.), 29 January 1909, page 3, 'Hancock Murder Mystery Unsolved'",
+      "url": "https://www.loc.gov/resource/sn84036008/1909-01-29/ed-1/?sp=3&st=text",
+      "accessed": "2026-12-25",
+      "quotation": "HELENA, Mont., Jan. 28. — The coroner's inquest in the John Hancock murder case was concluded last night shortly before midnight. But little has been learned regarding the brutal murder of the man who was lured to his death by a decoy note, which stated that a friend was ill in St. Johns hospital and wanted Hancock to come to him."
+    },
+    {
+      "id": "F11",
+      "type": "primary newspaper (OCR read in browser)",
+      "title": "The Daily Missoulian (Missoula, Mont.), 18 January 1909, page 1, 'Man Murdered in Helena Is Known in Garden City'",
+      "url": "https://www.loc.gov/resource/sn83025316/1909-01-18/ed-1/?sp=1&st=text",
+      "accessed": "2026-12-25",
+      "quotation": "Hancock was, until recently, employed as foreman at the French Bar mine, located near Helena, which is owned by the Lacasse brothers and several other prominent Missoula residents, including C. M. Van Leuven and A. C. Davis. He was engaged in driving tunnels and sinking shafts for nearly four months ... Hancock's wife and one child live in Helena. Helena, Jan. 17. — Three rewards have been offered in the Hancock murder case."
+    },
+    {
+      "id": "F12",
+      "type": "census index row (sheet preview illegible)",
+      "title": "1900 U.S. Census: John A. Hancock household, Lewis and Clark, Montana",
+      "repository": "Ancestry, 1900 United States Federal Census, collection 7602, record 44782703, image 4120363_00104",
+      "url": "https://www.ancestry.com/search/collections/7602/records/44782703",
+      "localPath": "research/hancock2/evidence/hancock_1900_census_7602_44782703.jpg",
+      "quotation": "John A Hancock | Parent or Spouse Names: Clara C | Home in 1900: Lewis and Clark, Montana | Birth Date: 1862 (December 1862 per prior pass) | Sydney A Hancock, record 44782705, born May 1899 Montana.",
+      "notes": "Prior dossier/context states the household as John A. (head), Clara C. (wife, b. Feb 1876 Sweden), Sydney A. (son, b. May 1899 Montana)."
+    },
+    {
+      "id": "F13",
+      "type": "census index row (sheet preview illegible)",
+      "title": "1871 Census of Canada: John Hancock, Kings, Nova Scotia",
+      "repository": "Ancestry, 1871 Census of Canada, collection 1578, record 489458, image 4396322_00255",
+      "url": "https://www.ancestry.com/search/collections/1578/records/489458",
+      "localPath": "research/hancock2/evidence/hancock_1871_canada_census_1578_489458.jpg",
+      "quotation": "John Hancock | Kings, Nova Scotia | Birth year 1859.",
+      "notes": "FamilySearch Tree states he lived in Wolfville, Kings, Nova Scotia in 1871 'in household of Charles A Hancock'. Sheet preview at 553x600 is illegible."
+    },
+    {
+      "id": "F14",
+      "type": "primary marriage license and certificate (image preview inspected)",
+      "title": "Silver Bow County, Montana marriage license and certificate: John A. Hancock and Clara Ahnfeldt, 8 June 1898",
+      "repository": "Ancestry, Montana, U.S., County Marriages, 1865-1987, collection 61578, record 90310964, image 48279_555242-00219; index-only duplicate collection 61375, record 900191389",
+      "url": "https://www.ancestry.com/search/collections/61578/records/90310964",
+      "localPath": "research/hancock2/evidence/clara_ahnfeldt_john_hancock_marriage_silverbow_61578_90310964.jpg",
+      "quotation": "This certifies ... John A. Hancock and Clara Ahnfeldt were joined in marriage by me on the Eighth day of June A.D. 1898 at Butte ... License: John A. Hancock ... Clara Ahnfeldt, aged 22 years, born at Sweden ... daughter of [Carl?] Ahnfeldt and ... whose maiden name was Anna Anderson.",
+      "notes": "Indexed also under Carl Ahnfeldt (record 135310964, same image). Groom's age and birthplace line is not sharp enough to transcribe confidently."
+    },
+    {
+      "id": "F15",
+      "type": "primary marriage license and certificate (image preview inspected)",
+      "title": "Lewis and Clark County, Montana marriage license and certificate: H. C. Steinbock and Clara Belle Hancock, 17 August 1909",
+      "repository": "Ancestry, Montana, U.S., County Marriages, 1865-1987, collection 61578, record 90580530, image 48279_555436-00102",
+      "url": "https://www.ancestry.com/search/collections/61578/records/90580530",
+      "localPath": "research/hancock2/evidence/clara_belle_hancock_marriage_lewis_clark_61578_90580530.jpg",
+      "quotation": "Groom H. C. Steinbock of New York City, N.Y., age 28, White, not previously married, born at Woodbury, New Jersey, son of F. Steinbock, mother's maiden name Margaret Kutz. Bride Clara Belle Hancock of Helena, Montana, age 33, White, Widow, born at Sweden, daughter of Carl Ahnfeldt, mother's maiden name Anna Anderson. License dated 17th day of August 1909. Certificate: H. C. Steinbock and Clara Belle Hancock united 17th day of August 1909 at Helena by Charles E. Miller; filed 18th day of Sept. 1909.",
+      "notes": "Right page of a two-page spread (left page is an unrelated Tillon-Harrington license). Indexed also under Carl Ahnfeldt (record 135580530, same image). Witness names and license number (5261/5291?) not reliably legible."
+    },
+    {
+      "id": "F16",
+      "type": "primary marriage certificate (image preview inspected)",
+      "title": "Washington State Board of Health Certificate of Marriage: Harry C. Steinbock and Mrs. Clara B. Steinbock, Whatcom County, 17 June 1918",
+      "repository": "Ancestry, Washington, U.S., Marriage Records, collection 2378, record 6456764, image 45654_B283975-01619",
+      "url": "https://www.ancestry.com/search/collections/2378/records/6456764",
+      "localPath": "research/hancock2/evidence/steinbock_whatcom_marriage_1918_2378_6456764.jpg",
+      "quotation": "Groom Harry C. Steinbock, residence Seattle, age 39, White, number of marriage Second, birthplace N.J., father Ford Steinbock (N.J.), mother Marguerite Kutz (N.J.). Bride Mrs Clara B. Steinbock, residence Seattle, age [faint], White, number of marriage Third, birthplace Sweden, father Carl Ahnfeldt (Sweden), mother Anna Anderson (Sweden). Maiden name of bride if previously married: Clara Belle Hancock. Joined in marriage at Bellingham, Washington, this 17 day of June 1918. License No. 3894.",
+      "notes": "Indexed also under Carl Ahnfeldt (record 1356456764). Month read as June; bride's age faintly written (tentatively 35, inconsistent with 1876 birth)."
+    },
+    {
+      "id": "F17",
+      "type": "census index row and partially legible preview",
+      "title": "1910 U.S. Census: Harry (Steinbach) and Clara B. Steinbock, Spokane, Washington",
+      "repository": "Ancestry, 1910 United States Federal Census, collection 7884, record 30057172, image 4454887_00798",
+      "url": "https://www.ancestry.com/search/collections/7884/records/30057172",
+      "localPath": "research/hancock2/evidence/steinbock_1910_census_spokane_7884_30057172.jpg",
+      "quotation": "Harry Steinbach | spouse Clara B | Spokane, Washington | birth 1881. Household line appears to read Harry (head, about 29, married 1 year) and Clara B (wife, 34, born Sweden, parents Sweden).",
+      "notes": "Index spelling 'Steinbach'; line readings partly legible."
+    },
+    {
+      "id": "F18",
+      "type": "census index row (household not located on preview)",
+      "title": "1910 U.S. Census: Sydney Hancock, Lewis and Clark County, Montana",
+      "repository": "Ancestry, 1910 United States Federal Census, collection 7884, record 15270380, image 31111_4330821-00436",
+      "url": "https://www.ancestry.com/search/collections/7884/records/15270380",
+      "localPath": "research/hancock2/evidence/sidney_hancock_1910_census_montana_7884_15270380.jpg",
+      "quotation": "Sydney Hancock | Lewis and Clark, Montana | birth 1900.",
+      "notes": "Preview shows a rural school-district sheet; the Hancock row and household were not located at preview resolution."
+    },
+    {
+      "id": "F19",
+      "type": "census index rows (relationship column not legibly read)",
+      "title": "1920 U.S. Census: Harry C. Steinbock, Clara B. Steinbock and Sidney Hancock, King County, Washington",
+      "repository": "Ancestry, 1920 United States Federal Census, collection 6061, records 13593315 and 13593317, image 4390968_00620",
+      "url": "https://www.ancestry.com/search/collections/6061/records/13593315",
+      "localPath": "research/hancock2/evidence/steinbock_1920_census_king_6061_13593315.jpg",
+      "quotation": "Harry C Steinbock | spouse Clara B | King, Washington | abt 1881. Sidney Hancock | King, Washington | abt 1900. Both records share image 4390968_00620.",
+      "notes": "Adjacent record IDs on the same census sheet are consistent with Sidney living in the Steinbock household (e.g., stepson), but the relationship column was not read."
+    },
+    {
+      "id": "F20",
+      "type": "death and birth index rows",
+      "title": "Washington death indexes (Clara B. Steinbock 1930; Harry C. Steinbock 1949) and New Jersey births index (Harry C. Steinbock)",
+      "repository": "Ancestry collection 6716 records 7042651, 3538851, 1192224; collection 61556 record 942956",
+      "quotation": "Clara B Steinbock | King, Washington | 1930. Harry C Steinbock | Snohomish, Washington | 1949. Harry C Steinbock | birth 1880-1885 | Gloucester, New Jersey.",
+      "notes": "Index rows only; no images downloaded for these."
+    },
+    {
+      "id": "F21",
+      "type": "emigration index row (details veiled)",
+      "title": "Sweden, Emigrants Registered in Church Books, 1783-1991: Clara Elise Ahnfeldt",
+      "repository": "Ancestry collection 61085, record 600034",
+      "url": "https://www.ancestry.com/search/collections/61085/records/600034",
+      "quotation": "Clara Elise Ahnfeldt | [birth date veiled] | Kristianstad (Skåne) | Amerika (USA).",
+      "notes": "Collection 61085 surname Ahnfeldt search returned 13 rows; only Clara Elise Ahnfeldt for Amerika from Kristianstad. No Carl/Anna Ahnfeldt in collection."
+    },
+    {
+      "id": "F22",
+      "type": "primary church-book register data (CC0 open data, record inspected)",
+      "title": "DDSS / Riksarkivet Födelse- och dopregister: Clara Elise, Riseberga, 1876-02-17 (Postid 1576461; DDSS_FoddID 886751)",
+      "repository": "Riksarkivet downloadable dataset 'Födelse- och dopregister' (Demografisk databas södra Sverige), https://filer.riksarkivet.se/registerdata/DDS/Fodda/Fodelse_csv.zip",
+      "localPath": "research/hancock2/evidence/ddss_sweden_extract_dec25.txt",
+      "accessed": "2026-12-25",
+      "quotation": "Forsamling Riseberga; Datum 1876-02-17; Fornamn Clara Elise (mod Klara Elisabet); Kon K; Aktenskaplig_bord utom äktenskapet; Far_* NULL; Mor_fornamn Anna; Mor_efternamn Andersson; Mor_fodelsear_alder 40; Mor_yrke jungfru; Mor_ort Barkåkra S-n; Anm 'Avis till Past. Emb-tet i Barkåkra afgången den 23/2 1876.'; Sida 297; Referenskod SE/LLA/13313; Volym C I:9; BildID 00135609_00001.",
+      "notes": "Nearest matching birth in the county. Other DDSS counties scanned: no Carl Ahnfeldt as groom/deceased; no Ahnfeldt father of an infant 1874-1878 in the region."
+    },
+    {
+      "id": "F23",
+      "type": "memorial biography (derivative, well-sourced)",
+      "title": "Find a Grave Memorial 155784032 — Thomas Tyley Hancock (1799–1869)",
+      "url": "https://www.findagrave.com/memorial/155784032/thomas_tyley-hancock",
+      "accessed": "2026-12-25",
+      "quotation": "BIRTH 21 Sep 1799 Somerset, England; DEATH 21 May 1869 Wolfville, Kings County, Nova Scotia; BURIAL Oak Grove Cemetery, Kentville. ... Thomas married Maria Catherine Salsman ... on October 28, 1837, at St. Paul's Church in Halifax ... Thomas and Maria had five sons (Sidney, Robert Edwin, Charles Albert, Thomas Tyley, and John) and three daughters (Anna Maria, Sarah Jane 'Jennie,' and Martha Emily 'Mattie')."
+    },
+    {
+      "id": "F24",
+      "type": "memorials (derivative)",
+      "title": "Find a Grave memorials for John's siblings: Charles Albert Hancock 155815699; Sidney Hancock 155813379; Sarah Jane Hancock Hinkley 116161266; Martha Emily 'Mattie' Hancock Thompson 158093274",
+      "url": "https://www.findagrave.com/memorial/155815699/charles_albert-hancock",
+      "quotation": "Charles Albert Hancock: 25 Jul 1850 – 26 Feb 1930, Kings County, NS, buried Black River Cemetery, Black River, Kings County. Sidney Hancock: 4 Jul 1838 – 23 Jul 1922, Victoria, Australia. Sarah Jane Hancock Hinkley: 5 Feb 1847 Wolfville – 18 Apr 1920 Oak Park, Illinois. Martha Emily 'Mattie' Hancock Thompson: 4 Jan 1848 – 23 Sep 1948 Evanston, Illinois.",
+      "notes": "All four list Thomas Tyley Hancock as father; all list John A. Hancock 1858–1909 as brother."
+    },
+    {
+      "id": "F25",
+      "type": "collaborative tree pages (derivative, source names listed)",
+      "title": "FamilySearch Tree ancestor pages: John A. Hancock (LWSZ-B7W); Sidney Tyley Thomas Hancock (G7BD-RF5)",
+      "url": "https://ancestors.familysearch.org/en/LWSZ-B7W/john-a.-hancock-1858-1909",
+      "quotation": "When John A. Hancock was born on 4 December 1858, in Nova Scotia, Canada, his father, Thomas Tyley Hancock, was 59 and his mother, Maria Catherine Salsman, was 40. He married Clara Ahnfeldt on 8 June 1898, in Butte, Silver Bow, Montana ... He lived in Wolfville, Kings, Nova Scotia, Canada in 1871. He died on 15 January 1909, in Helena ... Sources include 'John Hancock in household of Charles A Hancock, Canada Census, 1871'.",
+      "notes": "Tree dates (4 Dec 1858; death 15 Jan 1909) are user-contributed and conflict slightly with the death certificate (16 Jan 1909) and headstone (Dec 14, 1860)."
+    },
+    {
+      "id": "F26",
+      "type": "compiled genealogy website (derivative)",
+      "title": "Nova Scotia Roots — HANCOCK, Thomas Tyley (3102)",
+      "url": "https://novascotiaroots.ca/individual/3102",
+      "quotation": "Born on September 21, 1799 in Somerset, England; died May 21, 1869 in Wolfville, Kings Co., NS; married SALSMAN, Maria Catherine on October 28, 1837 in Halifax Co., NS. Thomas and Maria had 5 sons (Sidney, Robert Edwin, Charles Albert, Thomas Tyley and John), and three daughters (Anna Maria, Sarah Jane 'Jennie' and Martha Emily 'Mattie')."
+    },
+    {
+      "id": "F27",
+      "type": "collaborative tree profiles (derivative)",
+      "title": "WikiTree Hancock-12143 (Thomas Tyley Hancock) and Salsman-185 (Maria Catherine Salsman)",
+      "url": "https://www.wikitree.com/wiki/Hancock-12143",
+      "quotation": "Thomas Tyley Hancock (1799 - 1869), born 21 Sep 1799 Wedmore, Somerset, England; died 21 May 1869 Wolfville, Greenwich, Kings, Nova Scotia; married Maria Catherine Salsman 28 Oct 1837 at St Paul's Church, Halifax. Maria Catherine (Salsman) Hancock, 1818 – 8 Jul 1894, Wolfville, Greenwich, Kings, Nova Scotia."
+    },
+    {
+      "id": "F28",
+      "type": "archive index search result (negative for births/deaths)",
+      "title": "Nova Scotia Archives vital statistics search: Hancock, Kings County, 1855–1877",
+      "url": "https://archives.novascotia.ca/vital-statistics/",
+      "accessed": "2026-12-25",
+      "quotation": "Results 1 to 3 of 3: John w. Manning and Annie Maria Hancock, Kings County, 1864-07-12; Robert S Thompson and Mattie E. Hancock, Kings County, 1870; Charles Hancock and Annie DeWolf, Kings County, 1873 (all marriages). No Hancock births or deaths 1855–1877.",
+      "notes": "John's birth (c. 1858–1862) predates Nova Scotia civil birth registration (begins 1864); no delayed registration found in this index query."
+    }
+  ],
+  "people": [
+    {
+      "id": "P1",
+      "names": ["John A. Hancock", "John Hancock"],
+      "birth": {
+        "date": "1858-12-04 (Find a Grave: 1858; FamilySearch Tree: 4 Dec 1858) OR 1860-12-14 (headstone) OR December 1862 (1900 census) — unresolved",
+        "place": "Nova Scotia, Canada (family-side sources, 1871 census, 1909 Kings County newspaper) vs Boston, Mass. (1909 death certificate) / Massachusetts (1900 census) — unresolved",
+        "confidence": "low for exact date/place; medium-high for Nova Scotia origin",
+        "sourceIds": ["F1", "F3", "F4", "F5", "F12", "F13", "F25"]
+      },
+      "death": {
+        "date": "1909-01-16",
+        "place": "St. John's Hospital, Helena, Lewis and Clark County, Montana",
+        "confidence": "high",
+        "sourceIds": ["F1", "F2", "F3", "F4", "F5", "F7", "F8"]
+      },
+      "occupation": {
+        "value": "Miner; president of Mount Helena Miners' Union in 1905; leaser at Whitlatch mine (1908); foreman at French Bar mine (1908)",
+        "confidence": "high for 'miner'; high for union office/work as newspaper statements",
+        "sourceIds": ["F1", "F6", "F11"]
+      },
+      "residence": "533 South Rodney Street, Helena, Montana (1909)",
+      "notes": "Buried Forestvale Cemetery (index spelling 'Forest Vale'), 18 Jan 1909; lot 64, Lakeside; lot owner 'Mrs. John Hancock'. Death certificate lists parents only as 'Do not know'. Murdered by a decoy note lured to St. John's Hospital.",
+      "sourceIds": ["F1", "F2", "F3", "F4", "F5", "F6", "F9", "F10"]
+    },
+    {
+      "id": "P2",
+      "names": ["Clara B. Ahnfeldt", "Clara Belle Hancock", "Clara Ahnfeldt", "Clara B. Steinbock", "Mrs. Clara B. Steinbock", "Clara Elise (Swedish birth record, probable)"],
+      "birth": {
+        "date": "1876-02-17",
+        "place": "Sweden; probably Riseberga parish, Kristianstads län (DDSS birth record of Clara Elise, mother Anna Andersson of Barkåkra)",
+        "confidence": "high for date and Sweden; medium for Riseberga identification",
+        "sourceIds": ["F14", "F15", "F16", "F21", "F22"]
+      },
+      "death": {
+        "date": "1930-01-24",
+        "place": "1106 Pike St., Seattle, King County, Washington",
+        "confidence": "high",
+        "sourceIds": ["X34"]
+      },
+      "notes": "Parents named on her marriage records: Carl Ahnfeldt and Anna Anderson (both Sweden). Arrived in U.S. c. 1883 (47 years in U.S. at 1930 death; 1900/1910 census details to verify). Buried Washelli, Seattle.",
+      "sourceIds": ["F14", "F15", "F16", "X34"]
+    },
+    {
+      "id": "P3",
+      "names": ["Thomas Tyley Hancock"],
+      "birth": {"date": "1799-09-21", "place": "Somerset, England (Wedmore per WikiTree)", "confidence": "medium", "sourceIds": ["F23", "F25", "F26", "F27"]},
+      "death": {"date": "1869-05-21", "place": "Wolfville, Kings County, Nova Scotia", "confidence": "medium", "sourceIds": ["F23", "F26", "F27"]},
+      "occupation": {"value": "Sea captain / ship owner / Justice of the Peace", "confidence": "medium", "sourceIds": ["F23", "F26", "F27"]},
+      "notes": "Buried Oak Grove Cemetery, Kentville, NS. Married Maria Catherine Salsman 28 Oct 1837, St. Paul's Church, Halifax. Proposed father of John A. Hancock.",
+      "sourceIds": ["F23", "F26", "F27"]
+    },
+    {
+      "id": "P4",
+      "names": ["Maria Catherine Salsman", "Maria Catherine (Salsman) Hancock"],
+      "birth": {"date": "1818", "place": "New Brunswick / Nova Scotia, Canada", "confidence": "medium", "sourceIds": ["F25", "F27"]},
+      "death": {"date": "1894-07-08", "place": "Wolfville, Greenwich, Kings County, Nova Scotia", "confidence": "medium", "sourceIds": ["F25", "F27"]},
+      "notes": "Proposed mother of John A. Hancock.",
+      "sourceIds": ["F25", "F27"]
+    },
+    {
+      "id": "P5",
+      "names": ["Sidney A. Hancock", "Sidney Archibald Hancock (derivative)"],
+      "birth": {"date": "1899-05-19", "place": "Montana", "confidence": "high", "sourceIds": ["S1"]},
+      "death": {"date": "1974-06-06", "place": "University of Washington Hospital, Seattle", "confidence": "high", "sourceIds": ["S1"]},
+      "notes": "Named as 'my little boy Sidney' by Clara in the Jan 1909 newspaper account; indexed in 1910 census in Lewis and Clark County, Montana, and in 1920 census in King County, Washington on the same sheet as Harry C. and Clara B. Steinbock.",
+      "sourceIds": ["S1", "F5", "F12", "F18", "F19"]
+    },
+    {
+      "id": "P6",
+      "names": ["Harry C. Steinbock", "H. C. Steinbock", "Harry Clark Steinbock (derivative)"],
+      "birth": {"date": "c. 1880-1881", "place": "Woodbury, New Jersey", "confidence": "medium", "sourceIds": ["F15", "F16", "F17", "F19", "F20"]},
+      "death": {"date": "1949", "place": "Snohomish County, Washington (death index)", "confidence": "high for index entry", "sourceIds": ["F20"]},
+      "occupation": {"value": "Piano trade (reading uncertain from 1910 census); occupation field on 1918 certificate not reliably legible", "confidence": "low", "sourceIds": ["F16", "F17"]},
+      "notes": "Son of Ford Steinbock and Margaret/Marguerite Kutz. Married Clara Belle Hancock 17 Aug 1909 in Helena, Montana; lived in Spokane 1910; remarried Clara 17 Jun 1918 in Bellingham, Washington; living in King County, Washington in 1920.",
+      "sourceIds": ["F15", "F16", "F17", "F19", "F20"]
+    },
+    {
+      "id": "P7",
+      "names": ["Charles Albert Hancock"],
+      "birth": {"date": "1850-07-25", "place": "Kings County, Nova Scotia", "confidence": "medium", "sourceIds": ["F24"]},
+      "death": {"date": "1930-02-26", "place": "Kings County, Nova Scotia", "confidence": "medium", "sourceIds": ["F24"]},
+      "notes": "Brother of John A. Hancock; the 'Charles Hancock of White Rock' in the 1909 clipping. Buried Black River Cemetery, Black River, Kings County. Married Mary Ann DeWolfe 1873; later Julia Amanda Schofield Hancock.",
+      "sourceIds": ["F5", "F24", "F28"]
+    },
+    {
+      "id": "P8",
+      "names": ["Thomas Tyley Hancock (Jr.)"],
+      "birth": {"date": "1854-02-23 (FamilySearch sibling record)", "place": "Nova Scotia", "confidence": "medium", "sourceIds": ["F25", "F23"]},
+      "death": {"date": "1931-10-11 (FamilySearch sibling record)", "place": "Nova Scotia (probable)", "confidence": "low", "sourceIds": ["F25"]},
+      "notes": "Brother of John A. Hancock; the 'Thomas Hancock, Greenwich' in the 1909 clipping. Listed among children of Thomas Tyley Hancock by Find a Grave, WikiTree and Nova Scotia Roots.",
+      "sourceIds": ["F5", "F23", "F25", "F26", "F27"]
+    },
+    {
+      "id": "P9",
+      "names": ["Anna Andersson", "Anna Anderson"],
+      "birth": {"date": "c. 1836 (age 40 at Clara Elise's birth in Feb 1876)", "place": "Sweden (Barkåkra parish residence in 1876)", "confidence": "medium", "sourceIds": ["F22", "F15", "F16"]},
+      "notes": "Mother of Clara Elise (b. 17 Feb 1876, Riseberga), described as 'jungfru' (maid), age 40, of Barkåkra parish. Named by Clara on her 1909 and 1918 marriage records as Anna Anderson, mother of the bride, born Sweden. No marriage to a Carl Ahnfeldt or matching death found in DDSS.",
+      "sourceIds": ["F15", "F16", "F22"]
+    },
+    {
+      "id": "P10",
+      "names": ["Carl Ahnfeldt"],
+      "birth": {"date": null, "place": "Sweden (per marriage records)", "confidence": "low"},
+      "notes": "Named by Clara as her father on her 1909 and 1918 marriage records (and apparently on the 1898 license); not found in DDSS birth/marriage/death registers for southern Sweden; identity unresolved.",
+      "sourceIds": ["F14", "F15", "F16"]
+    },
+    {
+      "id": "P11",
+      "names": ["Sidney Tyley Thomas Hancock"],
+      "birth": {"date": "1838-07-04 (Find a Grave) / about 1838 (FamilySearch)", "place": "Nova Scotia (Halifax per FamilySearch)", "confidence": "medium", "sourceIds": ["F24", "F25"]},
+      "death": {"date": "1922-07-21 or 1922-07-23", "place": "Victoria, Australia", "confidence": "medium", "sourceIds": ["F24", "F25"]},
+      "notes": "Eldest brother of John A. Hancock; emigrated to Australia; buried Beaufort Cemetery, Victoria.",
+      "sourceIds": ["F24", "F25"]
+    },
+    {
+      "id": "P12",
+      "names": ["Sarah Jane Hancock Hinkley", "Sarah Jane \"Jennie\" Hancock"],
+      "birth": {"date": "1847-02-05", "place": "Wolfville, Kings County, Nova Scotia", "confidence": "medium", "sourceIds": ["F24"]},
+      "death": {"date": "1920-04-18", "place": "Oak Park, Cook County, Illinois", "confidence": "medium", "sourceIds": ["F24"]},
+      "notes": "Sister of John A. Hancock; married Samuel Phillip Hinkley 1875.",
+      "sourceIds": ["F24"]
+    },
+    {
+      "id": "P13",
+      "names": ["Martha Emily \"Mattie\" Hancock Thompson"],
+      "birth": {"date": "1848-01-04 (baptismal record; death record says 1851)", "place": "Kings County, Nova Scotia", "confidence": "medium", "sourceIds": ["F24"]},
+      "death": {"date": "1948-09-23", "place": "Evanston, Cook County, Illinois", "confidence": "medium", "sourceIds": ["F24"]},
+      "notes": "Sister of John A. Hancock; married Robert S. Thompson 1870 at Wolfville (Nova Scotia Archives marriage index).",
+      "sourceIds": ["F24", "F28"]
+    },
+    {
+      "id": "P14",
+      "names": ["Ford Steinbock", "F. Steinbock"],
+      "notes": "Father of Harry C. Steinbock, born New Jersey, per 1909 and 1918 marriage records.",
+      "sourceIds": ["F15", "F16"]
+    },
+    {
+      "id": "P15",
+      "names": ["Margaret Kutz", "Marguerite Kutz"],
+      "notes": "Mother of Harry C. Steinbock, born New Jersey, per 1909 ('Margaret Kutz') and 1918 ('Marguerite Kutz') marriage records.",
+      "sourceIds": ["F15", "F16"]
+    },
+    {
+      "id": "P16",
+      "names": ["George Sutherland"],
+      "notes": "Secretary of the Mount Helena Miners' Union; the decoy note was purportedly from him. Per the Anaconda Standard, he was not at the hospital and had not been there.",
+      "sourceIds": ["F5", "F6"]
+    },
+    {
+      "id": "P17",
+      "names": ["Rev. Charles E. Miller"],
+      "notes": "Minister who married H. C. Steinbock and Clara Belle Hancock in Helena on 17 Aug 1909 (F15). A Rev. Charles Miller of St Paul's M.E. church testified at the Hancock inquest in Jan 1909 (F9); probably the same man, not proved.",
+      "sourceIds": ["F9", "F15"]
+    }
+  ],
+  "relationships": [
+    {"id": "R1", "person1": "P3", "person2": "P1", "type": "father (proposed)", "confidence": "medium", "sourceIds": ["F4", "F5", "F25", "F26", "F27"], "notes": "No primary record names John's parents; death certificate says 'Do not know'. Convergence of 1909 newspaper naming brothers Thomas of Greenwich and Charles of White Rock, 1871 census, and Tyley Hancock family sources."},
+    {"id": "R2", "person1": "P4", "person2": "P1", "type": "mother (proposed)", "confidence": "medium", "sourceIds": ["F4", "F5", "F25", "F26", "F27"]},
+    {"id": "R3", "person1": "P7", "person2": "P1", "type": "brother", "confidence": "high", "sourceIds": ["F5", "F24"], "notes": "Named in 1909 clipping as 'Charles Hancock of White Rock'; matches Charles Albert Hancock of the Tyley Hancock family (White Rock/Black River, Kings Co.)."},
+    {"id": "R4", "person1": "P8", "person2": "P1", "type": "brother", "confidence": "high", "sourceIds": ["F5", "F23", "F25"], "notes": "Named in 1909 clipping as 'Thomas Hancock, Greenwich'; matches Thomas Tyley Hancock Jr. of the Tyley Hancock family."},
+    {"id": "R5", "person1": "P11", "person2": "P1", "type": "brother", "confidence": "medium", "sourceIds": ["F24", "F25"]},
+    {"id": "R6", "person1": "P12", "person2": "P1", "type": "sister", "confidence": "medium", "sourceIds": ["F24"]},
+    {"id": "R7", "person1": "P13", "person2": "P1", "type": "sister", "confidence": "medium", "sourceIds": ["F24"]},
+    {"id": "R8", "person1": "P1", "person2": "P2", "type": "spouse", "eventDate": "1898-06-08", "place": "Butte, Silver Bow County, Montana", "confidence": "high", "sourceIds": ["F14", "F6", "F5"]},
+    {"id": "R9", "person1": "P2", "person2": "P5", "type": "mother", "confidence": "high", "sourceIds": ["S1", "F5", "F12", "F19"]},
+    {"id": "R10", "person1": "P1", "person2": "P5", "type": "father", "confidence": "high", "sourceIds": ["S1", "F5", "F12"]},
+    {"id": "R11", "person1": "P6", "person2": "P2", "type": "spouse", "eventDate": "1909-08-17", "place": "Helena, Lewis and Clark County, Montana", "confidence": "high", "sourceIds": ["F15"]},
+    {"id": "R12", "person1": "P6", "person2": "P2", "type": "spouse (remarriage after divorce)", "eventDate": "1918-06-17", "place": "Bellingham, Whatcom County, Washington", "confidence": "high", "sourceIds": ["F16"], "notes": "Both recorded as previously married (his second marriage, her third); her maiden name given as Clara Belle Hancock."},
+    {"id": "R13", "person1": "P9", "person2": "P2", "type": "mother", "confidence": "high (for what the marriage records state); medium (link to DDSS Anna Andersson)", "sourceIds": ["F14", "F15", "F16", "F22"]},
+    {"id": "R14", "person1": "P10", "person2": "P2", "type": "father (as reported)", "confidence": "high that he is named on two original marriage records; low that his identity is established", "sourceIds": ["F14", "F15", "F16"]},
+    {"id": "R15", "person1": "P14", "person2": "P6", "type": "father", "confidence": "high", "sourceIds": ["F15", "F16"]},
+    {"id": "R16", "person1": "P15", "person2": "P6", "type": "mother", "confidence": "high", "sourceIds": ["F15", "F16"]}
+  ],
+  "events": [
+    {"id": "E1", "personId": "P1", "type": "birth", "date": "Dec 1860 (headstone); Dec 1862 (1900 census); 1858 (Find a Grave/FamilySearch)", "place": "Nova Scotia (probable) or Boston, Massachusetts (as stated in Montana records)", "confidence": "low", "sourceIds": ["F1", "F3", "F4", "F5", "F12", "F13", "F25"]},
+    {"id": "E2", "personId": "P1", "type": "census", "date": "1871", "place": "Wolfville, Kings County, Nova Scotia (household of Charles A. Hancock per FamilySearch; index record 1578/489458)", "confidence": "medium", "sourceIds": ["F13", "F25"]},
+    {"id": "E3", "personId": "P1", "type": "marriage", "date": "1898-06-08", "place": "Butte, Silver Bow County, Montana", "confidence": "high", "sourceIds": ["F14", "F6"], "spouses": ["P1", "P2"]},
+    {"id": "E4", "personId": "P1", "type": "death", "date": "1909-01-16", "place": "St. John's Hospital, Helena, Lewis and Clark County, Montana", "confidence": "high", "sourceIds": ["F1", "F2", "F3", "F4", "F5", "F7", "F8"]},
+    {"id": "E5", "personId": "P1", "type": "burial", "date": "1909-01-18", "place": "Forestvale Cemetery (Forest Vale), Helena, Montana; lot 64, Lakeside", "confidence": "high", "sourceIds": ["F1", "F3", "F4"]},
+    {"id": "E6", "personId": "P1", "type": "homicide", "date": "1909-01-15/1909-01-16", "place": "Sidewalk outside St. John's Hospital, Helena, Montana", "confidence": "high", "sourceIds": ["F5", "F6", "F7", "F8", "F9", "F10", "F11"]},
+    {"id": "E7", "personId": "P2", "type": "birth", "date": "1876-02-17", "place": "Sweden (Riseberga parish, Kristianstads län per DDSS record of Clara Elise)", "confidence": "high for date/Sweden; medium for Riseberga", "sourceIds": ["F15", "F16", "F22"]},
+    {"id": "E8", "personId": "P2", "type": "emigration", "date": "c. 1883 (1930 death certificate: 47 years in U.S.; date of Swedish emigration record not visible)", "place": "Kristianstad county, Sweden → Amerika (USA)", "confidence": "medium", "sourceIds": ["F21", "X34"]},
+    {"id": "E9", "personId": "P2", "type": "marriage", "date": "1909-08-17", "place": "Helena, Lewis and Clark County, Montana", "confidence": "high", "sourceIds": ["F15"], "spouses": ["P2", "P6"]},
+    {"id": "E10", "personId": "P2", "type": "census", "date": "1910", "place": "Spokane, Washington (household of Harry and Clara B. Steinbock)", "confidence": "high", "sourceIds": ["F17"]},
+    {"id": "E11", "personId": "P2", "type": "marriage", "date": "1918-06-17", "place": "Bellingham, Whatcom County, Washington", "confidence": "high", "sourceIds": ["F16"], "spouses": ["P2", "P6"]},
+    {"id": "E12", "personId": "P2", "type": "census", "date": "1920", "place": "King County, Washington (household/sheet of Harry C. Steinbock, with Sidney Hancock also indexed)", "confidence": "high for index entries; medium-high same household", "sourceIds": ["F19"]},
+    {"id": "E13", "personId": "P2", "type": "death", "date": "1930-01-24", "place": "1106 Pike St., Seattle, King County, Washington", "confidence": "high", "sourceIds": ["X34"]},
+    {"id": "E14", "personId": "P5", "type": "census", "date": "1910", "place": "Lewis and Clark County, Montana", "confidence": "high for index entry; household unknown", "sourceIds": ["F18"]},
+    {"id": "E15", "personId": "P6", "type": "death", "date": "1949", "place": "Snohomish County, Washington", "confidence": "high for index entry", "sourceIds": ["F20"]}
+  ],
+  "conflicts": [
+    {"id": "C1", "subject": "John A. Hancock birthplace", "variants": ["Boston, Mass. (1909 death certificate, informant Clara; 1900 census Massachusetts)", "Nova Scotia, Kings County (1909 Kings County clipping naming brothers Thomas of Greenwich and Charles of White Rock; 1871 census; Find a Grave; FamilySearch Tree)"], "assessment": "Nova Scotia origin is supported by family-side and home-region evidence; the Montana records may reflect misreporting by John or Clara. Unresolved."},
+    {"id": "C2", "subject": "John A. Hancock birth date", "variants": ["1858 (Find a Grave), 4 Dec 1858 (FamilySearch Tree), 51 years old in Jan 1909 (Kings County clipping)", "Dec 14, 1860 (headstone)", "Dec 1862 (1900 census)", "age 47 at 16 Jan 1909 (death certificate, implying c. 1861)"], "assessment": "Unresolved. Month is December in all versions that give a month. Headstone date Dec 14, 1860 may be the family's own inscription but conflicts with the census and age at death."},
+    {"id": "C3", "subject": "John's parents", "variants": ["'Do not know' (death certificate and county register)", "Thomas Tyley Hancock and Maria Catherine Salsman (Find a Grave, FamilySearch Tree, family trees)"], "assessment": "Not recorded at death; family-side attribution is strong but derivative."},
+    {"id": "C4", "subject": "Clara's mother's maiden name", "variants": ["Anna Anderson (1909 and 1918 originals; DDSS Anna Andersson)", "Anna Lindquist/Lindqvist (MyHeritage derivative snippets)"], "assessment": "Anna Anderson is correct; the Lindquist claim is an error in derivative trees."},
+    {"id": "C5", "subject": "Clara's father", "variants": ["Carl Ahnfeldt (named on 1898?, 1909 and 1918 marriage records)", "No father named in DDSS birth record of Clara Elise, Riseberga 1876"], "assessment": "Unresolved how 'Ahnfeldt' was acquired (stepfather, reputed father, or later assumption); Carl Ahnfeldt has not been found in Swedish records."},
+    {"id": "C6", "subject": "Clara's age on 1918 marriage certificate", "variants": ["Faintly written, tentatively read 35", "Known birth date 17 Feb 1876 (age 42 in June 1918)"], "assessment": "Probably misstated or misread; not used as evidence."},
+    {"id": "C7", "subject": "Clara's birth parish", "variants": ["Riseberga (DDSS birth record)", "Kristianstad (Skåne) county in emigration index", "'Sweden' on U.S. records"], "assessment": "Riseberga/Barkåkra area, Kristianstads län is probable; not proved."}
+  ],
+  "artifacts": [
+    {"id": "A1", "path": "research/hancock2/evidence/john_a_hancock_mt_death_certificate_1909_ancestry_5437_734577.jpg", "description": "Preview image of John A. Hancock's 1909 Montana death certificate (Ancestry 5437/734577)", "sourceId": "F1"},
+    {"id": "A2", "path": "research/hancock2/evidence/john_a_hancock_mt_county_death_61255_404314.jpg", "description": "Preview of county Record of Deaths spread containing Hancock entry (Ancestry 61255/404314)", "sourceId": "F2"},
+    {"id": "A3", "path": "research/hancock2/evidence/john_a_hancock_mt_county_death_61255_329561.jpg", "description": "Preview of duplicate state death certificate (Ancestry 61255/329561)", "sourceId": "F2"},
+    {"id": "A4", "path": "research/hancock2/evidence/fag_john_a_hancock_photo1.jpg", "description": "Grainy portrait captioned John A. Hancock, posted on Find a Grave 105657082", "sourceId": "F4"},
+    {"id": "A5", "path": "research/hancock2/evidence/fag_john_a_hancock_photo2.jpg", "description": "Headstone photo: JOHN A. / DEC. 14, 1860 / JAN. 16, 1909", "sourceId": "F4"},
+    {"id": "A6", "path": "research/hancock2/evidence/fag_john_a_hancock_photo3.jpg", "description": "Scrapbook clipping 'Kings County Man Murdered in Helena, Montana' reprinting Butte Miner 17 Jan 1909; names brothers Thomas (Greenwich) and Charles (White Rock)", "sourceId": "F5"},
+    {"id": "A7", "path": "research/hancock2/evidence/fag_john_a_hancock_photo4_anaconda_standard_19090128.jpg", "description": "Scrapbook clipping captioned 'January 28, 1909 - Anaconda Standard' with details of career, union presidency, Whitlatch mine and family", "sourceId": "F6"},
+    {"id": "A8", "path": "research/hancock2/evidence/clara_ahnfeldt_john_hancock_marriage_silverbow_61578_90310964.jpg", "description": "Silver Bow County marriage license/certificate spread, John A. Hancock and Clara Ahnfeldt, 8 June 1898", "sourceId": "F14"},
+    {"id": "A9", "path": "research/hancock2/evidence/clara_belle_hancock_marriage_lewis_clark_61578_90580530.jpg", "description": "Lewis and Clark County marriage license/certificate spread, H. C. Steinbock and Clara Belle Hancock, 17 Aug 1909 (right page)", "sourceId": "F15"},
+    {"id": "A10", "path": "research/hancock2/evidence/steinbock_whatcom_marriage_1918_2378_6456764.jpg", "description": "Washington State Board of Health Certificate of Marriage, Harry C. Steinbock and Mrs. Clara B. Steinbock, Whatcom County, 17 June 1918", "sourceId": "F16"},
+    {"id": "A11", "path": "research/hancock2/evidence/steinbock_1910_census_spokane_7884_30057172.jpg", "description": "1910 U.S. Census sheet preview, Spokane, Washington (Harry and Clara B. Steinbock household index)", "sourceId": "F17"},
+    {"id": "A12", "path": "research/hancock2/evidence/sidney_hancock_1910_census_montana_7884_15270380.jpg", "description": "1910 U.S. Census sheet preview, Lewis and Clark County, Montana (Sydney Hancock index)", "sourceId": "F18"},
+    {"id": "A13", "path": "research/hancock2/evidence/steinbock_1920_census_king_6061_13593315.jpg", "description": "1920 U.S. Census sheet preview, King County, Washington (Harry C. Steinbock and Sidney Hancock index rows share this image)", "sourceId": "F19"},
+    {"id": "A14", "path": "research/hancock2/evidence/hancock_1871_canada_census_1578_489458.jpg", "description": "1871 Canada census sheet preview (illegible at 553x600; index record 1578/489458)", "sourceId": "F13"},
+    {"id": "A15", "path": "research/hancock2/evidence/hancock_1900_census_7602_44782703.jpg", "description": "1900 U.S. Census sheet preview (illegible at 633x600; index record 7602/44782703)", "sourceId": "F12"},
+    {"id": "A16", "path": "research/hancock2/evidence/crops/", "description": "Enlarged crops of death certificate, 1898/1909/1918 marriage records (see inventory in followup_dec25.md)", "sourceId": "F1"},
+    {"id": "A17", "path": "research/hancock2/evidence/newspaper_and_record_extracts_dec25.txt", "description": "Verbatim OCR, certificate field transcriptions, and captured web text for all new sources", "sourceId": "F1"}
+  ],
+  "derivativeLeads": [
+    {"id": "L1", "claim": "John A. Hancock was born 4 Dec 1858 in Nova Scotia to Thomas Tyley Hancock and Maria Catherine Salsman.", "confidence": "medium", "sourceIds": ["F4", "F25", "F5"], "requiredVerification": "Find a baptism/birth record or 1871 census sheet naming John with parents/birth date; read the 1871 census at full resolution."},
+    {"id": "L2", "claim": "Clara was the Clara Elise born 17 Feb 1876 in Riseberga to Anna Andersson, later using the surname Ahnfeldt.", "confidence": "medium", "sourceIds": ["F22", "F21", "F15", "F16"], "requiredVerification": "Obtain Emibas/Ancestry 61085 record 600034 full details (birth date, parish, departure); find household examination/confirmation records for Clara Elise; establish origin of 'Ahnfeldt'."},
+    {"id": "L3", "claim": "Clara filed for divorce from Harry C. Steinbock in Spokane about 1915.", "confidence": "low-medium", "sourceIds": ["F16", "F17"], "requiredVerification": "Obtain Spokane County Superior Court divorce file or FamilySearch Spokane divorce images."},
+    {"id": "L4", "claim": "Reverend Charles E. Miller who married H. C. Steinbock and Clara Belle Hancock (17 Aug 1909) is the same Rev. Charles Miller of St Paul's M.E. church who testified at the Hancock inquest in Jan 1909.", "confidence": "low-medium", "sourceIds": ["F9", "F15"], "requiredVerification": "Check Helena newspaper accounts of the inquest naming the officiant and St Paul's M.E. church records."}
+  ],
+  "negativeSearches": [
+    {"query": "Ancestry 1880 U.S. Census (collection 6742) searches for John Hancock b. 1862 Massachusetts / Ahnfeldt", "result": "Collection URLs redirected to Ancestry account-creation page; no account was created. Search not completed on Ancestry. (The Nova Scotia-origin finding supersedes the Massachusetts working hypothesis, but the 1880 census was not searched.)"},
+    {"query": "Ancestry 1900 census (7602) surname Ahnfeldt; Clara Ahnfeldt b. 1876 ±2", "result": "67 Ahnfeldt-surname rows, none matching Clara (she is in the 1900 census as Clara C. Hancock); 0 rows for Clara Ahnfeldt with birth 1876 ±2."},
+    {"query": "Nova Scotia Archives vital statistics: Hancock, Kings County, 1855–1877 (B/M/D)", "result": "3 marriage rows only (Annie Maria Hancock 1864; Mattie E. Hancock 1870; Charles Hancock 1873); no Hancock births or deaths, no John Hancock birth registration."},
+    {"query": "Eaton, History of Kings County (1910), full text keyword 'Tyley'/'Salsman'/'Hancock'", "result": "No Hancock family genealogy; only passing index mentions."},
+    {"query": "RootsWeb Berwick Register (N.S.) vital statistics 1909 page for Hancock", "result": "No Hancock entry."},
+    {"query": "Find a Grave: Clara Steinbock d. 1930 and Harry Steinbock d. 1949, Washington", "result": "No matching memorials returned."},
+    {"query": "Riksarkivet search services (fodelseregister etc.)", "result": "Redirected to ALTCHA human-verification challenge; not solved or bypassed. Used separately published CC0 DDSS open-data CSVs instead."},
+    {"query": "DDSS all-county search for Carl Ahnfeldt (birth, marriage, death) and Anna Andersson marriage/death in Barkåkra/Riseberga", "result": "No Carl Ahnfeldt found; no matching Anna Andersson marriage or death found. Other Ahnfeldt/Ahnfelt families in Blekinge, Malmöhus and Kristianstad are unrelated so far."},
+    {"query": "LOC Chronicling America: Oregon Daily Journal follow-ups 17–23 Jan 1909; queries 'Hancock inquest', 'Hancock Helena hospital', etc.; Helena Independent 1909 issues", "result": "No further substantive follow-ups in Oregon Journal; Helena Independent only digitized 1889–1894; Anaconda Standard digitized range ends 1899; usable hits were Billings Gazette (22 and 29 Jan 1909) and Daily Missoulian (18 Jan 1909)."},
+    {"query": "FamilySearch public record search: John Hancock Nova Scotia 1857–1863; father Thomas/mother Maria; Harry Steinbock + Clara; 1871 census residence; 1920 King County residence", "result": "No relevant records returned (irrelevant 1950-census rows or zero results)."},
+    {"query": "Web searches: 'Clara Elise Ahnfeldt', 'Carl Ahnfeldt' + 'Anna Lindquist', 'Clara B. Steinbock' divorce Spokane 1915, newspaperarchive pages", "result": "No new records; NewspaperArchive blocked curl with an out-of-date-browser page; Spokane divorce index not online in searched sources."}
+  ],
+  "openQuestions": [
+    {"id": "Q1", "question": "What is John A. Hancock's exact birth date and birthplace, and do a Nova Scotia baptism or the 1871 census sheet name his parents?", "status": "open", "nextSources": ["1871 census sheet at full resolution (Ancestry 4396322_00255 / LAC)", "St. John's Anglican Horton/Wolfville and St. Stephen's Chester parish registers", "1900 census sheet at full resolution"]},
+    {"id": "Q2", "question": "Was Clara Elise (b. 17 Feb 1876, Riseberga, mother Anna Andersson) the same person as Clara B. Ahnfeldt, and how did she acquire the surname Ahnfeldt?", "status": "open", "nextSources": ["Emibas/Ancestry 61085 record 600034 full details", "Household examination and confirmation records in Riseberga/Barkåkra", "Passenger lists c. 1883", "Any marriage of Anna Andersson to a Carl Ahnfeldt"]},
+    {"id": "Q3", "question": "When and where did Clara and Harry Steinbock divorce, and what were the terms (including Sidney's custody)?", "status": "open", "nextSources": ["Spokane County Superior Court divorce file c. 1915", "FamilySearch Spokane County divorce records 1896–1951", "Spokane newspaper indexes"]},
+    {"id": "Q4", "question": "Whose household was Sidney Hancock living in in 1910 (Lewis and Clark County, Montana), and was he recorded as stepson in the Steinbock household in 1920?", "status": "open", "nextSources": ["1910 census sheet at full resolution", "1920 census sheet at full resolution", "Helena/Seattle city directories and school records"]},
+    {"id": "Q5", "question": "Was anyone ever charged or tried for John A. Hancock's murder, and what did the full inquest testimony (Helena Independent, Helena Daily Record, Butte Miner, Anaconda Standard) say about his life and family?", "status": "open", "nextSources": ["Montana Historical Society newspaper microfilm or subscription archives", "Lewis and Clark County coroner records", "Modern Brotherhood of America beneficiary files and probate"]},
+    {"id": "Q6", "question": "Does any record directly connect John A. Hancock to Thomas Tyley Hancock as father, beyond the 1909 newspaper naming his brothers and family trees?", "status": "open", "nextSources": ["Nova Scotia baptism registers", "Kings County Museum / Kings Historical Society family files", "Probate of Maria Catherine (Salsman) Hancock 1894 or Thomas Tyley Hancock 1869"]}
+  ]
+}

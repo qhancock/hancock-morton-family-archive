@@ -1,0 +1,2 @@
+﻿const { chromium } = require('playwright');
+(async()=>{const b=await chromium.launch({headless:true});const p=await b.newPage({viewport:{width:1440,height:900}});await p.goto('file:///C:/Users/Quinn/HancockFamilyHistory/site/index.html');await p.waitForTimeout(1000);console.log(await p.locator('#treeViewport [data-person="I002"]').evaluateAll(els=>els.map(e=>({tag:e.tagName,cls:e.getAttribute('class'),box:(()=>{const r=e.getBoundingClientRect();return [r.x,r.y,r.width,r.height]})()}))));await b.close();})();

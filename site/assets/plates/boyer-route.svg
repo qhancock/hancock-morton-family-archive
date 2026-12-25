@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Plate: the Boyer road from Montréal and Vincennes to Greencastle, Muncie and Toledo">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.25  0 0 0 0 0.2  0 0 0 0 0.12  0 0 0 0.055 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#8b7c62" stroke-width="0.8" opacity="0.22"/>
+    </pattern>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#f1e8d6"/>
+  <rect width="1600" height="1000" fill="#e8dcc5" opacity="0.35" filter="url(#grain)"/>
+
+  <!-- fine frame -->
+  <rect x="32" y="32" width="1536" height="936" fill="none" stroke="#2d4237" stroke-width="1.2" opacity="0.55"/>
+  <rect x="43" y="43" width="1514" height="914" fill="none" stroke="#b7a17c" stroke-width="0.8"/>
+
+  <!-- ============ LEFT: title and legend ============ -->
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#1f2b25">
+    <text x="102" y="126" font-family="'Trebuchet MS', Arial, sans-serif" font-size="16" letter-spacing="4.2" fill="#8d566c">PLATE I  ·  THE BOYER LINE</text>
+    <text x="96" y="268" font-size="126" letter-spacing="-3">The Boyer</text>
+    <text x="96" y="384" font-size="126" letter-spacing="-3" font-style="italic" fill="#2d4237">Road</text>
+    <line x1="102" y1="426" x2="330" y2="426" stroke="#b7a17c" stroke-width="1.2"/>
+    <path d="M342 426 l7 -7 l7 7 l-7 7 z" fill="#b7a17c"/>
+
+    <text x="102" y="486" font-size="25" font-style="italic" fill="#4f473a">From the St. Lawrence to the Wabash,</text>
+    <text x="102" y="520" font-size="25" font-style="italic" fill="#4f473a">and on to the Maumee.</text>
+
+    <text x="102" y="590" font-size="19" fill="#5b5245" font-family="'Trebuchet MS', Arial, sans-serif" letter-spacing="0.3">Five generations between Montréal and Toledo, by way</text>
+    <text x="102" y="617" font-size="19" fill="#5b5245" font-family="'Trebuchet MS', Arial, sans-serif" letter-spacing="0.3">of Vincennes and a handful of Indiana towns. The line</text>
+    <text x="102" y="644" font-size="19" fill="#5b5245" font-family="'Trebuchet MS', Arial, sans-serif" letter-spacing="0.3">refused to stay in the towns of one country.</text>
+
+    <!-- legend -->
+    <g font-family="'Trebuchet MS', Arial, sans-serif">
+      <circle cx="112" cy="716" r="7" fill="#9b7084"/><text x="134" y="723" font-size="19" fill="#2f3c34">Montréal &amp; New France</text><text x="540" y="723" font-size="15" fill="#887c6b" text-anchor="end" letter-spacing="1.4">1725</text>
+      <line x1="102" y1="741" x2="560" y2="741" stroke="#c9b99d" stroke-width="0.7"/>
+      <circle cx="112" cy="766" r="7" fill="#9b7084"/><text x="134" y="773" font-size="19" fill="#2f3c34">Vincennes &amp; St. Francis Xavier</text><text x="540" y="773" font-size="15" fill="#887c6b" text-anchor="end" letter-spacing="1.4">1766–1898</text>
+      <line x1="102" y1="791" x2="560" y2="791" stroke="#c9b99d" stroke-width="0.7"/>
+      <circle cx="112" cy="816" r="7" fill="#b8845c"/><text x="134" y="823" font-size="19" fill="#2f3c34">Greencastle, Indiana</text><text x="540" y="823" font-size="15" fill="#887c6b" text-anchor="end" letter-spacing="1.4">1910</text>
+      <line x1="102" y1="841" x2="560" y2="841" stroke="#c9b99d" stroke-width="0.7"/>
+      <circle cx="112" cy="866" r="7" fill="#b8845c"/><text x="134" y="873" font-size="19" fill="#2f3c34">Muncie, Indiana</text><text x="540" y="873" font-size="15" fill="#887c6b" text-anchor="end" letter-spacing="1.4">c. 1916</text>
+      <line x1="102" y1="891" x2="560" y2="891" stroke="#c9b99d" stroke-width="0.7"/>
+      <circle cx="112" cy="916" r="7" fill="#9b7084"/><text x="134" y="923" font-size="19" fill="#2f3c34">Toledo, Ohio &amp; Calvary Cemetery</text><text x="540" y="923" font-size="15" fill="#887c6b" text-anchor="end" letter-spacing="1.4">1933</text>
+    </g>
+  </g>
+
+  <!-- ============ RIGHT: illustrative route panel ============ -->
+  <g transform="translate(640, 92)">
+    <rect x="0" y="0" width="868" height="816" fill="#e9dfca" stroke="#b7a17c" stroke-width="1"/>
+    <rect x="10" y="10" width="848" height="796" fill="#f4eddd" stroke="#d3c4a9" stroke-width="0.7"/>
+
+    <!-- abstract land masses -->
+    <path d="M38 488 C92 410 150 356 236 340 C292 330 330 288 384 270 C430 254 496 276 538 246 C580 214 634 174 716 162 C784 150 808 110 818 70 L828 790 L48 790 Z" fill="#e6dcc7" opacity="0.82"/>
+    <path d="M38 488 C102 430 190 388 278 388 C356 386 408 322 492 302 C570 284 610 252 682 226 C748 204 800 164 830 104" fill="none" stroke="url(#hatch)" stroke-width="46" opacity="0.6"/>
+    <path d="M38 575 C140 520 228 540 320 512 C402 486 474 456 552 460 C630 464 706 430 834 452 L834 790 L38 790 Z" fill="#eadfcb" opacity="0.85"/>
+
+    <!-- Great Lakes / St. Lawrence hints -->
+    <g fill="#cfd9d6" stroke="#8fa19d" stroke-width="1.1" opacity="0.9">
+      <path d="M598 300 C634 278 686 276 712 290 C730 300 706 320 670 323 C636 326 588 322 598 300 Z"/>
+      <path d="M560 336 C600 320 654 334 676 354 C688 366 650 382 610 377 C576 372 542 350 560 336 Z"/>
+      <path d="M506 372 C534 356 566 366 566 388 C566 408 530 416 510 402 C496 392 496 380 506 372 Z" opacity="0.8"/>
+    </g>
+    <g fill="#bcc9c8" stroke="#7e9490" stroke-width="1.1">
+      <path d="M0 -6 C118 38 180 84 248 112 C328 144 378 160 438 206 C462 226 478 246 512 258 L498 276 C454 266 430 242 400 222 C338 178 282 160 208 128 C132 96 78 42 0 12 Z" transform="translate(770 96) scale(0.34)" opacity="0.8"/>
+    </g>
+
+    <!-- rivers -->
+    <g fill="none" stroke="#7e9aa0" stroke-width="2.4" stroke-linecap="round" opacity="0.72">
+      <!-- St. Lawrence -->
+      <path d="M860 118 C812 146 772 160 742 184 C708 212 690 246 646 268"/>
+      <!-- Ottawa -->
+      <path d="M700 118 C676 158 650 198 626 228 C606 252 582 268 566 292" stroke-width="1.6" stroke-dasharray="2 5"/>
+      <!-- Wabash -->
+      <path d="M596 300 C568 356 544 396 518 438 C500 468 480 492 470 524 C462 552 452 586 448 628 C446 660 432 686 416 710" stroke-width="3"/>
+      <!-- Ohio -->
+      <path d="M760 430 C724 452 692 452 656 468 C618 486 588 508 556 540 C526 570 504 604 480 648 C458 690 430 720 396 740" stroke-width="3.4"/>
+      <!-- Maumee to Lake Erie -->
+      <path d="M690 458 C672 436 650 424 628 408 C608 394 590 376 582 356" stroke-width="2.2"/>
+      <!-- Mississippi -->
+      <path d="M342 250 C334 320 326 374 322 430 C318 490 296 552 286 614 C278 668 300 724 330 782" stroke-width="3.2" opacity="0.55"/>
+      <!-- Wabash lower Ohio junction -->
+      <path d="M416 710 C438 694 460 676 480 648" stroke-width="2.4" opacity="0.55"/>
+    </g>
+    <!-- river labels -->
+    <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" fill="#4f7177">
+      <text x="742" y="148" transform="rotate(29 742 148)">St. Lawrence</text>
+      <text x="486" y="548" transform="rotate(73 486 548)">Wabash</text>
+      <text x="560" y="598" transform="rotate(-37 560 598)">Ohio</text>
+      <text x="282" y="500" transform="rotate(85 282 500)">Mississippi</text>
+    </g>
+    <g font-family="'Trebuchet MS', Arial, sans-serif" font-size="12.5" letter-spacing="2.4" fill="#6f8290">
+      <text x="610" y="298" font-style="italic" letter-spacing="0.6" font-family="Georgia, serif" font-size="16">L. Ontario</text>
+      <text x="592" y="364" font-style="italic" letter-spacing="0.6" font-family="Georgia, serif" font-size="16">L. Erie</text>
+      <text x="512" y="398" font-style="italic" letter-spacing="0.6" font-family="Georgia, serif" font-size="16">L. Huron</text>
+    </g>
+
+    <!-- route: the Canadian road (Montréal -> Vincennes) -->
+    <path d="M704 216 C650 280 590 360 500 532" fill="none" stroke="#8d566c" stroke-width="4.4" stroke-linecap="round" stroke-dasharray="1 12" opacity="0.95"/>
+    <path d="M704 216 C650 280 590 360 500 532" fill="none" stroke="#8d566c" stroke-width="1" opacity="0.45"/>
+
+    <!-- route: the Indiana road (Vincennes -> Greencastle -> Muncie -> Toledo) -->
+    <path d="M500 532 C520 486 552 452 592 430 C628 410 664 404 698 438" fill="none" stroke="#b8845c" stroke-width="4.6" stroke-linecap="round" opacity="0.95"/>
+    <path d="M500 532 C528 500 560 480 592 468" fill="none" stroke="#b8845c" stroke-width="4.6" stroke-linecap="round" opacity="0.95"/>
+
+    <!-- nodes -->
+    <!-- Montreal -->
+    <g transform="translate(704 216)">
+      <circle r="20" fill="#f4eddd" stroke="#8d566c" stroke-width="2"/>
+      <circle r="11" fill="#8d566c"/>
+      <circle r="3" fill="#f4eddd"/>
+    </g>
+    <g font-family="Georgia, serif" fill="#26332b">
+      <text x="736" y="198" font-size="29" font-weight="bold">Montréal</text>
+      <text x="736" y="222" font-family="'Trebuchet MS', Arial, sans-serif" font-size="13" letter-spacing="2" fill="#7a6d5c">NEW FRANCE  ·  1725</text>
+      <text x="736" y="245" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#5c5346">Louis-Hector Boyer born at</text>
+      <text x="736" y="264" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#5c5346">Ste-Anne-de-Bellevue</text>
+    </g>
+
+    <!-- Vincennes -->
+    <g transform="translate(500 532)">
+      <circle r="24" fill="#f4eddd" stroke="#8d566c" stroke-width="2.2"/>
+      <circle r="14" fill="#2d4237"/>
+      <path d="M-7 0 h14 M0 -7 v14" stroke="#f1e8d6" stroke-width="1.6"/>
+    </g>
+    <g font-family="Georgia, serif" fill="#26332b">
+      <text x="232" y="518" font-size="33" font-weight="bold">Vincennes</text>
+      <text x="232" y="542" font-family="'Trebuchet MS', Arial, sans-serif" font-size="13" letter-spacing="2" fill="#7a6d5c">FIVE GENERATIONS  ·  1766–1898</text>
+      <text x="232" y="565" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#5c5346">Births, marriages at St. Francis Xavier,</text>
+      <text x="232" y="584" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#5c5346">and an orphanage on the Wabash.</text>
+    </g>
+
+    <!-- Greencastle -->
+    <g transform="translate(580 452)">
+      <circle r="13" fill="#f4eddd" stroke="#b8845c" stroke-width="2"/>
+      <circle r="7" fill="#b8845c"/>
+    </g>
+    <g font-family="Georgia, serif" fill="#26332b">
+      <text x="602" y="440" font-size="23" font-weight="bold">Greencastle</text>
+      <text x="602" y="459" font-family="'Trebuchet MS', Arial, sans-serif" font-size="12" letter-spacing="1.8" fill="#7a6d5c">PAUL J. BOYER  ·  1910</text>
+    </g>
+
+    <!-- Muncie -->
+    <g transform="translate(608 486)">
+      <circle r="10" fill="#f4eddd" stroke="#b8845c" stroke-width="1.8"/>
+      <circle r="5" fill="#b8845c"/>
+    </g>
+    <g font-family="Georgia, serif" fill="#26332b">
+      <text x="558" y="520" font-size="20" font-weight="bold">Muncie</text>
+      <text x="558" y="538" font-family="'Trebuchet MS', Arial, sans-serif" font-size="11.5" letter-spacing="1.6" fill="#7a6d5c">GERALD BORN  ·  c. 1916</text>
+    </g>
+
+    <!-- Toledo -->
+    <g transform="translate(706 436)">
+      <circle r="18" fill="#f4eddd" stroke="#8d566c" stroke-width="2"/>
+      <circle r="10" fill="#8d566c"/>
+    </g>
+    <g font-family="Georgia, serif" fill="#26332b">
+      <text x="732" y="420" font-size="27" font-weight="bold">Toledo</text>
+      <text x="732" y="443" font-family="'Trebuchet MS', Arial, sans-serif" font-size="12.5" letter-spacing="2" fill="#7a6d5c">OHIO  ·  1930–1933</text>
+      <text x="732" y="465" font-family="Georgia, serif" font-style="italic" font-size="15.5" fill="#5c5346">The parish-school janitor</text>
+      <text x="732" y="483" font-family="Georgia, serif" font-style="italic" font-size="15.5" fill="#5c5346">and his eight children.</text>
+    </g>
+
+    <!-- compass -->
+    <g transform="translate(790 694)" fill="none" stroke="#6f6352" stroke-width="1.1">
+      <circle r="42" opacity="0.5"/>
+      <circle r="34" opacity="0.3"/>
+      <path d="M0 -62 L7 -10 L62 0 L7 10 L0 62 L-7 10 L-62 0 L-7 -10 Z" fill="#f4eddd" stroke="#6f6352"/>
+      <path d="M0 -62 L7 -10 L0 0 Z" fill="#8d566c" stroke="none"/>
+      <path d="M0 62 L-7 10 L0 0 Z" fill="#2d4237" stroke="none" opacity="0.8"/>
+      <circle r="4" fill="#f4eddd"/>
+      <text x="0" y="-76" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#4a4136" stroke="none">N</text>
+    </g>
+
+    <!-- caption strip -->
+    <g font-family="'Trebuchet MS', Arial, sans-serif" fill="#6f6352">
+      <line x1="42" y1="734" x2="430" y2="734" stroke="#c3b396" stroke-width="0.8"/>
+      <text x="42" y="758" font-size="12.5" letter-spacing="2.4">NOT TO SCALE  ·  A ROUTE OF GENERATIONS, NOT A SURVEY</text>
+      <text x="42" y="778" font-size="13.5" font-family="Georgia, serif" font-style="italic" fill="#564d40">The 1870s route from Vincennes to Greencastle and Muncie is shown as one family's road.</text>
+    </g>
+  </g>
+</svg>

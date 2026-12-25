@@ -1,0 +1,25 @@
+{
+  "captured": "2026-12-25",
+  "source": "Ancestry public search results API (unmasked fields from embedded result JSON)",
+  "queries": [
+    {
+      "collection": "2442 (1940 United States Federal Census)",
+      "household_morton": [
+        {"record": "2442/84795682", "name": "David G Morton", "parent_or_spouse": "Goldie", "home_in_1940": "Detroit, Wayne, Michigan", "birth_year": "abt 1908", "birthplace": "Poland", "relation": "Head"},
+        {"record": "2442/84795685", "name": "Goldie Morton", "parent_or_spouse": "David G", "home_in_1940": "Detroit, Wayne, Michigan", "birth_year": "abt 1910", "birthplace": "Michigan", "relation": "Wife"},
+        {"record": "2442/84795687", "name": "Carl Morton", "parent_or_spouse": "David G,Goldie", "home_in_1940": "Detroit, Wayne, Michigan", "birth_year": "abt 1939", "birthplace": "Michigan", "relation": "Son"},
+        {"record": "2442/84795689", "name": "Marion Morton", "parent_or_spouse": "David G,Goldie", "home_in_1940": "Detroit, Wayne, Michigan", "birth_year": "abt 1940", "birthplace": "Michigan", "relation": "Daughter"}
+      ],
+      "household_goldstein": [
+        {"record": "2442/80383607", "name": "Israel Goldstein", "parent_or_spouse": "Hannah", "home_in_1940": "Detroit, Wayne, Michigan", "birth_year": "abt 1873", "birthplace": "Poland", "relation": "Head"},
+        {"record": "2442/80383608", "name": "Hannah Goldstein", "parent_or_spouse": "Israel", "home_in_1940": "Detroit, Wayne, Michigan", "birth_year": "abt 1882", "birthplace": "Poland", "relation": "Wife"},
+        {"record": "2442/80383609", "name": "Carl Goldstein", "parent_or_spouse": "Israel,Hannah", "home_in_1940": "Detroit, Wayne, Michigan", "birth_year": "abt 1917", "birthplace": "Poland", "relation": "Son"},
+        {"record": "2442/80383610", "name": "Morris Goldstein", "parent_or_spouse": "Israel,Hannah", "home_in_1940": "Detroit, Wayne, Michigan", "birth_year": "abt 1921", "birthplace": "Poland", "relation": "Son"}
+      ],
+      "other_related": [
+        {"record": "2442/80466994", "name": "Rose Jacobs", "parent_or_spouse": "Harry", "home_in_1940": "Detroit, Wayne, Michigan", "birth_year": "abt 1912", "birthplace": "Poland", "relation": "Wife", "note": "probable Rose (Goldstein) Jacobs, David's sister"}
+      ],
+      "notes": "Index spelling preserved. Carl's 1940 index birth year (abt 1939) conflicts with known birth 17 Apr 1938 (one-year index error)."
+    }
+  ]
+}

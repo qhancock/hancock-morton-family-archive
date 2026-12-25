@@ -1,0 +1,71 @@
+DDSS / Riksarkivet open data (CC0) — extracted results, 25 December 2026
+Source: Riksarkivet downloadable dataset "Födelse- och dopregister" (Demografisk databas södra Sverige), https://filer.riksarkivet.se/registerdata/DDS/Fodda/Fodelse_csv.zip ; also Vigsel_csv.zip and Doda_csv.zip from the same portal. The bulk CSV/zip files (~615 MB) were downloaded to work/ddss for scanning and then removed; they are reproduced from the Riksarkivet URLs.
+
+1) EXACT MATCH — Kristianstad_fodelse.csv (Födelse- och dopregister)
+Postid = 1576461
+Forsamling = Riseberga
+Lan = Kristianstads län
+SCBKOD = 116605
+Datum = 1876-02-17
+Datum_avser = födelse
+Dopdatum = NULL
+Fornamn = Clara Elise
+Fornamn_mod = Klara Elisabet
+Kon = K
+Aktenskaplig_bord = utom äktenskapet
+Dodfodd = NULL
+Fodelseort = NULL
+Far_fornamn = NULL; Far_efternamn = NULL; Far_fodelsear_alder = NULL; Far_yrke = NULL; Far_ort = NULL
+Mor_fornamn = Anna
+Mor_efternamn = Andersson
+Mor_fodelsear_alder = 40
+Mor_yrke = jungfru
+Mor_ort = Barkåkra S-n
+Dopvittne = Susc. Handl. G. Larssons i Riseberga H. Johanna Larsson Test. Handl. G. Larsson Riseberga Tp. Anders Månsson Riseberga.
+Anm = Avis till Past. Emb-tet i Barkåkra afgången den 23/2 1876.
+Sida = 297
+Referenskod = SE/LLA/13313
+Volym = C I:9
+Batchnr = 135609
+Bildnr = 1
+BildID = 00135609_00001
+DDSS_FoddID = 886751
+DDSS_RegID = 573
+DDSS_VolID = SE/LLA/13313/C I:9
+
+2) OTHER BIRTHS ON 1876-02-16..18 WITH CLARA/KLARA/ELISE IN KRISTIANSTAD COUNTY
+- Örkened | 1876-02-17 | Clara | father Lars Levin (dragon), mother Gunnil Jönsdotter (unrelated).
+
+3) BIRTHS 1874–1878 IN ALL ZIP COUNTIES WITH FATHER OR MOTHER SURNAME STARTING "Ahnf" (parent columns)
+- None. (Searches matched only witness/notes or unrelated families listed below under 4.)
+
+4) ALL-COUNTY Ahnfeldt/Ahnfelt PARENT/DECEASED/GROOM ENTRIES (excluding witness mentions)
+Births (parent surname Ahnf):
+- Blekinge: Gammalstorp 1808-09-23 Anna Maria (father Jacob Ahnfeldt, mother Karin Persdotter); Tving 1888-05-09 Sven Gustaf Fritiof and 1890-11-08 Anna Ruth (father Carl Vikt. G. Ahnfeldt, mother Alfrida Svensdotter/Svensson); Bräkne-Hoby 1811-10-19 Anna (mother Maria Ahnfelt).
+- Kristianstad: Hjärsås 1872-06-04 Eugenia Emilia (father Nils Andersson Laurin, mother Emilia Margaretha Heliodora Ahnfelt); Ivetofta 1765–1806 (Ahnfelt family of Grödby); Oppmanna 1745; Hörja 1816 Wahnfeldt; Norra Åkarp 1838 Wahnfelt.
+- Malmöhus: Ekeby 1867–1876 (mother Johanna Ahnfeldt); Farhult 1857; Hyllie/Limhamn 1913 (father Frans Wilhelm Ahnfeldt); Höganäs 1861–1867; Kattarp 1871–1879 (mother Alma Ahnfelt); Malmö Caroli 1867, 1883 (father Olof Olsson Ahnfeldt), 1899; Malmö S:t Pauli 1894; Malmö S:t Petri 1869, 1894; Ottarp 1861, 1863; Remmarlöv 1869–1876 (father Olof Ahnfelt).
+- Västernorrland: Bjärtrå 1878 (father Johan Ahnfeldt); Nordingrå/Vibyggerå 1870.
+
+Marriages (groom or bride surname Ahnf):
+- Blekinge: Rödeby 1886-12-21 Carl Viktor Gustafsson Ahnfeldt (b. 1864 Tving) m. Alfrida Svensdotter (b. 1867); Rödeby 1892-05-05 Johan August Ahnfeldt (b. 1866) m. Ida Cecilia Olsdotter.
+- Kristianstad: Ivetofta 1765 Gabriel Ahnfelt–Anna Lundahl; 1794 Mats Gunnarsson–Anna Greta Ahnfeldt; Ivö 1752.
+- Malmöhus: Farhult 1855, 1856, 1860 (Ahnfelt sisters); Höganäs 1868 (Hedvig Victoria Alfhilda Ahnfeld).
+
+Deaths (surname Ahnf):
+- Blekinge: Bräkne-Hoby 1857 Anna Maria Ahnfelt; Ronneby 1866 Brita Christian Ahnfelt f. Berg; Sölvesborg 1862 Bertha Nilsdotter Ahnfelt.
+- Kristianstad: Hjärnarp 1880-06-02 Lars Vilh. Ahnfelt; Ivetofta 1788 Gabriel Ahnfeldt; Oppmanna 1764 Jonas Ahnfeldt, 1766 Ingrid Jonasdotter Ahnfeldt, 1775 Anna Maria Jonasdotter Ahnfeldt.
+- Malmöhus: Farhult/Helsingborg 1863 Paul Gabriel Ahnfelt/Ahnfeldt.
+- No Carl Ahnfeldt in any DDSS marriage or death file.
+
+5) ANNA ANDERSSON / ANNA ANDERSDOTTER SEARCH IN BARKÅKRA–RISEBERGA AREA (1876–1895 marriages and 1876+ deaths)
+Marriages 1876–1895 in Barkåkra, Riseberga, Hjärnarp, Tåssjö, Munka-Ljungby, Ängelholm, Västra Karup, Förslöv, Grevie with bride Anna Andersson or bride born 1830s named Anna:
+- Barkåkra 1879-10-18 Gustaf Adolf Åkesson (b. 1856) m. Anna Sofia Andersson (b. 1857)
+- Munka-Ljungby 1885-12-13 Carl Eliasson (b. 1852) m. Anna Andersson (b. 1856)
+- Ängelholm Stad 1879-11-21 Carl August Andersson (b. 1855) m. Anna Andersson (b. 1861)
+- Ängelholm Stad 1882-02-12 Nils Påhlsson (b. 1827) m. Anna Andersson (b. 1841)
+- None matching a woman born c. 1836.
+Deaths in Barkåkra/Riseberga 1876+ for Anna Andersson/Ahnfeldt:
+- Barkåkra 1887-11-07 Anna Andersdotter, Fattiggården, ogift (unmarried; no relation stated)
+- Barkåkra 1889-05-24 Hanna Andersdotter, fattiggården, ogift
+- Barkåkra 1887-06-09 Johanna Andersdotter, Wallhallsgård, gift (wife of Carl Söderman)
+- No Anna Andersson/Ahnfeldt death matching mother of Clara Elise identified.

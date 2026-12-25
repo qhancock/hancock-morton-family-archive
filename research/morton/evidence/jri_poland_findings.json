@@ -1,0 +1,49 @@
+{
+  "captured": "2026-12-25",
+  "source": "JRI-Poland Legacy Search (https://legacy.jri-poland.org/jriplweb-legacy.htm), results tables from jridetail_2.php",
+  "searches": [
+    {
+      "query": "Surname (phonetically like) GOLDSTEIN AND Town (starts with) PIOTRKOW, all regions, all dates",
+      "matching_records_reported": 452,
+      "piotrkow_gubernia_records": 433,
+      "key_record": {"town_section": "Piotrkow Trybunalski Births, Deaths 1839-58,68-76,78-83 Marriages 1839-55,68-81,83", "surname": "GOLDSZTEJN", "given_name": "Izrael", "year": "1873", "type": "B (Birth)", "akta": "97", "other_fields": "empty in index"},
+      "notes": "Matches Israel Goldstein b. 10 Sep 1873 Piotrków Trybunalski, son of Moshe Aharon per gravestone/death record."
+    },
+    {
+      "query": "Surname (phonetically like) BIRENCHOLC AND Town (starts with) SZCZEKOCINY, all regions, all dates",
+      "matching_records_reported": 77,
+      "rows_returned_from_region_forms": 76,
+      "key_records": [
+        {"surname": "BIRENCHOLC", "given_name": "Dwojra Zyslja", "year": "1876", "type": "B (Birth)", "akta": "50", "microfilm": "1199734"},
+        {"surname": "BIRENCHOLC", "given_name": "Boruch", "year": "1876", "type": "B", "akta": "22", "microfilm": "1199734"},
+        {"surname": "BIRENCHOLC", "given_name": "Moszek Szmul", "year": "1876", "type": "B", "akta": "51", "microfilm": "1199734"},
+        {"surname": "BIRENCHOLC", "given_name": "Josek Baruch", "year": "1873", "type": "B", "akta": "51", "microfilm": "1199734"},
+        {"surname": "BIRENCHOLC", "given_name": "Jankiel Majer", "year": "1872", "type": "B", "akta": "63", "microfilm": "1199734"},
+        {"surname": "BIRENCHOLC", "given_name": "Dwojra Zysla", "year": "1900", "type": "M (Marriage)", "akta": "12", "note": "same act as JAKUBOWICZ Abram; listed in Szczekociny records"},
+        {"surname": "JAKUBOWICZ", "given_name": "Abram", "year": "1900", "type": "M", "akta": "12", "note": "paired with BIRENCHOLC Dwojra Zysla"},
+        {"surname": "BIRENCHOLC", "given_name": "Dawid", "year": "1904", "type": "D (Death)", "akta": "16", "mother": "Hendla", "comments": "Father unknown"}
+      ],
+      "other_birencholc_births_returned": ["Chaim Berek 1884 B akt 16 micro 1659536", "Rajzlja Laja 1884 B akt 21 micro 1659536", "Abram Matys 1885 B akt 97", "Fajgla Rojza 1888 B akt 52", "Icyk Dawid 1888 B akt 53", "Abram Finkel 1889 B akt 102", "Luzer Mendel 1893 B akt 55", "Abram Chil 1893 B akt 58", "Rajzla Laia 1895 B akt 65", "Dawid Nusyn 1896 B akt 61", "Zlata 1899 B akt 31", "Bajla Brucha 1900 B akt 106", "Chaia 1901 B akt 37", "Cyna 1903 B akt 61", "Mincia 1905 B akt 58"],
+      "notes": "Birth 1876 act 50 matches Dora Zyslja Birencholc, b. 29 May 1876 Szczekociny, daughter of Yisrael Baruch per gravestone. The 1900 marriage act 12 matches Abraham Jakubowicz and Dora Birencholc 'married 1900'."
+    },
+    {
+      "query": "Surname JAKUBOWICZ AND Town starts KRASZEWICE (and fuzzy variants)",
+      "matching_records_reported": "NONE",
+      "notes": "Town-only search 'KRASZEWICE' returned 31 records (section fragments from Blaszki, Kalisz, Ozorkow etc.), none with surname Jakubowicz. No JRI-Poland index record found for Hannah Jakubowicz b. 1883 Kraszewice."
+    },
+    {
+      "query": "Surname JAKUBOWICZ AND Town starts NIEDOSPIELIN (phonetic and fuzzy)",
+      "matching_records_reported": "NONE",
+      "notes": "Town-only search 'NIEDOSPIELIN' returned 1 record: ROWINSZTEIN Aron, 1843, D, akt 83 (father Herszlik, mother Liba), microfilm 719104. No JRI-Poland index record found for Abraham Jakubowicz b. 1878 Niedośpielin."
+    },
+    {
+      "query": "Town starts SZCZEKOCINY only",
+      "matching_records_reported": 2812
+    },
+    {
+      "query": "Surname JAKUBOWICZ AND Town starts SZCZEKOCINY",
+      "matching_records_reported": 159,
+      "notes": "Includes spouses; the 1900 act 12 pair appears in the Birencholc search."
+    }
+  ]
+}

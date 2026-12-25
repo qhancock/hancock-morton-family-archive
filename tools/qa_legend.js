@@ -1,0 +1,2 @@
+﻿const { chromium } = require('playwright');
+(async()=>{const b=await chromium.launch({headless:true});const p=await b.newPage();await p.goto('file:///C:/Users/Quinn/HancockFamilyHistory/site/index.html');await p.waitForTimeout(1000);const h=await p.locator('.legend, #treeLegend, .tree-legend').first().evaluate(e=>e.outerHTML).catch(e=>'ERR '+e.message);console.log(h.slice(0,1600));await b.close();})();

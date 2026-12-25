@@ -1,0 +1,25 @@
+{
+  "captured": "2026-12-25",
+  "candidate_for_israel_goldstein": {
+    "record": "1263/1725922",
+    "collection": "1263 (Canada, Incoming Passenger Lists, 1865-1935)",
+    "name": "Israel Goldestein",
+    "birth_year": "abt 1872",
+    "arrival_date": "19 Dec 1920",
+    "final_destination_field": "Montreal",
+    "image_id": "CANIMM1913PLIST_2000908420-00336",
+    "assessment": "Possible/Probable arrival of father Israel Goldstein, unconfirmed (no image access; destination/age not verified). Age fits b. 1873; arrival precedes family's 13 Jun 1921 NY arrival."
+  },
+  "same_date_other_people": [
+    {"record": "1263/3141751", "collection": "1263", "name": "Israel Goldstein", "birth_year": "abt 1901", "arrival_date": "19 Dec 1920", "final_destination_field": "Montreal"},
+    {"record": "1588/264343", "collection": "1588 (Canada, Ocean Arrivals (Form 30A), 1919-1924)", "name": "Israel Goldstein", "birth_year": "abt 1901", "birth_place_field": "Redawine", "arrival_date": "19 Dec 1920", "port": "Saint John, New Brunswick", "departure_port": "Le Havre, France", "ship": "Victorian"},
+    {"record": "1588/264342", "collection": "1588", "name": "Israel Goldstein", "birth_year": "abt 1899", "birth_place_field": "Wawer", "arrival_date": "Nov 1920", "port": "Quebec", "departure_port": "Liverpool, England", "ship": "Megantic"}
+  ],
+  "negative_like_for_like": [
+    "Statue of Liberty / Ellis Island search first_name=Israel last_name=Goldstein arrival 1910-1919 (86 records reviewed via detail endpoint): no man born c.1873 from Poland/Czestochowa.",
+    "Statue of Liberty / Ellis Island search first_name=Israel last_name=Goldstein arrival 1919-1922 (38 records reviewed): no match.",
+    "Statue of Liberty / Ellis Island search first_name=Srul last_name=Goldstein arrival 1919-1925: no match.",
+    "Ancestry 1075 (U.S., Border Crossings from Canada to U.S., 1895-1960), 23 Israel Goldstein hits reviewed: no 1920-1921 Detroit/Canadian crossing for a man born c.1873.",
+    "Ancestry 1263 (Canada incoming passenger lists) and 1588 (Form 30A) queried for Israel Goldstein; candidate above is the only plausible fit."
+  ]
+}

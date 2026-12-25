@@ -1,0 +1,15 @@
+{
+  "captured": "2026-12-25",
+  "source": "Ancestry public search results API, collection 60872 (Michigan, U.S., Death Records, 1867-2025); indexes show Name, Birth Date, Death Date, Death Place, Parent(s)",
+  "records": [
+    {"record": "60872/3427306", "name": "Israel Goldstein", "birth_date": "10 Sep 1879", "death_date": "14 Sep 1943", "death_place": "Detroit, Wayne", "parents": "Moses Aaron, Sarah", "note": "Index birth year 1879 conflicts with gravestone (AGE 70 in 1943) and JRI-Poland birth record 1873; parents confirmed by gravestone Hebrew 'Yisrael bar Moshe Aharon'."},
+    {"record": "60872/990948", "name": "Anna Goldstein", "birth_date": "10 Jul 1883", "death_date": "19 May 1940", "death_place": "Detroit, Wayne", "parents": "David, Rose", "note": "Find a Grave memorial 233695706 links this record to Hannah Jacobs Goldstein; gravestone Hebrew reads 'Chana bat Mordechai David'."},
+    {"record": "60872/2647515", "name": "Herman Goldstein", "birth_date": "28 Mar 1910", "death_date": "13 Nov 1949", "death_place": "Detroit, Wayne", "parents": "Israel, Hannah"},
+    {"record": "60872/4385072", "name": "Jonas Goldstein", "birth_date": "27 Feb 1903", "death_date": "18 Sep 1970", "death_place": "Wayne", "parents": ""},
+    {"record": "60872/4457171", "name": "Goldie Morton", "birth_date": "9 Mar 1910", "death_date": "8 Jun 1971", "death_place": "Oakland", "parents": ""},
+    {"record": "60872/3176395", "name": "Abraham Jakubowitz", "birth_date": "15 Dec 1878", "death_date": "21 Aug 1948", "death_place": "Detroit, Wayne", "parents": "Morris, Rose", "note": "Find a Grave gives 15 Nov 1878 and 22 Aug 1948; gravestone Hebrew 'Avraham ben R' Mordechai David'."},
+    {"record": "60872/3864307", "name": "Dora Jakubowitz", "birth_date": "", "death_date": "12 Aug 1964", "death_place": "Wayne", "parents": ""},
+    {"record": "60872/6745579", "name": "Samuel Jacobs", "birth_date": "27 Nov 1902", "death_date": "2 Oct 1996", "death_place": "Oakland", "parents": ""},
+    {"record": "60872/8160839", "name": "Rose Mankoff", "birth_date": "", "death_date": "12 Aug 1954", "death_place": "Wayne", "parents": ""}
+  ]
+}

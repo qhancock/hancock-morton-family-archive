@@ -1,0 +1,41 @@
+{
+  "captured": "2026-12-25",
+  "source": "Yad Vashem Central Database of Shoah Victims' Names (collections.yadvashem.org/en/names/<id>); detail fields via public APIs GetClusterDetails and GetSingleFullDetails",
+  "searches": [
+    {"query": "last_name=Goldstein, place=Czestochowa (simple search)", "victim_clusters": 65, "detail_rows": 81, "result": "No victim names Israel Goldstein/Hannah as parents; no explicit link to known family."},
+    {"query": "last_name=Goldstein, place=Piotrkow Trybunalski", "victim_clusters": 57, "detail_rows": 62, "result": "Mostly undetailed census/persecuted-persons lists and Piotrków Yizkor lists; no explicit link."},
+    {"query": "last_name=Goldstein, father_first_name=Moshe, place_birth=Czestochowa", "results": 1, "result": "Sonia Goldstein b. 1931, father 'Moshe ; Aaron ; Aharon', mother Hela Steinhauer."},
+    {"query": "last_name=Goldstein, father_first_name=Aharon/Aaron, place_birth=Czestochowa", "results": 1, "result": "Same Sonia Goldstein (id 1947396)."},
+    {"query": "last_name=Goldstein, father_first_name=Moshe Aaron (compound, all places)", "results": 9, "result": "Częstochowa: Sonia Goldstein (1947396) and Maria Goldstein/Akhiram (16891087); others in Skalat, Parczew, Stoczek, Krasnosielc, Włocławek — no link to our family."},
+    {"query": "last_name=Jakubowicz, father=Mordechai David, mother=Rose", "results": 0},
+    {"query": "last_name=Birencholc, father=Yisrael Baruch", "results": 0},
+    {"query": "last_name=Goldstein, mother_first_name=Sarah/Sara, place_birth=Czestochowa", "results": 0},
+    {"query": "last_name=Goldstein, mother_first_name=Sarah, place_birth=Piotrkow Trybunalski", "results": 1, "result": "Rakhel Goldshtein b. 1889 (mother Khava, father Avraham) - not a match."},
+    {"query": "last_name=Jakubowicz, place=Czestochowa", "victim_clusters": 344, "detail_rows_collected": 81, "result": "First 3 pages only; no explicit link; no father 'Mordechai David' + mother 'Rose' family in the portion reviewed."},
+    {"query": "last_name=Jakubowicz, father=David, mother=Rose", "victim_clusters": 18, "result": "A Łódź family of David & Roza Jakubowicz (children Szyfra 1920 murdered, Tzipra, Fela, Lola Lea 1917, survivors Moshe Leib 1922 and Yisrael). Names match Hannah's parents but the family's place/ages do not fit; unlinked."},
+    {"query": "last_name=Jakubowicz, place=Kraszewice", "results": 0},
+    {"query": "last_name=Jakubowicz, place=Niedospielin", "results": 0},
+    {"query": "last_name=Jakubowicz, place=Szczekociny", "results": 1, "result": "Idel Yakubovich, murdered, List of murdered Jews from Yizkor books (id 6008384)."},
+    {"query": "last_name=Birencholc, place=Szczekociny", "results": 3, "result": "Gitel Birenholc/Birnholtz b. 1889 (father David, mother Malka, d. Auschwitz; id 445609), Fischel Birenholz b. 1919 (id 13245760), Abram Birenholc (id 9864999)."},
+    {"query": "last_name=Birencholc, father=Baruch", "results": 17, "result": "Częstochowa family of Baruch Birenholc & Mindl Nyberg/Neiberg: murdered sons David b. 1910 (id 9420519), Yaakov Moshe b. 1909 (ids 1357441, 8766873), Avraham David b. 1911 (ids 1343996, 8766874); survivors Chaim b. 1905 (10290874), Meniek b. 1915 (10290716), Josek b. 1927 (10283836), Dorcia b. 1926 (10290677), Joseph (16927289), Malka Manela (16007680)."},
+    {"query": "last_name=Birencholc, father=Israel / Yisrael", "results": "15 (5 + 10)", "result": "Barenholtz families in Warszawa, Tomaszow Mazowiecki, Deblin, Stanislawow, Ciechanowiec - not linked; none with father 'Yisrael Baruch' and Szczekociny origin."},
+    {"query": "submitter Israel Goldstein", "results": 21, "result": "No Pages of Testimony by our Israel Goldstein of Detroit; leading hit is Esther Goldstein (id 14016807), page submitted by her husband Israel Goldstein."},
+    {"query": "submitter Abraham/Dora Jakubowitz; Hannah Goldstein", "results": "no positive match to our Detroit family"}
+  ],
+  "unlinked_victim_candidates": [
+    {"name": "Sonia Goldstein", "birth": "1931, Częstochowa", "fate": "murdered, Treblinka", "father": "Moshe Aaron/Aharon Goldstein", "mother": "Hela Steinhauer", "submitter": "Maria Goldshtein, sister", "record": "1947396", "why_interesting": "Father's name Moshe Aaron is identical to Israel Goldstein's father (gravestone 'Yisrael bar Moshe Aharon'). No record links this family to Israel."},
+    {"name": "Aaron Goldstein", "birth": "1900, Poland", "residence": "Częstochowa", "fate": "murdered, Treblinka", "father": "", "mother": "Kreindla Liba", "submitter": "Maria Akhiram Goldshtein, daughter", "record": "1898007", "why_interesting": "Possible identifications with Sonia's father Moshe Aaron Goldstein or with a cousin; speculative."},
+    {"name": "Haja/Hela Dvora Goldstein", "birth": "1902, Poland", "residence": "Częstochowa", "fate": "murdered, Treblinka", "father": "Wolf", "mother": "Fela", "record": "1897156", "why_interesting": "Submitted by daughter Lonia Akhiram Goldshtein; same Częstochowa cluster, no link."},
+    {"name": "Maria Goldshtein/Akhiram", "birth": "Częstochowa", "fate": "alive postwar", "father": "Aaron/Moshe Aaron", "mother": "Hela Steinhauer", "record": "16891087 (items 16419433, 16436608)"},
+    {"name": "Berl Goldstein", "birth": "12 Feb 1901, Piotrków", "residence": "Częstochowa", "fate": "murdered", "father": "Kopel", "mother": "Ester", "submitter": "Aleksander Goldshtein, brother", "record": "1349865"},
+    {"name": "Aba Goldstein", "birth": "Częstochowa", "fate": "murdered", "father": "Berl", "mother": "Chana", "record": "8939029"},
+    {"name": "Karol/Kopel Goldstein", "birth": "Częstochowa", "fate": "murdered", "father": "Berl", "mother": "Khana Serebrenik", "records": "8457722, 8939028"},
+    {"name": "Chana Goldstein", "birth": "1908, Częstochowa", "fate": "murdered", "submitter": "Aleksander Goldshtein, brother-in-law", "record": "917451"},
+    {"name": "David Bierenholc/Biernholc", "birth": "1910, Częstochowa", "fate": "murdered", "father": "Baruch", "mother": "Mindl Nyberg/Neiberg", "submitter": "Joseph Birenholtz, brother", "record": "9420519", "why_interesting": "Surname Birenholc (Dora Zyslja's surname), father Baruch = Dora's father's second name. JRI shows a Boruch Birencholc born 1876 Szczekociny (act 22) alongside Dora Zyslja (act 50). The relationship Baruch of Częstochowa = Dora's brother is plausible but not documented."},
+    {"name": "Yaakov/Moshe Birenholz/Birnholtz", "birth": "1909, Częstochowa", "fate": "murdered, Treblinka", "father": "Barukh", "mother": "Mindl", "submitter": "Malka Manela, sister", "records": "1357441, 8766873"},
+    {"name": "Avraham/David Birenholz/Birnholtz", "birth": "1911, Częstochowa", "fate": "murdered (Kielce)", "father": "Barukh", "mother": "Mindl", "submitter": "Malka Manela, sister", "records": "1343996, 8766874"},
+    {"name": "Gitel Birenholc/Birnholtz", "birth": "1889, Szczekocin", "residence": "Czeladź", "fate": "murdered, Auschwitz", "father": "David", "mother": "Malka", "submitter": "Tamar Zarski, daughter", "record": "445609", "why_interesting": "Same rare surname and town as Dora, but father is David/Malka not Yisrael Baruch."},
+    {"name": "Fischel Birenholz", "birth": "5 Aug 1919, Szczekociny", "fate": "camp inmate", "record": "13245760"},
+    {"name": "Idel Yakubovich", "birth": "", "residence": "Szczekocin", "fate": "murdered", "source": "List of murdered Jews from Yizkor books", "record": "6008384"}
+  ]
+}

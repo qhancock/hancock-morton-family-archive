@@ -1,0 +1,422 @@
+{
+  "metadata": {
+    "title": "Hancock–Lipscombe expansion: Sidney A. Hancock and Violet M. Lipscombe",
+    "researchDate": "2026-12-24",
+    "scope": "Parents and origins of Sidney A. Hancock and Violet M. Lipscombe, their marriage, and the link to Robert S. Hancock",
+    "status": "Deadline-bounded pass; certificates inspected, census and English indexes not reached",
+    "documentaryLimit": "Sidney A. Hancock's parents are named on his death certificate as John Hancock and Clarabell Ahnsefeldt. Violet M. Hancock's parents are named on her death certificate as Charles Lipscombe and Sarah Ann Burgess. No parentage, marriage, or origin for those four parents was independently proved in this pass.",
+    "confidenceScale": {
+      "high": "Directly inspected primary record explicitly states the fact.",
+      "medium": "Inference from converging records or a clear but uncited derivative source.",
+      "low": "Family report, unverified derivative tree/snippet, or weakly supported identification; lead only."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "primary death certificate (image inspected)",
+      "title": "Certificate of Death: Sidney A. Hancock, 1974",
+      "url": "https://digitalarchives.wa.gov/Record/View/6DC8C64D6613650EF3CF947C03A73EDC",
+      "localPath": "C:\\Users\\Quinn\\HancockFamilyHistory\\site\\assets\\docs\\sidney_a_hancock_death_certificate_1974.png",
+      "accessed": "2026-12-24",
+      "quotation": "Sidney A. Hancock; born 5/19/1899; birthplace Montana; died June 6 1974 at University Hospital, Seattle, King County; father John Hancock; mother Clarabell Ahnsefeldt; widowed; Ret. Painter Cont.; SS 539-14-7279; residence 107 NW 83rd St, Seattle; informant R. S. Hancock, 616 NW 81st St, Seattle; cremation 6/10/1974 Washelli Crematory.",
+      "notes": "State file 12880; local file 4331. Parents' names are informant-supplied death-certificate data."
+    },
+    {
+      "id": "S2",
+      "type": "primary marriage certificate (image inspected)",
+      "title": "King County Marriage Certificate: Sidney A. Hancock and Violet M. Lipscombe, 1926",
+      "url": "https://digitalarchives.wa.gov/Record/View/30AB51A708999E883E6046FFEC541991",
+      "localPath": "C:\\Users\\Quinn\\HancockFamilyHistory\\research\\hancock2\\evidence\\sidney_violet_marriage_certificate_1926.pdf",
+      "accessed": "2026-12-24",
+      "recordNumber": "kingcoarchmcvol11_811",
+      "quotation": "Marriage certificate no. 96226: license dated 2 June 1926; Sidney A. Hancock of King County and Violet M. Lipscombe of King County joined in wedlock 6 June 1926 at the Home of the bride, 9642 - 18 S.W. Seattle, by a Minister of the M.E. Church; witnesses George O. Eger and Winifred S. Lipscombe; officiant William C. Bowman; filed June 7 1926.",
+      "notes": "Certificate form has no fields for ages, birthplaces, occupations, or parents. Archive index gives marriage date 6-6-1926 and the same names."
+    },
+    {
+      "id": "S3",
+      "type": "primary death certificate (image inspected)",
+      "title": "Certificate of Death: Violet May Hancock, 1968",
+      "url": "https://digitalarchives.wa.gov/Record/View/1C602F45DBF8F35CF9A25EB05A130967",
+      "localPath": "C:\\Users\\Quinn\\HancockFamilyHistory\\site\\assets\\docs\\violet_m_hancock_death_certificate_1968.png",
+      "accessed": "2026-12-24",
+      "quotation": "Violet May Hancock; born 9/11/1898; birthplace England; died August 4 1968 at Northgate Hospital, Seattle, King County; father Charles Lipscombe; mother Sarah Ann Burgess; married; surviving spouse Sidney Hancock; usual occupation At Home; SS 539-11-7279; residence 107 N.W. 83rd, Seattle; informant Mr. Sidney Hancock, 107 N.W. 83rd; cremation 8/8/1968 Washelli Crematory.",
+      "notes": "Local file 6163. Parents' names are informant-supplied death-certificate data; no English locality is stated."
+    },
+    {
+      "id": "S4",
+      "type": "primary archive index and marriage certificate from prior verified research",
+      "title": "King County Marriage Records: Robert S. Hancock and Marta Justus, 1956",
+      "url": "https://digitalarchives.wa.gov/Record/View/475CD6BCBFB2476D803DACCE36875534",
+      "accessed": "2026-12-24",
+      "recordNumber": "kingcoarchmc214502",
+      "quotation": "Robert S. Hancock, birthplace Seattle, Wash., age 22; Marta Justus, birthplace Oradea, Romania, age 19; joined in lawful wedlock 31 August 1956; filed 4 September 1956.",
+      "notes": "Used here only for Robert's approximate birth window (1 Sep 1933 through 31 Aug 1934) and 1956 marriage. Not re-inspected during this deadline pass."
+    },
+    {
+      "id": "S5",
+      "type": "archive index name searches (negative / non-matching)",
+      "title": "Washington State Archives Digital Archives death and marriage index searches",
+      "url": "https://digitalarchives.wa.gov/Search",
+      "accessed": "2026-12-24",
+      "quotation": "Death index for Hancock / Clara returned Hancock Clara H 1984 Pierce, Hancock Clara H 1984 Pierce Statewide, and Hancock Clara Crawford 1947 Spokane; Hancock / Clarabell returned none. Marriage index Groom Hancock / Bride Clara returned unrelated 1908 and 1945 rows; Bride Ahnsefeldt returned none.",
+      "notes": "Index-name searches only. The 1947 and 1984 Clara records are not identified as the subject and are not merged. Absence from this index search is not proof of absence."
+    },
+    {
+      "id": "S6",
+      "type": "unverified derivative search snippet",
+      "title": "MyHeritage name page snippet: Violet Lipscombe",
+      "url": "https://www.myheritage.com/names/violet_lipscombe",
+      "accessed": "2026-12-24",
+      "quotation": "Violet M Hancock (born Lipscombe) was born on monthday 1898, in birth place. Violet married Sidney Archibald Hancock on monthday 1926, at age 27 in marriage place, Washington. Sidney was born on monthday 1899, in birth place. They had 3 children: John Hancock and 2 other children.",
+      "notes": "Captured only from a web-search result snippet. The target page did not render and the underlying tree/records were not inspected. Lead only."
+    },
+    {
+      "id": "S7",
+      "type": "failed public search access",
+      "title": "FamilySearch Ancestor Search attempt for Sidney Hancock, 1899, Montana",
+      "url": "https://ancestors.familysearch.org/en/search",
+      "accessed": "2026-12-24",
+      "quotation": "Public search endpoint returned HTTP 429; page displayed 'Something Went Wrong.'",
+      "notes": "No results were reviewed. Rate-limit/access failure, not a negative finding."
+    }
+  ],
+  "people": [
+    {
+      "id": "P1",
+      "names": ["Sidney A. Hancock"],
+      "birth": {
+        "date": "1899-05-19",
+        "place": "Montana",
+        "confidence": "high",
+        "sourceIds": ["S1"]
+      },
+      "death": {
+        "date": "1974-06-06",
+        "place": "University Hospital, Seattle, King County, Washington",
+        "confidence": "high",
+        "sourceIds": ["S1"]
+      },
+      "occupation": {
+        "value": "Retired painter (construction)",
+        "confidence": "high",
+        "sourceIds": ["S1"]
+      },
+      "residence": "107 NW 83rd St, Seattle, Washington",
+      "notes": "Widowed at death. SS 539-14-7279. Cremated 10 June 1974 at Washelli Crematory. Death certificate gives middle initial A. only; middle name Archibald is an unverified derivative-snippet lead.",
+      "sourceIds": ["S1"]
+    },
+    {
+      "id": "P2",
+      "names": ["Violet M. Lipscombe", "Violet May Hancock"],
+      "birth": {
+        "date": "1898-09-11",
+        "place": "England",
+        "confidence": "high",
+        "sourceIds": ["S3"],
+        "notes": "No county, town, or parish is stated on the death certificate; no birth registration was inspected."
+      },
+      "death": {
+        "date": "1968-08-04",
+        "place": "Northgate Hospital, Seattle, King County, Washington",
+        "confidence": "high",
+        "sourceIds": ["S3"]
+      },
+      "occupation": {
+        "value": "At home",
+        "confidence": "high",
+        "sourceIds": ["S3"]
+      },
+      "residence": "107 N.W. 83rd, Seattle, Washington",
+      "notes": "Married at death; husband Sidney Hancock was informant. SS 539-11-7279. Cremated 8 August 1968 at Washelli Crematory. Witness Winifred S. Lipscombe at the 1926 marriage may be a relative, but the relationship is not stated.",
+      "sourceIds": ["S2", "S3"]
+    },
+    {
+      "id": "P3",
+      "names": ["John Hancock"],
+      "birth": null,
+      "death": null,
+      "notes": "Named on Sidney A. Hancock's death certificate as father. No date, place, occupation, parents, origin, marriage record, or other child was independently documented in this pass.",
+      "sourceIds": ["S1"]
+    },
+    {
+      "id": "P4",
+      "names": ["Clarabell Ahnsefeldt", "Clara Hancock (possible short form)"],
+      "birth": null,
+      "death": null,
+      "notes": "Named on Sidney A. Hancock's death certificate as mother. Surname spelling is from the certificate and may be phonetic or variant (e.g., Ahnfeldt, Ahnefeldt, Ahnsfeldt). No parents, origin, marriage, or other child was independently documented.",
+      "sourceIds": ["S1"]
+    },
+    {
+      "id": "P5",
+      "names": ["Charles Lipscombe"],
+      "birth": null,
+      "death": null,
+      "notes": "Named on Violet May Hancock's death certificate as father. No date, place, parents, origin, marriage, or other child was independently documented beyond the reported parentage of Violet.",
+      "sourceIds": ["S3"]
+    },
+    {
+      "id": "P6",
+      "names": ["Sarah Ann Burgess"],
+      "birth": null,
+      "death": null,
+      "notes": "Named on Violet May Hancock's death certificate as mother. No date, place, parents, origin, marriage, or other child was independently documented beyond the reported parentage of Violet.",
+      "sourceIds": ["S3"]
+    },
+    {
+      "id": "P7",
+      "names": ["Robert S. Hancock", "Robert Sidney Hancock (family-reported expansion)"],
+      "birth": {
+        "date": null,
+        "place": "Seattle, Washington",
+        "confidence": "high",
+        "sourceIds": ["S4"],
+        "notes": "Age 22 on 31 August 1956 yields an inferred birth interval of 1 September 1933 through 31 August 1934 if the recorded age is accurate. Direct birth record not obtained."
+      },
+      "death": null,
+      "notes": "Married Marta Justus on 31 August 1956 in King County. Informant 'R. S. Hancock' at 616 NW 81st St on Sidney's 1974 death certificate strongly supports his place in the family, but no direct birth record naming Sidney and Violet as parents was seen.",
+      "sourceIds": ["S1", "S4"]
+    },
+    {
+      "id": "P8",
+      "names": ["Winifred S. Lipscombe"],
+      "birth": null,
+      "death": null,
+      "notes": "Witness at the 1926 marriage of Sidney A. Hancock and Violet M. Lipscombe. Possible sister or relative of Violet, but relationship not stated in the record.",
+      "sourceIds": ["S2"]
+    },
+    {
+      "id": "P9",
+      "names": ["Marta Justus", "Marta Justus Hancock"],
+      "birth": {
+        "date": "1937-07-05",
+        "place": "Oradea, Romania",
+        "confidence": "high",
+        "sourceIds": ["S4"]
+      },
+      "death": null,
+      "notes": "Included only as Robert S. Hancock's spouse; marriage 31 August 1956, King County.",
+      "sourceIds": ["S4"]
+    },
+    {
+      "id": "P10",
+      "names": ["Unnamed possible children of Sidney A. Hancock and Violet M. Lipscombe", "possibly John Hancock"],
+      "birth": null,
+      "death": null,
+      "notes": "A MyHeritage search-result snippet says the couple had three children including John Hancock and two others. Very low confidence, unverified. No names besides the possible 'John' or any vital details are established.",
+      "sourceIds": ["S6"]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R1",
+      "person1": "P3",
+      "person2": "P1",
+      "type": "father",
+      "confidence": "high",
+      "sourceIds": ["S1"],
+      "notes": "Reported on Sidney's death certificate by informant R. S. Hancock. Proves the certificate's report; John's own identity and origins are not independently documented."
+    },
+    {
+      "id": "R2",
+      "person1": "P4",
+      "person2": "P1",
+      "type": "mother",
+      "confidence": "high",
+      "sourceIds": ["S1"],
+      "notes": "Reported on Sidney's death certificate. Surname spelling uncertain beyond the certificate's 'Ahnsefeldt.'"
+    },
+    {
+      "id": "R3",
+      "person1": "P5",
+      "person2": "P2",
+      "type": "father",
+      "confidence": "high",
+      "sourceIds": ["S3"],
+      "notes": "Reported on Violet's death certificate by her husband Sidney Hancock. Charles's own origins and parents are not independently documented."
+    },
+    {
+      "id": "R4",
+      "person1": "P6",
+      "person2": "P2",
+      "type": "mother",
+      "confidence": "high",
+      "sourceIds": ["S3"],
+      "notes": "Reported on Violet's death certificate. Sarah Ann's own origins and parents are not independently documented."
+    },
+    {
+      "id": "R5",
+      "person1": "P1",
+      "person2": "P2",
+      "type": "spouse",
+      "eventDate": "1926-06-06",
+      "place": "Home of the bride, 9642 - 18 S.W., Seattle, King County, Washington",
+      "confidence": "high",
+      "sourceIds": ["S2"]
+    },
+    {
+      "id": "R6",
+      "person1": "P1",
+      "person2": "P7",
+      "type": "father",
+      "confidence": "medium",
+      "status": "strong convergence and family identification; direct birth record not yet obtained",
+      "sourceIds": ["S1", "S4"],
+      "notes": "Sidney's death-certificate informant was R. S. Hancock at 616 NW 81st St. The 1956 marriage record supplies a Seattle-born Robert S. Hancock of the right generation. No inspected record explicitly says Robert was Sidney's son."
+    },
+    {
+      "id": "R7",
+      "person1": "P2",
+      "person2": "P7",
+      "type": "mother",
+      "confidence": "medium",
+      "status": "strong convergence and family identification; direct birth record not yet obtained",
+      "sourceIds": ["S2", "S3", "S4"],
+      "notes": "Violet was Sidney's wife from 1926 and the couple lived in Seattle. No inspected record explicitly names Violet as Robert's mother."
+    },
+    {
+      "id": "R8",
+      "person1": "P8",
+      "person2": "P2",
+      "type": "possible sister or relative (witness only)",
+      "confidence": "low",
+      "sourceIds": ["S2"],
+      "notes": "Winifred S. Lipscombe witnessed Violet's marriage. Surname and role suggest a relative; the certificate does not state a relationship."
+    },
+    {
+      "id": "R9",
+      "person1": "P7",
+      "person2": "P9",
+      "type": "spouse",
+      "eventDate": "1956-08-31",
+      "place": "King County, Washington",
+      "confidence": "high",
+      "sourceIds": ["S4"]
+    }
+  ],
+  "events": [
+    {
+      "id": "E1",
+      "personId": "P1",
+      "type": "birth",
+      "date": "1899-05-19",
+      "place": "Montana",
+      "confidence": "high",
+      "sourceIds": ["S1"]
+    },
+    {
+      "id": "E2",
+      "personId": "P2",
+      "type": "birth",
+      "date": "1898-09-11",
+      "place": "England",
+      "confidence": "high",
+      "sourceIds": ["S3"],
+      "notes": "Country only; no county, town, or parish given."
+    },
+    {
+      "id": "E3",
+      "personId": "P1",
+      "type": "marriage",
+      "date": "1926-06-06",
+      "place": "Home of the bride, 9642 - 18 S.W., Seattle, King County, Washington",
+      "confidence": "high",
+      "sourceIds": ["S2"],
+      "spouses": ["P1", "P2"]
+    },
+    {
+      "id": "E4",
+      "personId": "P2",
+      "type": "death",
+      "date": "1968-08-04",
+      "place": "Northgate Hospital, Seattle, King County, Washington",
+      "confidence": "high",
+      "sourceIds": ["S3"]
+    },
+    {
+      "id": "E5",
+      "personId": "P1",
+      "type": "death",
+      "date": "1974-06-06",
+      "place": "University Hospital, Seattle, King County, Washington",
+      "confidence": "high",
+      "sourceIds": ["S1"]
+    },
+    {
+      "id": "E6",
+      "personId": "P7",
+      "type": "marriage",
+      "date": "1956-08-31",
+      "place": "King County, Washington",
+      "confidence": "high",
+      "sourceIds": ["S4"],
+      "spouses": ["P7", "P9"]
+    }
+  ],
+  "derivativeLeads": [
+    {
+      "id": "L1",
+      "claim": "Sidney Hancock's middle name may have been Archibald; he and Violet may have had three children including a John Hancock.",
+      "confidence": "low",
+      "sourceIds": ["S6"],
+      "requiredVerification": "Inspect the underlying MyHeritage tree/record or find an independent birth, marriage, Social Security, burial, or obituary record naming Sidney Archibald Hancock and the children."
+    },
+    {
+      "id": "L2",
+      "claim": "Winifred S. Lipscombe was a sister or close relative of Violet M. Lipscombe.",
+      "confidence": "low",
+      "sourceIds": ["S2"],
+      "requiredVerification": "Check Violet's English birth registration and 1901 census household for a Winifred S. Lipscombe with the same parents."
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "Q1",
+      "question": "Who were John Hancock and Clarabell Ahnsefeldt; where and when were they born, married, and buried, and who were their parents?",
+      "status": "open",
+      "nextSources": ["1900 U.S. census, Montana (Sidney age 1 with parents)", "Montana marriage records c. 1890-1899", "Montana death/burial indexes", "Washington death index if they later moved"]
+    },
+    {
+      "id": "Q2",
+      "question": "Did Sidney A. Hancock have siblings, and did he use the middle name Archibald?",
+      "status": "open",
+      "nextSources": ["1900-1940 census households", "King County births and obituaries", "SSDI and cemetery records", "underlying MyHeritage record"]
+    },
+    {
+      "id": "Q3",
+      "question": "Who were Charles Lipscombe and Sarah Ann Burgess; where in England did they live, when did they marry, and who were their parents?",
+      "status": "open",
+      "nextSources": ["FreeBMD/GRO birth index Sep quarter 1898 for Violet May Lipscombe", "1901 England census", "FreeBMD marriage index for Charles Lipscombe and Sarah Ann Burgess", "probate and parish records"]
+    },
+    {
+      "id": "Q4",
+      "question": "When did Violet (and Winifred) emigrate to the United States or Canada, and did they travel together?",
+      "status": "open",
+      "nextSources": ["Passenger arrival lists", "U.S. naturalization records", "1920 census", "Seattle city directories 1920-1926"]
+    },
+    {
+      "id": "Q5",
+      "question": "Is Robert S. Hancock's parentage by Sidney and Violet directly documented, and were there siblings?",
+      "status": "open",
+      "nextSources": ["King County birth records 1933-1934", "1930 and 1940 census", "1950 census household", "Seattle school/city directory entries", "Sidney's obituary and estate"]
+    }
+  ],
+  "negativeSearches": [
+    {
+      "query": "Washington Digital Archives Death Index: Hancock, Clara; Hancock, Clarabell",
+      "result": "No matching subject. Returned Clara H Hancock (1984, Pierce, two entries) and Clara Crawford Hancock (1947, Spokane), plus no rows for Clarabell. Non-matches not merged."
+    },
+    {
+      "query": "Washington Digital Archives Marriage Index: Groom Hancock / Bride Clara; Bride Ahnsefeldt",
+      "result": "Only unrelated 1908 and 1945 rows for Hancock/Clara; no rows for Ahnsefeldt. Inconclusive because marriage likely outside Washington and spelling varies."
+    },
+    {
+      "query": "FamilySearch Ancestor Search: Sidney Hancock, born 1899, Montana",
+      "result": "Access failure: HTTP 429 rate limit; page displayed 'Something Went Wrong.' No results reviewed."
+    },
+    {
+      "query": "Web search exact queries for Ahnsefeldt, Clarabell Hancock Montana, Sidney Hancock 1899, Violet Lipscombe",
+      "result": "No useful exact-match record; one MyHeritage snippet captured as low-confidence lead S6. Brave Search later required bot verification and was not pursued. Not proof of absence."
+    }
+  ]
+}

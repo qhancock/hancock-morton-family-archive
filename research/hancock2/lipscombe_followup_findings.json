@@ -1,0 +1,2061 @@
+{
+  "metadata": {
+    "title": "Lipscombe–Burgess follow-up: Violet May Lipscombe's English parentage and family",
+    "researchDate": "2026-12-25",
+    "scope": "Birth registration, 1901 and 1911 England census, parents' marriage, earlier generations and emigration of Violet May Lipscombe (1898–1968), daughter of Charles Lipscombe and Sarah Ann Burgess",
+    "status": "Major English and U.S. links established through index records and primary Washington certificates; 1901 census image/address, GRO mother's-maiden-name index entries, and 1881 census not obtained.",
+    "confidenceScale": {
+      "high": "Directly inspected primary record explicitly states the fact, or multiple independent records converge with identifying details (names, dates, places, relatives).",
+      "medium": "Strong convergence or clear index evidence, but an original image, a full name, or one link is not directly inspected.",
+      "low": "Lead, unverified derivative source, or unmerged candidate."
+    },
+    "summary": [
+      "Violet May Lipscombe's birth was registered in the December quarter of 1898 in Mile End district, volume 1C, page 506; her death certificate gives 11 September 1898, so this is a late registration.",
+      "The 1901 census household in Mile End Old Town was Charles Lipscombe (b. abt 1870 London), Sarah (b. abt 1871 Bristol), Florence (b. abt 1892 London), Winifred (b. abt 1896 London) and Violet (b. abt 1899 London); a derivative index gives Charles's occupation as Sewing Machine Mechanic.",
+      "Charles Bromes Lipscomb and Sarah Ann Burgess married 28 September 1890 at St Thomas, Bethnal Green; FreeBMD indexes the groom as Lipscoomb, Charles Bromes (Bethnal Green 1C 569).",
+      "Charles Bromes Lipscombe was born 30 August 1869 in London, son of Frederick George Lipscomb and Mary Ann Wild Law; he died 2 March 1953 in Seattle.",
+      "Sarah Ann Burgess was born 22 August 1870 in Bristol, daughter of William Burgess (recorded as William Henry on her marriage) and Edith Short; she died 22 August 1945 in Seattle. The middle name Dawe vs Henry is unresolved.",
+      "Charles, Sarah, Florence, Winifred and Violet Lipscombe arrived together at Portland, Maine on the Kensington from Liverpool on 10 April 1907; all five are in Seattle in 1910; Charles, Sarah, Winifred and Violet returned from England via Quebec on 17 November 1910.",
+      "Winifred Geraldine Lipscombe married Leo Fix on 25 July 1926 in King County with Charles and Sarah Anne Lipscombe as witnesses; Florence Lipscombe married S. E. Bacon on 17 February 1917 in Kitsap County."
+    ]
+  },
+  "sources": [
+    {
+      "id": "L1",
+      "type": "GRO civil registration birth index (FreeBMD transcription and search)",
+      "title": "Birth index entry: Violet May Lipscombe, December quarter 1898, Mile End, 1C 506",
+      "repository": "FreeBMD / General Register Office",
+      "url": "https://www.freebmd.org.uk/cgi/search.pl",
+      "accessed": "2026-12-25",
+      "quotation": "Births Dec 1898: LIPSCOMBE, Violet May, Mile End, 1C, 506. Search for Sep quarter 1898 only returned no matches; broadened 1897–1899 also returned Violet Edith M Lipscombe, Dec 1897, W. Ham, 4A, 363.",
+      "notes": "No stable per-record URL. The GRO online index mother's-maiden-name field was not accessible without login."
+    },
+    {
+      "id": "L2",
+      "type": "GRO civil registration birth index (FreeBMD search and GRO page scan inspected)",
+      "title": "Birth index entry: Charles Lipscomb, December quarter 1869, Holborn, 1B 733",
+      "repository": "FreeBMD / General Register Office",
+      "url": "https://www.freebmd.org.uk/cgi/information.pl?scan=1&r=45995940:5113",
+      "accessed": "2026-12-25",
+      "quotation": "Births Dec 1869: LIPSCOMB, Charles, Holborn, 1B, 733. GRO scan page 280 (file ANC-01/1869B4-L-0280.jpg) shows LIPSCOMB, Charles ... Holborn ... 1b ... 733; no middle name in the index.",
+      "recordIds": [
+        "FreeBMD r=45995940:5113"
+      ],
+      "imageIds": [
+        "ANC-01/1869B4-L-0280.jpg"
+      ],
+      "artifacts": [
+        "research/hancock2/evidence/freebmd_birth_1869_lipscomb_scan.png",
+        "research/hancock2/evidence/freebmd_birth_1869_lipscomb_crop.png"
+      ],
+      "notes": "Two FreeBMD keyings (johnw, marsdavs)."
+    },
+    {
+      "id": "L3",
+      "type": "GRO civil registration birth index (FreeBMD transcription and search)",
+      "title": "Birth index entries: Florence Maud Lipscombe (1891) and Winifred Geraldine Lipscombe (1895)",
+      "repository": "FreeBMD / General Register Office",
+      "url": "https://www.freebmd.org.uk/cgi/search.pl",
+      "accessed": "2026-12-25",
+      "quotation": "Births Sep 1891: Lipscombe, Florence Maud, Poplar, 1C, 565. Births Dec 1895: Lipscombe, Winifred Geraldine, Mile End, 1C, 457. Births Jun 1898: Lipscombe, Percy, Mile End, 1C, 503 (not in the 1901 household; excluded).",
+      "notes": "No stable per-record URL."
+    },
+    {
+      "id": "L4",
+      "type": "GRO civil registration birth index (FreeBMD transcription and search)",
+      "title": "Birth index entry: Sarah Ann S Burgess, September quarter 1870, Clifton, 6A 103",
+      "repository": "FreeBMD / General Register Office",
+      "url": "https://www.freebmd.org.uk/cgi/search.pl",
+      "accessed": "2026-12-25",
+      "quotation": "Births Sep 1870: BURGESS, Sarah Ann S, Clifton, 6A, 103.",
+      "notes": "Only Bristol-area candidate in a Sarah Ann Burgess birth search for 1868–1872."
+    },
+    {
+      "id": "L5",
+      "type": "GRO civil registration marriage index (FreeBMD transcription, page search and GRO page scan inspected)",
+      "title": "Marriage index entries: Charles Bromes Lipscoomb and Sarah Ann Burgess, September quarter 1890, Bethnal Green, 1C 569",
+      "repository": "FreeBMD / General Register Office",
+      "url": "https://www.freebmd.org.uk/cgi/information.pl?scan=1&r=84810317:6779",
+      "accessed": "2026-12-25",
+      "quotation": "Marriages Sep 1890, Bethnal Green, 1C 569: Burgess, Sarah Ann; Cordery, Elizabeth Diana; Eastaugh, Henry; Kaiser, Dionysius Theodor; Lipscoomb, Charles Bromes; Pike, Jane. GRO scan page 170 (ANC-03/1890M3-L-0170.jpg) also carries Lipscomb, Charles, Holborn, 1B 1175.",
+      "recordIds": [
+        "FreeBMD r=84810317:6779"
+      ],
+      "imageIds": [
+        "ANC-03/1890M3-L-0170.jpg"
+      ],
+      "artifacts": [
+        "research/hancock2/evidence/freebmd_marriage_1890_lipscoomb_scan.png",
+        "research/hancock2/evidence/freebmd_marriage_1890_lipscoomb_crop.png"
+      ],
+      "notes": "Groom indexed three times as Lipscoomb, Charles Bromes (Bobby45; MrsToad as LIPSCOOMB; walj)."
+    },
+    {
+      "id": "L6",
+      "type": "Church of England marriage index (Ancestry index only; image paywalled)",
+      "title": "London, England, Church of England Marriages and Banns, 1754-1941: Charles Bromes Lipscomb and Sarah Ann Burgess, 28 September 1890, Saint Thomas, Bethnal Green",
+      "repository": "Ancestry / The London Archives",
+      "url": "https://www.ancestry.com/search/collections/1623/records/2655637",
+      "accessed": "2026-12-25",
+      "quotation": "Charles Bromes Lipscomb — Birth Date abt 1869; Marriage or Banns Date 28 Sep 1890; Marriage or Banns Place Saint Thomas, Bethnal Green: Baroness Road; Relatives Frederick George, Sarah Ann; Record ID 2655637. Sarah Ann Burgess — Birth Date abt 1869; Marriage 28 Sep 1890; same place; Relatives William Henry, Charles Bromes; Record ID 5304041. Both Image ID 31280_196234-00251.",
+      "recordIds": [
+        "2655637",
+        "5304041"
+      ],
+      "imageIds": [
+        "31280_196234-00251"
+      ],
+      "notes": "Search URLs: https://www.ancestry.com/search/collections/1623/?name=Charles_Lipscomb&marriage=1890 and ...?name=Sarah_Ann_Burgess&marriage=1890. The register image, ages, occupations, addresses and fathers' occupations were not viewed."
+    },
+    {
+      "id": "L7",
+      "type": "Census index (Ancestry; census image paywalled)",
+      "title": "1901 England Census, Mile End Old Town, London: Charles, Sarah, Florence, Winifred and Violet Lipscombe",
+      "repository": "Ancestry / The National Archives (RG13)",
+      "url": "https://www.ancestry.com/search/collections/7814/records/2751573",
+      "accessed": "2026-12-25",
+      "quotation": "Charles Lipscombe, Head, birth abt 1870, London, England, spouse Sarah (record 2751573); Sarah Lipscombe, Wife, abt 1871, Bristol, Gloucestershire, England (2751574); Florence Lipscombe, Daughter, abt 1892, London (2751575); Winifred Lipscombe, Daughter, abt 1896, London (2751576); Violet Lipscombe, Daughter, abt 1899, London (2751577). All residence Mile End Old Town, London; all image LNDRG13_336_337-0472.",
+      "recordIds": [
+        "2751573",
+        "2751574",
+        "2751575",
+        "2751576",
+        "2751577"
+      ],
+      "imageIds": [
+        "LNDRG13_336_337-0472"
+      ],
+      "notes": "Keyword search on image ID returned 26 records including these five. No street address in the public index fields."
+    },
+    {
+      "id": "L8",
+      "type": "Derivative surname census transcription (third-party website)",
+      "title": "Jill's Family Ancestry: Lipscombe 1901 Census Index",
+      "repository": "jillsfamilyancestry.co.uk",
+      "url": "http://www.jillsfamilyancestry.co.uk/Lipscombe_Family/1901_Census_In.html",
+      "accessed": "2026-12-25",
+      "quotation": "CHARLES.........31.......London............Mile End Old Town,Lnd...Sewing Machine Mechanic; FLORENCE........9........London............Mile End Old Town,Lnd; VIOLET..........2........London............Mile End Old Town; WINIFRED........5........London............Mile End Old Town.",
+      "notes": "Page last modified 11 April 2007. Derivative transcription; occupation corroborated by Charles's 1953 death certificate."
+    },
+    {
+      "id": "L9",
+      "type": "Census index (Ancestry; census images paywalled)",
+      "title": "1891 England Census: Charles and Sarah Lipscomb in Bow; William and Edith Burgess in Stratford Le Bow",
+      "repository": "Ancestry / The National Archives (RG12)",
+      "url": "https://www.ancestry.com/search/collections/6598/records/10190407",
+      "accessed": "2026-12-25",
+      "quotation": "Charles Lipscomb, birth 1870, St Luke, London, Head, residence Bow, London, relatives Sarah A (record 10190407); Sarah A Lipscomb, birth 1871, Bristol, Gloucestershire, Wife, residence Bow, relatives Charles (record 10190408), both image LNDRG12_315_317-0461. William Burgess, birth 1848, Bristol, Head, Stratford Le Bow St Mary, relatives Edith, Robert (record 10148067); Edith Burgess, birth 1846, Bristol, Wife, same place, relatives William, Robert (record 10148068), both image LNDRG12_315_317-0146; same-image keyword results include Robert Burgess (1872, Bristol, son), Rubert Burgess (1873, Bristol, son), Blanche Burgess (1875, New Hinckley, Berkshire, daughter), Albert Burgess (1882, Ipswich, son), Percy Burgess (1883, Ipswich, son).",
+      "recordIds": [
+        "10190407",
+        "10190408",
+        "10148067",
+        "10148068"
+      ],
+      "imageIds": [
+        "LNDRG12_315_317-0461",
+        "LNDRG12_315_317-0146"
+      ],
+      "notes": "The two households are in the same census piece RG12/315."
+    },
+    {
+      "id": "L10",
+      "type": "Census index (Ancestry; census image paywalled)",
+      "title": "1871 England Census, St Luke, London: Frederick G and Mary Anne Lipscombe household",
+      "repository": "Ancestry / The National Archives (RG10)",
+      "url": "https://www.ancestry.com/search/collections/7619/records/11895697",
+      "accessed": "2026-12-25",
+      "quotation": "Frederick G Lipscombe, birth 1837, Shoreditch, Head, spouse Mary Anne (11895697); Mary Anne Lipscombe, birth 1836, Wolverhampton, Wife (11895698); Jane Ann Lipscombe, birth 1854, Wimbledon, Daughter (11895699); Frederick George Lipscombe, birth 1864, St Luke, Son (11895700); Ada May Lipscombe, birth 1866, St Luke, Daughter (11895701); Emma Olivia Lipscombe, birth 1868, St Luke, Daughter (11895702); Charles Lipscombe, birth 1870, St Luke, Son (11895703). All residence St Luke, London, image LNDRG10_405_409-0509.",
+      "recordIds": [
+        "11895697",
+        "11895698",
+        "11895699",
+        "11895700",
+        "11895701",
+        "11895702",
+        "11895703"
+      ],
+      "imageIds": [
+        "LNDRG10_405_409-0509"
+      ],
+      "notes": "Some birthplace values carry an index prefix 'Midlands'. Jane Ann's relationship to both parents deserves image verification."
+    },
+    {
+      "id": "L11",
+      "type": "Census indexes (Ancestry; census images paywalled)",
+      "title": "1851 and 1861 England Census entries for Frederick Lipscomb(e)",
+      "repository": "Ancestry / The National Archives (HO107, RG9)",
+      "url": "https://www.ancestry.com/search/collections/8860/records/186313",
+      "accessed": "2026-12-25",
+      "quotation": "1851: John Lipscomb, abt 1808, Norton, Middlesex, Head, wife Mary Ann (186311); Mary Ann Lipscomb, abt 1807, Spitalfields, Wife (186312); Frederick Lipscomb, abt 1838, Shoreditch, Son (186313); residence Shoreditch, Middlesex; image MDXHO107_1534_1535-0344. 1861: Frederick Lipscombe, birth 1837, Shoreditch, Lodger, with Mary Ann, Wimbledon, Surrey; record 6920917, image KENRG9_451_454-0785.",
+      "recordIds": [
+        "186311",
+        "186312",
+        "186313",
+        "6920917"
+      ],
+      "imageIds": [
+        "MDXHO107_1534_1535-0344",
+        "KENRG9_451_454-0785"
+      ],
+      "notes": "Confirms Frederick's parents John and Mary Ann and his Shoreditch birth."
+    },
+    {
+      "id": "L12",
+      "type": "Church of England marriage index and GRO index (Ancestry index only for parish record)",
+      "title": "Marriage of Frederick George Lipscomb and Mary Ann Wild Law, 28 October 1860, Saint Luke, Finsbury: Old Street",
+      "repository": "Ancestry / The London Archives; FreeBMD",
+      "url": "https://www.ancestry.com/search/collections/1623/records/4340754",
+      "accessed": "2026-12-25",
+      "quotation": "Frederick George Lipscomb, Marriage 28 Oct 1860, Saint Luke, Finsbury: Old Street, Relatives John, Mary Ann Wild, record 4340754. Mary Ann Wild Law, Marriage 28 Oct 1860, same church, Relatives Charles, Frederick George, record 7701431. Both image 31280_199137-00179. FreeBMD Marriages Dec 1860, St Luke, 1B 828: Able Anthony; Law Mary Ann Wilde; Lipscomb Frederick George; Powell Elizabeth.",
+      "recordIds": [
+        "4340754",
+        "7701431"
+      ],
+      "imageIds": [
+        "31280_199137-00179"
+      ],
+      "notes": "Fathers indexed as John (Lipscomb) and Charles (Law)."
+    },
+    {
+      "id": "L13",
+      "type": "GRO civil registration marriage index (FreeBMD transcription, page search and GRO page scan inspected)",
+      "title": "Marriage index entries: William Dawe Burgess and Edith Short, June quarter 1871, Clifton, 6A 326",
+      "repository": "FreeBMD / General Register Office",
+      "url": "https://www.freebmd.org.uk/cgi/information.pl?scan=1&r=48824544:0923",
+      "accessed": "2026-12-25",
+      "quotation": "Marriages Jun 1871, Clifton, 6A 326: Burgess, William Dawe; SHORT, Edith; Turner, Emma; Winstone, Daniel. GRO scan page 34 (file ANC-05/1871M2-B-0034.jpg) confirms Burgess, William Dawe ... Clifton 6a 326.",
+      "recordIds": [
+        "FreeBMD r=48824544:0923"
+      ],
+      "imageIds": [
+        "ANC-05/1871M2-B-0034.jpg"
+      ],
+      "artifacts": [
+        "research/hancock2/evidence/freebmd_marriage_1871_burgess_short_scan.png",
+        "research/hancock2/evidence/freebmd_marriage_1871_burgess_crop.png"
+      ],
+      "notes": "Married about ten months after Sarah Ann's birth; William Dawe vs William Henry discrepancy unresolved."
+    },
+    {
+      "id": "L14",
+      "type": "Census index (Ancestry; census image paywalled)",
+      "title": "1901 England Census, St Mary Stratford Bow, London: William and Edith Burgess",
+      "repository": "Ancestry / The National Archives (RG13)",
+      "url": "https://www.ancestry.com/search/collections/7814/records/15359286",
+      "accessed": "2026-12-25",
+      "quotation": "William Burgess, birth abt 1845, Bristol, Head, spouse Edith, residence St Mary Stratford Bow, London (record 15359286); Edith Burgess, birth abt 1844, Bristol, Wife, spouse William (record 15359287); image LNDRG13_338_340-0572.",
+      "recordIds": [
+        "15359286",
+        "15359287"
+      ],
+      "imageIds": [
+        "LNDRG13_338_340-0572"
+      ],
+      "notes": "No middle names in index."
+    },
+    {
+      "id": "L15",
+      "type": "Outward passenger list index (Ancestry; images paywalled)",
+      "title": "UK and Ireland, Outward Passenger Lists, 1890-1960: Lipscombe departures 1907 and 1910",
+      "repository": "Ancestry / Board of Trade BT27",
+      "url": "https://www.ancestry.com/search/collections/2997/records/48394055",
+      "accessed": "2026-12-25",
+      "quotation": "1907 image 40610_B000528-00065: Charles Lipscombe, birth abt 1870, departure 28 Mar 1907, England to Portland, Maine (record 48394055); Sarah Lipscombe, abt 1870 (48394056); Winifred Lipscombe, abt 1896 (48394058). 1910 image 40610_B000644-00522: Charles Lipscombe, abt 1869, departure 8 Nov 1910, England to Quebec (33919799); Sarah Ann Lipscombe, abt 1870 (33919800); Winifred Lipscombe, abt 1895 (33919801); Violet Lipscombe, abt 1899 (33919802).",
+      "recordIds": [
+        "48394055",
+        "48394056",
+        "48394058",
+        "33919799",
+        "33919800",
+        "33919801",
+        "33919802"
+      ],
+      "imageIds": [
+        "40610_B000528-00065",
+        "40610_B000644-00522"
+      ],
+      "notes": "Florence and Violet were not surfaced by name on the 1907 outward index, although both are on the 1907 arrival list."
+    },
+    {
+      "id": "L16",
+      "type": "Passenger arrival list index (Ancestry; image paywalled)",
+      "title": "U.S., Atlantic Ports Arriving and Departing Passenger and Crew Lists, 1820-1959: Portland, Maine arrival, 10 April 1907, ship Kensington",
+      "repository": "Ancestry / NARA T1151",
+      "url": "https://www.ancestry.com/search/collections/8758/records/4140291",
+      "accessed": "2026-12-25",
+      "quotation": "Arrival Date 10 Apr 1907; Port of Arrival Portland, Maine; Port of Departure Liverpool, England; Ship Kensington; image MEA1151_10-0531: Charles Lipscombe, abt 1870 (4140291); Sarah Lipscombe, abt 1870 (4140292); Florence Lipscombe, abt 1892 (4140293); Winifred Lipscombe, abt 1896 (4140294); Violet Lipscombe, abt 1899 (4140295).",
+      "recordIds": [
+        "4140291",
+        "4140292",
+        "4140293",
+        "4140294",
+        "4140295"
+      ],
+      "imageIds": [
+        "MEA1151_10-0531"
+      ],
+      "notes": "All five on same image; direct evidence that Violet and Winifred emigrated with parents and sister."
+    },
+    {
+      "id": "L17",
+      "type": "Canadian passenger arrival list index (Ancestry; image paywalled)",
+      "title": "Canada, Incoming Passenger Lists, 1865-1935: Quebec arrival, 17 November 1910, final destination Vancouver",
+      "repository": "Ancestry / Library and Archives Canada RG76",
+      "url": "https://www.ancestry.com/search/collections/1263/records/6182152",
+      "accessed": "2026-12-25",
+      "quotation": "Arrival Date 17 Nov 1910; Final Destination Vancouver; image IMCANQC1865_T4774-00011: Charles Lipscombe, abt 1869 (6182152); Sarah Lipscombe, abt 1870 (6182153); Winifred Lipscombe, abt 1895 (6182154); Violet Lipscombe, abt 1899 (6182155).",
+      "recordIds": [
+        "6182152",
+        "6182153",
+        "6182154",
+        "6182155"
+      ],
+      "imageIds": [
+        "IMCANQC1865_T4774-00011"
+      ],
+      "notes": "Found via name searches for Charles, Sarah and Winifred and keyword search on image ID for Violet."
+    },
+    {
+      "id": "L18",
+      "type": "U.S. census index (Ancestry; image paywalled)",
+      "title": "1910 United States Federal Census, Seattle Ward 2, King, Washington: Charles and Sarah Lipscombe household",
+      "repository": "Ancestry / NARA",
+      "url": "https://www.ancestry.com/search/collections/7884/records/29756610",
+      "accessed": "2026-12-25",
+      "quotation": "Charles Lipscombe, birth 1870, England, Head, spouse Sarah A, home Seattle Ward 2, King, Washington (record 29756610); Sarah A Lipscomb, birth 1871, England, Wife (174305470); Florence Lipscomb, birth 1891, England, Daughter (174305471); Winifred Lipscomb, birth 1895, England, Daughter (174305472); Violet Lipscomb, birth 1899, England, Daughter (174305473); image 4454957_00833.",
+      "recordIds": [
+        "29756610",
+        "174305470",
+        "174305471",
+        "174305472",
+        "174305473"
+      ],
+      "imageIds": [
+        "4454957_00833"
+      ],
+      "notes": "Surname indexed without final e for wife and daughters in this result set."
+    },
+    {
+      "id": "L19",
+      "type": "U.S. census index (Ancestry; image paywalled)",
+      "title": "1920 United States Federal Census, Mount View, King, Washington: Charles and Sarah A Lipscombe household",
+      "repository": "Ancestry / NARA",
+      "url": "https://www.ancestry.com/search/collections/6061/records/71253468",
+      "accessed": "2026-12-25",
+      "quotation": "Charles Lipscombe, birth abt 1870, England, Head, spouse Sarah A, home Mount View, King, Washington (71253468); Sarah A Lipscombe, abt 1871, England, Wife (71253469); Winifred Lipscombe, abt 1897, England, Daughter (71253470); Violet Lipscombe, abt 1899, England, Daughter (71253471); image 4391489_00756.",
+      "recordIds": [
+        "71253468",
+        "71253469",
+        "71253470",
+        "71253471"
+      ],
+      "imageIds": [
+        "4391489_00756"
+      ],
+      "notes": "Winifred's birth year indexed about 1897 here versus 1895/1896 elsewhere."
+    },
+    {
+      "id": "L20",
+      "type": "U.S. census index (Ancestry; image paywalled)",
+      "title": "1930 United States Federal Census, Mount View, King, Washington: Charles and Sarah A Libscombe",
+      "repository": "Ancestry / NARA",
+      "url": "https://www.ancestry.com/search/collections/6224/records/111800950",
+      "accessed": "2026-12-25",
+      "quotation": "Charles Libscombe, birth abt 1870, England, Head, spouse Sarah A, home Mount View, King, Washington (record 111800950); Sarah A Libscombe, abt 1871, England, Wife (record 111800949); image 4547441_00824.",
+      "recordIds": [
+        "111800950",
+        "111800949"
+      ],
+      "imageIds": [
+        "4547441_00824"
+      ],
+      "notes": "Surname mistranscribed with b/d transposition and dropped e."
+    },
+    {
+      "id": "L21",
+      "type": "Primary death certificate (original image inspected)",
+      "title": "Washington Certificate of Death: Charles Bromer [Bromes] Lipscombe, 2 March 1953",
+      "repository": "Washington State Archives, Digital Archives, Department of Health, Death Certificates, July 1, 1907-2001",
+      "url": "https://digitalarchives.wa.gov/Record/View/AC8A4EBE004E613271BABF726B62A042",
+      "accessed": "2026-12-25",
+      "quotation": "Index: First Name Charles Bromer; Last Name Lipscombe; Date Of Death 2 Mar 1953; Age 83; Father Name Fredrick Lipscombe; Mother Name Mary Ann Law; Death Place Seattle, King, Washington. Image: name Charles Bromer Lipscombe; widowed; died 2 March 1953 at 8523 12th N.W., Seattle; length of stay 45 years; occupation Sewing Machine Mechanic; born 30 August 1869, London, England; father Fredrick Lipscombe; mother's maiden name Mary Ann Law; informant Family Records; removal 4 March 1953, A. A. Wright & Son, Seattle; state file no. 4715.",
+      "recordIds": [
+        "AC8A4EBE004E613271BABF726B62A042"
+      ],
+      "artifacts": [
+        "research/hancock2/evidence/charles_bromes_lipscombe_death_certificate_1953.pdf",
+        "research/hancock2/evidence/charles_bromes_lipscombe_death_certificate_1953.png",
+        "research/hancock2/evidence/charles_lipscombe_1953_name_crop.png",
+        "research/hancock2/evidence/charles_lipscombe_1953_details_crop.png",
+        "research/hancock2/evidence/charles_lipscombe_1953_residence_crop.png"
+      ],
+      "notes": "DA Reference Number {395A9DF4-3A0B-4D97-AE98-68D0BDF8AB55}; image 1653; document 26; document reference 4715. Middle name written Bromer on certificate, contrasting with Bromes in marriage records."
+    },
+    {
+      "id": "L22",
+      "type": "Primary death certificate (original image inspected)",
+      "title": "Washington Certificate of Death: Sarah Ann Lipscombe, 22 August 1945",
+      "repository": "Washington State Archives, Digital Archives, Department of Health, Death Certificates, July 1, 1907-2001",
+      "url": "https://digitalarchives.wa.gov/Record/View/683B13BE0966FCCF0769BC9500EC8D1A",
+      "accessed": "2026-12-25",
+      "quotation": "Index: First Name Sarah Ann; Last Name Lipscombe; Date Of Death 22 Aug 1945; Age 75; Father Name William Burgess; Mother Name Edith Short; Death Place Seattle, King, Washington; Spouse Name Charles. Image: Sarah Ann Lipscombe, married, husband Charles; died 22 August 1945 at 8051 19th N.E., Seattle; length of stay 38 years; born 22 August 1870, Bristol, England; housewife; father William Burgess, born England; mother Edith Short, born England; informant Family Records; burial/removal 27 August 1945, Washelli, Arthur A. Wright & Son; state file no. 3676.",
+      "recordIds": [
+        "683B13BE0966FCCF0769BC9500EC8D1A"
+      ],
+      "artifacts": [
+        "research/hancock2/evidence/sarah_ann_lipscombe_death_certificate_1945.pdf",
+        "research/hancock2/evidence/sarah_ann_lipscombe_death_certificate_1945.png",
+        "research/hancock2/evidence/sarah_lipscombe_1945_details_crop.png"
+      ],
+      "notes": "DA Reference Number {E52ED569-44AF-4C04-80BE-92C12F6A08BC}; image 2470; document 62; document reference 3676."
+    },
+    {
+      "id": "L23",
+      "type": "Primary marriage certificate (original image inspected)",
+      "title": "King County Marriage Certificate: Leo Fix and Winifred Geraldine Lipscombe, 25 July 1926",
+      "repository": "Washington State Archives, Digital Archives, King County Marriage Records, 1855-2017",
+      "url": "https://digitalarchives.wa.gov/Record/View/4AFAA7364AF2D9C5E55796C9FB10CCFB",
+      "accessed": "2026-12-25",
+      "quotation": "Index: Groom's Name Leo Fix; Bride's Name Winifred Geraldine Lipscombe; Marriage Date 7-25-1926; Reference Number kingcoarchmcvol12_622. Image: licence 23 July 1926; married 25 July 1926 at Highland Park M.E. Church, King County; witnesses Charles Lipscombe and Sarah Anne Lipscombe; officiant William C. Bowman; certificate no. 97094; filed 30 July 1926.",
+      "recordIds": [
+        "kingcoarchmcvol12_622",
+        "4AFAA7364AF2D9C5E55796C9FB10CCFB"
+      ],
+      "artifacts": [
+        "research/hancock2/evidence/winifred_geraldine_lipscombe_leo_fix_marriage_1926.pdf",
+        "research/hancock2/evidence/winifred_geraldine_lipscombe_leo_fix_marriage_1926.png"
+      ],
+      "notes": "Witnesses named Charles and Sarah Anne Lipscombe are Winifred's parents; same officiant as at Violet's marriage seven weeks earlier."
+    },
+    {
+      "id": "L24",
+      "type": "Primary marriage certificate (original image inspected)",
+      "title": "Kitsap County Certificate of Marriage: S. E. Bacon and Florence Lipscombe, 17 February 1917",
+      "repository": "Washington State Archives, Digital Archives, Kitsap County Auditor, Marriage Records, 1860-2007",
+      "url": "https://digitalarchives.wa.gov/Record/View/979ADA0AFDD814907D8072C217DBE36A",
+      "accessed": "2026-12-25",
+      "quotation": "Index: Groom's Name S E Bacon; Bride's Name Florence Lipscombe; Marriage Date 2/17/1917; Filing Date 3/23/1917; Document No. psktsmc1308. Image: married 17 February 1917 at Orchard, Kitsap County, by a Justice of the Peace; S. E. Bacon and Florence Lipscombe, both of King County, Washington; certificate no. 1308; filed 23 March 1917.",
+      "recordIds": [
+        "psktsmc1308",
+        "979ADA0AFDD814907D8072C217DBE36A"
+      ],
+      "artifacts": [
+        "research/hancock2/evidence/florence_lipscombe_se_bacon_marriage_1917.pdf",
+        "research/hancock2/evidence/florence_lipscombe_se_bacon_marriage_1917.png"
+      ],
+      "notes": "No ages, parents or birthplaces stated on this certificate."
+    },
+    {
+      "id": "L25",
+      "type": "FreeCEN census transcriptions (candidate only, not merged)",
+      "title": "1851 and 1861 Bristol census entries for William J Burgess, son of James and Ann Burgess",
+      "repository": "FreeCEN",
+      "url": "https://www.freecen.org.uk/search_records/659bacd1f493fd85405533ed/william-j-burgess-1851-gloucestershire-bristol-st-james-1847-",
+      "accessed": "2026-12-25",
+      "quotation": "1851: James Burgess, 36, brewer, born Westbury, Wiltshire, head; Ann Burgess, 33, born Bristol, wife; William J Burgess, 4, born Bristol, son; James 2; George J 1; 7 Cherry Lane, Bristol St James; HO107/1950, folio 79, page 33. 1861: James Burgess, 49, brewer; Ann, 42; William, 14, errand boy; James 12; George 10; John 8; Joseph 6; 2 Cherry Lane, Bristol St James; RG9/1720, folio 127, page 13. 1861 URL: https://www.freecen.org.uk/search_records/67c5332fb18f7cb4baf111dd/william-burgess-1861-gloucestershire-bristol-st-james-1847-.",
+      "notes": "Possible earlier family for Sarah Ann's father, but no Dawe or Henry name link; do not merge without the 1871 Clifton marriage record or other evidence."
+    },
+    {
+      "id": "L26",
+      "type": "Census index negative searches",
+      "title": "1911 England Census searches for the Lipscombe family (no matching household)",
+      "repository": "Ancestry",
+      "url": "https://www.ancestry.com/search/collections/2352/",
+      "accessed": "2026-12-25",
+      "quotation": "Charles Lipscombe birth 1870 returned 2 non-matches; Charles Lipscombe (all) 51 results; Sarah Lipscombe birth 1871 returned 8 non-matches; Sarah Lipscombe (all) 32 results; Florence Lipscombe birth 1892 ±2 returned 4 non-matches. No Mile End/Bethnal Green Charles, Sarah, Florence, Winifred or Violet household found.",
+      "notes": "Consistent with 1907 emigration; not proof of absence beyond these searches."
+    },
+    {
+      "id": "D1",
+      "type": "Prior dossier source S2: primary marriage certificate",
+      "title": "King County Marriage Certificate: Sidney A. Hancock and Violet M. Lipscombe, 6 June 1926",
+      "repository": "Washington State Archives, Digital Archives, King County Marriage Records",
+      "url": "https://digitalarchives.wa.gov/Record/View/30AB51A708999E883E6046FFEC541991",
+      "accessed": "2026-12-24",
+      "quotation": "Marriage 6 June 1926 at the Home of the bride, 9642 - 18 S.W. Seattle; Sidney A. Hancock and Violet M. Lipscombe, both of King County; witnesses George O. Eger and Winifred S. Lipscombe; officiant William C. Bowman; certificate no. 96226; filed 7 June 1926.",
+      "artifacts": [
+        "research/hancock2/evidence/sidney_violet_marriage_certificate_1926.pdf",
+        "research/hancock2/evidence/sidney_violet_marriage_certificate_1926.png",
+        "research/hancock2/evidence/violet_marriage_1926_witness_crop.png"
+      ],
+      "notes": "See dossier.md. Witness initial read as S in earlier pass; could possibly be G — compare Winifred Geraldine's signature."
+    },
+    {
+      "id": "D2",
+      "type": "Prior dossier source S3: primary death certificate",
+      "title": "Washington Certificate of Death: Violet May Hancock, 4 August 1968",
+      "repository": "Washington State Archives, Digital Archives",
+      "url": "https://digitalarchives.wa.gov/Record/View/1C602F45DBF8F35CF9A25EB05A130967",
+      "accessed": "2026-12-24",
+      "quotation": "Violet May Hancock, born 9/11/1898, birthplace England, died August 4 1968 at Northgate Hospital, Seattle; father Charles Lipscombe; mother Sarah Ann Burgess; married, surviving spouse Sidney Hancock; informant Sidney Hancock; cremated Washelli 8 August 1968.",
+      "artifacts": [
+        "site/assets/docs/violet_m_hancock_death_certificate_1968.png"
+      ],
+      "notes": "See dossier.md."
+    }
+  ],
+  "people": [
+    {
+      "id": "P1",
+      "names": [
+        "Violet May Lipscombe",
+        "Violet M. Lipscombe",
+        "Violet May Hancock"
+      ],
+      "birth": {
+        "date": "1898-09-11",
+        "place": "England; registered Dec quarter 1898, Mile End district, London",
+        "confidence": "high",
+        "sourceIds": [
+          "D2",
+          "L1"
+        ]
+      },
+      "death": {
+        "date": "1968-08-04",
+        "place": "Northgate Hospital, Seattle, King County, Washington",
+        "confidence": "high",
+        "sourceIds": [
+          "D2"
+        ]
+      },
+      "parents": [
+        "P2",
+        "P3"
+      ],
+      "spouse": "P14",
+      "occupation": "At home",
+      "notes": "Birth date from death certificate; civil birth index entry is December quarter 1898 (late registration). Middle name May appears in both birth index and death certificate. Social Security number 539-11-7279 on death certificate.",
+      "sourceIds": [
+        "L1",
+        "L7",
+        "L16",
+        "L18",
+        "L19",
+        "D1",
+        "D2"
+      ]
+    },
+    {
+      "id": "P2",
+      "names": [
+        "Charles Bromes Lipscombe",
+        "Charles Bromes Lipscomb",
+        "Charles Bromer Lipscombe",
+        "Charles Lipscoomb"
+      ],
+      "birth": {
+        "date": "1869-08-30",
+        "place": "London, England (birth registered Dec quarter 1869, Holborn, 1B 733)",
+        "confidence": "high",
+        "sourceIds": [
+          "L2",
+          "L21"
+        ]
+      },
+      "death": {
+        "date": "1953-03-02",
+        "place": "8523 12th N.W., Seattle, King County, Washington",
+        "confidence": "high",
+        "sourceIds": [
+          "L21"
+        ]
+      },
+      "parents": [
+        "P4",
+        "P5"
+      ],
+      "spouse": "P3",
+      "occupation": "Sewing machine mechanic",
+      "notes": "Middle name given as Bromes in FreeBMD/Ancestry marriage records and Bromer on his 1953 death certificate; 1869 birth index has no middle name. Death certificate gives length of stay 45 years in Seattle and informant Family Records.",
+      "sourceIds": [
+        "L2",
+        "L5",
+        "L6",
+        "L7",
+        "L8",
+        "L9",
+        "L10",
+        "L15",
+        "L16",
+        "L18",
+        "L19",
+        "L20",
+        "L21"
+      ]
+    },
+    {
+      "id": "P3",
+      "names": [
+        "Sarah Ann Burgess",
+        "Sarah Ann S Burgess",
+        "Sarah Ann Lipscombe",
+        "Sarah Anne Lipscombe"
+      ],
+      "birth": {
+        "date": "1870-08-22",
+        "place": "Bristol, England (birth registered Sep quarter 1870, Clifton, 6A 103)",
+        "confidence": "high",
+        "sourceIds": [
+          "L4",
+          "L22"
+        ]
+      },
+      "death": {
+        "date": "1945-08-22",
+        "place": "8051 19th N.E., Seattle, King County, Washington",
+        "confidence": "high",
+        "sourceIds": [
+          "L22"
+        ]
+      },
+      "parents": [
+        "P8",
+        "P9"
+      ],
+      "spouse": "P2",
+      "occupation": "Housewife",
+      "notes": "Birth index gives Sarah Ann S Burgess; death certificate gives 22 Aug 1870 and parents William Burgess and Edith Short. Her 1890 marriage index gives father William Henry; a William Dawe Burgess married Edith Short in 1871, creating an unresolved middle-name discrepancy.",
+      "sourceIds": [
+        "L4",
+        "L5",
+        "L6",
+        "L7",
+        "L9",
+        "L13",
+        "L15",
+        "L16",
+        "L18",
+        "L19",
+        "L20",
+        "L22"
+      ]
+    },
+    {
+      "id": "P4",
+      "names": [
+        "Frederick George Lipscomb",
+        "Frederick G Lipscombe",
+        "Frederick Lipscombe"
+      ],
+      "birth": {
+        "date": "about 1837",
+        "place": "Shoreditch, London, England",
+        "confidence": "high",
+        "sourceIds": [
+          "L10",
+          "L11",
+          "L12"
+        ]
+      },
+      "death": null,
+      "parents": [
+        "P10",
+        "P11"
+      ],
+      "spouse": "P5",
+      "occupation": null,
+      "notes": "Still living in 1891 with wife Mary A and daughter Emma in Shoreditch.",
+      "sourceIds": [
+        "L10",
+        "L11",
+        "L12"
+      ]
+    },
+    {
+      "id": "P5",
+      "names": [
+        "Mary Ann Wild Law",
+        "Mary Ann Law",
+        "Mary Anne Lipscombe",
+        "Mary A Lipscombe"
+      ],
+      "birth": {
+        "date": "about 1836",
+        "place": "Wolverhampton, Staffordshire, England",
+        "confidence": "medium",
+        "sourceIds": [
+          "L10"
+        ]
+      },
+      "death": null,
+      "parents": [
+        "P12",
+        "P13"
+      ],
+      "spouse": "P4",
+      "notes": "Maiden name given as Mary Ann Wild Law on her 1860 marriage record and as Mary Ann Law on Charles's 1953 death certificate. Birthplace from 1871/1891 census indexes.",
+      "sourceIds": [
+        "L10",
+        "L12",
+        "L21"
+      ]
+    },
+    {
+      "id": "P6",
+      "names": [
+        "Winifred Geraldine Lipscombe",
+        "Winifred Lipscombe",
+        "Winifred S. Lipscombe (witness line; initial could be G.)",
+        "Winifred Geraldine Fix"
+      ],
+      "birth": {
+        "date": "1895 (registered Dec quarter)",
+        "place": "Mile End, London, England",
+        "confidence": "high",
+        "sourceIds": [
+          "L3",
+          "L7"
+        ]
+      },
+      "death": null,
+      "parents": [
+        "P2",
+        "P3"
+      ],
+      "spouse": "P15",
+      "notes": "Married Leo Fix 25 July 1926 with Charles and Sarah Anne Lipscombe as witnesses. Likely the Winifred Lipscombe who witnessed Violet's marriage on 6 June 1926.",
+      "sourceIds": [
+        "L3",
+        "L7",
+        "L16",
+        "L18",
+        "L19",
+        "L23",
+        "D1"
+      ]
+    },
+    {
+      "id": "P7",
+      "names": [
+        "Florence Maud Lipscombe",
+        "Florence Lipscombe",
+        "Florence Lipscomb",
+        "Florence Bacon"
+      ],
+      "birth": {
+        "date": "1891 (registered Sep quarter)",
+        "place": "Poplar, London, England",
+        "confidence": "high",
+        "sourceIds": [
+          "L3",
+          "L7"
+        ]
+      },
+      "death": null,
+      "parents": [
+        "P2",
+        "P3"
+      ],
+      "spouse": "P16",
+      "notes": "Not listed with the family on either the 1910 outward or Canadian arrival manifest; married S. E. Bacon in Kitsap County, Washington in 1917.",
+      "sourceIds": [
+        "L3",
+        "L7",
+        "L16",
+        "L18",
+        "L24"
+      ]
+    },
+    {
+      "id": "P8",
+      "names": [
+        "William Burgess",
+        "William Henry Burgess (as indexed on Sarah's 1890 marriage)",
+        "William Dawe Burgess (as indexed on 1871 Clifton marriage to Edith Short)"
+      ],
+      "birth": {
+        "date": "about 1845-1848",
+        "place": "Bristol, England",
+        "confidence": "medium",
+        "sourceIds": [
+          "L9",
+          "L14"
+        ]
+      },
+      "death": null,
+      "parents": null,
+      "spouse": "P9",
+      "notes": "Identification as Sarah Ann's father rests on Sarah's death certificate (William Burgess), her 1890 marriage index (William Henry), and the 1871 Clifton marriage of William Dawe Burgess to Edith Short. Father's name discrepancy unresolved. Candidate parents James and Ann Burgess (L25) are not merged.",
+      "sourceIds": [
+        "L6",
+        "L9",
+        "L13",
+        "L14",
+        "L22"
+      ]
+    },
+    {
+      "id": "P9",
+      "names": [
+        "Edith Short",
+        "Edith Burgess"
+      ],
+      "birth": {
+        "date": "about 1844-1846",
+        "place": "Bristol, England",
+        "confidence": "medium",
+        "sourceIds": [
+          "L9",
+          "L14"
+        ]
+      },
+      "death": null,
+      "parents": null,
+      "spouse": "P8",
+      "notes": "Named as Sarah Ann's mother on Sarah's 1945 death certificate; the 1871 Clifton marriage to William Dawe Burgess and 1891/1901 census households strongly connect her to Sarah.",
+      "sourceIds": [
+        "L9",
+        "L13",
+        "L14",
+        "L22"
+      ]
+    },
+    {
+      "id": "P10",
+      "names": [
+        "John Lipscomb"
+      ],
+      "birth": {
+        "date": "about 1808",
+        "place": "Norton, Middlesex, England",
+        "confidence": "medium",
+        "sourceIds": [
+          "L11"
+        ]
+      },
+      "death": null,
+      "spouse": "P11",
+      "notes": "Named as Frederick George Lipscomb's father on Frederick's 1860 marriage record; 1851 census head in Shoreditch.",
+      "sourceIds": [
+        "L11",
+        "L12"
+      ]
+    },
+    {
+      "id": "P11",
+      "names": [
+        "Mary Ann Lipscomb (maiden name unknown)"
+      ],
+      "birth": {
+        "date": "about 1807",
+        "place": "Spitalfields, Middlesex, England",
+        "confidence": "medium",
+        "sourceIds": [
+          "L11"
+        ]
+      },
+      "death": null,
+      "spouse": "P10",
+      "notes": "Mother of Frederick in 1851 census; maiden name not found.",
+      "sourceIds": [
+        "L11"
+      ]
+    },
+    {
+      "id": "P12",
+      "names": [
+        "Charles Law"
+      ],
+      "birth": null,
+      "death": null,
+      "notes": "Named as Mary Ann Wild Law's father on her 1860 marriage record.",
+      "sourceIds": [
+        "L12"
+      ]
+    },
+    {
+      "id": "P13",
+      "names": [
+        "Unknown Law (wife of Charles Law; mother of Mary Ann Wild Law)"
+      ],
+      "birth": null,
+      "death": null,
+      "notes": "Not named in the records obtained.",
+      "sourceIds": [
+        "L12"
+      ]
+    },
+    {
+      "id": "P14",
+      "names": [
+        "Sidney A. Hancock",
+        "Sidney Archibald Hancock (derivative expansion from prior research)"
+      ],
+      "birth": {
+        "date": "1899-05-19",
+        "place": "Montana",
+        "confidence": "high",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      "death": {
+        "date": "1974-06-06",
+        "place": "Seattle, King County, Washington",
+        "confidence": "high",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      "spouse": "P1",
+      "notes": "Included for relationship context; details in dossier.md and clara_addendum.md.",
+      "sourceIds": [
+        "D1"
+      ]
+    },
+    {
+      "id": "P15",
+      "names": [
+        "Leo Fix"
+      ],
+      "birth": null,
+      "death": null,
+      "spouse": "P6",
+      "notes": "Of King County, Washington at marriage in 1926.",
+      "sourceIds": [
+        "L23"
+      ]
+    },
+    {
+      "id": "P16",
+      "names": [
+        "S. E. Bacon"
+      ],
+      "birth": null,
+      "death": null,
+      "spouse": "P7",
+      "notes": "Of King County, Washington at marriage in 1917.",
+      "sourceIds": [
+        "L24"
+      ]
+    },
+    {
+      "id": "P17",
+      "names": [
+        "Jane Ann Lipscombe"
+      ],
+      "birth": {
+        "date": "about 1854",
+        "place": "Wimbledon, Surrey, England",
+        "confidence": "low",
+        "sourceIds": [
+          "L10"
+        ]
+      },
+      "notes": "Listed in 1871 as daughter of Frederick G and Mary Anne; birth year makes parentage/relationship uncertain. Not researched further.",
+      "sourceIds": [
+        "L10"
+      ]
+    },
+    {
+      "id": "P18",
+      "names": [
+        "Frederick George Lipscombe Jr"
+      ],
+      "birth": {
+        "date": "about 1864",
+        "place": "St Luke, London, England",
+        "confidence": "medium",
+        "sourceIds": [
+          "L10"
+        ]
+      },
+      "notes": "Brother of Charles Bromes Lipscombe per 1871 census.",
+      "sourceIds": [
+        "L10"
+      ]
+    },
+    {
+      "id": "P19",
+      "names": [
+        "Ada May Lipscombe"
+      ],
+      "birth": {
+        "date": "about 1866",
+        "place": "St Luke, London, England",
+        "confidence": "medium",
+        "sourceIds": [
+          "L10"
+        ]
+      },
+      "notes": "Sister of Charles Bromes Lipscombe per 1871 census.",
+      "sourceIds": [
+        "L10"
+      ]
+    },
+    {
+      "id": "P20",
+      "names": [
+        "Emma Olivia Lipscombe"
+      ],
+      "birth": {
+        "date": "about 1868",
+        "place": "St Luke, London, England",
+        "confidence": "medium",
+        "sourceIds": [
+          "L10"
+        ]
+      },
+      "notes": "Sister of Charles Bromes Lipscombe per 1871 census; living with parents in 1891.",
+      "sourceIds": [
+        "L10",
+        "L9"
+      ]
+    },
+    {
+      "id": "P21",
+      "names": [
+        "William J Burgess"
+      ],
+      "birth": {
+        "date": "about 1847",
+        "place": "Bristol, England",
+        "confidence": "low",
+        "sourceIds": [
+          "L25"
+        ]
+      },
+      "notes": "UNMERGED CANDIDATE only for Sarah Ann's father. Son of James (brewer) and Ann Burgess of Cherry Lane, Bristol St James (1851, 1861). No Dawe/Henry link.",
+      "sourceIds": [
+        "L25"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R1",
+      "person1": "P2",
+      "person2": "P1",
+      "type": "father",
+      "confidence": "high",
+      "sourceIds": [
+        "L1",
+        "L7",
+        "L16",
+        "L18",
+        "L19",
+        "D2"
+      ],
+      "notes": "Converging census, passenger and birth-index evidence; 1901 and 1910 index records state daughter of Charles."
+    },
+    {
+      "id": "R2",
+      "person1": "P3",
+      "person2": "P1",
+      "type": "mother",
+      "confidence": "high",
+      "sourceIds": [
+        "L1",
+        "L7",
+        "L16",
+        "L18",
+        "L19",
+        "D2"
+      ],
+      "notes": "Same convergence; death certificate names Sarah Ann Burgess."
+    },
+    {
+      "id": "R3",
+      "person1": "P2",
+      "person2": "P3",
+      "type": "spouse",
+      "date": "1890-09-28",
+      "place": "Saint Thomas, Bethnal Green, London",
+      "confidence": "high",
+      "sourceIds": [
+        "L5",
+        "L6"
+      ],
+      "notes": "FreeBMD page 1C 569 and Ancestry London parish index agree on names/date/place; register image not viewed."
+    },
+    {
+      "id": "R4",
+      "person1": "P4",
+      "person2": "P2",
+      "type": "father",
+      "confidence": "high",
+      "sourceIds": [
+        "L2",
+        "L10",
+        "L21"
+      ],
+      "notes": "1871 census son; marriage index father Frederick George; 1953 death certificate father Fredrick Lipscombe."
+    },
+    {
+      "id": "R5",
+      "person1": "P5",
+      "person2": "P2",
+      "type": "mother",
+      "confidence": "high",
+      "sourceIds": [
+        "L10",
+        "L21"
+      ],
+      "notes": "1871 census mother Mary Anne; death certificate mother Mary Ann Law."
+    },
+    {
+      "id": "R6",
+      "person1": "P8",
+      "person2": "P3",
+      "type": "father",
+      "confidence": "medium",
+      "sourceIds": [
+        "L6",
+        "L9",
+        "L13",
+        "L14",
+        "L22"
+      ],
+      "notes": "Death certificate names William Burgess; marriage index names William Henry; probable father is William (Dawe) Burgess who married Edith Short in 1871. Full name unresolved; confidence medium-high."
+    },
+    {
+      "id": "R7",
+      "person1": "P9",
+      "person2": "P3",
+      "type": "mother",
+      "confidence": "high",
+      "sourceIds": [
+        "L22",
+        "L13",
+        "L9"
+      ],
+      "notes": "Death certificate names Edith Short; 1871 Clifton marriage to William Dawe Burgess and later census households converge."
+    },
+    {
+      "id": "R8",
+      "person1": "P4",
+      "person2": "P5",
+      "type": "spouse",
+      "date": "1860-10-28",
+      "place": "Saint Luke, Finsbury: Old Street, London",
+      "confidence": "high",
+      "sourceIds": [
+        "L12"
+      ],
+      "notes": "Ancestry London marriage index and FreeBMD GRO index agree."
+    },
+    {
+      "id": "R9",
+      "person1": "P10",
+      "person2": "P4",
+      "type": "father",
+      "confidence": "high",
+      "sourceIds": [
+        "L11",
+        "L12"
+      ],
+      "notes": "1851 census son; 1860 marriage record father John."
+    },
+    {
+      "id": "R10",
+      "person1": "P11",
+      "person2": "P4",
+      "type": "mother",
+      "confidence": "high",
+      "sourceIds": [
+        "L11"
+      ],
+      "notes": "1851 census mother Mary Ann."
+    },
+    {
+      "id": "R11",
+      "person1": "P12",
+      "person2": "P5",
+      "type": "father",
+      "confidence": "high",
+      "sourceIds": [
+        "L12"
+      ],
+      "notes": "Named on Mary Ann Wild Law's 1860 marriage record."
+    },
+    {
+      "id": "R12",
+      "person1": "P1",
+      "person2": "P14",
+      "type": "spouse",
+      "date": "1926-06-06",
+      "place": "Home of the bride, 9642 - 18 S.W., Seattle, King County, Washington",
+      "confidence": "high",
+      "sourceIds": [
+        "D1"
+      ]
+    },
+    {
+      "id": "R13",
+      "person1": "P2",
+      "person2": "P6",
+      "type": "father",
+      "confidence": "high",
+      "sourceIds": [
+        "L3",
+        "L7",
+        "L18",
+        "L19",
+        "L23"
+      ],
+      "notes": "1901/1910/1920 census daughters; her 1926 marriage witnessed by Charles and Sarah Anne Lipscombe."
+    },
+    {
+      "id": "R14",
+      "person1": "P3",
+      "person2": "P6",
+      "type": "mother",
+      "confidence": "high",
+      "sourceIds": [
+        "L3",
+        "L7",
+        "L18",
+        "L19",
+        "L23"
+      ]
+    },
+    {
+      "id": "R15",
+      "person1": "P2",
+      "person2": "P7",
+      "type": "father",
+      "confidence": "high",
+      "sourceIds": [
+        "L3",
+        "L7",
+        "L16",
+        "L18"
+      ],
+      "notes": "Born Poplar 1891; with Charles and Sarah in 1901 and 1910."
+    },
+    {
+      "id": "R16",
+      "person1": "P3",
+      "person2": "P7",
+      "type": "mother",
+      "confidence": "high",
+      "sourceIds": [
+        "L3",
+        "L7",
+        "L16",
+        "L18"
+      ]
+    },
+    {
+      "id": "R17",
+      "person1": "P6",
+      "person2": "P15",
+      "type": "spouse",
+      "date": "1926-07-25",
+      "place": "Highland Park M.E. Church, King County, Washington",
+      "confidence": "high",
+      "sourceIds": [
+        "L23"
+      ]
+    },
+    {
+      "id": "R18",
+      "person1": "P7",
+      "person2": "P16",
+      "type": "spouse",
+      "date": "1917-02-17",
+      "place": "Orchard, Kitsap County, Washington",
+      "confidence": "high",
+      "sourceIds": [
+        "L24"
+      ]
+    },
+    {
+      "id": "R19",
+      "person1": "P8",
+      "person2": "P9",
+      "type": "spouse",
+      "date": "1871-06 (quarter)",
+      "place": "Clifton registration district, England",
+      "confidence": "medium",
+      "sourceIds": [
+        "L13"
+      ],
+      "notes": "Marriage index only; whether William Dawe is the William Henry named in 1890 is unresolved."
+    },
+    {
+      "id": "R20",
+      "person1": "P4",
+      "person2": "P17",
+      "type": "father (indexed)",
+      "confidence": "low",
+      "sourceIds": [
+        "L10"
+      ],
+      "notes": "Jane Ann listed as daughter of Frederick G and Mary Anne in 1871 index, but her 1854 birth makes the relationship uncertain without the census image."
+    },
+    {
+      "id": "R21",
+      "person1": "P4",
+      "person2": "P18",
+      "type": "father",
+      "confidence": "medium",
+      "sourceIds": [
+        "L10"
+      ]
+    },
+    {
+      "id": "R22",
+      "person1": "P4",
+      "person2": "P19",
+      "type": "father",
+      "confidence": "medium",
+      "sourceIds": [
+        "L10"
+      ]
+    },
+    {
+      "id": "R23",
+      "person1": "P4",
+      "person2": "P20",
+      "type": "father",
+      "confidence": "medium",
+      "sourceIds": [
+        "L10"
+      ]
+    },
+    {
+      "id": "R24",
+      "person1": "P2",
+      "person2": "P18",
+      "type": "sibling",
+      "confidence": "medium",
+      "sourceIds": [
+        "L10"
+      ]
+    },
+    {
+      "id": "R25",
+      "person1": "P2",
+      "person2": "P19",
+      "type": "sibling",
+      "confidence": "medium",
+      "sourceIds": [
+        "L10"
+      ]
+    },
+    {
+      "id": "R26",
+      "person1": "P2",
+      "person2": "P20",
+      "type": "sibling",
+      "confidence": "medium",
+      "sourceIds": [
+        "L10"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "E1",
+      "type": "birth",
+      "personId": "P1",
+      "date": "1898-09-11",
+      "place": "England",
+      "confidence": "high",
+      "sourceIds": [
+        "D2"
+      ]
+    },
+    {
+      "id": "E2",
+      "type": "birth registration",
+      "personId": "P1",
+      "date": "1898-Q4 (Dec quarter)",
+      "place": "Mile End registration district, London, England",
+      "details": "Volume 1C, page 506; registered as LIPSCOMBE, Violet May",
+      "confidence": "high",
+      "sourceIds": [
+        "L1"
+      ]
+    },
+    {
+      "id": "E3",
+      "type": "census",
+      "date": "1901-03-31",
+      "place": "Mile End Old Town, London, England",
+      "household": [
+        "P2",
+        "P3",
+        "P7",
+        "P6",
+        "P1"
+      ],
+      "details": "Charles 31, Sarah 30/31, Florence 9, Winifred 5, Violet 2; Charles Sewing Machine Mechanic (derivative transcription); exact address not captured",
+      "confidence": "high",
+      "sourceIds": [
+        "L7",
+        "L8"
+      ]
+    },
+    {
+      "id": "E4",
+      "type": "departure",
+      "date": "1907-03-28",
+      "place": "England",
+      "destination": "Portland, Maine",
+      "confidence": "high",
+      "sourceIds": [
+        "L15"
+      ]
+    },
+    {
+      "id": "E5",
+      "type": "arrival",
+      "date": "1907-04-10",
+      "place": "Portland, Maine",
+      "vessel": "Kensington",
+      "departurePort": "Liverpool, England",
+      "passengers": [
+        "P2",
+        "P3",
+        "P7",
+        "P6",
+        "P1"
+      ],
+      "confidence": "high",
+      "sourceIds": [
+        "L16"
+      ]
+    },
+    {
+      "id": "E6",
+      "type": "census",
+      "date": "1910-04-15 (1910 census)",
+      "place": "Seattle Ward 2, King County, Washington",
+      "household": [
+        "P2",
+        "P3",
+        "P7",
+        "P6",
+        "P1"
+      ],
+      "confidence": "high",
+      "sourceIds": [
+        "L18"
+      ]
+    },
+    {
+      "id": "E7",
+      "type": "departure",
+      "date": "1910-11-08",
+      "place": "England",
+      "destination": "Quebec, Canada",
+      "passengers": [
+        "P2",
+        "P3",
+        "P6",
+        "P1"
+      ],
+      "confidence": "high",
+      "sourceIds": [
+        "L15"
+      ]
+    },
+    {
+      "id": "E8",
+      "type": "arrival",
+      "date": "1910-11-17",
+      "place": "Quebec, Canada (final destination Vancouver)",
+      "passengers": [
+        "P2",
+        "P3",
+        "P6",
+        "P1"
+      ],
+      "confidence": "high",
+      "sourceIds": [
+        "L17"
+      ]
+    },
+    {
+      "id": "E9",
+      "type": "marriage",
+      "personId": "P1",
+      "spouses": [
+        "P1",
+        "P14"
+      ],
+      "date": "1926-06-06",
+      "place": "Home of the bride, 9642 - 18 S.W., Seattle, King County, Washington",
+      "confidence": "high",
+      "sourceIds": [
+        "D1"
+      ]
+    },
+    {
+      "id": "E10",
+      "type": "marriage",
+      "personId": "P6",
+      "spouses": [
+        "P6",
+        "P15"
+      ],
+      "date": "1926-07-25",
+      "place": "Highland Park M.E. Church, King County, Washington",
+      "confidence": "high",
+      "sourceIds": [
+        "L23"
+      ]
+    },
+    {
+      "id": "E11",
+      "type": "marriage",
+      "personId": "P7",
+      "spouses": [
+        "P7",
+        "P16"
+      ],
+      "date": "1917-02-17",
+      "place": "Orchard, Kitsap County, Washington",
+      "confidence": "high",
+      "sourceIds": [
+        "L24"
+      ]
+    },
+    {
+      "id": "E12",
+      "type": "census",
+      "date": "1920-01 (1920 census)",
+      "place": "Mount View, King County, Washington",
+      "household": [
+        "P2",
+        "P3",
+        "P6",
+        "P1"
+      ],
+      "confidence": "high",
+      "sourceIds": [
+        "L19"
+      ]
+    },
+    {
+      "id": "E13",
+      "type": "census",
+      "date": "1930-04 (1930 census)",
+      "place": "Mount View, King County, Washington",
+      "household": [
+        "P2",
+        "P3"
+      ],
+      "confidence": "high",
+      "sourceIds": [
+        "L20"
+      ]
+    },
+    {
+      "id": "E14",
+      "type": "death",
+      "personId": "P3",
+      "date": "1945-08-22",
+      "place": "8051 19th N.E., Seattle, King County, Washington",
+      "confidence": "high",
+      "sourceIds": [
+        "L22"
+      ]
+    },
+    {
+      "id": "E15",
+      "type": "death",
+      "personId": "P2",
+      "date": "1953-03-02",
+      "place": "8523 12th N.W., Seattle, King County, Washington",
+      "confidence": "high",
+      "sourceIds": [
+        "L21"
+      ]
+    },
+    {
+      "id": "E16",
+      "type": "marriage",
+      "personId": "P2",
+      "spouses": [
+        "P2",
+        "P3"
+      ],
+      "date": "1890-09-28",
+      "place": "Saint Thomas, Bethnal Green, London",
+      "confidence": "high",
+      "sourceIds": [
+        "L5",
+        "L6"
+      ]
+    },
+    {
+      "id": "E17",
+      "type": "birth",
+      "personId": "P2",
+      "date": "1869-08-30",
+      "place": "London, England",
+      "confidence": "high",
+      "sourceIds": [
+        "L21"
+      ]
+    },
+    {
+      "id": "E18",
+      "type": "birth registration",
+      "personId": "P2",
+      "date": "1869-Q4 (Dec quarter)",
+      "place": "Holborn registration district, London, England",
+      "details": "Volume 1B, page 733; LIPSCOMB, Charles",
+      "confidence": "high",
+      "sourceIds": [
+        "L2"
+      ]
+    },
+    {
+      "id": "E19",
+      "type": "census",
+      "date": "1871-04-02",
+      "place": "St Luke, London, England",
+      "household": [
+        "P4",
+        "P5",
+        "P17",
+        "P18",
+        "P19",
+        "P20",
+        "P2"
+      ],
+      "confidence": "medium",
+      "sourceIds": [
+        "L10"
+      ]
+    },
+    {
+      "id": "E20",
+      "type": "census",
+      "date": "1891-04-05",
+      "place": "Bow, London, England",
+      "household": [
+        "P2",
+        "P3"
+      ],
+      "confidence": "high",
+      "sourceIds": [
+        "L9"
+      ]
+    },
+    {
+      "id": "E21",
+      "type": "marriage",
+      "personId": "P4",
+      "spouses": [
+        "P4",
+        "P5"
+      ],
+      "date": "1860-10-28",
+      "place": "Saint Luke, Finsbury: Old Street, London",
+      "confidence": "high",
+      "sourceIds": [
+        "L12"
+      ]
+    },
+    {
+      "id": "E22",
+      "type": "census",
+      "date": "1851-03-30",
+      "place": "Shoreditch, Middlesex, England",
+      "household": [
+        "P10",
+        "P11",
+        "P4"
+      ],
+      "confidence": "high",
+      "sourceIds": [
+        "L11"
+      ]
+    },
+    {
+      "id": "E23",
+      "type": "marriage",
+      "personId": "P8",
+      "spouses": [
+        "P8",
+        "P9"
+      ],
+      "date": "1871-Q2 (Jun quarter)",
+      "place": "Clifton registration district, England",
+      "confidence": "medium",
+      "sourceIds": [
+        "L13"
+      ]
+    },
+    {
+      "id": "E24",
+      "type": "census",
+      "date": "1891-04-05",
+      "place": "Stratford Le Bow St Mary, London, England",
+      "household": [
+        "P8",
+        "P9"
+      ],
+      "confidence": "high",
+      "sourceIds": [
+        "L9"
+      ]
+    },
+    {
+      "id": "E25",
+      "type": "census",
+      "date": "1901-03-31",
+      "place": "St Mary Stratford Bow, London, England",
+      "household": [
+        "P8",
+        "P9"
+      ],
+      "confidence": "high",
+      "sourceIds": [
+        "L14"
+      ]
+    },
+    {
+      "id": "E26",
+      "type": "birth",
+      "personId": "P3",
+      "date": "1870-08-22",
+      "place": "Bristol, England",
+      "confidence": "high",
+      "sourceIds": [
+        "L22"
+      ]
+    },
+    {
+      "id": "E27",
+      "type": "birth registration",
+      "personId": "P3",
+      "date": "1870-Q3 (Sep quarter)",
+      "place": "Clifton registration district, England",
+      "details": "Volume 6A, page 103; BURGESS, Sarah Ann S",
+      "confidence": "high",
+      "sourceIds": [
+        "L4"
+      ]
+    },
+    {
+      "id": "E28",
+      "type": "birth registration",
+      "personId": "P6",
+      "date": "1895-Q4 (Dec quarter)",
+      "place": "Mile End registration district, London, England",
+      "details": "Volume 1C, page 457; LIPSCOMBE, Winifred Geraldine",
+      "confidence": "high",
+      "sourceIds": [
+        "L3"
+      ]
+    },
+    {
+      "id": "E29",
+      "type": "birth registration",
+      "personId": "P7",
+      "date": "1891-Q3 (Sep quarter)",
+      "place": "Poplar registration district, London, England",
+      "details": "Volume 1C, page 565; Lipscombe, Florence Maud",
+      "confidence": "high",
+      "sourceIds": [
+        "L3"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "A1",
+      "path": "research/hancock2/evidence/freebmd_birth_1869_lipscomb_scan.png",
+      "description": "FreeBMD/GRO birth index scan, Dec 1869, page 280, containing LIPSCOMB, Charles, Holborn 1b 733",
+      "sourceId": "L2"
+    },
+    {
+      "id": "A2",
+      "path": "research/hancock2/evidence/freebmd_birth_1869_lipscomb_crop.png",
+      "description": "Zoomed crop of the Dec 1869 birth index around the Lipscomb entries",
+      "sourceId": "L2"
+    },
+    {
+      "id": "A3",
+      "path": "research/hancock2/evidence/freebmd_marriage_1890_lipscoomb_scan.png",
+      "description": "FreeBMD/GRO marriage index scan, Sep 1890, page 170, containing LIPSCOOMB, Charles Bromes, Bethnal Green 1c 569",
+      "sourceId": "L5"
+    },
+    {
+      "id": "A4",
+      "path": "research/hancock2/evidence/freebmd_marriage_1890_lipscoomb_crop.png",
+      "description": "Zoomed crop of the Sep 1890 marriage index entry LIPSCOOMB, Charles Bromes",
+      "sourceId": "L5"
+    },
+    {
+      "id": "A5",
+      "path": "research/hancock2/evidence/freebmd_marriage_1871_burgess_short_scan.png",
+      "description": "FreeBMD/GRO marriage index scan, Jun 1871, page 34, containing Burgess, William Dawe and Short, Edith, Clifton 6a 326",
+      "sourceId": "L13"
+    },
+    {
+      "id": "A6",
+      "path": "research/hancock2/evidence/freebmd_marriage_1871_burgess_crop.png",
+      "description": "Zoomed crop of the Jun 1871 marriage index entry Burgess, William Dawe",
+      "sourceId": "L13"
+    },
+    {
+      "id": "A7",
+      "path": "research/hancock2/evidence/charles_bromes_lipscombe_death_certificate_1953.pdf",
+      "description": "Washington death certificate PDF for Charles Bromer/Bromes Lipscombe, 2 March 1953",
+      "sourceId": "L21"
+    },
+    {
+      "id": "A8",
+      "path": "research/hancock2/evidence/charles_bromes_lipscombe_death_certificate_1953.png",
+      "description": "PNG rendering of Charles Lipscombe's 1953 death certificate",
+      "sourceId": "L21"
+    },
+    {
+      "id": "A9",
+      "path": "research/hancock2/evidence/charles_lipscombe_1953_name_crop.png",
+      "description": "Crop of name and address fields on Charles Lipscombe's 1953 death certificate",
+      "sourceId": "L21"
+    },
+    {
+      "id": "A10",
+      "path": "research/hancock2/evidence/charles_lipscombe_1953_details_crop.png",
+      "description": "Crop of birth date, birthplace, parents' names and informant on Charles Lipscombe's 1953 death certificate",
+      "sourceId": "L21"
+    },
+    {
+      "id": "A11",
+      "path": "research/hancock2/evidence/charles_lipscombe_1953_residence_crop.png",
+      "description": "Crop of residence, length of stay and middle name on Charles Lipscombe's 1953 death certificate",
+      "sourceId": "L21"
+    },
+    {
+      "id": "A12",
+      "path": "research/hancock2/evidence/sarah_ann_lipscombe_death_certificate_1945.pdf",
+      "description": "Washington death certificate PDF for Sarah Ann Lipscombe, 22 August 1945",
+      "sourceId": "L22"
+    },
+    {
+      "id": "A13",
+      "path": "research/hancock2/evidence/sarah_ann_lipscombe_death_certificate_1945.png",
+      "description": "PNG rendering of Sarah Ann Lipscombe's 1945 death certificate",
+      "sourceId": "L22"
+    },
+    {
+      "id": "A14",
+      "path": "research/hancock2/evidence/sarah_lipscombe_1945_details_crop.png",
+      "description": "Crop of birth date and medical certification fields on Sarah Ann Lipscombe's 1945 death certificate",
+      "sourceId": "L22"
+    },
+    {
+      "id": "A15",
+      "path": "research/hancock2/evidence/winifred_geraldine_lipscombe_leo_fix_marriage_1926.pdf",
+      "description": "King County marriage certificate PDF: Leo Fix and Winifred Geraldine Lipscombe, 25 July 1926",
+      "sourceId": "L23"
+    },
+    {
+      "id": "A16",
+      "path": "research/hancock2/evidence/winifred_geraldine_lipscombe_leo_fix_marriage_1926.png",
+      "description": "PNG rendering of Winifred Geraldine Lipscombe's 1926 marriage certificate",
+      "sourceId": "L23"
+    },
+    {
+      "id": "A17",
+      "path": "research/hancock2/evidence/florence_lipscombe_se_bacon_marriage_1917.pdf",
+      "description": "Kitsap County marriage certificate PDF: S. E. Bacon and Florence Lipscombe, 17 February 1917",
+      "sourceId": "L24"
+    },
+    {
+      "id": "A18",
+      "path": "research/hancock2/evidence/florence_lipscombe_se_bacon_marriage_1917.png",
+      "description": "PNG rendering of Florence Lipscombe's 1917 marriage certificate",
+      "sourceId": "L24"
+    },
+    {
+      "id": "A19",
+      "path": "research/hancock2/evidence/violet_marriage_1926_witness_crop.png",
+      "description": "Crop of the 1926 Hancock-Lipscombe marriage certificate showing the Winifred S./G. Lipscombe witness line",
+      "sourceId": "D1"
+    }
+  ],
+  "negativesAndGaps": [
+    {
+      "query": "FreeBMD: Births, Lipscombe, Violet, Sep quarter 1898",
+      "result": "No matches; December-quarter Violet May Lipscombe, Mile End 1C 506 found on widening to 1897–1899."
+    },
+    {
+      "query": "FreeBMD: Births, Lipscomb, Violet, 1898",
+      "result": "Only Violet Evelyn, Mar 1898, Portsea 2B 468; not the subject."
+    },
+    {
+      "query": "FreeBMD: Marriages, Lipscombe, Charles, 1885–1905",
+      "result": "Four entries (St Saviour 1885, Croydon 1891, Brighton 1898, Staines 1903); pages for St Saviour and Croydon inspected, neither has Sarah Ann Burgess. The 1890 Bethnal Green marriage is indexed as Lipscoomb."
+    },
+    {
+      "query": "FreeBMD: Marriages, Lipscomb, Charles, 1887–1892",
+      "result": "Shoreditch 1887 (Charles John), St Olave 1889 (Charles Thomas), Holborn 1890 (Charles, page with Ada Susan Elliott, Eliza Lutfoot, Thomas Arthur Whitehead); none matches Sarah Ann Burgess."
+    },
+    {
+      "query": "FreeBMD: Marriages, Lipscombe, Charles with spouse Burgess, 1885–1905",
+      "result": "No matches because of the Lipscoomb transcription."
+    },
+    {
+      "query": "FreeBMD: Marriages, Burgess, William Henry, 1864–1872",
+      "result": "No Bristol-area match; only Camberwell 1868, Barnstaple 1868, Chorlton 1872."
+    },
+    {
+      "query": "FreeBMD: Births, Burgess, William Dawe, 1840–1855",
+      "result": "No matches in England & Wales; 'Dawe' is not in the birth index."
+    },
+    {
+      "query": "GRO online historic birth/death index (mother's maiden name and age at death)",
+      "result": "Redirects to Login.asp; no account created. Mother's-maiden-name index values not obtained."
+    },
+    {
+      "query": "Ancestry 1911 England Census: Charles, Sarah, Florence, Winifred, Violet Lipscombe",
+      "result": "No matching household; several non-matching Charles/Sarah/Florence entries only. Consistent with 1907 emigration."
+    },
+    {
+      "query": "Ancestry 1881 England Census (collection 7572)",
+      "result": "Redirected to free-account signup on ancestry.com and browser validation on ancestry.co.uk; no account created and no search performed."
+    },
+    {
+      "query": "Ancestry 1871 England Census: Sarah Ann/Sarah Burgess born 1870 ±1 (54 results, all pages inspected)",
+      "result": "No Bristol-area Sarah Ann/Sarah Burgess found; family's 1871 location/enumeration spelling unresolved."
+    },
+    {
+      "query": "Ancestry 1871 England Census: William/Edith Burgess household",
+      "result": "Broad searches did not surface the household; 1871 census entry for William and Edith not obtained."
+    },
+    {
+      "query": "FreeCEN: 1901 Charles Lipscombe; 1881/1891 Charles Lipscombe/Lipscomb; 1881/1871 Edith Burgess",
+      "result": "1901: 0 results; 1891: 14 non-matching Charles Lipscombes; 1881: 0; 1881 Edith Burgess: 3 non-matches (none Bristol); 1871 Edith: 0. Coverage/transcription gap, not proof of absence."
+    },
+    {
+      "query": "Ancestry London baptisms (collection 1558): Charles Lipscomb 1869 ±2; Charles Bromes Lipscomb",
+      "result": "Only Charles Thomas Lipscombe 1871 Bermondsey for the first query; no Charles Bromes/1869 baptism in the fuzzy second query. No baptism obtained."
+    },
+    {
+      "query": "Ancestry Bristol baptisms (collection 61685): Sarah Ann Burgess 1870 ±2 and Sarah Burgess 1870 ±1",
+      "result": "0 results both queries."
+    },
+    {
+      "query": "Ancestry Bristol/Gloucestershire marriages (collections 61686, 5156): William Dawe/William Burgess + Edith Short 1871",
+      "result": "Marriage not surfaced (name variants/coverage); only the FreeBMD GRO index entry L13 was obtained."
+    },
+    {
+      "query": "Ancestry Maine arriving/departing passenger lists (collection 9033): Charles Lipscombe 1870 ±5",
+      "result": "0 results; Portland arrivals were instead found in collection 8758."
+    },
+    {
+      "query": "Ancestry Canada incoming passenger lists (collection 1263): Violet Lipscombe direct name query",
+      "result": "0 results for the direct query; Violet found via keyword search on image IMCANQC1865_T4774-00011 (record 6182155)."
+    },
+    {
+      "query": "Library and Archives Canada new Collection Search: Lipscombe, 1910",
+      "result": "Blocked by Cloudflare Turnstile challenge; stopped and did not bypass. Used Ancestry's LAC-derived index L17 instead."
+    },
+    {
+      "query": "FamilySearch record search: Edith Burgess born 1845–1847",
+      "result": "Displayed 0 results and sign-in/account prompt; earlier dossier attempt returned HTTP 429. No FamilySearch data used."
+    },
+    {
+      "query": "Seattle Public Library CONTENTdm city directories: Lipscombe",
+      "result": "Returned directory items for 1928, 1931 and 1940 but page-level entries not extracted; no directory evidence used."
+    },
+    {
+      "query": "Web searches for exact names and phrases (Charles Bromes Lipscomb(e), Winifred Geraldine Lipscombe, Violet May Lipscombe, Charles Lipscombe Sarah Ann Burgess Seattle)",
+      "result": "No independent reliable biography/tree; only derivative Jill's Lipscombe pages and generic site pages. Not proof of absence."
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "Q1",
+      "priority": 1,
+      "question": "What are the exact birth date/place, father's occupation and mother's maiden name on Violet May Lipscombe's 1898 birth entry (Mile End 1C 506)?",
+      "nextSources": [
+        "GRO online historic birth index (free account) or order the birth certificate"
+      ]
+    },
+    {
+      "id": "Q2",
+      "priority": 2,
+      "question": "What are the exact ages, occupations, addresses, witnesses and fathers' details on the 28 September 1890 St Thomas Bethnal Green marriage register entry for Charles Bromes Lipscomb and Sarah Ann Burgess?",
+      "nextSources": [
+        "Ancestry image 31280_196234-00251 or GRO marriage certificate (Bethnal Green Sep 1890 1C 569)"
+      ]
+    },
+    {
+      "id": "Q3",
+      "priority": 3,
+      "question": "Was Sarah Ann Burgess's father William Henry Burgess, William Dawe Burgess, or were these two different men? Who were William's parents?",
+      "nextSources": [
+        "Clifton Jun 1871 marriage register (6A 326)",
+        "GRO birth index mother's maiden name for Sarah Ann S Burgess (Clifton 1870 6A 103)",
+        "1881 census for William and Edith Burgess with Sarah Ann",
+        "Parish registers/baptism for Sarah Ann Burgess 1870"
+      ]
+    },
+    {
+      "id": "Q4",
+      "priority": 4,
+      "question": "What was the family's exact street address in the 1901 census (Mile End Old Town, RG13 piece 336 folio 337)?",
+      "nextSources": [
+        "1901 census image/transcript (Findmypast/Ancestry subscription or The National Archives)",
+        "London electoral registers 1901–1906 for Charles Lipscombe in Mile End/Bow"
+      ]
+    },
+    {
+      "id": "Q5",
+      "priority": 5,
+      "question": "Where was Sarah Ann Burgess and her parents in the 1871 and 1881 censuses, and can Sarah be found as daughter in the 1881 household?",
+      "nextSources": [
+        "1881 England Census (account/subscription)",
+        "1871 census variant-spelling search for William/Edith Burgess in Bristol or London"
+      ]
+    },
+    {
+      "id": "Q6",
+      "priority": 6,
+      "question": "What ages, occupations, last residence, destination and nearest relative are on the 1907 Kensington arrival manifest and the 1910 Quebec arrival manifest?",
+      "nextSources": [
+        "NARA T1151 roll 10 (Portland 1907), image MEA1151_10-0531",
+        "LAC RG76 T-4774 (Quebec 1910)"
+      ]
+    },
+    {
+      "id": "Q7",
+      "priority": 7,
+      "question": "Did Charles Lipscombe naturalize in the United States, and when? When did Sarah and the children become U.S. citizens?",
+      "nextSources": [
+        "King County/WA naturalization indexes and court records 1907–1953",
+        "Federal naturalization records"
+      ]
+    },
+    {
+      "id": "Q8",
+      "priority": 8,
+      "question": "Who were John Lipscomb (b. abt 1808 Norton, Middlesex) and Mary Ann (b. abt 1807 Spitalfields), and who was Mary Ann Wild Law's mother (wife of Charles Law)?",
+      "nextSources": [
+        "1841/1861 censuses",
+        "Marriage of John Lipscomb and Mary Ann",
+        "Law family records in Wolverhampton/Shropshire or London"
+      ]
+    },
+    {
+      "id": "Q9",
+      "priority": 9,
+      "question": "What is the exact reading of the witness initial on Violet's 1926 marriage certificate (S or G), and what is the S in Sarah Ann S Burgess?",
+      "nextSources": [
+        "High-resolution comparison of Winifred's signatures",
+        "GRO birth index and baptism of Sarah Ann Burgess"
+      ]
+    },
+    {
+      "id": "Q10",
+      "priority": 10,
+      "question": "What happened to Florence Maud (Bacon) and Winifred Geraldine (Fix) after their 1917/1926 marriages, and did Charles and Sarah have any other children who died young or were not at home in 1901/1910?",
+      "nextSources": [
+        "1930/1940 census and death records for Bacon/Fix",
+        "GRO birth index for Lipscombe births in Poplar/Mile End 1891–1907 with mother's maiden name Burgess"
+      ]
+    }
+  ]
+}

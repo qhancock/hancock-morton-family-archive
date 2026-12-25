@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "title": "Morton/Goldstein follow-up proposed findings",
+    "compiled": "2026-12-25",
+    "companion_report": "research/morton/followup_dec25.md",
+    "evidence_dir": "research/morton/evidence",
+    "confidence_scale": ["Confirmed", "High", "Probable", "Possible", "Unlinked"],
+    "notes": "Proposed facts and structures for integration into the archive. Paywalled record images were not viewed; public index/search-result data and gravestone photographs were. Unlinked Holocaust candidates are kept separate from family relationships."
+  },
+  "proposed_facts": [
+    {
+      "id": "F1",
+      "claim": "Hannah (Jakubowicz/Jacobs) Goldstein, mother of David G. Morton, was born 10 Jul 1883 and died 19 May 1940 in Detroit; her father was Mordechai David Jakubowicz and her mother was Rose Jakubowicz.",
+      "confidence": "Confirmed",
+      "evidence": "Michigan death index 60872/990948: Anna Goldstein, 10 Jul 1883-19 May 1940, Detroit, Wayne, parents 'David, Rose'. Gravestone (Find a Grave 233695706): Hebrew 'Chana bat Mordechai David' (Hannah daughter of Mordechai David); English 'Hannah Goldstein, May 19, 1940 - Age 62'.",
+      "sources": ["ANC-60872-990948", "FG-233695706", "ART-FG-HANNAH-PHOTO1"]
+    },
+    {
+      "id": "F2",
+      "claim": "Abraham Jakubowitz, father of Goldie Jakubowitz Morton, was born in 1878 (15 Nov per memorial; 15 Dec per death index) and died in 1948 (21 or 22 Aug); his father was Mordechai David Jakubowicz and his mother was Rose Jakubowitz.",
+      "confidence": "Confirmed",
+      "evidence": "Joint Jakubowitz gravestone (Find a Grave 51688133): 'Abraham 1878-1948'; Hebrew 'Avraham ben R' Mordechai David'. Michigan death index 60872/3176395: Abraham Jakubowitz, 15 Dec 1878-21 Aug 1948, Detroit, Wayne, parents 'Morris, Rose' (Morris = Mordechai).",
+      "sources": ["FG-51688133", "ANC-60872-3176395", "ART-FG-JAKUBOWITZ-PHOTO1"]
+    },
+    {
+      "id": "F3",
+      "claim": "Hannah (Jakubowicz) Goldstein and Abraham Jakubowitz were probably siblings, children of Mordechai David and Rose Jakubowicz. Consequently David G. Morton and Goldie Jakubowitz were probably first cousins.",
+      "confidence": "Probable",
+      "evidence": "Both gravestones name the same father, Mordechai David (Hebrew 'Chana bat Mordechai David' and 'Avraham ben R' Mordechai David'); both Michigan death indexes give the mother's name as Rose; both families lived in the Radomsko district (Kraszewice and Niedospielin) and emigrated to Detroit. No single record states the sibling relationship directly.",
+      "sources": ["FG-233695706", "FG-51688133", "ANC-60872-990948", "ANC-60872-3176395", "ART-FG-HANNAH-PHOTO1", "ART-FG-JAKUBOWITZ-PHOTO1"]
+    },
+    {
+      "id": "F4",
+      "claim": "Israel Goldstein, father of David G. Morton, was born 10 Sep 1873 in Piotrkow Trybunalski and died 14 Sep 1943 in Detroit; his father was Moses Aaron Goldstein and his mother was Sarah Goldstein.",
+      "confidence": "Confirmed",
+      "evidence": "Gravestone (Find a Grave 233695715): 'Israel Goldstein, Sept. 14, 1943 - Age 70'; Hebrew 'Yisrael bar Moshe Aharon'. Michigan death index 60872/3427306: Israel Goldstein, 10 Sep 1879-14 Sep 1943, Detroit, Wayne, parents 'Moses Aaron, Sarah' (birth year 1879 is contradicted by the stone and JRI). JRI-Poland: GOLDSZTEJN Izrael, Piotrkow Trybunalski, 1873, Birth, act 97.",
+      "sources": ["FG-233695715", "ANC-60872-3427306", "JRI-PIOTRKOW-1873-ACT97", "ART-FG-ISRAEL-PHOTO1"]
+    },
+    {
+      "id": "F5",
+      "claim": "Dora Zyslja (Birencholc) Jakubowitz, mother of Goldie Jakubowitz Morton, was born in 1876 in Szczekociny, daughter of Yisrael Baruch Birencholc; she died 12 Aug 1964.",
+      "confidence": "Confirmed",
+      "evidence": "Joint Jakubowitz gravestone: 'Dora 1878-1964' (stone year conflicts), Hebrew 'Dvora Zisl bat R' Yisrael Baruch'. Find a Grave 51688138 gives 29 May 1876. JRI-Poland: BIRENCHOLC Dwojra Zyslja, Szczekociny, 1876, Birth, act 50, film 1199734. Michigan death index 60872/3864307: Dora Jakubowitz, d. 12 Aug 1964, Wayne.",
+      "sources": ["JRI-SZCZEKOCINY-1876-ACT50", "FG-51688138", "FG-51688133", "ANC-60872-3864307", "ART-FG-JAKUBOWITZ-PHOTO1"]
+    },
+    {
+      "id": "F6",
+      "claim": "Abraham Jakubowicz and Dora Birencholc married in Szczekociny in 1900 (marriage act 12).",
+      "confidence": "High",
+      "evidence": "JRI-Poland Szczekociny marriage index rows: JAKUBOWICZ Abram, 1900, M, act 12; BIRENCHOLC Dwojra Zysla, 1900, M, act 12. Matches the family record 'married 1900'. Record image not viewed.",
+      "sources": ["JRI-SZCZEKOCINY-1900-ACT12"]
+    },
+    {
+      "id": "F7",
+      "claim": "Hannah Goldstein (then Chana Goldstein, age 42) and her eight children Abram, Szyja, Mordka, Chaim, Sura, Kopel, Moszek and Jonas arrived at Ellis Island on 13 June 1921 on the S.S. Finland from Antwerp via Southampton, last residence Ozestovlow, Poland, manifest T715-2981 frame 745, lines 15-23.",
+      "confidence": "Confirmed",
+      "evidence": "Statue of Liberty-Ellis Island Foundation arrival detail records for the nine passengers, all 13 June 1921, ship Finland, departure 'Antwerp via Southampton', film T715-2981, frame 745, lines 15-23; matching Ancestry New York passenger index records 7488/4025543464, 4025543467, 4025543468, 4025543472, 4025543478, 4025544185. Ages align with the eight known children: Abram 17 (Arthur, b. 1904), Szyja 16 (Seymour, b. 1906), Mordka 14 (David, b. 1907), Chaim 11 (Herman, b. 1910), Sura 9 (Rose, b. 1912), Kopel 4 (Carl, b. 1917), Moszek 1 (Morris, b. 1920), Jonas 18 (Jonas, b. 1903).",
+      "sources": ["STL-J6PS-W66", "STL-J6PS-W6X", "STL-J6PS-W6F", "STL-J6PS-W6N", "STL-J6PS-W6J", "STL-J6PS-W6V", "STL-J6PS-W6K", "STL-J6PS-W62", "STL-J6PS-W6L", "ANC-7488-4025543464", "ANC-7488-4025543467", "ANC-7488-4025543468", "ANC-7488-4025543472", "ANC-7488-4025543478", "ANC-7488-4025544185"]
+    },
+    {
+      "id": "F8",
+      "claim": "David's pre-emigration name was Mordka Goldstein; he was the 14-year-old 'Mordka' on the 1921 manifest.",
+      "confidence": "High",
+      "evidence": "Manifest line 18: Mordka Goldstein, age 14, b. abt 1907, arriving with mother and siblings. The public Ancestry tree result also names him 'Dr. David G Mordka Dawid GOLDSZTEJN Morton'. Mapping by age and household position.",
+      "sources": ["STL-J6PS-W6N", "ANC-7488-4025543467", "ANC-PUBLIC-TREE-HINT"]
+    },
+    {
+      "id": "F9",
+      "claim": "David G. Morton married Goldie (Goldye) Jakubowitz on 16 August 1932 in Windsor, Essex County, Ontario, Canada.",
+      "confidence": "Confirmed",
+      "evidence": "Ontario, Canada, Marriages, 1826-1943 index: 7921/24389134 David Morton (birth abt 1908), 16 Aug 1932, Windsor, Essex, spouse Goldye Jakubowitz; 7921/114389134 Goldye Jakubowitz (birth abt 1910), 16 Aug 1932, Windsor, Essex, spouse David Morton.",
+      "sources": ["ANC-7921-24389134", "ANC-7921-114389134"]
+    },
+    {
+      "id": "F10",
+      "claim": "David filed a Declaration of Intention (first papers) on 28 June 1926 in Detroit under the name 'Morton David Goldstein'.",
+      "confidence": "High",
+      "evidence": "Michigan, U.S., Federal Naturalization Records, 1887-1931: 61201/206234, Morton David Goldstein, Naturalization Declaration, 28 Jun 1926, Detroit, image 007792452_01182. Index card 1192/2832463 gives birth date 15 Nov 1907.",
+      "sources": ["ANC-61201-206234", "ANC-1192-2832463"]
+    },
+    {
+      "id": "F11",
+      "claim": "A 'David Goldstein' born abt 1907 has a naturalization index issue date of 27 April 1937; this is possibly David's later naturalization step (petition/oath/certificate) but is unconfirmed.",
+      "confidence": "Possible",
+      "evidence": "U.S., Naturalization Records Indexes, 1794-1995: 1192/554163, David Goldstein, birth abt 1907, issue date 27 Apr 1937. No image viewed.",
+      "sources": ["ANC-1192-554163"]
+    },
+    {
+      "id": "F12",
+      "claim": "Israel Goldstein probably arrived in North America on 19 December 1920 via Canada, indexed as 'Israel Goldestein', born abt 1872, final destination Montreal (record 1263/1725922).",
+      "confidence": "Possible",
+      "evidence": "Canada, Incoming Passenger Lists, 1865-1935: 1263/1725922 Israel Goldestein, abt 1872, 19 Dec 1920, final destination Montreal, image CANIMM1913PLIST_2000908420-00336. A younger Israel Goldstein (b. abt 1901) arrived same date (1263/3141751; Form 30A 1588/264343, Saint John, New Brunswick, ship Victorian from Le Havre). No matching Form 30A found for the older Israel (consistent with US transit exemption). No other Israel Goldstein born c. 1873 arrived in New York 1910-1922 in reviewed indexes.",
+      "sources": ["ANC-1263-1725922", "ANC-1263-3141751", "ANC-1588-264343"]
+    },
+    {
+      "id": "F13",
+      "claim": "In April 1930 David (indexed as David Morton, age 21, born Poland) was single and living in Detroit with his parents (indexed Isadel and Anna Goldstien) and siblings Herman, Rose, Carol (Carl) and Morris.",
+      "confidence": "High",
+      "evidence": "1930 U.S. Census index rows: 6224/12919403, 12919389, 12919390, 12919405, 12919406, 12919416, 12919394. Address and immigration year are not in the public result rows.",
+      "sources": ["ANC-6224-12919403", "ANC-6224-12919389", "ANC-6224-12919390", "ANC-6224-12919405", "ANC-6224-12919406", "ANC-6224-12919416", "ANC-6224-12919394"]
+    },
+    {
+      "id": "F14",
+      "claim": "In April 1940 David G. Morton (age 32, born Poland) and Goldie Morton (age 30, born Michigan per index) lived in Detroit with children Carl (abt 1) and Marion (infant); Israel and Hannah Goldstein lived in Detroit with sons Carl and Morris.",
+      "confidence": "High",
+      "evidence": "1940 U.S. Census index rows: 2442/84795682, 84795685, 84795687, 84795689 (Morton household); 2442/80383607, 80383608, 80383609, 80383610 (Goldstein household).",
+      "sources": ["ANC-2442-84795682", "ANC-2442-84795685", "ANC-2442-84795687", "ANC-2442-84795689", "ANC-2442-80383607", "ANC-2442-80383608", "ANC-2442-80383609", "ANC-2442-80383610"]
+    },
+    {
+      "id": "F15",
+      "claim": "The family was still in Poland at the January 1920 U.S. census; no U.S. 1920 census household was found for Israel/Hannah and children, consistent with Morris's July 1920 birth in Poland and the June 1921 arrival.",
+      "confidence": "High",
+      "evidence": "Ancestry 1920 census searches (collection 6061) for Israel Goldstein b. 1873 and the children returned no Detroit/Wayne County household. Supported by 1930/1940 census birthplaces (Morris b. Poland) and the June 1921 manifest.",
+      "sources": ["ANC-6224-12919394", "ANC-2442-80383610", "STL-J6PS-W66"]
+    },
+    {
+      "id": "F16",
+      "claim": "The surname Morton was already in use by David in 1926 as part of 'Morton David Goldstein' and as his surname in the 1930 census and 1932 marriage record; the change therefore predates the Nazi era.",
+      "confidence": "Confirmed",
+      "evidence": "61201/206234 (28 Jun 1926, 'Morton David Goldstein'); 6224/12919390 (1930, 'David Morton'); 7921/24389134 (1932, 'David Morton').",
+      "sources": ["ANC-61201-206234", "ANC-6224-12919390", "ANC-7921-24389134"]
+    },
+    {
+      "id": "F17",
+      "claim": "No Holocaust victim has been proved to be a relative of David Morton or Goldie Jakubowitz. The unlinked Birenholc and Goldstein clusters in evidence/yad_vashem_findings.json are candidates only.",
+      "confidence": "Unlinked",
+      "evidence": "Yad Vashem searches by surname, town, parents' names, and submitter produced no record naming a sibling, parent, spouse or child of Israel, Hannah, Abraham or Dora. See proposed_facts F1-F5 for their parents' names used as search terms.",
+      "sources": ["YV-SEARCHES"]
+    }
+  ],
+  "people": {
+    "david_g_morton": {
+      "name": "David G. Morton",
+      "birth_name": "Mordka Goldstein (manifest, 1921); Morton David Goldstein (naturalization declaration, 1926)",
+      "titles": ["M.D."],
+      "sex": "M",
+      "birth": {"date": "1907-11-15", "place": "Czestochowa, Poland", "confidence": "Confirmed", "sources": ["ANC-1192-2832463", "FG-229410222"]},
+      "death": {"date": "1987-12-08", "place": "Boca Raton, Palm Beach County, Florida", "confidence": "Confirmed", "sources": ["FG-229410222", "ANC-60901-807165344"]},
+      "parents": {"father": "israel_goldstein", "mother": "hannah_jakubowicz_goldstein"},
+      "spouse": {"person": "goldie_jakubowitz_morton", "marriage_date": "1932-08-16", "marriage_place": "Windsor, Essex County, Ontario, Canada", "confidence": "Confirmed", "sources": ["ANC-7921-24389134", "ANC-7921-114389134"]},
+      "immigration": {"date": "1921-06-13", "port": "Ellis Island, New York", "ship": "Finland", "departure_port": "Antwerp via Southampton", "manifest_name": "Mordka Goldstein", "age": "14", "line": "18", "film": "T715-2981", "frame": "745", "confidence": "High", "sources": ["STL-J6PS-W6N", "ANC-7488-4025543467"]},
+      "naturalization": [
+        {"type": "Declaration of Intention", "date": "1926-06-28", "place": "Detroit, Michigan", "name_on_record": "Morton David Goldstein", "record": "61201/206234", "confidence": "High", "sources": ["ANC-61201-206234"]},
+        {"type": "Possible later naturalization index entry", "date": "1937-04-27", "place": "", "name_on_record": "David Goldstein", "record": "1192/554163", "confidence": "Possible", "sources": ["ANC-1192-554163"]}
+      ],
+      "residences": [
+        {"place": "Detroit, Wayne County, Michigan", "date": "1930", "evidence": "1930 census, son in household of Isadel/Anna Goldstien", "confidence": "High", "sources": ["ANC-6224-12919390"]},
+        {"place": "Detroit, Wayne County, Michigan", "date": "1940", "evidence": "1940 census, head of household with Goldie, Carl, Marion", "confidence": "High", "sources": ["ANC-2442-84795682"]}
+      ],
+      "sources": ["FG-229410222", "ANC-60872-4457171", "ANC-60901-807165344"]
+    },
+    "goldie_jakubowitz_morton": {
+      "name": "Goldie Jakubowitz Morton",
+      "also_spelled": "Goldye Jakubowitz (marriage index)",
+      "sex": "F",
+      "birth": {"date": "1910-03-09", "place": "Toronto, Ontario, Canada (memorial); 1940/1950 censuses say Michigan", "confidence": "High (date) / conflict on birthplace", "sources": ["FG-229410052", "ANC-2442-84795685"]},
+      "death": {"date": "1971-06-08", "place": "Southfield, Oakland County, Michigan", "confidence": "Confirmed", "sources": ["FG-229410052", "ANC-60872-4457171"]},
+      "parents": {"father": "abraham_jakubowitz", "mother": "dora_zyslja_birencholc_jakubowitz"},
+      "spouse": {"person": "david_g_morton", "marriage_date": "1932-08-16", "marriage_place": "Windsor, Essex County, Ontario, Canada", "confidence": "Confirmed", "sources": ["ANC-7921-114389134", "ANC-7921-24389134"]},
+      "note": "Probably first cousin of David G. Morton if Hannah and Abraham were siblings (F3).",
+      "sources": ["FG-229410052", "ANC-60872-4457171"]
+    },
+    "israel_goldstein": {
+      "name": "Israel Goldstein",
+      "also_spelled": "Goldsztaejn; Isadel Goldstien (1930 census index)",
+      "sex": "M",
+      "birth": {"date": "1873-09-10", "place": "Piotrkow Trybunalski, Poland", "confidence": "Confirmed", "sources": ["FG-233695715", "JRI-PIOTRKOW-1873-ACT97"]},
+      "death": {"date": "1943-09-14", "place": "Detroit, Wayne County, Michigan", "confidence": "Confirmed", "sources": ["FG-233695715", "ANC-60872-3427306"]},
+      "burial": {"cemetery": "Clover Hill Park Cemetery, Birmingham, Oakland County, Michigan", "plot": "Section 17, Lot 137, Space 3", "confidence": "Confirmed", "sources": ["FG-233695715"]},
+      "parents": {"father": "moshe_aharon_goldstein", "mother": "sarah_goldstein"},
+      "spouse": {"person": "hannah_jakubowicz_goldstein", "marriage_year": "1901", "confidence": "High (year per memorial; record not located)", "sources": ["FG-233695715", "FG-233695706"]},
+      "possible_immigration": {"date": "1920-12-19", "route": "Canada (Montreal final destination)", "name_on_record": "Israel Goldestein", "record": "1263/1725922", "confidence": "Possible", "sources": ["ANC-1263-1725922"]},
+      "residences": [
+        {"place": "Detroit, Wayne County, Michigan", "date": "1927-1941", "evidence": "Detroit city-directory index entries 1927-28, 1928, 1928-29, 1937, 1939, 1941 (no addresses in public rows)", "confidence": "High", "sources": ["ANC-2469-5239674503", "ANC-2469-3811101234", "ANC-2469-3809681687", "ANC-2469-5417278883", "ANC-2469-5456946575", "ANC-2469-5404075986"]}
+      ],
+      "sources": ["FG-233695715", "ANC-60872-3427306", "JRI-PIOTRKOW-1873-ACT97"]
+    },
+    "hannah_jakubowicz_goldstein": {
+      "name": "Hannah Jakubowicz Jacobs Goldstein",
+      "also_spelled": "Chana Goldstein (manifest); Anna Goldstein (1940 census/death index); Hani (unrelated 1926 naturalization record)",
+      "sex": "F",
+      "birth": {"date": "1883-07-10", "place": "Kraszewice, Poland", "confidence": "Confirmed (date; exact Kraszewice per Find a Grave, JRI birth record not found)", "sources": ["FG-233695706", "ANC-60872-990948"]},
+      "death": {"date": "1940-05-19", "place": "Detroit, Wayne County, Michigan", "confidence": "Confirmed", "sources": ["FG-233695706", "ANC-60872-990948"]},
+      "parents": {"father": "mordechai_david_jakubowicz", "mother": "rose_jakubowicz"},
+      "spouse": {"person": "israel_goldstein", "marriage_year": "1901", "confidence": "High (year per memorial; record not located)"},
+      "immigration": {"date": "1921-06-13", "port": "Ellis Island, New York", "ship": "Finland", "manifest_name": "Chana Goldstein", "age_on_manifest": "42", "line": "15", "confidence": "High", "sources": ["STL-J6PS-W66", "ANC-7488-4025543464"]},
+      "probable_sibling": {"person": "abraham_jakubowitz", "confidence": "Probable", "evidence": "Shared father Mordechai David on both gravestones; mother Rose on both death indexes", "sources": ["FG-233695706", "FG-51688133", "ANC-60872-990948", "ANC-60872-3176395"]},
+      "sources": ["FG-233695706", "ANC-60872-990948"]
+    },
+    "abraham_jakubowitz": {
+      "name": "Abraham Jakubowitz",
+      "sex": "M",
+      "birth": {"date": "1878 (15 Nov per memorial; 15 Dec per death index)", "place": "Niedospielin, Poland", "confidence": "Confirmed (year) / conflict on day-month", "sources": ["FG-51688133", "ANC-60872-3176395"]},
+      "death": {"date": "1948-08-21 or 1948-08-22", "place": "Detroit, Wayne County, Michigan", "confidence": "Confirmed (year) / 1-day conflict", "sources": ["FG-51688133", "ANC-60872-3176395"]},
+      "burial": {"cemetery": "Machpelah Cemetery, Ferndale, Oakland County, Michigan", "plot": "Section K, Row 03, Lot 51, Grave 342D", "confidence": "Confirmed", "sources": ["FG-51688133"]},
+      "parents": {"father": "mordechai_david_jakubowicz", "mother": "rose_jakubowicz"},
+      "spouse": {"person": "dora_zyslja_birencholc_jakubowitz", "marriage_date": "1900", "marriage_place": "Szczekociny (JRI-Poland, act 12)", "confidence": "High", "sources": ["JRI-SZCZEKOCINY-1900-ACT12"]},
+      "probable_sibling": {"person": "hannah_jakubowicz_goldstein", "confidence": "Probable"},
+      "sources": ["FG-51688133", "ANC-60872-3176395"]
+    },
+    "dora_zyslja_birencholc_jakubowitz": {
+      "name": "Dora Zyslja Birencholc Jakubowitz",
+      "sex": "F",
+      "birth": {"date": "1876-05-29", "place": "Szczekociny, Poland", "confidence": "Confirmed (year via JRI birth record; full date per memorial)", "sources": ["FG-51688138", "JRI-SZCZEKOCINY-1876-ACT50"]},
+      "death": {"date": "1964-08-12", "place": "Detroit/Wayne County, Michigan", "confidence": "Confirmed", "sources": ["FG-51688138", "ANC-60872-3864307"]},
+      "burial": {"cemetery": "Machpelah Cemetery, Ferndale, Oakland County, Michigan", "plot": "Section K, Row 03, Lot 50, Grave 116L", "confidence": "Confirmed", "sources": ["FG-51688138"]},
+      "parents": {"father": "yisrael_baruch_birencholc", "mother": ""},
+      "spouse": {"person": "abraham_jakubowitz", "marriage_date": "1900", "marriage_place": "Szczekociny (JRI-Poland, act 12)", "confidence": "High", "sources": ["JRI-SZCZEKOCINY-1900-ACT12"]},
+      "sources": ["FG-51688138", "FG-51688133", "JRI-SZCZEKOCINY-1876-ACT50", "ANC-60872-3864307"]
+    },
+    "mordechai_david_jakubowicz": {
+      "name": "Mordechai David Jakubowicz",
+      "note": "Father of Hannah (Jakubowicz) Goldstein and Abraham Jakubowitz (per both Hebrew gravestones); husband of Rose Jakubowicz (per both Michigan death indexes). Also referenced in the earlier addendum via Abraham's Hebrew inscription. Nothing further found on his own birth, death, or parents.",
+      "confidence": "Probable (as father of both Hannah and Abraham)",
+      "sources": ["FG-233695706", "FG-51688133", "ANC-60872-990948", "ANC-60872-3176395"]
+    },
+    "rose_jakubowicz": {
+      "name": "Rose Jakubowicz",
+      "note": "Mother of Hannah (Jakubowicz) Goldstein (death index 'David, Rose') and of Abraham Jakubowitz (death index 'Morris, Rose'); maiden name not found.",
+      "sources": ["ANC-60872-990948", "ANC-60872-3176395"]
+    },
+    "moshe_aharon_goldstein": {
+      "name": "Moshe Aaron Goldstein",
+      "note": "Father of Israel Goldstein, per gravestone 'Yisrael bar Moshe Aharon' and death index 'Moses Aaron'. No dates or parents found.",
+      "sources": ["FG-233695715", "ANC-60872-3427306"]
+    },
+    "sarah_goldstein": {
+      "name": "Sarah Goldstein",
+      "note": "Mother of Israel Goldstein, per death index 'Moses Aaron, Sarah'; maiden name not found.",
+      "sources": ["ANC-60872-3427306"]
+    },
+    "yisrael_baruch_birencholc": {
+      "name": "Yisrael Baruch Birencholc",
+      "note": "Father of Dora Zyslja Birencholc, per gravestone 'Dvora Zisl bat R' Yisrael Baruch'. No dates or parents found.",
+      "sources": ["FG-51688133", "FG-51688138"]
+    }
+  },
+  "relationships": [
+    {"subject": "hannah_jakubowicz_goldstein", "relation": "probable sister of", "object": "abraham_jakubowitz", "confidence": "Probable", "evidence": "both children of Mordechai David (Hebrew gravestones) and Rose (both Michigan death indexes)", "sources": ["FG-233695706", "FG-51688133", "ANC-60872-990948", "ANC-60872-3176395"]},
+    {"subject": "david_g_morton", "relation": "probable first cousin of", "object": "goldie_jakubowitz_morton", "confidence": "Probable", "evidence": "follows from Hannah-Abraham siblinghood", "sources": ["FG-233695706", "FG-51688133"]},
+    {"subject": "hannah_jakubowicz_goldstein", "relation": "daughter of", "object": "mordechai_david_jakubowicz", "confidence": "Confirmed", "sources": ["FG-233695706"]},
+    {"subject": "hannah_jakubowicz_goldstein", "relation": "daughter of", "object": "rose_jakubowicz", "confidence": "Confirmed", "sources": ["ANC-60872-990948"]},
+    {"subject": "abraham_jakubowitz", "relation": "son of", "object": "mordechai_david_jakubowicz", "confidence": "Confirmed", "sources": ["FG-51688133"]},
+    {"subject": "abraham_jakubowitz", "relation": "son of", "object": "rose_jakubowicz", "confidence": "Confirmed", "sources": ["ANC-60872-3176395"]},
+    {"subject": "israel_goldstein", "relation": "son of", "object": "moshe_aharon_goldstein", "confidence": "Confirmed", "sources": ["FG-233695715", "ANC-60872-3427306"]},
+    {"subject": "israel_goldstein", "relation": "son of", "object": "sarah_goldstein", "confidence": "Confirmed", "sources": ["ANC-60872-3427306"]},
+    {"subject": "dora_zyslja_birencholc_jakubowitz", "relation": "daughter of", "object": "yisrael_baruch_birencholc", "confidence": "Confirmed", "sources": ["FG-51688138", "FG-51688133"]},
+    {"subject": "david_g_morton", "relation": "husband of", "object": "goldie_jakubowitz_morton", "date": "1932-08-16", "place": "Windsor, Essex County, Ontario, Canada", "confidence": "Confirmed", "sources": ["ANC-7921-24389134", "ANC-7921-114389134"]},
+    {"subject": "abraham_jakubowitz", "relation": "husband of", "object": "dora_zyslja_birencholc_jakubowitz", "date": "1900", "place": "Szczekociny (act 12)", "confidence": "High", "sources": ["JRI-SZCZEKOCINY-1900-ACT12"]},
+    {"subject": "israel_goldstein", "relation": "husband of", "object": "hannah_jakubowicz_goldstein", "date": "1901", "confidence": "High", "sources": ["FG-233695715", "FG-233695706"]}
+  ],
+  "events": [
+    {"id": "E1", "date": "1873", "event": "Birth of Izrael Goldsztejn in Piotrkow Trybunalski, birth act 97 (JRI-Poland); date given as 10 Sep 1873 on gravestone/Find a Grave", "confidence": "Confirmed", "sources": ["JRI-PIOTRKOW-1873-ACT97", "FG-233695715"]},
+    {"id": "E2", "date": "1876-05-29", "event": "Birth of Dwojra Zyslja Birencholc in Szczekociny, birth act 50 (JRI-Poland)", "confidence": "Confirmed", "sources": ["JRI-SZCZEKOCINY-1876-ACT50", "FG-51688138"]},
+    {"id": "E3", "date": "1878", "event": "Birth of Abraham Jakubowicz (15 Nov or 15 Dec) at Niedospielin", "confidence": "Confirmed (year)", "sources": ["FG-51688133", "ANC-60872-3176395"]},
+    {"id": "E4", "date": "1883-07-10", "event": "Birth of Hannah Jakubowicz (later Goldstein) at Kraszewice", "confidence": "Confirmed (date)", "sources": ["FG-233695706", "ANC-60872-990948"]},
+    {"id": "E5", "date": "1900", "event": "Marriage of Abram Jakubowicz and Dwojra Zysla Birencholc, Szczekociny, marriage act 12", "confidence": "High", "sources": ["JRI-SZCZEKOCINY-1900-ACT12"]},
+    {"id": "E6", "date": "1901", "event": "Marriage of Israel Goldstein and Hannah Jakubowicz (year per memorials; record not located)", "confidence": "High", "sources": ["FG-233695715", "FG-233695706"]},
+    {"id": "E7", "date": "1920-12-19", "event": "Possible arrival of Israel Goldstein ('Israel Goldestein', b. abt 1872) in Canada, final destination Montreal", "confidence": "Possible", "sources": ["ANC-1263-1725922"]},
+    {"id": "E8", "date": "1921-06-13", "event": "Hannah Goldstein and eight children (Abram, Szyja, Mordka, Chaim, Sura, Kopel, Moszek, Jonas) arrive at Ellis Island on S.S. Finland from Antwerp via Southampton", "confidence": "Confirmed", "sources": ["STL-J6PS-W66", "STL-J6PS-W6X", "STL-J6PS-W6F", "STL-J6PS-W6N", "STL-J6PS-W6J", "STL-J6PS-W6V", "STL-J6PS-W6K", "STL-J6PS-W62", "STL-J6PS-W6L"]},
+    {"id": "E9", "date": "1926-06-28", "event": "David (as Morton David Goldstein) files Declaration of Intention in Detroit", "confidence": "High", "sources": ["ANC-61201-206234"]},
+    {"id": "E10", "date": "1930-04", "event": "1930 census: David Morton (single) in household of Isadel and Anna Goldstien, Detroit", "confidence": "High", "sources": ["ANC-6224-12919390", "ANC-6224-12919403"]},
+    {"id": "E11", "date": "1932-08-16", "event": "Marriage of David Morton and Goldye Jakubowitz, Windsor, Essex County, Ontario", "confidence": "Confirmed", "sources": ["ANC-7921-24389134", "ANC-7921-114389134"]},
+    {"id": "E12", "date": "1937-04-27", "event": "Possible naturalization index issue date for David Goldstein (abt 1907); identity unconfirmed", "confidence": "Possible", "sources": ["ANC-1192-554163"]},
+    {"id": "E13", "date": "1940-04", "event": "1940 census: David G, Goldie, Carl and Marion Morton in Detroit; Israel and Hannah Goldstein in Detroit with Carl and Morris", "confidence": "High", "sources": ["ANC-2442-84795682", "ANC-2442-84795685", "ANC-2442-84795687", "ANC-2442-84795689", "ANC-2442-80383607", "ANC-2442-80383608", "ANC-2442-80383609", "ANC-2442-80383610"]},
+    {"id": "E14", "date": "1940-05-19", "event": "Death of Hannah Goldstein, Detroit", "confidence": "Confirmed", "sources": ["ANC-60872-990948", "FG-233695706"]},
+    {"id": "E15", "date": "1943-09-14", "event": "Death of Israel Goldstein, Detroit", "confidence": "Confirmed", "sources": ["ANC-60872-3427306", "FG-233695715"]},
+    {"id": "E16", "date": "1948-08-21", "event": "Death of Abraham Jakubowitz, Detroit (memorial says 22 Aug)", "confidence": "Confirmed (year)", "sources": ["ANC-60872-3176395", "FG-51688133"]},
+    {"id": "E17", "date": "1964-08-12", "event": "Death of Dora Jakubowitz", "confidence": "Confirmed", "sources": ["ANC-60872-3864307", "FG-51688138"]},
+    {"id": "E18", "date": "1971-06-08", "event": "Death of Goldie Morton", "confidence": "Confirmed", "sources": ["ANC-60872-4457171", "FG-229410052"]},
+    {"id": "E19", "date": "1987-12-08", "event": "Death of David G. Morton, Boca Raton, Florida", "confidence": "Confirmed", "sources": ["FG-229410222"]}
+  ],
+  "unlinked_candidates": [
+    {"id": "U1", "group": "Birenholc family of Czestochowa (Baruch Birenholc and Mindl Nyberg/Neiberg)", "why": "Only Birenholc family found in Czestochowa; Baruch may be the Boruch Birencholc born 1876 Szczekociny (JRI act 22) alongside Dora Zyslja (act 50), and Baruch is a name in Dora's father's compound name Yisrael Baruch. No record proves the link.", "victims": [{"name": "David Bierenholc/Biernholc", "b": "1910", "parents": "Baruch and Mindl Nyberg", "yad_vashem": "9420519"}, {"name": "Yaakov/Moshe Birenholz/Birnholtz", "b": "1909", "parents": "Barukh and Mindl", "yad_vashem": "1357441; 8766873"}, {"name": "Avraham/David Birenholz/Birnholtz", "b": "1911", "parents": "Barukh and Mindl", "yad_vashem": "1343996; 8766874"}]},
+    {"id": "U2", "group": "Goldstein household of Moshe Aaron Goldstein, Czestochowa", "why": "Father's name Moshe Aaron equals Israel Goldstein's father's name; no record links the household to Israel of Piotrkow.", "victims": [{"name": "Sonia Goldstein", "b": "1931", "parents": "Moshe Aaron and Hela Steinhauer", "yad_vashem": "1947396"}]},
+    {"id": "U3", "group": "Goldstein family of Berl (Piotrkow/Czestochowa)", "why": "Piotrkow Goldstein family; son named Kopel; no documented link.", "victims": [{"name": "Berl Goldstein", "b": "1901", "parents": "Kopel and Ester", "yad_vashem": "1349865"}, {"name": "Aba Goldstein", "parents": "Berl and Chana", "yad_vashem": "8939029"}, {"name": "Karol/Kopel Goldstein", "parents": "Berl and Khana Serebrenik", "yad_vashem": "8457722; 8939028"}, {"name": "Chana Goldstein", "b": "1908", "yad_vashem": "917451"}]},
+    {"id": "U4", "group": "Birencholc of Szczekociny (other)", "why": "Same rare surname and town; father David/Malka, not Yisrael Baruch.", "victims": [{"name": "Gitel Birenholc/Birnholtz", "b": "1889", "yad_vashem": "445609"}, {"name": "Fischel Birenholz", "b": "1919", "yad_vashem": "13245760"}]},
+    {"id": "U5", "group": "Jakubowicz of Lodz (David and Roza)", "why": "Parents' given names match Hannah's parents, but place (Lodz) and children's dates do not fit; probably another family.", "victims": [{"name": "Szyfra Jakubowicz", "b": "1920", "yad_vashem": "13723568; 437085"}]},
+    {"id": "U6", "group": "Idel Yakubovich of Szczekocin", "why": "Surname and town match, no parents given; Yizkor list.", "victims": [{"name": "Idel Yakubovich", "yad_vashem": "6008384"}]}
+  ],
+  "negative_searches": [
+    {"search": "1920 U.S. census for Israel, Hannah and children Goldstein", "where": "Ancestry collection 6061", "result": "No matching household; family still in Poland"},
+    {"search": "1930 U.S. census for Goldie Jacobs/Jakubowitz/Jacobson/Morton in Michigan", "where": "Ancestry collection 6224", "result": "Not found"},
+    {"search": "New York arrivals for Israel/Srul Goldstein 1900-1925 (detailed 1910-1922)", "where": "Statue of Liberty / Ellis Island Foundation; Ancestry 7488", "result": "No match; 1922-1925 and 1900-1909 not detailed"},
+    {"search": "Border crossings Canada to U.S. for Israel Goldstein", "where": "Ancestry 1075", "result": "No matching 1920-21 crossing"},
+    {"search": "Naturalization for Israel Goldstein", "where": "Ancestry 61201, 1192", "result": "None matching"},
+    {"search": "Naturalization for Hannah Goldstein", "where": "Ancestry 61201, 1192", "result": "Only unrelated Hani Goldstein (b. 1889) and unlinked Hannah Jacobs"},
+    {"search": "Michigan marriage for David Morton / Morton Goldstein / Goldie variants", "where": "Ancestry 9093", "result": "No record; marriage was in Ontario"},
+    {"search": "Ontario birth 1910 for Goldie Jakubowitz/Jacobs/Jacobowitz", "where": "Ancestry 8838", "result": "No entry found"},
+    {"search": "1911/1921 Canada census for Abraham Jakubowitz/Jacobs; 1921 for Israel Goldstein", "where": "Ancestry 8947, 8991", "result": "No matching entries in searches made"},
+    {"search": "1920 U.S. census for Abraham/Dora Jakubowitz/Jacobs and Goldie", "where": "Ancestry 6061", "result": "Not found; Hamtramck Abraham Jacobs household is a different family"},
+    {"search": "JRI-Poland: Jakubowicz in Kraszewice and Niedospielin; Hannah b. 1883; Abraham b. 1878", "where": "JRI-Poland Legacy Search", "result": "No records"},
+    {"search": "Yad Vashem: proved family link", "where": "Yad Vashem names DB", "result": "None found; unlinked candidates only"},
+    {"search": "Arolsen Archives", "where": "collections.arolsen-archives.org", "result": "Dynamic results not resolved; no record cited"}
+  ],
+  "open_leads": [
+    {"priority": 1, "lead": "View Israel's candidate Canadian arrival record 1263/1725922 (image CANIMM1913PLIST_2000908420-00336) and search LAC/Form 30A 1920-21 for Israel Goldstein", "why": "Confirm father's arrival and pre-1921 timeline"},
+    {"priority": 1, "lead": "View David's Declaration of Intention image 007792452_01182 and locate his final petition/oath (possibly 1192/554163, 27 Apr 1937) via NARA Great Lakes / FamilySearch 2546149", "why": "Declaration gives birthplace, birth date, arrival date, wife; confirms naturalization"},
+    {"priority": 1, "lead": "View Ontario marriage registration 1932 (Windsor, Essex) records 7921/24389134 and 114389134", "why": "Ages, parents, birthplaces, witnesses; may name parents directly"},
+    {"priority": 1, "lead": "Obtain images of JRI-Poland records: Piotrkow 1873 birth act 97; Szczekociny 1876 births acts 22, 50, 51; Szczekociny 1900 marriage act 12", "why": "Confirms parents (Moses Aaron/Sarah; Mordechai David/Rose; Yisrael Baruch) and the Birencholc sibling question"},
+    {"priority": 2, "lead": "Confirm Hannah-Abraham siblinghood with obituaries (Detroit Free Press/News 1940, 1948), naturalization records, or other family gravestones; search Polish registers for Kraszewice (Hannah b. 1883) and Niedospielin (Abraham b. 1878)", "why": "Upgrades the cousin finding to proved"},
+    {"priority": 2, "lead": "Search Częstochowa Yizkor book necrology, Pages of Testimony images, and USC Shoah Foundation survivor records for Birenholc (Baruch/Mindl family), Moshe Aaron Goldstein, Berl Goldstein; check Arolsen manually", "why": "Only path to naming Holocaust victims"},
+    {"priority": 2, "lead": "Find Goldie in 1930 (Canada or US) and her Ontario birth registration", "why": "Resolves birthplace conflict and 1930 gap"},
+    {"priority": 3, "lead": "Review Israel Goldstein arrivals 1922-1925 and 1900-1909 in detail; search 1930/1940 census images for address, immigration year, occupation, citizenship", "why": "Alternative arrival and household details"},
+    {"priority": 3, "lead": "View 1940 and 1950 census citizenship columns and David's SSACI record 60901/807165344", "why": "Corroborates naturalization status and parents' names"}
+  ],
+  "sources": [
+    {"id": "STL-J6PS-W66", "type": "passenger-index+transcription", "title": "Statue of Liberty-Ellis Island Foundation: Chana Goldstein, S.S. Finland, 13 Jun 1921, line 15", "url": "https://www.statueofliberty.org/arrival-details/?id=J6PS-W66"},
+    {"id": "STL-J6PS-W6X", "type": "passenger-index+transcription", "title": "Abram Goldstein, S.S. Finland, 13 Jun 1921, line 16", "url": "https://www.statueofliberty.org/arrival-details/?id=J6PS-W6X"},
+    {"id": "STL-J6PS-W6F", "type": "passenger-index+transcription", "title": "Szyja Goldstein, S.S. Finland, 13 Jun 1921, line 17", "url": "https://www.statueofliberty.org/arrival-details/?id=J6PS-W6F"},
+    {"id": "STL-J6PS-W6N", "type": "passenger-index+transcription", "title": "Mordka Goldstein, S.S. Finland, 13 Jun 1921, line 18", "url": "https://www.statueofliberty.org/arrival-details/?id=J6PS-W6N"},
+    {"id": "STL-J6PS-W6J", "type": "passenger-index+transcription", "title": "Chaim Goldstein, S.S. Finland, 13 Jun 1921, line 19", "url": "https://www.statueofliberty.org/arrival-details/?id=J6PS-W6J"},
+    {"id": "STL-J6PS-W6V", "type": "passenger-index+transcription", "title": "Sura Goldstein, S.S. Finland, 13 Jun 1921, line 20", "url": "https://www.statueofliberty.org/arrival-details/?id=J6PS-W6V"},
+    {"id": "STL-J6PS-W6K", "type": "passenger-index+transcription", "title": "Kopel Goldstein, S.S. Finland, 13 Jun 1921, line 21", "url": "https://www.statueofliberty.org/arrival-details/?id=J6PS-W6K"},
+    {"id": "STL-J6PS-W62", "type": "passenger-index+transcription", "title": "Moszek Goldstein, S.S. Finland, 13 Jun 1921, line 22", "url": "https://www.statueofliberty.org/arrival-details/?id=J6PS-W62"},
+    {"id": "STL-J6PS-W6L", "type": "passenger-index+transcription", "title": "Jonas Goldstein, S.S. Finland, 13 Jun 1921, line 23", "url": "https://www.statueofliberty.org/arrival-details/?id=J6PS-W6L"},
+    {"id": "ANC-7488-4025543464", "type": "passenger-index", "title": "New York passenger list index: Chana Goldstein, 13 Jun 1921, Finland", "url": "https://www.ancestry.com/search/collections/7488/records/4025543464"},
+    {"id": "ANC-7488-4025543467", "type": "passenger-index", "title": "New York passenger list index: Mordka Goldstein, 13 Jun 1921, Finland", "url": "https://www.ancestry.com/search/collections/7488/records/4025543467"},
+    {"id": "ANC-7488-4025543468", "type": "passenger-index", "title": "New York passenger list index: Chaim Goldstein, 13 Jun 1921, Finland", "url": "https://www.ancestry.com/search/collections/7488/records/4025543468"},
+    {"id": "ANC-7488-4025543472", "type": "passenger-index", "title": "New York passenger list index: Jonas Goldstein, 13 Jun 1921, Finland", "url": "https://www.ancestry.com/search/collections/7488/records/4025543472"},
+    {"id": "ANC-7488-4025543478", "type": "passenger-index", "title": "New York passenger list index: Chana Goldstein, 13 Jun 1921, Finland", "url": "https://www.ancestry.com/search/collections/7488/records/4025543478"},
+    {"id": "ANC-7488-4025544185", "type": "passenger-index", "title": "New York passenger list index: Chaim Goldstein, abt 1904, 13 Jun 1921, Finland", "url": "https://www.ancestry.com/search/collections/7488/records/4025544185"},
+    {"id": "ANC-6224-12919403", "type": "census-index", "title": "1930 U.S. Census: Isadel Goldstien household, Detroit", "url": "https://www.ancestry.com/search/collections/6224/records/12919403"},
+    {"id": "ANC-6224-12919389", "type": "census-index", "title": "1930 U.S. Census: Anna Goldstien", "url": "https://www.ancestry.com/search/collections/6224/records/12919389"},
+    {"id": "ANC-6224-12919390", "type": "census-index", "title": "1930 U.S. Census: David Morton", "url": "https://www.ancestry.com/search/collections/6224/records/12919390"},
+    {"id": "ANC-6224-12919405", "type": "census-index", "title": "1930 U.S. Census: Herman Goldstien", "url": "https://www.ancestry.com/search/collections/6224/records/12919405"},
+    {"id": "ANC-6224-12919406", "type": "census-index", "title": "1930 U.S. Census: Rose Goldstien", "url": "https://www.ancestry.com/search/collections/6224/records/12919406"},
+    {"id": "ANC-6224-12919416", "type": "census-index", "title": "1930 U.S. Census: Carol Goldstien", "url": "https://www.ancestry.com/search/collections/6224/records/12919416"},
+    {"id": "ANC-6224-12919394", "type": "census-index", "title": "1930 U.S. Census: Morris Goldstien", "url": "https://www.ancestry.com/search/collections/6224/records/12919394"},
+    {"id": "ANC-2442-84795682", "type": "census-index", "title": "1940 U.S. Census: David G Morton household, Detroit", "url": "https://www.ancestry.com/search/collections/2442/records/84795682"},
+    {"id": "ANC-2442-84795685", "type": "census-index", "title": "1940 U.S. Census: Goldie Morton", "url": "https://www.ancestry.com/search/collections/2442/records/84795685"},
+    {"id": "ANC-2442-84795687", "type": "census-index", "title": "1940 U.S. Census: Carl Morton", "url": "https://www.ancestry.com/search/collections/2442/records/84795687"},
+    {"id": "ANC-2442-84795689", "type": "census-index", "title": "1940 U.S. Census: Marion Morton", "url": "https://www.ancestry.com/search/collections/2442/records/84795689"},
+    {"id": "ANC-2442-80383607", "type": "census-index", "title": "1940 U.S. Census: Israel Goldstein household, Detroit", "url": "https://www.ancestry.com/search/collections/2442/records/80383607"},
+    {"id": "ANC-2442-80383608", "type": "census-index", "title": "1940 U.S. Census: Hannah Goldstein", "url": "https://www.ancestry.com/search/collections/2442/records/80383608"},
+    {"id": "ANC-2442-80383609", "type": "census-index", "title": "1940 U.S. Census: Carl Goldstein", "url": "https://www.ancestry.com/search/collections/2442/records/80383609"},
+    {"id": "ANC-2442-80383610", "type": "census-index", "title": "1940 U.S. Census: Morris Goldstein", "url": "https://www.ancestry.com/search/collections/2442/records/80383610"},
+    {"id": "ANC-7921-24389134", "type": "marriage-index", "title": "Ontario, Canada, Marriages, 1826-1943: David Morton and Goldye Jakubowitz, 16 Aug 1932, Windsor, Essex", "url": "https://www.ancestry.com/search/collections/7921/records/24389134"},
+    {"id": "ANC-7921-114389134", "type": "marriage-index", "title": "Ontario, Canada, Marriages, 1826-1943: Goldye Jakubowitz and David Morton, 16 Aug 1932, Windsor, Essex", "url": "https://www.ancestry.com/search/collections/7921/records/114389134"},
+    {"id": "ANC-61201-206234", "type": "naturalization-index", "title": "Michigan Federal Naturalization Records, 1887-1931: Morton David Goldstein, Declaration, 28 Jun 1926, Detroit", "url": "https://www.ancestry.com/search/collections/61201/records/206234"},
+    {"id": "ANC-1192-2832463", "type": "naturalization-index", "title": "U.S. Naturalization Records Indexes: Morton David Goldstein, birth 15 Nov 1907", "url": "https://www.ancestry.com/search/collections/1192/records/2832463"},
+    {"id": "ANC-1192-554163", "type": "naturalization-index", "title": "U.S. Naturalization Records Indexes: David Goldstein, abt 1907, issue date 27 Apr 1937 (candidate)", "url": "https://www.ancestry.com/search/collections/1192/records/554163"},
+    {"id": "ANC-60872-3427306", "type": "death-index", "title": "Michigan Death Records: Israel Goldstein, 14 Sep 1943, Detroit; parents Moses Aaron, Sarah", "url": "https://www.ancestry.com/search/collections/60872/records/3427306"},
+    {"id": "ANC-60872-990948", "type": "death-index", "title": "Michigan Death Records: Anna Goldstein, 19 May 1940, Detroit; parents David, Rose", "url": "https://www.ancestry.com/search/collections/60872/records/990948"},
+    {"id": "ANC-60872-3176395", "type": "death-index", "title": "Michigan Death Records: Abraham Jakubowitz, 21 Aug 1948, Detroit; parents Morris, Rose", "url": "https://www.ancestry.com/search/collections/60872/records/3176395"},
+    {"id": "ANC-60872-4457171", "type": "death-index", "title": "Michigan Death Records: Goldie Morton, 8 Jun 1971, Oakland", "url": "https://www.ancestry.com/search/collections/60872/records/4457171"},
+    {"id": "ANC-60872-3864307", "type": "death-index", "title": "Michigan Death Records: Dora Jakubowitz, 12 Aug 1964, Wayne", "url": "https://www.ancestry.com/search/collections/60872/records/3864307"},
+    {"id": "ANC-60872-2647515", "type": "death-index", "title": "Michigan Death Records: Herman Goldstein, 13 Nov 1949, Detroit; parents Israel, Hannah", "url": "https://www.ancestry.com/search/collections/60872/records/2647515"},
+    {"id": "ANC-60872-4385072", "type": "death-index", "title": "Michigan Death Records: Jonas Goldstein, 18 Sep 1970, Wayne", "url": "https://www.ancestry.com/search/collections/60872/records/4385072"},
+    {"id": "ANC-60872-6745579", "type": "death-index", "title": "Michigan Death Records: Samuel Jacobs, 2 Oct 1996, Oakland", "url": "https://www.ancestry.com/search/collections/60872/records/6745579"},
+    {"id": "ANC-60872-8160839", "type": "death-index", "title": "Michigan Death Records: Rose Mankoff, 12 Aug 1954, Wayne", "url": "https://www.ancestry.com/search/collections/60872/records/8160839"},
+    {"id": "ANC-1263-1725922", "type": "passenger-index", "title": "Canada Incoming Passenger Lists: Israel Goldestein, abt 1872, 19 Dec 1920, final destination Montreal (candidate)", "url": "https://www.ancestry.com/search/collections/1263/records/1725922"},
+    {"id": "ANC-1263-3141751", "type": "passenger-index", "title": "Canada Incoming Passenger Lists: Israel Goldstein, abt 1901, 19 Dec 1920, Montreal (different man)", "url": "https://www.ancestry.com/search/collections/1263/records/3141751"},
+    {"id": "ANC-1588-264343", "type": "passenger-index", "title": "Canada Ocean Arrivals (Form 30A): Israel Goldstein, abt 1901, 19 Dec 1920, Saint John, Victorian", "url": "https://www.ancestry.com/search/collections/1588/records/264343"},
+    {"id": "ANC-60901-807165344", "type": "ssaci-index", "title": "U.S. Social Security Applications and Claims Index: David G Morton, 15 Nov 1907 - 8 Dec 1987", "url": "https://www.ancestry.com/search/collections/60901/records/807165344"},
+    {"id": "ANC-2469-5239674503", "type": "city-directory-index", "title": "U.S. City Directories: Israel Goldstein, 1927-1928, Detroit", "url": "https://www.ancestry.com/search/collections/2469/records/5239674503"},
+    {"id": "ANC-2469-3811101234", "type": "city-directory-index", "title": "U.S. City Directories: Israel Goldstein, 1928-1929, Detroit", "url": "https://www.ancestry.com/search/collections/2469/records/3811101234"},
+    {"id": "ANC-2469-3809681687", "type": "city-directory-index", "title": "U.S. City Directories: Israel Goldstein (with Anna Goldstein), 1928, Michigan", "url": "https://www.ancestry.com/search/collections/2469/records/3809681687"},
+    {"id": "ANC-2469-5417278883", "type": "city-directory-index", "title": "U.S. City Directories: Israel Goldstein (with Anna Goldstein), 1937, Michigan", "url": "https://www.ancestry.com/search/collections/2469/records/5417278883"},
+    {"id": "ANC-2469-5456946575", "type": "city-directory-index", "title": "U.S. City Directories: Israel Goldstein, 1939, Michigan", "url": "https://www.ancestry.com/search/collections/2469/records/5456946575"},
+    {"id": "ANC-2469-5404075986", "type": "city-directory-index", "title": "U.S. City Directories: Israel Goldstein, 1941, Michigan", "url": "https://www.ancestry.com/search/collections/2469/records/5404075986"},
+    {"id": "FG-233695715", "type": "cemetery", "title": "Find a Grave 233695715: Israel Goldstein (1873-1943), Clover Hill Park Cemetery", "url": "https://www.findagrave.com/memorial/233695715/israel-goldstein"},
+    {"id": "FG-233695706", "type": "cemetery", "title": "Find a Grave 233695706: Hannah Jacobs Goldstein (1883-1940), Clover Hill Park Cemetery", "url": "https://www.findagrave.com/memorial/233695706/hannah-jacobs-goldstein"},
+    {"id": "FG-51688133", "type": "cemetery", "title": "Find a Grave 51688133: Abraham Jakubowitz (1878-1948), Machpelah Cemetery", "url": "https://www.findagrave.com/memorial/51688133/abraham-jakubowitz"},
+    {"id": "FG-51688138", "type": "cemetery", "title": "Find a Grave 51688138: Dora Zyslja Birencholc Jakubowitz (1876-1964), Machpelah Cemetery", "url": "https://www.findagrave.com/memorial/51688138/dora-zyslja-birencholc-jakubowitz"},
+    {"id": "FG-229410222", "type": "cemetery", "title": "Find a Grave 229410222: Dr David G. Morton (1907-1987), Clover Hill Park Cemetery", "url": "https://www.findagrave.com/memorial/229410222/dr-david-g-morton"},
+    {"id": "FG-229410052", "type": "cemetery", "title": "Find a Grave 229410052: Goldie Jakubowitz Morton (1910-1971), Clover Hill Park Cemetery", "url": "https://www.findagrave.com/memorial/229410052/goldie-jakubowitz-morton"},
+    {"id": "JRI-PIOTRKOW-1873-ACT97", "type": "vital-index", "title": "JRI-Poland: Piotrkow Trybunalski Jewish births 1873, GOLDSZTEJN Izrael, act 97", "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm", "accessed": "2026-12-25"},
+    {"id": "JRI-SZCZEKOCINY-1876-ACT50", "type": "vital-index", "title": "JRI-Poland: Szczekociny Jewish births 1876, BIRENCHOLC Dwojra Zyslja, act 50, film 1199734", "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm", "accessed": "2026-12-25"},
+    {"id": "JRI-SZCZEKOCINY-1900-ACT12", "type": "vital-index", "title": "JRI-Poland: Szczekociny Jewish marriages 1900, JAKUBOWICZ Abram and BIRENCHOLC Dwojra Zysla, act 12", "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm", "accessed": "2026-12-25"},
+    {"id": "ANC-PUBLIC-TREE-HINT", "type": "public-tree-search-hint", "title": "Ancestry public search tree hint: 'Dr. David G Mordka Dawid GOLDSZTEJN Morton', tree 'Gorenstein Joseph_Debbie 2025' (tree page login-gated; not opened)", "url": "https://www.ancestry.com/family-tree/person/tree/191899193/person/412693144612"},
+    {"id": "YV-SEARCHES", "type": "holocaust-victims-database", "title": "Yad Vashem Central Database of Shoah Victims' Names: multiple searches; see evidence/yad_vashem_findings.json", "url": "https://collections.yadvashem.org/en/names"}
+  ],
+  "artifacts": [
+    {"id": "ART-FG-ISRAEL-PHOTO1", "type": "image", "path": "research/morton/evidence/fg_233695715_israel_photo1.jpeg", "description": "Israel Goldstein gravestone: 'Israel Goldstein, Sept. 14, 1943 - Age 70'; Hebrew 'Yisrael bar Moshe Aharon'", "source": "Find a Grave 233695715, photo by Love Always Renee (2022)", "local": true},
+    {"id": "ART-FG-ISRAEL-PHOTO2", "type": "image", "path": "research/morton/evidence/fg_233695715_israel_photo2.jpeg", "description": "Goldstein family monument", "source": "Find a Grave 233695715", "local": true},
+    {"id": "ART-FG-HANNAH-PHOTO1", "type": "image", "path": "research/morton/evidence/fg_233695706_hannah_photo1.jpeg", "description": "Hannah Goldstein gravestone: 'Hannah Goldstein, May 19, 1940 - Age 62'; Hebrew 'Chana bat Mordechai David'", "source": "Find a Grave 233695706, photo by Love Always Renee (2022)", "local": true},
+    {"id": "ART-FG-HANNAH-PHOTO2", "type": "image", "path": "research/morton/evidence/fg_233695706_hannah_photo2.jpeg", "description": "Goldstein family monument", "source": "Find a Grave 233695706", "local": true},
+    {"id": "ART-FG-JAKUBOWITZ-PHOTO1", "type": "image", "path": "research/morton/evidence/fg_51688133_abraham_photo1.jpeg", "description": "Joint Jakubowitz stone: Abraham 1878-1948, Hebrew 'Avraham ben R' Mordechai David'; Dora 1878-1964, Hebrew 'Dvora Zisl bat R' Yisrael Baruch'", "source": "Find a Grave 51688133", "local": true},
+    {"id": "ART-FG-JAKUBOWITZ-PHOTO2", "type": "image", "path": "research/morton/evidence/fg_51688133_abraham_photo2.jpeg", "description": "Joint Jakubowitz stone, second view", "source": "Find a Grave 51688133", "local": true},
+    {"id": "ART-FG-DORA-PHOTO1", "type": "image", "path": "research/morton/evidence/fg_51688138_dora_photo1.jpeg", "description": "Joint Jakubowitz stone (same image as abraham_photo1)", "source": "Find a Grave 51688138", "local": true},
+    {"id": "ART-HEBREW-CROPS", "type": "image", "path": "research/morton/evidence/hannah_hebrew_zoom.png; research/morton/evidence/israel_hebrew_zoom.png", "description": "Enlarged crops of the Hebrew inscriptions on Hannah's and Israel's stones", "source": "Derived from the Find a Grave photographs", "local": true},
+    {"id": "ART-EVIDENCE-JSON", "type": "data", "path": "research/morton/evidence/*.json", "description": "Structured search captures listed in the report section 9", "source": "Ancestry API, Statue of Liberty API, JRI-Poland, Yad Vashem", "local": true}
+  ]
+}

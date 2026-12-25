@@ -1,0 +1,20 @@
+{
+  "captured": "2026-12-25",
+  "source": "Ancestry public search results API + Find a Grave memorial links",
+  "david": {
+    "declaration": {"collection": "61201 (Michigan, U.S., Federal Naturalization Records, 1887-1931)", "record": "61201/206234", "name": "Morton David Goldstein", "record_type": "Naturalization Declaration", "date": "28 Jun 1926", "place": "Detroit", "image_id": "007792452_01182"},
+    "index_card_declaration": {"collection": "1192 (U.S., Naturalization Records Indexes, 1794-1995)", "record": "1192/2832463", "name": "Morton David Goldstein", "birth_date": "15 Nov 1907", "issue_date": ""},
+    "candidate_final_index": {"collection": "1192", "record": "1192/554163", "name": "David Goldstein", "birth_date": "abt 1907", "issue_date": "27 Apr 1937", "confidence": "Possible; identity not confirmed from record image"},
+    "other_david_morton_index_hits": [
+      {"record": "1192/1565664", "name": "David Morton", "birth_date": "", "issue_date": ""},
+      {"record": "1192/2930164", "name": "David G Morton", "birth_date": "", "issue_date": ""}
+    ]
+  },
+  "possible_hannah": {
+    "collection": "61201", "record": "61201/39472", "name": "Mrs Hani Goldstein", "record_type": "Naturalization Petition", "date": "19 Oct 1926", "place": "Detroit", "image_id": "007792783_00250",
+    "oath": {"record": "61201/39473", "name": "Hani Goldstein", "record_type": "Naturalization Oath of Allegiance", "date": "", "image_id": "007792783_00251"},
+    "assessment": "Probably NOT Hannah (Goldstein) b. 1883: 1192 index card gives Hani/Anna Goldstein birth 11 Apr 1889 (1192/2832304 and 1192/2832187). Unlinked."
+  },
+  "hannah_jacobs_record": {"collection": "61201", "name": "Mrs. Hannah Jacobs", "record": "61201/25349", "type": "Naturalization Petition", "date": "29 Sep 1927", "place": "Detroit", "oath": {"record": "61201/25350", "date": "27 Feb 1928"}, "assessment": "Surname Jacobs, not identified as Hannah (Jakubowicz) Goldstein; unlinked."},
+  "israel": {"collection": "61201", "query": "name=Israel_Goldstein", "result": "0 hits; no naturalization record located for Israel Goldstein in 61201 or in 1192 under matching birth year."}
+}

@@ -1,0 +1,2 @@
+﻿const { chromium } = require('playwright');
+(async()=>{const b=await chromium.launch({headless:true});const p=await b.newPage({viewport:{width:1440,height:900}});await p.goto('file:///C:/Users/Quinn/HancockFamilyHistory/site/index.html');await p.waitForTimeout(900);await p.locator('#evidenceOpen').click();await p.waitForTimeout(700);const t=await p.locator('body').innerText();const i=t.indexOf('The four weights');console.log(t.slice(i,i+700));await b.close();})();

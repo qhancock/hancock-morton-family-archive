@@ -1,0 +1,11 @@
+{
+  "captured": "2026-12-25",
+  "source": "Ancestry public search results API",
+  "record": {
+    "collection": "7921 (Ontario, Canada, Marriages, 1826-1943)",
+    "groom_record": {"record": "7921/24389134", "name": "David Morton", "birth_date": "abt 1908", "marriage_date": "16 Aug 1932", "marriage_place": "Windsor, Essex", "spouse": "Goldye Jakubowitz"},
+    "bride_record": {"record": "7921/114389134", "name": "Goldye Jakubowitz", "birth_date": "abt 1910", "marriage_date": "16 Aug 1932", "marriage_place": "Windsor, Essex", "spouse": "David Morton"},
+    "url_pattern": "https://www.ancestry.com/search/collections/7921/records/24389134 and /114389134"
+  },
+  "notes": "Windsor, Essex County, Ontario is directly across the river from Detroit. The provincial registration image was not accessed (paywalled)."
+}
