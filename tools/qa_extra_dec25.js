@@ -13,11 +13,11 @@ const { chromium } = require('playwright');
   await page.goto('file:///' + root + '/site/index.html', { waitUntil: 'load' });
   await page.waitForTimeout(1800);
 
-  // stats on tree page (25 Dec follow-up counts, including the Justus integration)
+  // stats on tree page (25 Dec Fredi / Alfredo integration)
   const treeText = await page.locator('body').innerText();
-  check(/PEOPLE\s+220/i.test(treeText), 'tree stats show 220 people');
-  check(/SOURCES\s+192/i.test(treeText), 'tree stats show 192 sources');
-  check(/PLACES\s+26/i.test(treeText), 'tree stats show 26 places');
+  check(/PEOPLE\s+223/i.test(treeText), 'tree stats show 223 people');
+  check(/SOURCES\s+220/i.test(treeText), 'tree stats show 220 sources');
+  check(/PLACES\s+28/i.test(treeText), 'tree stats show 28 places');
   check(/GENERATIONS\s+14/i.test(treeText), 'tree stats show 14 generations');
   await page.screenshot({ path: root + '/site/screenshots/final-tree.png' });
 
@@ -210,6 +210,76 @@ const { chromium } = require('playwright');
   t = await page.locator('body').innerText();
   check(/Boldyrevka/.test(t) && /not merged/.test(t), 'Imre drawer distinguishes Lajos’s brother (b. 1902) from nephew Imre (b. 1910)');
 
+  // ---- Fredi / Alfredo, Eivor, Klara, Emeric, Gabriella and Madeleine drawers (25 Dec Fredi integration) ----
+  await page.goto('file:///' + root + '/site/index.html#person=J_Fredi', { waitUntil: 'load' });
+  await page.waitForTimeout(1600);
+  t = await page.locator('body').innerText();
+  check(/Fredi \(Alfredo\) Schönberger/.test(t), 'Fredi drawer shows full name Fredi (Alfredo) Schönberger');
+  check(/31 March 1920/.test(t) && /Oradea/.test(t), 'Fredi drawer records 31 March 1920 Oradea birth');
+  check(/Eugen Schonberger/.test(t) && /Hanna Berger/.test(t), 'Fredi drawer names parents via APESP forms Eugen Schonberger and Hanna Berger');
+  check(/Eivor/.test(t) && /1953/.test(t) && /Belém/.test(t), 'Fredi drawer records Eivor and 1953 Belém marriage');
+  check(/Three children, born 1956–1959, living; details withheld/.test(t), 'Fredi drawer withholds living children details');
+  check(/2062279/.test(t) && /Eugene, Johanna/.test(t) && /1961/.test(t), 'Fredi drawer carries Madeleine 1961 Brazil records');
+  check(/Chevra Kadisha/.test(t) && /not proved|probable/i.test(t), 'Fredi drawer keeps probable-not-proved and Chevra Kadisha caveats');
+  check(/Sociedade Numismática/.test(t) && /2002/.test(t) && /2004/.test(t), 'Fredi drawer records probable SNB numismatic authorship');
+  check(/Camexim/.test(t) && /63\.883\.748\/0001-08/.test(t) && /inapta/i.test(t) && /not a death record/i.test(t), 'Fredi drawer records Belém Camexim CNPJ and inapta-is-not-death caveat');
+  check(/no Belém marriage record|No Belém marriage record/i.test(t), 'Fredi drawer notes Belém marriage/death records remain unfound');
+  check(!/Krister|Curt Olof|Suzanne Margareta|1957-10-29/.test(t), 'Fredi drawer does not publish living children names or dates');
+  await page.screenshot({ path: root + '/site/screenshots/final-drawer-fredi.png' });
+  const fFam = page.getByRole('button', { name: /^Family/ }).first();
+  if (await fFam.count()) {
+    await fFam.click(); await page.waitForTimeout(700);
+    t = await page.locator('body').innerText();
+    check(/Eivor Theresia Margareta Schönberger/.test(t) && /Klara Koller/.test(t) && /Emeric Schönberger/.test(t), 'Fredi Family tab lists Eivor, Klara and Emeric');
+    check(/Jenő \(Eugen\) Schonberger/.test(t) && /Janka \(Johanna\) Schonberger/.test(t), 'Fredi Family tab lists parents Jenő and Janka');
+  }
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Eivor', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Eivor Theresia Margareta Schönberger/.test(t), 'Eivor drawer shows her name');
+  check(/29 October 1929/.test(t) && /Stockholm/.test(t) && /20 March 2001/.test(t) && /Belém/.test(t), 'Eivor drawer records 1929 Stockholm birth and 2001 Belém death');
+  check(/Rudolf Wilhelm Nilsson/.test(t) && /Sigrid Margareta Renström/.test(t), 'Eivor drawer names parents Rudolf Nilsson and Sigrid Margareta Renström');
+  check(/Three children, born 1956–1959, living; details withheld/.test(t) && /Segerstedt/.test(t), 'Eivor drawer withholds children and cites Segerstedt');
+  check(/Camexim/.test(t) && /63\.883\.748\/0001-08/.test(t) && /26\/01\/1996/.test(t) && /not a death record/i.test(t), 'Eivor drawer records Belém Camexim partnership and inapta caveat');
+  await page.screenshot({ path: root + '/site/screenshots/final-drawer-eivor.png' });
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Klara', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Klara Koller/.test(t) && /born Schönberger/.test(t), 'Klara drawer names Klara Koller née Schönberger');
+  check(/unproved|unproved/i.test(t) && /Ella/.test(t) && /no dates/i.test(t), 'Klara drawer keeps Yizkor Ella unproved and no dates');
+  check(/Geni|MyHeritage/i.test(t) && /Living/.test(t), 'Klara drawer marks Geni-only lead and living/private status');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Emeric', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Emeric Schönberger/.test(t) && /deceased/i.test(t), 'Emeric drawer records deceased per Geni only');
+  check(/Imre/.test(t) && /unproved/i.test(t) && /not linked|not merged/i.test(t), 'Emeric drawer keeps Yizkor Imre unproved/unlinked');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Jeno', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Jenő \(Eugen\) Schonberger/.test(t) && /Eugen Schonberger/.test(t) && /Hanna Berger/.test(t), 'Jenő drawer includes Eugen and APESP Eugen/Hanna forms');
+  check(/Eugene, Johanna/.test(t) && /29 March 1914/.test(t) && /candidate/i.test(t), 'Jenő drawer carries Eugene/Johanna and 1914 candidate-only marriage index');
+  check(/1891/.test(t) && /Hanni/.test(t), 'Jenő drawer keeps the 1891 namesake warning');
+  await page.goto('file:///' + root + '/site/index.html#person=J_Janka', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Janka \(Johanna\) Schonberger/.test(t) && /Hanna Berger/.test(t) && /diminutive/i.test(t), 'Janka drawer explains Janka/Johanna/Hanna name forms');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Gabriella', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/18 April 1918/.test(t) && /Descoperă/.test(t) && /not been read/.test(t), 'Gabriella drawer carries 18 April 1918 index date with image-not-read caveat');
+  check(/Yad Vashem/.test(t), 'Gabriella drawer keeps Yad Vashem year-only comparison');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Madeleine', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/2062279/.test(t) && /1961/.test(t) && /5349839/.test(t), 'Madeleine drawer adds 1961 São Paulo R.E. and Rio card indices');
+  check(/Eugene, Johanna/.test(t) && /visit/i.test(t) && /interpretation remains open/i.test(t), 'Madeleine drawer marks 1961 Brazil visit as likely but open');
+
   // ---- New artifact viewers ----
   const artifactCases = [
     ['a_justus_1950_census', [/Justus, George R\./, /2827 30th Ave W/, /frozen foods/i, /Rengei, Hedwig/], '1950 Justus census household crop'],
@@ -220,6 +290,12 @@ const { chromium } = require('playwright');
     ['a_rafael_friedenthal_death_1913', [/Folyó szám: 1028/, /Friedenthal Rafael/, /Friedenthal Lajos/, /Mandel Róza/, /77 éves/], 'Kecskemét 1913 Rafael Friedenthal death entry'],
     ['a_ferenc_etelka_marriage_1940', [/Folyószám: 1644/, /Billitzer Etelka/, /Friedenthal Frida/, /építési rajzoló/], 'Budapest 1940 Ferenc–Etelka marriage entry'],
     ['a_benedek_goitein_death_1921', [/Folyó szám: 1202/, /Goitein Benedek/, /Teller Sarolta/, /órasműves/], 'Budapest 1921 Benedek Goitein death entry'],
+    ['a_ancestry_rio_alfredo_search', [/results for Alfredo Schonberger/, /Alfred Schönberger/, /Elvira Schenberger/, /1–5 of 5/, /4949749/], 'Ancestry Rio card search results (blurred index)'],
+    ['a_descopera_jeno_marriage_index', [/Oradea - căsătoriți/, /BH-F-00032-01509-00033/, /Schonberger Jeno/, /29 March 1914/, /candidate/i, /bride is not shown/i], 'Descoperă Oradea marriage index for Jenő'],
+    ['a_descopera_gabriella_birth_index', [/Oradea - născuți/, /BH-F-00032-01509-00060/, /Schonberger Gabriella/, /18 April 1918/, /not been viewed/i], 'Descoperă Oradea birth index for Gabriella'],
+    ['a_apesp_delegacia_alfred_madeleine', [/Alfred Schonberger/, /3273460/, /Eugen Schonberger/, /Hanna Berger/, /1809431/, /406252/, /Madeleine Joan Schonberger Justus/, /2062279/, /not a screenshot/i, /Emissão R\.E\./], 'APESP Delegacia index rendered rows (Alfred + Madeleine)'],
+    ['a_segerstedt_alfredo_eivor', [/Alfredo Schönberger/, /1920-03-31/, /Eivor Theresia Margareta/, /2001-03-20/, /Vigda 1953/, /name and year withheld/, /redacted/i], 'Segerstedt genealogy capture (children redacted)'],
+    ['a_camexim_cnpj_alfred_eivor', [/CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA/, /63\.883\.748\/0001-08/, /ALFRED SCHONBERGER/, /EIVOR TERESIA MARGARETA SCHONBERGER/, /20\/11\/1991/, /26\/01\/1996/, /INAPTA/, /06\/11\/2018/, /not a death record/i], 'Camexim CNPJ rendered table (Alfred + Eivor, Belém)'],
   ];
   for (const [aid, res, label] of artifactCases) {
     await page.goto('file:///' + root + '/site/index.html#artifact=' + aid, { waitUntil: 'load' });
@@ -289,6 +365,11 @@ const { chromium } = require('playwright');
   check(/Roberto Luiz Justus is born at São Paulo/.test(t), 'timeline contains the 1955 São Paulo birth event');
   check(/Rafael Friedenthal dies at Kecskemét/.test(t), 'timeline contains the 1913 Kecskemét death event');
   check(/Hőgyész’s Jewish mother community/.test(t), 'timeline contains the 1929 Hőgyész community event');
+  check(/Fredi \(Alfredo\) Schönberger is born at Oradea/.test(t), 'timeline contains the 1920 Fredi/Alfredo birth event');
+  check(/Alfredo Schönberger marries Eivor Nilsson at Belém/.test(t), 'timeline contains the 1953 Belém marriage event');
+  check(/São Paulo foreigner registration card \(R\.E\.\) issued to Alfred Schonberger/.test(t), 'timeline contains the 1953 APESP R.E. event');
+  check(/Eivor Theresia Margareta Schönberger is said to have died at Belém/.test(t), 'timeline contains the 2001 Eivor death event');
+  check(/“Alfredo Schonberger” publishes a numismatic article/.test(t), 'timeline contains the 2002 SNB article event');
   await page.screenshot({ path: root + '/site/screenshots/final-timeline.png', fullPage: false });
 
   // Story chapters
@@ -304,6 +385,8 @@ const { chromium } = require('playwright');
   t = await page.locator('body').innerText();
   check(/28 February 1936/.test(t) && /family-supplied/i.test(t), 'story chapter 2 marks the 1936 marriage date family-supplied');
   check(/Madeleine Krausz/.test(t) && /5 July 1937/.test(t), 'story chapter 2 keeps the Krausz record and Marta’s 1937 birth');
+  check(!/No record of Fredi/.test(t) && /Alfredo \(Alfred\) Schönberger/.test(t) && /Klara Koller/.test(t) && /Emeric/.test(t), 'story chapter 2 replaces the old Fredi claim with probable Alfredo, Klara and Emeric');
+  check(/18 April 1918/.test(t) && /register image has not been read/.test(t), 'story chapter 2 carries the 18 April 1918 index date with caveat');
 
   await page.goto('file:///' + root + '/site/index.html#story/ch3', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
@@ -326,6 +409,11 @@ const { chromium } = require('playwright');
   check(!/George is linked to them by convergence/.test(t), 'story chapter 4 drops the old convergence-only parentage claim');
   check(!/No passenger manifest has been found/.test(t), 'story chapter 4 drops the old “no passenger manifest” paragraph');
   check(!/a birth record would make it proof/.test(t), 'story chapter 4 drops the old “a birth record would make it proof” sentence');
+  check(/Fredi/.test(t) && /Alfredo Schönberger/.test(t) && /31 March 1920/.test(t) && /Eivor Theresia Margareta Nilsson/.test(t), 'story chapter 4 carries Fredi/Alfredo, 31 March 1920 and Eivor');
+  check(/Eugen Schonberger/.test(t) && /Hanna Berger/.test(t) && /Belém/.test(t) && /1953/.test(t), 'story chapter 4 carries APESP parents and the 1953 Belém marriage');
+  check(/Eugene, Johanna/.test(t) && /1961/.test(t) && /Sociedade Numismática/.test(t) && /Chevra Kadisha/.test(t), 'story chapter 4 carries 1961 Brazil records, numismatics and cemetery negative');
+  check(/probable, not proved/.test(t) && /three children born 1956–1959/.test(t), 'story chapter 4 labels identity probable-not-proved and withholds children details');
+  check(!/Krister|Curt Olof|Suzanne Margareta|1957-10-29/.test(t), 'story chapter 4 does not name Alfredo/Eivor’s living children');
   await page.screenshot({ path: root + '/site/screenshots/final-story-ch4.png' });
 
   await page.goto('file:///' + root + '/site/index.html#story/ch5', { waitUntil: 'load' });
@@ -344,6 +432,8 @@ const { chromium } = require('playwright');
   check(/Portland, Maine/.test(t) && /S\.S\. Finland/.test(t), 'story chapter 7 carries the Lipscombe and Goldstein crossings');
   check(/284 souls/.test(t) && /Kecskemét/.test(t) && /Goitein/.test(t), 'story chapter 7 carries Hőgyész 284 souls, Kecskemét and Goitein');
   check(/2827 30th Avenue W/.test(t) && /frozen-foods/.test(t), 'story chapter 7 carries the 1950 Seattle address and frozen foods');
+  check(/Belém and São Paulo/.test(t) && /Eivor Nilsson at Belém in 1953/.test(t) && /1961/.test(t), 'story chapter 7 carries Belém, São Paulo and the 1961 visit');
+  check(/Eugen Schonberger/.test(t) && /Hanna Berger/.test(t) && /three living children born 1956–1959/.test(t), 'story chapter 7 summarizes APESP parents and redacted children');
 
   await page.goto('file:///' + root + '/site/index.html#story/ch8', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
@@ -354,6 +444,13 @@ const { chromium } = require('playwright');
   check(/9 February 1913/.test(t), 'story chapter 8 warns about the same-name cousin György Justus');
   check(!/When did the Justus family land in New York/.test(t), 'story chapter 8 drops the resolved Justus arrival question');
   check(/probable only/.test(t) && /manifest/.test(t), 'story chapter 8 keeps the 1948 manifest and Roberto link open questions');
+  check(/What would prove it/.test(t) && /APESP R\.E\. card image for id 3273460/.test(t) && /Belém marriage record/.test(t), 'story chapter 8 names the proof documents for Fredi = Alfredo');
+  check(/card images and register pages are unread/.test(t) && /indices, a Swedish family-tree page/.test(t), 'story chapter 8 distinguishes indices from unread images');
+  check(/Klara Koller née Schönberger and Emeric Schönberger are named only/.test(t) && /Yizkor/.test(t), 'story chapter 8 narrows the sibling question to Klara/Emeric vs Yizkor');
+  check(!/Who were Madeleine's other two siblings/.test(t) && !/Who were Madeleine’s other two siblings/.test(t), 'story chapter 8 drops the old unnamed-sibling question');
+  check(/Alfred Schonberger \(id 3272994/.test(t) && /Novi Sad/.test(t) && /remain unlinked candidates/.test(t), 'story chapter 8 carries Fredi lookalike warnings and unlinked Yizkor Imre/Ella');
+  check(/three living children \(born 1956–1959\) are not named in this archive/.test(t), 'story chapter 8 states living children are not named');
+  await page.screenshot({ path: root + '/site/screenshots/final-story-ch8.png' });
 
   // Places: new places present in the list/panel
   await page.goto('file:///' + root + '/site/index.html#places', { waitUntil: 'load' });
@@ -363,6 +460,7 @@ const { chromium } = require('playwright');
   check(/Wolfville/.test(t) && /Riseberga/.test(t) && /Windsor/.test(t), 'places view includes Wolfville, Riseberga and Windsor');
   check(/Pécs/.test(t) && /Kecskemét/.test(t), 'places view includes Pécs and Kecskemét');
   check(/São Paulo/.test(t) && /New York/.test(t) && /Budapest/.test(t), 'places view includes São Paulo, New York and Budapest');
+  check(/Belém/.test(t) && /Rio de Janeiro/.test(t), 'places view includes Belém and Rio de Janeiro');
   await page.screenshot({ path: root + '/site/screenshots/final-places.png' });
 
   await page.goto('file:///' + root + '/site/index.html#places/place=hovgyesz', { waitUntil: 'load' });
@@ -374,13 +472,34 @@ const { chromium } = require('playwright');
   await page.screenshot({ path: root + '/site/screenshots/final-place-hogyesz.png' });
   await page.keyboard.press('Escape'); await page.waitForTimeout(300);
 
+  await page.goto('file:///' + root + '/site/index.html#places/place=belem', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/Vigda 1953/.test(t) && /Eivor/.test(t) && /20 March 2001/.test(t) && /Guamá/.test(t), 'Belém place panel carries 1953 marriage, Eivor death and Jewish cemeteries');
+  check(/Camexim/.test(t) && /inapta/i.test(t) && /not a death record/i.test(t), 'Belém place panel carries Camexim CNPJ and inapta-is-not-death caveat');
+  await page.screenshot({ path: root + '/site/screenshots/final-place-belem.png' });
+  await page.keyboard.press('Escape'); await page.waitForTimeout(300);
+
+  await page.goto('file:///' + root + '/site/index.html#places/place=rio_de_janeiro', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/31 March 1920/.test(t) && /1953/.test(t) && /1961/.test(t) && /Sigmund and Irene/.test(t), 'Rio place panel carries Alfred 1953, Madeleine 1961 and excluded namesake');
+  await page.keyboard.press('Escape'); await page.waitForTimeout(300);
+
+  await page.goto('file:///' + root + '/site/index.html#places/place=sao_paulo', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/Alfred Schonberger/.test(t) && /Sociedade Numismática/.test(t) && /Chevra Kadisha/.test(t) && /2062279|Eivor/.test(t), 'São Paulo place panel carries APESP indices, SNB and cemetery caveats');
+  await page.keyboard.press('Escape'); await page.waitForTimeout(300);
+
   // Evidence panel counts
   await page.goto('file:///' + root + '/site/index.html', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   await page.locator('#evidenceOpen').click(); await page.waitForTimeout(900);
   t = await page.locator('body').innerText();
-  check(/Sources/.test(t) && /\b192\b/.test(t), 'Sources panel shows 192 sources');
-  check(/X131|NARA 1950 Census ED 40-274 definition/.test(t), 'Sources panel lists the new Justus sources');
+  check(/Sources/.test(t) && /\b220\b/.test(t), 'Sources panel shows 220 sources');
+  check(/APESP Delegacia index/.test(t) && /Segerstedt genealogy/.test(t), 'Sources panel lists new Fredi/APESP/Segerstedt sources');
+  check(/X155/.test(t) || /Same-name public traces in Brazil/.test(t), 'Sources panel includes the last new Fredi source');
   await page.keyboard.press('Escape'); await page.waitForTimeout(400);
 
   // book.html
@@ -395,6 +514,10 @@ const { chromium } = require('playwright');
   check(/Riseberga/.test(bt) && /S\.S\. Finland/.test(bt) && /Windsor/.test(bt), 'book.html includes the follow-up evidence');
   check(/Goitein/.test(bt) && /entry no\. 94/.test(bt) && /Justus Solid Cedar Homes/.test(bt), 'book.html includes the Justus/Friedenthal/Goitein story');
   check(/2827 30th Avenue W/.test(bt) && /Roberto Justus/.test(bt), 'book.html includes the 1950 census and Roberto Justus caveat');
+  check(/Fredi \(Alfredo\) Schönberger/.test(bt) && /Eivor/.test(bt) && /Belém/.test(bt) && /Alfredo \(Alfred\) Schönberger/.test(bt), 'book.html includes the Fredi/Alfredo/Eivor Brazil account');
+  check(/APESP|Delegacia/.test(bt) && /Sociedade Numismática/.test(bt) && /Klara Koller/.test(bt) && /Emeric/.test(bt), 'book.html includes APESP, SNB, Klara and Emeric');
+  check(!/No record of Fredi has been found/.test(bt) && !/Who were Madeleine's other two siblings/.test(bt), 'book.html drops superseded Fredi statements');
+  check(!/Krister|Curt Olof|Suzanne Margareta|1957-10-29/.test(bt), 'book.html withholds Alfredo/Eivor living children details');
   check(berr.length === 0, 'book.html has zero console/page errors');
   await bp.close();
 

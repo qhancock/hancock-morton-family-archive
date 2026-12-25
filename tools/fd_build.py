@@ -8,6 +8,7 @@ from fd_artifacts import artifacts
 from fd_extra import *  # 25 Dec 2026 addendum: Goldstein/Morton and Ahnfeldt/Steinbock
 from fd_followup import *  # 25 Dec 2026 follow-up: sources X39-X88, parents, censuses, artifacts
 from fd_justus import *  # 25 Dec 2026 Justus/Friedenthal/Goitein: sources X89-X131, generation fix, extended family
+from fd_fredi import *  # 25 Dec 2026 Fredi/Alfredo Schönberger: sources X132-X155, Brazil/Europe follow-up
 
 OUT = os.path.join(ROOT, 'site', 'data', 'family.json')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
@@ -183,7 +184,11 @@ era_map={
  'e_jozsef_erzsebet_marriage_1938':'interwar','e_ferenc_etelka_marriage_1940':'interwar',
  'e_tolna_deportation_1944':'war','e_lajos_friderica_murdered':'war','e_sisters_auschwitz_1944':'war','e_miksa_family_1944':'war','e_ferenc_war_1945':'war',
  'e_janos_brazil_1952':'newlife','e_roberto_birth_1955':'newlife','e_gabor_arrival_1956':'newlife','e_jozsef_haifa_1976':'newlife','e_george_death_1995':'newlife',
- 'e_ferenc_death_2003':'recent','e_lidia_death_2005':'recent','e_janos_death_2013':'recent'
+ 'e_ferenc_death_2003':'recent','e_lidia_death_2005':'recent','e_janos_death_2013':'recent',
+ # 25 Dec Fredi / Alfredo Schönberger follow-up events
+ 'e_jeno_marriage_1914':'long19','e_fredi_birth':'interwar',
+ 'e_fredi_marriage_1953':'newlife','e_alfred_rio_arrival_1953':'newlife','e_alfred_resp_1953':'newlife','e_madeleine_brazil_1961':'newlife',
+ 'e_eivor_death_2001':'recent','e_snb_article_2002':'recent','e_snb_articles_2004':'recent'
 }
 for e in events:
     e['era']=era_map.get(e['id'],'recent')
@@ -214,6 +219,8 @@ place_meta={
  'sao_paulo':('Brazil','São Paulo','justus','São Paulo'),
  'new_york':('United States','New York','justus','New York City'),
  'budapest':('Hungary','Central Hungary','justus','Buda · Pest · Óbuda'),
+ 'belem':('Brazil','Pará','justus','Belém · Belém do Pará'),
+ 'rio_de_janeiro':('Brazil','Rio de Janeiro','justus','Rio de Janeiro'),
 }
 for pl in places:
     m=place_meta.get(pl['id'],('','','',''))

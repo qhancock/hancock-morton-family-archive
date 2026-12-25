@@ -1,0 +1,1632 @@
+{
+ "project": "Fredi / Alfredo Schonberger in Brazil — follow-up to the Schonberger/Berger (Oradea) research",
+ "researched_on": "2026-12-25",
+ "companion_files": {
+  "narrative": "research/schonberger/fredi_brazil_followup.md",
+  "evidence_dir": "research/schonberger/evidence_fredi_brazil/",
+  "search_log": "research/schonberger/search_log/",
+  "prior_dossier": "research/schonberger/dossier.md",
+  "prior_facts": "research/schonberger/facts.json"
+ },
+ "scope": "Public sources only. No accounts created; nothing purchased; no living person contacted; no CAPTCHA solved; site data, tools, README, PDF and zip not edited. All new files under research/schonberger/. Living people: only minimal public-genealogy data recorded; no contact details.",
+ "confidence_guide": {
+  "high": "Official record or two independent sources directly support the fact.",
+  "medium-high": "Strong chain of records/secondary sources and internal matches; one direct record still missing.",
+  "medium": "Credible secondary/user-generated source(s) or a single chain; direct record not seen.",
+  "low": "Lead, placeholder or unverified same-name; not to be used as conclusion.",
+  "unresolved": "Reviewed evidence does not settle the question."
+ },
+ "bottom_line": "Fredi is, with high probability, Alfredo (Alfred) Schönberger, born 31 March 1920 in Oradea, Romania, son of Jenő/Eugen Schonberger and Janka/Johanna ('Hanna') née Berger, who in 1953 married Eivor Teresia Margareta Nilsson in Belém (Pará), held a São Paulo foreigner registration card (R.E.) issued 1953, and had three children born 1956–1959 (the daughter in São Paulo). The identification converges from family statement, Geni/MyHeritage sibling lists, a Swedish family tree, and the official APESP Delegacia de Estrangeiros index (parents Eugen Schonberger and Hanna Berger). Madeleine herself appears in the same official index with a São Paulo R.E. issued 1961. Alfredo's death and burial remain unknown; he was alive in the 2000s and is not buried in the four São Paulo Chevra Kadisha cemeteries. Geni adds two likely siblings (Klara Koller née Schönberger, Emeric Schönberger) and a placeholder-like first-husband lead ('Stanislaw Laszlo Kraus'), all unproved.",
+ "people": [
+  {
+   "id": "P_Fredi_Alfredo",
+   "display_name": "Fredi / Alfredo (Alfred) Schönberger (Schonberger)",
+   "names": [
+    "Fredi (family nickname)",
+    "Alfredo Schönberger (Brazilian/Portuguese form; Segerstedt; SNB numismatic author)",
+    "Alfred Schonberger (APESP official index)",
+    "Alfred Schönberger (German/Hungarian form)"
+   ],
+   "sex": "male",
+   "birth": {
+    "date": "1920-03-31",
+    "place": "Oradea (Nagyvárad), Bihor, Romania",
+    "basis": "Segerstedt genealogy pages ps01_275/ps01_274/wc01_197; not a civil record",
+    "confidence": "medium-high"
+   },
+   "death": {
+    "date": null,
+    "place": null,
+    "status": "unresolved — not found; alive in the 2000s (Segerstedt page created Aug 2005 shows '(1920-)'; family photo with Marta and Nano 2000s)"
+   },
+   "parents": [
+    "P_Jeno",
+    "P_Janka"
+   ],
+   "spouse": [
+    "P_Eivor"
+   ],
+   "children": [
+    {
+     "name": "Krister Eugenio Schönberger",
+     "birth": "1956",
+     "place": null,
+     "living": true,
+     "basis": "Segerstedt"
+    },
+    {
+     "name": "Suzanne Margareta Schönberger",
+     "birth": "1957-10-29",
+     "place": "São Paulo, Brazil",
+     "living": true,
+     "basis": "Segerstedt"
+    },
+    {
+     "name": "Curt Olof Schönberger",
+     "birth": "1959",
+     "place": null,
+     "living": true,
+     "basis": "Segerstedt"
+    }
+   ],
+   "siblings": [
+    "P_Madeleine",
+    "P_Gabriella",
+    "P_Klara",
+    "P_Emeric"
+   ],
+   "residences": [
+    {
+     "place": "Belém, Pará, Brazil",
+     "when": "1953 (marriage; wife died there 2001)",
+     "basis": "Segerstedt"
+    },
+    {
+     "place": "São Paulo, Brazil",
+     "when": "by Oct 1957 (daughter born there); R.E. card issued there 1953",
+     "basis": "Segerstedt; APESP"
+    }
+   ],
+   "occupation": "Not documented. Probable (unproved) author of numismatic articles in the São Paulo SNB Boletim 2002–2004.",
+   "official_records": [
+    "APESP Delegacia de Estrangeiros id 3273460: R.E. cert. 1809431, reg. 406252, p. 163, issued 1953, married, Romanian, father Eugen Schonberger, mother Hanna Berger"
+   ],
+   "confidence_identification": "Probable (medium-high) that Fredi = Alfredo/ Alfred Schonberger b. 31 Mar 1920 Oradea. Direct record naming 'Fredi' or the Belém marriage naming his parents not yet viewed.",
+   "notes": "The equivalence Fredi = Alfredo rests on the family statement plus the convergence above; no single document uses both names. Born 1920 (so c. 30 in 1950, 33 at 1953 R.E./marriage, 70 on 31 Mar 1990)."
+  },
+  {
+   "id": "P_Eivor",
+   "display_name": "Eivor Teresia Margareta Nilsson (Schönberger / Schonberger)",
+   "sex": "female",
+   "birth": {
+    "date": "1929-10-29",
+    "place": "Stockholm, Sweden",
+    "basis": "Segerstedt; APESP rows carry no birth date",
+    "confidence": "medium-high"
+   },
+   "death": {
+    "date": "2001-03-20",
+    "place": "Belém, Brazil",
+    "basis": "Segerstedt ps01_274",
+    "confidence": "medium"
+   },
+   "parents": [
+    "Rudolf Wilhelm Nilsson (1899–1982)",
+    "Sigrid Margareta (Greta) Renström (1898–1977)"
+   ],
+   "spouse": [
+    "P_Fredi_Alfredo"
+   ],
+   "marriage": {
+    "date": "1953",
+    "place": "Belém, Brazil",
+    "basis": "Segerstedt"
+   },
+   "children": [
+    "Krister Eugenio Schönberger (1956–)",
+    "Suzanne Margareta Schönberger (1957–)",
+    "Curt Olof Schönberger (1959–)"
+   ],
+   "official_records": [
+    "APESP Delegacia de Estrangeiros: 10 rows, id 2683746 / 2683728 / 3278489 etc.; Swedish, married, parents Rudolf Nilsson & Sigrid Margareta Renström; R.E. 1953 (p. 765, 767, 191), 1967, 1972, 1977; cert. 1816159, reg. 410626"
+   ],
+   "confidence": "high for APESP rows; medium-high for Segerstedt data (matches her parents' names exactly)"
+  },
+  {
+   "id": "P_Madeleine",
+   "display_name": "Madeleine Joan Justus, née Magda/Magdalena Schonberger (Krausz)",
+   "sex": "female",
+   "birth": {
+    "date": "1916-10-02",
+    "place": "Oradea (Nagyvárad)",
+    "confidence": "high (prior research)"
+   },
+   "death": {
+    "date": "2016-05-04",
+    "place": "Seattle, King County, Washington, USA",
+    "basis": "Geni/MyHeritage snippet; prior research",
+    "confidence": "high"
+   },
+   "parents": [
+    "P_Jeno",
+    "P_Janka"
+   ],
+   "spouses": [
+    "Unknown Krausz (first husband; see P_Stanislaw_Laszlo_Kraus lead)",
+    "George Robert Justus"
+   ],
+   "children": [
+    "Marta Justus Foldi",
+    "Robert Justus",
+    "Peter Justus"
+   ],
+   "official_records": [
+    "APESP Delegacia de Estrangeiros id 2062279: 'Madeleine Joan Schonberger Justus', R.E. issued 1961, p. 33, volume range 'Justschenko-Justra'; other fields blank"
+   ],
+   "notes": "New in this follow-up: her own São Paulo foreigner registration card (R.E. 1961), an independent official trace of her Brazilian link."
+  },
+  {
+   "id": "P_Jeno",
+   "display_name": "Jenő (Eugen / Eugene Joseph) Schonberger",
+   "sex": "male",
+   "birth": {
+    "date": null,
+    "place": null
+   },
+   "death": {
+    "date": null,
+    "place": null,
+    "basis": "murdered in the Shoah per Yad Vashem/Yizkor (prior research)"
+   },
+   "spouse": [
+    "P_Janka"
+   ],
+   "children": [
+    "P_Madeleine",
+    "P_Gabriella",
+    "P_Fredi_Alfredo",
+    "P_Klara",
+    "P_Emeric"
+   ],
+   "name_forms": [
+    "Jeno (Yad Vashem/Yizkor)",
+    "Eugen Schonberger (APESP 1953 card for Alfred)",
+    "Eugene Joseph Schönberger (Geni/MyHeritage)",
+    "Jenő (Hungarian)"
+   ],
+   "notes": "No record links the Yad Vashem Jenő explicitly to Eugen Schonberger of the APESP card; equation Eugen = Jenő (German/Hungarian) plus the Hanna Berger match and 1953 is the chain."
+  },
+  {
+   "id": "P_Janka",
+   "display_name": "Janka Schonberger née Berger (Johanna/Hanna)",
+   "sex": "female",
+   "birth": {
+    "date": null,
+    "place": null
+   },
+   "death": {
+    "date": null,
+    "place": null,
+    "basis": "murdered in the Shoah per Yad Vashem/Yizkor (prior research)"
+   },
+   "spouse": [
+    "P_Jeno"
+   ],
+   "name_forms": [
+    "Janka née Berger (Yad Vashem/Yizkor)",
+    "Hanna Berger (APESP 1953 card for Alfred)",
+    "Johanna Hannah / Johanna Hana Schönberger (Geni/MyHeritage)"
+   ],
+   "notes": "Janka is a Hungarian diminutive of Anna/Johanna; Hanna is a short form of Johanna. Same person probable but no single record carries both forms."
+  },
+  {
+   "id": "P_Gabriella",
+   "display_name": "Gabriela Ela (Gabriella) Stern née Schonberger/Schönberger",
+   "sex": "female",
+   "birth": {
+    "date": "1918",
+    "place": "Nagyvárad/Oradea",
+    "confidence": "high (Yad Vashem 3916937)"
+   },
+   "death": {
+    "date": "1945 (Yad Vashem); March 1945 per family documentary",
+    "place": "Auschwitz / death march",
+    "confidence": "high for testimony"
+   },
+   "spouse": [
+    "Tibor Stern"
+   ],
+   "parents": [
+    "P_Jeno",
+    "P_Janka"
+   ],
+   "notes": "Prior research; not re-verified here."
+  },
+  {
+   "id": "P_Emeric",
+   "display_name": "Emeric (Imre?) Schönberger",
+   "sex": "male",
+   "birth": {
+    "date": null,
+    "place": null
+   },
+   "death": {
+    "date": null,
+    "place": null,
+    "status": "deceased per Geni profile title"
+   },
+   "parents": [
+    "P_Jeno",
+    "P_Janka"
+   ],
+   "siblings": [
+    "P_Madeleine",
+    "P_Gabriella",
+    "P_Fredi_Alfredo",
+    "P_Klara"
+   ],
+   "evidence": "Geni profile 'Emeric Schönberger (deceased)' 6000000010995221774 — mother Johanna Hannah Schönberger; siblings Magda Johana Justus, Alfredo Schönberger, Klara Koller, Gabriella Stern (search-engine snippet only; direct page hCaptcha-blocked).",
+   "confidence": "medium (user-generated tree only). Possible candidate: Yizkor necrology 'SCHONBERGER IMRE' in the 1984 Nagyvárad memorial book; not proved. No Page of Testimony linking an Imre to Jenő/Janka found.",
+   "notes": "Unprovable from reviewed records; no Brazil trace found."
+  },
+  {
+   "id": "P_Klara",
+   "display_name": "Klara Koller née Schönberger (Schonberger)",
+   "sex": "female",
+   "birth": {
+    "date": null,
+    "place": null
+   },
+   "death": {
+    "date": null,
+    "place": null
+   },
+   "married_name": "Koller",
+   "parents": [
+    "P_Jeno",
+    "P_Janka"
+   ],
+   "siblings": [
+    "P_Madeleine",
+    "P_Gabriella",
+    "P_Fredi_Alfredo",
+    "P_Emeric"
+   ],
+   "evidence": "Geni profile of Magda: 'Klara Koller (born Schönberger)' / 'Klara Koller (לבית Schönberger)'; Geni profile of Emeric: 'Klara Koller sister'.",
+   "confidence": "medium (user-generated tree only). No Yad Vashem/APESP/Chevra record found; identity of husband Koller and place of life unknown.",
+   "notes": "No Brazil trace found."
+  }
+ ],
+ "relationships": [
+  {
+   "id": "R1",
+   "type": "alias_of",
+   "person": "P_Fredi_Alfredo",
+   "names": [
+    "Fredi",
+    "Alfredo",
+    "Alfred"
+   ],
+   "basis": "family statement (user: 'Fredi was also known by alfredo') + Geni/MyHeritage sibling name Alfredo + APESP index name Alfred + Segerstedt/São Paulo-Belém context",
+   "confidence": "probable (medium-high)"
+  },
+  {
+   "id": "R2",
+   "type": "parent-child",
+   "parent": "P_Jeno",
+   "child": "P_Fredi_Alfredo",
+   "basis": "APESP index father 'Eugen Schonberger' + Geni sibling list + Segerstedt birthplace Oradea; implied by equation Eugen=Jenő",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "R3",
+   "type": "parent-child",
+   "parent": "P_Janka",
+   "child": "P_Fredi_Alfredo",
+   "basis": "APESP index mother 'Hanna Berger' + Geni sibling list + equation Janka/Johanna/Hanna",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "R4",
+   "type": "parent-child",
+   "parent": "P_Jeno",
+   "child": "P_Madeleine",
+   "basis": "prior research chain; not newly proved here",
+   "confidence": "medium-high (prior dossier)"
+  },
+  {
+   "id": "R5",
+   "type": "parent-child",
+   "parent": "P_Janka",
+   "child": "P_Madeleine",
+   "basis": "prior research chain",
+   "confidence": "medium-high (prior dossier)"
+  },
+  {
+   "id": "R6",
+   "type": "parent-child",
+   "parent": "P_Jeno",
+   "child": "P_Gabriella",
+   "basis": "Yad Vashem 3916937 (prior research)",
+   "confidence": "high"
+  },
+  {
+   "id": "R7",
+   "type": "parent-child",
+   "parent": "P_Janka",
+   "child": "P_Gabriella",
+   "basis": "Yad Vashem 3916937 (prior research)",
+   "confidence": "high"
+  },
+  {
+   "id": "R8",
+   "type": "sibling",
+   "persons": [
+    "P_Madeleine",
+    "P_Gabriella",
+    "P_Fredi_Alfredo"
+   ],
+   "basis": "Geni/MyHeritage sibling lists + prior family sources",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "R9",
+   "type": "parent-child",
+   "parent": "P_Jeno",
+   "child": "P_Emeric",
+   "basis": "Geni only (user-generated)",
+   "confidence": "medium"
+  },
+  {
+   "id": "R10",
+   "type": "parent-child",
+   "parent": "P_Janka",
+   "child": "P_Emeric",
+   "basis": "Geni only",
+   "confidence": "medium"
+  },
+  {
+   "id": "R11",
+   "type": "parent-child",
+   "parent": "P_Jeno",
+   "child": "P_Klara",
+   "basis": "Geni only",
+   "confidence": "medium"
+  },
+  {
+   "id": "R12",
+   "type": "parent-child",
+   "parent": "P_Janka",
+   "child": "P_Klara",
+   "basis": "Geni only",
+   "confidence": "medium"
+  },
+  {
+   "id": "R13",
+   "type": "spouse",
+   "persons": [
+    "P_Fredi_Alfredo",
+    "P_Eivor"
+   ],
+   "when": "1953",
+   "where": "Belém, Brazil",
+   "basis": "Segerstedt; APESP records for both (married 'C'; 1953 certificates 1809431 and 1816159)",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "R14",
+   "type": "parent-child",
+   "parent": "P_Fredi_Alfredo",
+   "child": "Krister Eugenio Schönberger",
+   "basis": "Segerstedt",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "R15",
+   "type": "parent-child",
+   "parent": "P_Eivor",
+   "child": "Krister Eugenio Schönberger",
+   "basis": "Segerstedt",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "R16",
+   "type": "parent-child",
+   "parent": "P_Fredi_Alfredo",
+   "child": "Suzanne Margareta Schönberger",
+   "basis": "Segerstedt; b. 1957-10-29 São Paulo",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "R17",
+   "type": "parent-child",
+   "parent": "P_Eivor",
+   "child": "Suzanne Margareta Schönberger",
+   "basis": "Segerstedt",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "R18",
+   "type": "parent-child",
+   "parent": "P_Fredi_Alfredo",
+   "child": "Curt Olof Schönberger",
+   "basis": "Segerstedt",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "R19",
+   "type": "parent-child",
+   "parent": "P_Eivor",
+   "child": "Curt Olof Schönberger",
+   "basis": "Segerstedt",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "R20",
+   "type": "same_name_distinct",
+   "persons": [
+    "P_Fredi_Alfredo",
+    "Alfred Schonberger (b. parents Sigmund & Irene; Israeli; R.E. 1955)"
+   ],
+   "basis": "APESP id 3272994 differs in marital status, nationality, parents and year; do not merge",
+   "confidence": "high"
+  },
+  {
+   "id": "R21",
+   "type": "possible_first_spouse_of",
+   "person": "Unknown Kraus/Krausz (Geni URL 'Stanislaw-Laszlo-Kraus')",
+   "spouse": "P_Madeleine",
+   "basis": "Geni 'Husband: Unknown' + URL slug; unverified placeholder; no other record",
+   "confidence": "low"
+  },
+  {
+   "id": "R22",
+   "type": "probable_same_person",
+   "persons": [
+    "P_Fredi_Alfredo",
+    "Alfredo Schönberger, SNB numismatic author (São Paulo, 2002–2004)"
+   ],
+   "basis": "same rare name, Brazilian/São Paulo context, age plausible; no birth data in SNB articles",
+   "confidence": "probable / not proved"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "subject": "Fredi",
+   "predicate": "also known as Alfredo",
+   "value": "Fredi = Alfredo",
+   "confidence": "probable (family statement corroborated by convergence)",
+   "evidence": [
+    {
+     "source": "family (user)",
+     "quote": "Fredi was also known by alfredo. Please pursue."
+    },
+    {
+     "source": "B7",
+     "quote": "Siblings: Alfredo Schönberger, Klara Koller (born Schönberger), Gabriella Stern (born Schönberger), Emeric Schönberger"
+    },
+    {
+     "source": "B1",
+     "quote": "Alfred Schonberger ... Eugen Schonberger ... Hanna Berger ... 1953"
+    },
+    {
+     "source": "B6",
+     "quote": "_Alfredo_ Schönberger ... Född 1920-03-31, Oradea, Rumänien ... Vigda 1953, Belem, Brasilien"
+    }
+   ],
+   "notes": "No single document names both 'Fredi' and 'Alfredo'."
+  },
+  {
+   "id": "F2",
+   "subject": "Fredi/Alfredo",
+   "predicate": "born",
+   "value": {
+    "date": "1920-03-31",
+    "place": "Oradea, Romania"
+   },
+   "confidence": "medium-high",
+   "evidence": [
+    {
+     "source": "B6",
+     "url": "http://segerstedt.nu/ps01_275.htm",
+     "quote": "Född 1920-03-31, Oradea, Rumänien"
+    },
+    {
+     "source": "B13",
+     "quote": "camera date imprint most plausibly 31 3 '90 = 70th birthday; low-medium"
+    }
+   ],
+   "notes": "Secondary Swedish genealogy; no birth register seen."
+  },
+  {
+   "id": "F3",
+   "subject": "Fredi/Alfredo",
+   "predicate": "parents",
+   "value": {
+    "father": "Eugen Schonberger (Jenő/Eugene Joseph)",
+    "mother": "Hanna Berger (Janka/Johanna)"
+   },
+   "confidence": "medium-high",
+   "evidence": [
+    {
+     "source": "B1",
+     "quote": "nome_completo_pai_original: Eugen Schonberger; nome_completo_mae_original: Hanna Berger"
+    },
+    {
+     "source": "B7",
+     "quote": "Parents: Eugene Joseph Schönberger, Johanna Hannah Schönberger / Johanna Hana Schönberger"
+    },
+    {
+     "source": "prior dossier",
+     "quote": "Jeno Schonberger married Janka née Berger (Yad Vashem/Yizkor)"
+    }
+   ],
+   "notes": "Name forms differ by language; equation Eugen=Jenő and Hanna=Janka is linguistically regular but no single record uses both forms."
+  },
+  {
+   "id": "F4",
+   "subject": "Fredi/Alfredo",
+   "predicate": "in Brazil; married",
+   "value": {
+    "married": "Eivor Theresia Margareta Nilsson",
+    "date": "1953",
+    "place": "Belém, Brazil"
+   },
+   "confidence": "medium-high",
+   "evidence": [
+    {
+     "source": "B6",
+     "quote": "Giftermål: Vigda 1953, Belem, Brasilien"
+    },
+    {
+     "source": "B1",
+     "quote": "Alfred Schonberger married 'C', R.E. issued 1953, São Paulo"
+    },
+    {
+     "source": "B3",
+     "quote": "Eivor ... married 'C', R.E. 1953, São Paulo; parents Rudolf Nilsson, Sigrid Margareta Renström"
+    }
+   ],
+   "notes": "Marriage record itself not viewed (Pará civil registration; FamilySearch login)."
+  },
+  {
+   "id": "F5",
+   "subject": "Alfred Schonberger",
+   "predicate": "São Paulo foreigner registration (R.E.)",
+   "value": {
+    "id": "3273460",
+    "year": "1953",
+    "certificate": "1809431",
+    "registration": "406252",
+    "page": "163",
+    "volume_range": "Schomburg-Schoonhoven",
+    "marital_status": "C (married)",
+    "nationality": "Rumena (Romanian)",
+    "father": "Eugen Schonberger",
+    "mother": "Hanna Berger"
+   },
+   "confidence": "high for the index entry; high that it is our family's father's names",
+   "evidence": [
+    {
+     "source": "B1",
+     "url": "https://web.arquivoestado.sp.gov.br/web/acervo/solicitacao_certidoes/delegacia",
+     "quote": "Alfred Schonberger | C | 1809431 | 406252 | Rumena | Eugen Schonberger | Hanna Berger | 1953 | 163"
+    }
+   ],
+   "notes": "'ano_entrada_alterado' is displayed as 'Emissão R.E.' — year the card was issued, NOT arrival year. Card image not viewed."
+  },
+  {
+   "id": "F6",
+   "subject": "Eivor Schonberger",
+   "predicate": "São Paulo foreigner registration (R.E.)",
+   "value": {
+    "ids": [
+     "2683746",
+     "2683728",
+     "3278489",
+     "3277729",
+     "3277683",
+     "3278207",
+     "3276737",
+     "3277264",
+     "3276268"
+    ],
+    "years": [
+     "1953",
+     "1967",
+     "1972",
+     "1977"
+    ],
+    "certificate": "1816159",
+    "registration": "410626",
+    "nationality": "Sueca",
+    "parents": "Rudolf Nilsson & Sigrid Margareta Renström",
+    "marital_status": "C"
+   },
+   "confidence": "high for entries; medium-high for identity match with Segerstedt",
+   "evidence": [
+    {
+     "source": "B3",
+     "quote": "EIVOR TERESIA MAGARETA SCHONBERGER | C | SUECA | RUDOLF NILSSON | SIGRID MAGARETA RENSTROM | 1953 | 767"
+    }
+   ],
+   "notes": "Names/diacritics vary across duplicate rows; APESP index has OCR/variant spellings (Rentroni, Renstorn). Rows 2683728/2683746 are older-schema 1953 cards (blank cert/reg, pages 765/767); row 3278489 is the modern-schema 1953 card (cert. 1816159, reg. 410626, p. 191). Several 1967–1977 rows are renewals/duplicates of cert. 1816159."
+  },
+  {
+   "id": "F7",
+   "subject": "Alfredo & Eivor's children",
+   "predicate": "children",
+   "value": [
+    "Krister Eugenio (1956)",
+    "Suzanne Margareta (b. 1957-10-29, São Paulo)",
+    "Curt Olof (1959)"
+   ],
+   "confidence": "medium-high (Segerstedt only; living persons)",
+   "evidence": [
+    {
+     "source": "B6",
+     "quote": "Barn: _Krister_ Eugenio (1956-), _Suzanne_ Margareta (1957-), _Curt_ Olof (1959-)"
+    },
+    {
+     "source": "B6",
+     "url": "http://segerstedt.nu/ps01_277.htm",
+     "quote": "Suzanne Margareta Schönberger, Född 1957-10-29, Sao Paulo, Brasilien"
+    }
+   ],
+   "notes": "Living private individuals; no further details collected."
+  },
+  {
+   "id": "F8",
+   "subject": "Eivor",
+   "predicate": "death",
+   "value": {
+    "date": "2001-03-20",
+    "place": "Belém, Brazil"
+   },
+   "confidence": "medium (Segerstedt only)",
+   "evidence": [
+    {
+     "source": "B6",
+     "quote": "Död 2001-03-20, Belem, Brasilien"
+    }
+   ],
+   "notes": "No Brazilian death record or obituary retrieved."
+  },
+  {
+   "id": "F9",
+   "subject": "Madeleine Joan Justus",
+   "predicate": "São Paulo foreigner registration (R.E.)",
+   "value": {
+    "id": "2062279",
+    "name_in_index": "Madeleine Joan Schonberger Justus",
+    "year": "1961",
+    "page": "33",
+    "volume_range": "Justschenko-Justra",
+    "other_fields": "blank"
+   },
+   "confidence": "high for the index entry; interpretation (visit vs residence) open",
+   "evidence": [
+    {
+     "source": "B2",
+     "url": "https://web.arquivoestado.sp.gov.br/web/acervo/solicitacao_certidoes/delegacia",
+     "quote": "Madeleine Joan Schonberger Justus | 1961 | 33"
+    }
+   ],
+   "notes": "Independent official trace linking Madeleine to Brazil, presumably a 1961 visit."
+  },
+  {
+   "id": "F10",
+   "subject": "Alfredo Schönberger (numismatic author)",
+   "predicate": "SNB Boletim articles",
+   "value": {
+    "articles": [
+     {
+      "bulletin": "50 (2002)",
+      "title": "Alfabeto Glagolítico nas Cédulas e Moedas da Croácia"
+     },
+     {
+      "bulletin": "53 (2004)",
+      "title": "Duas Moedas Turcas de Belgrado"
+     },
+     {
+      "bulletin": "54 (2004)",
+      "title": "O Alfabeto Glagolítico (Quarta Parte)"
+     },
+     {
+      "bulletin": "54 (2004)",
+      "title": "Dois Jetons da Guerra de Independência Holandesa"
+     }
+    ],
+    "author_tally_2021": "Alfredo Schönberger … 4"
+   },
+   "confidence": "high that author existed; probable (not proved) same as Fredi",
+   "evidence": [
+    {
+     "source": "B10",
+     "url": "https://archive.org/details/SNBbulletin53",
+     "quote": "Colaboradores: Alfredo Schonberger ... Duas Moedas Turcas de Belgrado 68 Alfredo Schonberger"
+    },
+    {
+     "source": "B10",
+     "url": "https://archive.org/details/SNBbulletin54",
+     "quote": "O Alfabeto Glagolltico (Quarta Parte) 69 Alfredo Schonberger ... Dois Jetons da Guerra de Independencia Holandesa 94 Alfredo Schonberger"
+    },
+    {
+     "source": "B10",
+     "url": "https://snb.org.br/wp-content/uploads/2022/12/boletim_80_online.pdf",
+     "quote": "Alfredo Schönberger ... 4"
+    }
+   ],
+   "notes": "Byline e-mail at terra.com.br exists in the bulletin but is not reproduced here. No bio, birth date, or obituary."
+  },
+  {
+   "id": "F11",
+   "subject": "Schönberger siblings",
+   "predicate": "additional siblings",
+   "value": {
+    "sister": "Klara Koller née Schönberger",
+    "brother": "Emeric Schönberger"
+   },
+   "confidence": "medium (Geni/MyHeritage user trees only)",
+   "evidence": [
+    {
+     "source": "B7",
+     "quote": "Siblings: Alfredo Schönberger, Klara Koller (born Schönberger), Gabriella Stern (born Schönberger), Emeric Schönberger"
+    },
+    {
+     "source": "B8",
+     "quote": "Johanna Hannah Schönberger mother · Magda Johana Justus sister · Alfredo Schönberger brother · Klara Koller sister · Gabriella Stern sister"
+    }
+   ],
+   "notes": "Possible Yizkor-list matches 'SCHONBERGER IMRE' and 'SCHONBERGER ELLA' are unassigned in the 1984 necrology; not proved."
+  },
+  {
+   "id": "F12",
+   "subject": "Fredi/Alfredo",
+   "predicate": "death and burial",
+   "value": null,
+   "confidence": "unresolved",
+   "evidence": [
+    {
+     "source": "Chevra Kadisha search",
+     "quote": "0 results for Schonberger/Schönberger/Schoenberger; Alfredo list lacks any Schonberger"
+    },
+    {
+     "source": "B6",
+     "quote": "Alfredo Schönberger (1920 - ) — no death date on Aug 2005 page"
+    }
+   ],
+   "notes": "No death date/place; no grave in the four São Paulo Jewish cemeteries. Belém (Pará) is the prime place to look (wife died there 2001)."
+  },
+  {
+   "id": "F13",
+   "subject": "Surname Schonberger in APESP Hospedaria",
+   "predicate": "only hit",
+   "value": "Albert Schönberger, 39, Hungarian, Catholic, arrived Santos 9 Sep 1920 on Plata from Buda via Genoa/Rio, with wife Tila (28), children Margarida (10), Alexandre (8)",
+   "confidence": "high (index); non-match to Fredi",
+   "evidence": [
+    {
+     "source": "B5",
+     "quote": "ALBERT | SCHÖNBERGER | 39 | ... | dt_chegada 1920-09-09 | CHEFE | HUNGARA | ... | ACATHOLICA | JORNALEIRO | BUDA-HUNGRIA/GENOVA-RIO"
+    }
+   ],
+   "notes": "Non-Jewish, born c. 1881; excluded. No Alfred/Alfredo/Fredi in the Hospedaria index."
+  },
+  {
+   "id": "F14",
+   "subject": "Unknown Kraus/Krausz first husband",
+   "predicate": "candidate",
+   "value": "Geni URL 'Stanislaw-Laszlo-Kraus', display name 'Unknown (deceased)'",
+   "confidence": "low / unverified",
+   "evidence": [
+    {
+     "source": "B9",
+     "quote": "Stanislaw 'Laszlo' Kraus - Geni.com ... Genealogy for Unknown (deceased)"
+    },
+    {
+     "source": "B7",
+     "quote": "Husband: Unknown"
+    }
+   ],
+   "notes": "No other source; no APESP Kraus/Krausz record for this name or for Madeleine/Magda Krausz. Do not merge."
+  },
+  {
+   "id": "F15",
+   "subject": "USHMM oral history 'Alfred Schonberger'",
+   "predicate": "possible identification",
+   "value": "Raoul Wallenberg Project interview, 7 Nov 1989, English, 74 min; no birth data in catalog",
+   "confidence": "unlinked candidate",
+   "evidence": [
+    {
+     "source": "B11",
+     "url": "https://collections.ushmm.org/search/catalog/irn509863",
+     "quote": "Interviewee: Alfred Schonberger; Date: interview: 1989 November 07; Language: English; Extent: 1 sound cassette (74 min.)"
+    }
+   ],
+   "notes": "Could be Fredi (69 in 1989, Holocaust survivor from Oradea) or another Alfred Schonberger; tape/transcript to check."
+  },
+  {
+   "id": "F16",
+   "subject": "1990s photo",
+   "predicate": "sign and timestamp",
+   "value": {
+    "sign": "SCHÖNBERGER",
+    "timestamp": "most plausibly 31 3 '90 (31 Mar 1990) = Alfredo's 70th birthday; reading partly obscured"
+   },
+   "confidence": "low-medium",
+   "evidence": [
+    {
+     "source": "B13",
+     "files": [
+      "photo_nano_fredi_brazil_1990s_fredi_sign_crop.png",
+      "photo_nano_fredi_brazil_1990s_fredi_ts_full.png"
+     ]
+    }
+   ],
+   "notes": "Corroboration only; original site photo untouched."
+  },
+  {
+   "id": "F17",
+   "subject": "Fredi/Alfredo",
+   "predicate": "arrival in Brazil",
+   "value": null,
+   "confidence": "unresolved",
+   "evidence": [
+    {
+     "source": "B5",
+     "quote": "no Schonberger/Alfred entry except Albert 1920"
+    },
+    {
+     "source": "FamilySearch",
+     "quote": "collections 1932363/2140223 not searchable without login"
+    }
+   ],
+   "notes": "R.E. 1953 is not an arrival year. Belém marriage 1953 implies presence before/at 1953."
+  }
+ ],
+ "events": [
+  {
+   "id": "E1",
+   "date": "1920-03-31",
+   "type": "birth",
+   "person": "P_Fredi_Alfredo",
+   "place": "Oradea (Nagyvárad), Romania",
+   "source": "B6",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "E2",
+   "date": "1953",
+   "type": "marriage",
+   "persons": [
+    "P_Fredi_Alfredo",
+    "P_Eivor"
+   ],
+   "place": "Belém, Pará, Brazil",
+   "source": "B6",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "E3",
+   "date": "1953",
+   "type": "foreigner registration card (R.E.) issued",
+   "person": "P_Fredi_Alfredo",
+   "place": "São Paulo, Brazil",
+   "details": "cert. 1809431, reg. 406252, p. 163",
+   "source": "B1",
+   "confidence": "high"
+  },
+  {
+   "id": "E4",
+   "date": "1953",
+   "type": "foreigner registration card (R.E.) issued",
+   "person": "P_Eivor",
+   "place": "São Paulo, Brazil",
+   "details": "pages 767/765/191; cert. 1816159/reg. 410626 on later rows",
+   "source": "B3",
+   "confidence": "high"
+  },
+  {
+   "id": "E5",
+   "date": "1956",
+   "type": "birth of child",
+   "person": "Krister Eugenio Schönberger",
+   "place": null,
+   "source": "B6",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "E6",
+   "date": "1957-10-29",
+   "type": "birth of child",
+   "person": "Suzanne Margareta Schönberger",
+   "place": "São Paulo, Brazil",
+   "source": "B6",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "E7",
+   "date": "1959",
+   "type": "birth of child",
+   "person": "Curt Olof Schönberger",
+   "place": null,
+   "source": "B6",
+   "confidence": "medium-high"
+  },
+  {
+   "id": "E8",
+   "date": "1961",
+   "type": "foreigner registration card (R.E.) issued",
+   "person": "P_Madeleine",
+   "place": "São Paulo, Brazil",
+   "details": "p. 33, volume range Justschenko-Justra",
+   "source": "B2",
+   "confidence": "high for record; interpretation open"
+  },
+  {
+   "id": "E9",
+   "date": "1967",
+   "type": "R.E. renewal",
+   "person": "P_Eivor",
+   "place": "São Paulo",
+   "source": "B3",
+   "confidence": "high"
+  },
+  {
+   "id": "E10",
+   "date": "1972",
+   "type": "R.E. renewal",
+   "person": "P_Eivor",
+   "place": "São Paulo",
+   "source": "B3",
+   "confidence": "high"
+  },
+  {
+   "id": "E11",
+   "date": "1977",
+   "type": "R.E. renewal",
+   "person": "P_Eivor",
+   "place": "São Paulo",
+   "source": "B3",
+   "confidence": "high"
+  },
+  {
+   "id": "E12",
+   "date": "1989-11-07",
+   "type": "oral history interview (candidate)",
+   "person": "Alfred Schonberger (unlinked)",
+   "place": null,
+   "source": "B11",
+   "confidence": "unlinked"
+  },
+  {
+   "id": "E13",
+   "date": "1990-03-31 (tentative)",
+   "type": "photograph date imprint",
+   "person": "family group incl. Fredi?",
+   "place": "Brazil (presumed)",
+   "source": "B13",
+   "confidence": "low-medium"
+  },
+  {
+   "id": "E14",
+   "date": "2001-03-20",
+   "type": "death",
+   "person": "P_Eivor",
+   "place": "Belém, Brazil",
+   "source": "B6",
+   "confidence": "medium"
+  },
+  {
+   "id": "E15",
+   "date": "2002",
+   "type": "publication",
+   "person": "Alfredo Schönberger (numismatic author)",
+   "details": "SNB Boletim 50 article",
+   "source": "B10",
+   "confidence": "high for publication"
+  },
+  {
+   "id": "E16",
+   "date": "2004",
+   "type": "publication",
+   "person": "Alfredo Schönberger (numismatic author)",
+   "details": "SNB Boletim 53 and 54 articles",
+   "source": "B10",
+   "confidence": "high for publication"
+  },
+  {
+   "id": "E17",
+   "date": "2005-08-06/14",
+   "type": "genealogy pages created/modified",
+   "place": "segerstedt.nu",
+   "source": "B6",
+   "confidence": "high"
+  },
+  {
+   "id": "E18",
+   "date": "2016-05-04",
+   "type": "death",
+   "person": "P_Madeleine",
+   "place": "Seattle, Washington, USA",
+   "source": "B7",
+   "confidence": "high (prior research/Geni)"
+  }
+ ],
+ "sources": [
+  {
+   "id": "B1",
+   "title": "APESP — Delegacia Especializada de Estrangeiros index: Alfred Schonberger (id 3273460)",
+   "url": "https://web.arquivoestado.sp.gov.br/web/acervo/solicitacao_certidoes/delegacia",
+   "api": "https://web.arquivoestado.sp.gov.br/web/acervo/memoria_imigrante/pesquisaLivroDelegaciaEstrangeiro",
+   "type": "official state-archive index (transcribed database; card image not viewed)",
+   "accessed": "2026-12-25",
+   "key_quote": "Alfred Schonberger | estado_civil C | numero_certificado 1809431 | numero_registro 406252 | Rumena | Eugen Schonberger | Hanna Berger | ano_entrada_alterado 1953 (Emissão R.E.) | numero_pagina 163",
+   "files": [
+    "evidence_fredi_brazil/apesp_delegacia_Alfred_Schonberger_Eugen_Hanna_3273460.json",
+    "evidence_fredi_brazil/apesp_delegacia_all_Schonberg_40rows.json"
+   ],
+   "limitations": "Index only; no image or certificate; 'ano_entrada_alterado' mislabelled if read as arrival year; family relationship to Jenő/Janka rests on name equation and 1953."
+  },
+  {
+   "id": "B2",
+   "title": "APESP — Delegacia index: Madeleine Joan Schonberger Justus (id 2062279)",
+   "url": "https://web.arquivoestado.sp.gov.br/web/acervo/solicitacao_certidoes/delegacia",
+   "type": "official state-archive index",
+   "key_quote": "Madeleine Joan Schonberger Justus | 1961 | numero_pagina 33 | localizacao Justschenko-Justra",
+   "files": [
+    "evidence_fredi_brazil/apesp_delegacia_Madeleine_Joan_Schonberger_Justus_2062279.json"
+   ],
+   "limitations": "All detail fields blank; card image/certidao would show address/dates."
+  },
+  {
+   "id": "B3",
+   "title": "APESP — Delegacia index: Eivor Schonberger rows",
+   "url": "https://web.arquivoestado.sp.gov.br/web/acervo/solicitacao_certidoes/delegacia",
+   "type": "official state-archive index",
+   "key_quote": "EIVOR TERESIA MAGARETA SCHONBERGER | C | SUECA | RUDOLF NILSSON | SIGRID MAGARETA RENSTROM | 1953 | 767",
+   "files": [
+    "evidence_fredi_brazil/apesp_delegacia_Eivor_Schonberger_rows.json"
+   ],
+   "limitations": "Cards not viewed; variant spellings."
+  },
+  {
+   "id": "B4",
+   "title": "APESP — Delegacia index: other Alfred Schonberger (id 3272994)",
+   "url": "https://web.arquivoestado.sp.gov.br/web/acervo/solicitacao_certidoes/delegacia",
+   "type": "official state-archive index (exclusion)",
+   "key_quote": "Alfred Schonberger | S | 2091232 | 473916 | Israeliana | Sigmund Schonberger | Irene Schonberger | 1955 | 161",
+   "files": [
+    "evidence_fredi_brazil/apesp_delegacia_Alfred_Schonberger_Sigmund_Irene_3272994_DISTINCT.json"
+   ],
+   "limitations": "Same name, different person; do not merge."
+  },
+  {
+   "id": "B5",
+   "title": "APESP — Hospedaria dos Imigrantes index: Albert Schonberger (1920)",
+   "url": "https://web.arquivoestado.sp.gov.br/web/acervo/solicitacao_certidoes/hospedaria",
+   "api": "https://web.arquivoestado.sp.gov.br/web/acervo/memoria_imigrante/pesquisaLivroHospedaria",
+   "type": "official state-archive index (non-match)",
+   "key_quote": "ALBERT SCHÖNBERGER, 39, HUNGARA, CASADO, ACATHOLICA, JORNALEIRO, vapor PLATA, 1920-09-09, procedencia BUDA-HUNGRIA/GENOVA-RIO, livro 093 p. 086, familia 44080",
+   "files": [
+    "evidence_fredi_brazil/apesp_hospedaria_Albert_Schonberger_1920_NOT_OURS.json"
+   ],
+   "limitations": "Catholic non-Jewish family; only Schonberger in index."
+  },
+  {
+   "id": "B6",
+   "title": "Segerstedt genealogy pages for Alfredo Schönberger / Eivor Nilsson / Suzanne Schönberger",
+   "url": "http://segerstedt.nu/ps01_275.htm",
+   "type": "user-contributed Swedish genealogy website (secondary)",
+   "accessed": "2026-12-25",
+   "key_quote": "Alfredo Schönberger Född 1920-03-31, Oradea, Rumänien ... Eivor Theresia Margareta f. Nilsson Född 1929-10-29, Stockholm, Död 2001-03-20, Belem, Brasilien ... Vigda 1953, Belem, Brasilien ... Barn: Krister Eugenio (1956-), Suzanne Margareta (1957-), Curt Olof (1959-)",
+   "files": [
+    "evidence_fredi_brazil/segerstedt_ps01_275.html",
+    "evidence_fredi_brazil/segerstedt_ps01_274.html",
+    "evidence_fredi_brazil/segerstedt_ps01_277.html",
+    "evidence_fredi_brazil/segerstedt_ps01_477.html",
+    "evidence_fredi_brazil/segerstedt_wc01_197.html"
+   ],
+   "limitations": "No parents for Alfredo; no civil record; exact dates/places likely family-sourced; created/modified Aug 2005. URL ps01_274/277 also: http://segerstedt.nu/ps01_274.htm, /ps01_277.htm"
+  },
+  {
+   "id": "B7",
+   "title": "Geni — Magda Johana Justus (Schönberger) (1916–2016), profile 6000000007466071310",
+   "url": "https://www.geni.com/people/Magda-Justus/6000000007466071310",
+   "type": "user-generated family tree; read only via Lycos/Brave search snippets because direct page is behind Incapsula hCaptcha",
+   "accessed": "2026-12-25",
+   "key_quote": "Eugene Joseph Schönberger, Johanna Hannah Schönberger Siblings: Alfredo Schönberger, Klara Koller (born Schönberger), Gabriella Stern (born Schönberger), Emeric Schönberger Husband: George Justus Husband: Unknown Children: Marta Justus Foldi, Robert Justus, Peter Justus",
+   "files": [
+    "evidence_fredi_brazil/lycos_Alfredo_Sch_nberger_site_geni_com.txt",
+    "evidence_fredi_brazil/lycos_Alfredo_Sch_nberger_Oradea_1920.txt",
+    "evidence_fredi_brazil/lycos_Alfredo_Sch_nberger_Brasil_OR_Brazil_OR_S_o_Paulo.txt",
+    "evidence_fredi_brazil/lycos_Magda_Johana_Justus_geni.txt"
+   ],
+   "limitations": "Page not directly viewed; snippets only; user-generated. MyHeritage copy 'Fischer Web Site' (manager Catarina Justus Fischer) cited in Lycos snippet."
+  },
+  {
+   "id": "B8",
+   "title": "Geni — Emeric Schönberger (deceased), profile 6000000010995221774",
+   "url": "https://www.geni.com/people/Emeric-Sch%C3%B6nberger/6000000010995221774",
+   "type": "user-generated family tree; read via Brave snippet; direct page hCaptcha-blocked",
+   "key_quote": "Johanna Hannah Schönberger mother · Magda Johana Justus sister · Alfredo Schönberger brother · Klara Koller sister · Gabriella Stern sister",
+   "files": [
+    "search_log/ (Brave outputs; see md §2.1)"
+   ],
+   "limitations": "Snippet only; no dates."
+  },
+  {
+   "id": "B9",
+   "title": "Geni — 'Stanislaw Laszlo Kraus' / 'Unknown (deceased)'",
+   "url": "https://www.geni.com/people/Stanislaw-Laszlo-Kraus/… (full numeric ID truncated by search engine)",
+   "type": "user-generated family tree snippet (unlinked lead)",
+   "key_quote": "Stanislaw 'Laszlo' Kraus - Geni.com ... Genealogy for Unknown (deceased)",
+   "files": [
+    "evidence_fredi_brazil/lycos_Stanislaw_Laszlo_Kraus_geni.txt",
+    "evidence_fredi_brazil/lycos_Stanislaw_Laszlo_Kraus.txt"
+   ],
+   "limitations": "Placeholder-like; no corroboration; do not merge."
+  },
+  {
+   "id": "B10",
+   "title": "Sociedade Numismática Brasileira — Boletins 50 (2002), 53 (2004), 54 (2004), 80 (2021)",
+   "url": "https://archive.org/details/SNBbulletin53",
+   "type": "published periodicals (OCR/PDF); Numista publisher pages",
+   "key_quote": "'Colaboradores: Alfredo Schonberger...' (53); 'Duas Moedas Turcas de Belgrado ... Alfredo Schonberger' (53); 'O Alfabeto Glagolltico (Quarta Parte) ... Alfredo Schonberger'; 'Dois Jetons da Guerra de Independencia Holandesa ... Alfredo Schonberger' (54); 'Alfredo Schönberger ... 4' (80)",
+   "files": [
+    "evidence_fredi_brazil/snb_bulletin50_Schonberger_excerpt.txt",
+    "evidence_fredi_brazil/snb_bulletin53_Schonberger_excerpt.txt",
+    "evidence_fredi_brazil/snb_bulletin54_Schonberger_excerpt.txt",
+    "evidence_fredi_brazil/snb_bulletin80_Schonberger_excerpt.txt"
+   ],
+   "limitations": "No biography; identity with Fredi probable not proved. E-mail address present in source not reproduced here."
+  },
+  {
+   "id": "B11",
+   "title": "USHMM Collections — Oral history interview with Alfred Schonberger (irn509863)",
+   "url": "https://collections.ushmm.org/search/catalog/irn509863",
+   "type": "archival catalogue record (oral history)",
+   "key_quote": "Interviewee: Alfred Schonberger; Date: interview: 1989 November 07; Extent: 1 sound cassette (74 min.); Language: English; Personal Name: Schomberger, Alfred--Interviews",
+   "files": [
+    "evidence_fredi_brazil/ushmm_collections_irn509863_Alfred_Schonberger.html"
+   ],
+   "limitations": "No birthplace/birth date in catalogue; audio not transcribed; unlinked."
+  },
+  {
+   "id": "B12",
+   "title": "GenealogieOnline — Genealogy Petroucic (Roberto Moraes Rosa Petroucic): Magda Johana Schönberger (1916–2016)",
+   "url": "https://www.genealogieonline.nl/genealogy-petroucic/ (person page URL truncated in snippet)",
+   "type": "user-contributed family tree publication (snippet only; site returned 429/human check)",
+   "key_quote": "Magda Johana Schönberger is geboren op 2 oktober 1916 in Oradea, Bihor, România. Zij is getrouwd met George Justus. Zij is overleden op 4 mei 2016 in Seattle, King, Washington, Verenigde Staten.",
+   "files": [
+    "evidence_fredi_brazil/lycos_Magda_Johana_Sch_nberger_genealogieonline.txt"
+   ],
+   "limitations": "Derivative tree, not independent; no page direct."
+  },
+  {
+   "id": "B13",
+   "title": "Site photograph 'nano_fredi_brazil_1990s.jpg' (photo analysis only; original untouched)",
+   "url": "site/assets/photos/nano_fredi_brazil_1990s.jpg",
+   "type": "family photograph",
+   "key_quote": "Framed sign SCHÖNBERGER; red date imprint plausibly 31 3 '90",
+   "files": [
+    "evidence_fredi_brazil/photo_nano_fredi_brazil_1990s_fredi_sign_crop.png",
+    "evidence_fredi_brazil/photo_nano_fredi_brazil_1990s_fredi_ts_full.png"
+   ],
+   "limitations": "No EXIF; timestamp partly obscured; low-medium confidence."
+  },
+  {
+   "id": "B14",
+   "title": "Prior Schonberger research (dossier, facts, Yad Vashem, Yizkor, documentary, 1951 US statute)",
+   "url": "research/schonberger/dossier.md",
+   "type": "prior project sources",
+   "key_quote": "Jeno Schonberger ... Janka née Berger; Gabriella b. 1918; Madeleine 'nee Magdalena Schonberger'",
+   "files": [
+    "research/schonberger/dossier.md",
+    "research/schonberger/facts.json"
+   ],
+   "limitations": "Not re-verified in this session."
+  }
+ ],
+ "artifacts": [
+  {
+   "path": "evidence_fredi_brazil/apesp_delegacia_Alfred_Schonberger_Eugen_Hanna_3273460.json",
+   "description": "Key APESP Delegacia index row: Alfred Schonberger, married, Romanian, parents Eugen Schonberger & Hanna Berger, R.E. 1953, cert. 1809431, reg. 406252, p. 163."
+  },
+  {
+   "path": "evidence_fredi_brazil/apesp_delegacia_Alfred_Schonberger_Sigmund_Irene_3272994_DISTINCT.json",
+   "description": "Namesake exclusion (Israeli, single, parents Sigmund/Irene, R.E. 1955)."
+  },
+  {
+   "path": "evidence_fredi_brazil/apesp_delegacia_Eivor_Schonberger_rows.json",
+   "description": "10 APESP Delegacia rows for Eivor Schonberger (1953–1977)."
+  },
+  {
+   "path": "evidence_fredi_brazil/apesp_delegacia_Madeleine_Joan_Schonberger_Justus_2062279.json",
+   "description": "Madeleine Joan Schonberger Justus, São Paulo R.E. issued 1961, p. 33."
+  },
+  {
+   "path": "evidence_fredi_brazil/apesp_delegacia_Andor_2488373.json",
+   "description": "Armin & Juliska's son Andor Schonberger (context; not our household)."
+  },
+  {
+   "path": "evidence_fredi_brazil/apesp_delegacia_all_Schonberg_40rows.json",
+   "description": "All 40 Schonberg/Schonberger rows returned by APESP Delegacia for the surname query."
+  },
+  {
+   "path": "evidence_fredi_brazil/apesp_delegacia_Schonberger.json",
+   "description": "First APESP results set (older run; 11 rows; superseded by the all-row file)."
+  },
+  {
+   "path": "evidence_fredi_brazil/apesp_delegacia_Schonberg.json",
+   "description": "First APESP 'Schonberg' results set (20 rows; includes Madeleine and Andor)."
+  },
+  {
+   "path": "evidence_fredi_brazil/apesp_delegacia_Schoenberger.json",
+   "description": "APESP Schoenberger rows (5; other people, incl. Alfred Schoenberger b. Jacob/Catharina)."
+  },
+  {
+   "path": "evidence_fredi_brazil/apesp_hospedaria_Albert_Schonberger_1920_NOT_OURS.json",
+   "description": "Only 'Schonberger' in APESP Hospedaria index: Albert, 1920, Catholic family (non-match)."
+  },
+  {
+   "path": "evidence_fredi_brazil/segerstedt_ps01_275.html",
+   "description": "Segerstedt page for Alfredo Schönberger: b. 1920-03-31 Oradea; marriage 1953 Belém; wife/children."
+  },
+  {
+   "path": "evidence_fredi_brazil/segerstedt_ps01_274.html",
+   "description": "Segerstedt page for Eivor Nilsson: b. 1929-10-29 Stockholm, d. 2001-03-20 Belém."
+  },
+  {
+   "path": "evidence_fredi_brazil/segerstedt_ps01_277.html",
+   "description": "Segerstedt page for Suzanne Margareta Schönberger: b. 1957-10-29 São Paulo."
+  },
+  {
+   "path": "evidence_fredi_brazil/segerstedt_ps01_477.html",
+   "description": "Segerstedt page for Jamie Dinivz (linked to Suzanne)."
+  },
+  {
+   "path": "evidence_fredi_brazil/segerstedt_wc01_197.html",
+   "description": "Segerstedt family card for Alfredo/Eivor."
+  },
+  {
+   "path": "evidence_fredi_brazil/snb_bulletin50_Schonberger_excerpt.txt",
+   "description": "SNB Boletim 50 (2002) excerpt: Alfredo Schonberger article 'Alfabeto Glagolítico nas Cédulas e Moedas da Croácia'."
+  },
+  {
+   "path": "evidence_fredi_brazil/snb_bulletin53_Schonberger_excerpt.txt",
+   "description": "SNB Boletim 53 (2004) excerpts: contributor list and 'Duas Moedas Turcas de Belgrado'."
+  },
+  {
+   "path": "evidence_fredi_brazil/snb_bulletin54_Schonberger_excerpt.txt",
+   "description": "SNB Boletim 54 (2004) excerpts: 'Alfabeto Glagolítico (Quarta Parte)' and 'Dois Jetons da Guerra de Independência Holandesa'."
+  },
+  {
+   "path": "evidence_fredi_brazil/snb_bulletin80_Schonberger_excerpt.txt",
+   "description": "SNB Boletim 80 (2021) excerpt: 'Alfredo Schönberger … 4' in 2002–2021 author tally."
+  },
+  {
+   "path": "evidence_fredi_brazil/ushmm_collections_irn509863_Alfred_Schonberger.html",
+   "description": "USHMM catalogue page for 1989 oral history interview with Alfred Schonberger."
+  },
+  {
+   "path": "evidence_fredi_brazil/photo_nano_fredi_brazil_1990s_fredi_sign_crop.png",
+   "description": "Enlarged crop of 'SCHÖNBERGER' sign in the 1990s photo."
+  },
+  {
+   "path": "evidence_fredi_brazil/photo_nano_fredi_brazil_1990s_fredi_ts_full.png",
+   "description": "Enlarged crop of the red date imprint (plausibly 31 3 '90)."
+  },
+  {
+   "path": "evidence_fredi_brazil/lycos_*.txt",
+   "description": "Full Lycos result texts for Geni, GenealogieOnline, Segerstedt, SNB, USHMM, Kraus and negative queries."
+  },
+  {
+   "path": "research/schonberger/search_log/",
+   "description": "All search outputs (Lycos, DuckDuckGo, APESP JSON, Brave raw HTML dir in temp not kept)."
+  },
+  {
+   "path": "research/schonberger/apesp_query.py",
+   "description": "Helper: APESP Memoria do Imigrante POST endpoints."
+  },
+  {
+   "path": "research/schonberger/apesp_delegacia.py",
+   "description": "Helper: APESP Delegacia single-query script."
+  },
+  {
+   "path": "research/schonberger/apesp_delegacia_full.py",
+   "description": "Helper: APESP Delegacia paging/JSON save."
+  },
+  {
+   "path": "research/schonberger/chevra_burials.py",
+   "description": "Helper: Chevra Kadisha grave search (POST with CSRF token)."
+  },
+  {
+   "path": "research/schonberger/lycos_search.py",
+   "description": "Helper: Lycos search + save snippets (accepts @file of UTF-8 queries)."
+  },
+  {
+   "path": "research/schonberger/search_ddg.py",
+   "description": "Helper: DuckDuckGo lite/Brave search attempt (limited by captcha)."
+  }
+ ],
+ "open_questions": [
+  {
+   "id": "Q1",
+   "question": "What was Alfredo's documented date/place of death and burial? Alive in 2005; wife died in Belém 2001; no São Paulo Chevra Kadisha grave.",
+   "status": "unresolved",
+   "priority": "high"
+  },
+  {
+   "id": "Q2",
+   "question": "Does the APESP/FamilySearch R.E. card for id 3273460 show birth 31.03.1920 Oradea and parents Jenő/Janka (as Eugen/Hanna), arrival data and photo?",
+   "status": "open — order certidão / view image",
+   "priority": "highest"
+  },
+  {
+   "id": "Q3",
+   "question": "Does the 1953 Belém marriage record name Alfredo's parents and birthplace, proving Fredi = Alfredo and the Jenő/Janka parentage?",
+   "status": "open — Pará civil registration",
+   "priority": "highest"
+  },
+  {
+   "id": "Q4",
+   "question": "When and how did Alfredo arrive in Brazil (ship, port, date)? No Hospedaria record; check Rio consular cards collection 1932363 and APESP card.",
+   "status": "unresolved",
+   "priority": "high"
+  },
+  {
+   "id": "Q5",
+   "question": "Is the SNB numismatic author Alfredo Schönberger (São Paulo, 2002–2004) our Fredi or another man?",
+   "status": "probable, not proved",
+   "priority": "medium"
+  },
+  {
+   "id": "Q6",
+   "question": "Is the USHMM oral history interviewee 'Alfred Schonberger' (7 Nov 1989) our Fredi? Check audio/transcript for birthplace/parents.",
+   "status": "unlinked candidate",
+   "priority": "medium-high"
+  },
+  {
+   "id": "Q7",
+   "question": "Did Madeleine's 1961 São Paulo R.E. result from a visit to Fredi? What address/dates are on the card?",
+   "status": "open — APESP certidão",
+   "priority": "medium-high"
+  },
+  {
+   "id": "Q8",
+   "question": "Who were the two siblings not previously identified? Geni gives Klara Koller and Emeric; can a Yad Vashem/Oradea record confirm them (e.g. Yizkor 'SCHONBERGER IMRE')?",
+   "status": "partly answered (Geni only)",
+   "priority": "medium"
+  },
+  {
+   "id": "Q9",
+   "question": "Was Madeleine's first husband a real 'Stanislaw Laszlo Kraus' or is the Geni profile a placeholder? No other record.",
+   "status": "unresolved lead",
+   "priority": "medium"
+  },
+  {
+   "id": "Q10",
+   "question": "Did Alfredo or Eivor naturalize as Brazilian? (R.E. 1953–1977 suggests not, or not yet, by 1977; no naturalization record found.)",
+   "status": "not searched fully (DOU/Hemeroteca)",
+   "priority": "low-medium"
+  }
+ ],
+ "unlinked_candidates": [
+  {
+   "name": "Alfred Schonberger (b. parents Sigmund & Irene; Israeli; single)",
+   "source": "B4 / APESP id 3272994",
+   "why_not_merged": "Different marital status, nationality, parents, R.E. year (1955) and certificate/registration; only name matches. Distinct person."
+  },
+  {
+   "name": "Albert Schönberger (b. c. 1881, Hungarian, Catholic, journalist, arrived Santos 1920 on Plata from Buda via Genoa/Rio, wife Tila, children Margarida & Alexandre)",
+   "source": "B5 / APESP Hospedaria 1233016",
+   "why_not_merged": "Non-Jewish family from Buda; sole Schonberger in Hospedaria index; not Fredi."
+  },
+  {
+   "name": "Alfred Schoenberger (German, married, parents Jacob & Catharina/Katharina)",
+   "source": "APESP Delegacia ids 766576 (R.E. 1941) and 4581686 (1970)",
+   "why_not_merged": "Different spelling and parents; no link."
+  },
+  {
+   "name": "Alfred Schonberger (interviewee, Raoul Wallenberg Project, 7 Nov 1989, USHMM irn509863)",
+   "source": "B11",
+   "why_not_merged": "No birthplace/birth date in catalogue; may or may not be Fredi; requires tape/transcript."
+  },
+  {
+   "name": "Alfredo Schönberger (SNB numismatic author, São Paulo, 2002–2004)",
+   "source": "B10",
+   "why_not_merged": "Same rare name and São Paulo/Brazil context, age plausible; no birth data in the bulletins. Probable same, not proved."
+  },
+  {
+   "name": "Stanislaw 'Laszlo' Kraus / 'Unknown (deceased)' (Geni URL)",
+   "source": "B9",
+   "why_not_merged": "Placeholder-like Geni profile; possible first husband of Madeleine but no corroborating record."
+  },
+  {
+   "name": "Contemporary São Paulo LinkedIn/CNPJ namesakes ('Alfredo Schonberger', 'Alfredo Schonberger Junior')",
+   "source": "websearch/Brave/DuckDuckGo snippets",
+   "why_not_merged": "Living private individuals; no evidence any is Fredi; contact details not collected."
+  },
+  {
+   "name": "Yizkor-list 'SCHONBERGER IMRE' and 'SCHONBERGER ELLA' (1984 Nagyvárad necrology)",
+   "source": "https://www.jewishgen.org/yizkor/oradea/oradea390.html",
+   "why_not_merged": "List gives names only; earlier research assigned other adjacent Schonberger names to Marton/Miriam and Armin/Juliska households. Could correspond to Emeric/ Klara but unproved."
+  }
+ ],
+ "negative_searches": [
+  {
+   "target": "APESP Delegacia: Fredi/Frederico/Alfredo Schonberger; Marta Justus; George Justus; Klara Koller; Emeric Schonberger; Laszlo/Stanislaw Kraus/Krausz",
+   "sources": [
+    "APESP Delegacia index (POST pesquisaLivroDelegaciaEstrangeiro)",
+    "script apesp_delegacia_full.py"
+   ],
+   "result": "0 for each; only Alfred/Alfred etc. under 'Schonberger'."
+  },
+  {
+   "target": "APESP Hospedaria: Schonberger/Schönberger/Schoenberger/Schonberg",
+   "sources": [
+    "APESP Hospedaria index"
+   ],
+   "result": "Only Albert Schönberger 1920 (Catholic, non-match). No Fredi/Alfredo."
+  },
+  {
+   "target": "Chevra Kadisha São Paulo cemeteries for Schonberger/Schönberger/Schoenberger/Schonberg; first names Alfredo/Fredi/Klara/Emeric",
+   "sources": [
+    "https://chevrakadisha.org.br/localize (POST)"
+   ],
+   "result": "No Schonberger/Schönberger grave; only Schonberg (Chaim, Dora, Herschel) and Schonenberg etc.; Alfredo/Fredi lists contain no Schonberger. Not buried in Butantã, Embu, Vila Mariana, Cubatão."
+  },
+  {
+   "target": "Death/probate/obituary for Alfredo Schönberger in Brazil",
+   "sources": [
+    "Lycos queries with falecimento/obituário/morreu/in memoriam/espólio/inventário/jusbrasil/Belém/Pará/São Paulo",
+    "websearch"
+   ],
+   "result": "Nothing relevant; no death date/place found."
+  },
+  {
+   "target": "Alfredo Schönberger on Find a Grave/BillionGraves",
+   "sources": [
+    "Lycos site:findagrave.com queries"
+   ],
+   "result": "No Brazil grave found (Find a Grave direct blocked by Cloudflare)."
+  },
+  {
+   "target": "FamilySearch Brazilian collections for Alfredo/Alfred Schoenberger",
+   "sources": [
+    "familysearch.org search and collections 1932363, 2140223, 2765317, 4473609 (direct and via r.jina.ai)"
+   ],
+   "result": "Direct Incapsula 403; reader-proxy simple search returned only unrelated US 1950 census matches; collection-filtered queries partial/redirected to sign-in. No Brazilian FamilySearch record viewed. Not a proof of absence."
+  },
+  {
+   "target": "JewishGen JOWBR burials Schonberger in Brazil / worldwide",
+   "sources": [
+    "jewishgen.org/databases/searchjson.php"
+   ],
+   "result": "API returns NOT_LOGGED_IN; no account created. Only public cemetery description BRA-03737 read. Not searched."
+  },
+  {
+   "target": "SNB bulletins 57–89 for Schonberger obituary/death notice",
+   "sources": [
+    "archive.org OCR 57,59–66; snb.org.br PDFs 77–89"
+   ],
+   "result": "No occurrence of Schonberger/Schönberger in 57,59–66,77–89 except the 2021 author table in Boletim 80. No in memoriam/death notice."
+  },
+  {
+   "target": "Yad Vashem / Arolsen for our Alfred Schonberger",
+   "sources": [
+    "websearch only; prior project's Yad Vashem sweep"
+   ],
+   "result": "No record located for Alfred/Alfredo b. 1920 Oradea; results were other Schönbergers (Dezső, Solomon, Noemi etc.). Not exhaustively searched here."
+  },
+  {
+   "target": "Geni direct pages",
+   "sources": [
+    "geni.com profile URLs"
+   ],
+   "result": "Incapsula hCaptcha ('I'm human' checkbox); not solved; only search snippets used."
+  },
+  {
+   "target": "GenealogieOnline person search / direct Petroucic page",
+   "sources": [
+    "genealogieonline.nl"
+   ],
+   "result": "Person-search URL pattern 404; later direct fetch 429 + 'confirm you are human' interstitial; only search snippet used."
+  },
+  {
+   "target": "Brave, DuckDuckGo, Google, Bing, Yahoo, Ecosia, Qwant, Mojeek, Startpage, Yandex, MetaGer, Presearch, Yep, AOL",
+   "sources": [
+    "curl/Playwright tests"
+   ],
+   "result": "Brave and DDG captcha after limited queries; Google sorry page; Bing Alfredo-sauce spam; others blocked/404/DNS. Lycos remained usable."
+  },
+  {
+   "target": "Hemeroteca Digital Brasileira / DOU / Diário Oficial / newspapers",
+   "sources": [
+    "memoria.bn.gov.br (403 to curl)"
+   ],
+   "result": "Not searched; naturalization notices, obituaries and arrival mentions remain unchecked."
+  },
+  {
+   "target": "Portal da Transparência / registrocivil.org.br death-certificate search",
+   "sources": [],
+   "result": "Not searched (requires interactive portal/CPF or payment; not attempted)."
+  }
+ ],
+ "next_steps": [
+  {
+   "priority": 1,
+   "action": "Obtain APESP certidão / FamilySearch image of the Delegacia card id 3273460 (Alfred Schonberger; cert. 1809431, reg. 406252, p. 163). Expect birth 31.03.1920 Oradea, parents Eugen/Hanna, arrival details, photo.",
+   "record": "APESP Delegacia de Estrangeiros (Fichas de Registro); FamilySearch collection 2140223",
+   "why": "Would prove Fredi = Alfredo and supply arrival date/ship and birth data."
+  },
+  {
+   "priority": 2,
+   "action": "Find the 1953 Belém civil marriage record (Alfredo Schonberger × Eivor Theresia Margareta Nilsson) in Pará civil registration / Belém cartório; confirm parents' names and birthplace.",
+   "record": "Brasil, Pará, Registro Civil (FamilySearch collection 4473609) / cartório de Belém",
+   "why": "Direct record naming parents; would close the identification chain."
+  },
+  {
+   "priority": 3,
+   "action": "Search Pará death records/Belém cemeteries/obituaries for Alfredo after 2001; also São Paulo civil registration for a post-2005 death; check Santa Casa/cemetery records; look at Eivor's Swedish death record for husband's details.",
+   "record": "Pará/São Paulo civil registration; Belém newspapers; Cemitério Israelita Novo do Guamá; Swedish parish records",
+   "why": "Death date and place; family completeness."
+  },
+  {
+   "priority": 4,
+   "action": "View/order APESP cards for Madeleine (id 2062279, R.E. 1961) and Eivor (ids 2683746 etc.) for addresses and 1961 visit details.",
+   "record": "APESP Delegacia de Estrangeiros",
+   "why": "Madeleine's 1961 visit and family addresses in São Paulo/Belém."
+  },
+  {
+   "priority": 5,
+   "action": "Search FamilySearch collections 1932363 (Brazil consular immigration cards) and 2140223 for Alfred/Alfredo Schonberger born 1920 Oradea, arrival c. 1949–1953; browse Santos passenger-list PDFs once a ship/date is known.",
+   "record": "FamilySearch / Arquivo Nacional",
+   "why": "Arrival route and parents/passport details."
+  },
+  {
+   "priority": 6,
+   "action": "Search Hungarian civil registration (Bihor, 1895–1920) for the birth of Alfréd Schönberger on 31 Mar 1920 to Jenő and Janka née Berger; also births of Klara and Emeric to test Geni sibling set.",
+   "record": "Hungarian civil registration (FamilySearch / Bihor archives)",
+   "why": "Primary birth record; earlier generations."
+  },
+  {
+   "priority": 7,
+   "action": "Check the USHMM oral history tape/transcript (irn509863, 7 Nov 1989) for birthplace/parents; also Uppsala University archive.",
+   "record": "USHMM RG-50.244.0098; audio RG-50.244.0098.01.01.mp3",
+   "why": "Possible Fredi testimony with Holocaust/escape/arrival story."
+  },
+  {
+   "priority": 8,
+   "action": "Look at SNB Boletins 49–54 (and Notícias/Notas Informativas) for member profile/birthday/death; contact SNB institutionally for membership file of Alfredo Schönberger.",
+   "record": "SNB archive / institutional contact",
+   "why": "May give biography, address, death or notice."
+  },
+  {
+   "priority": 9,
+   "action": "Search Hemeroteca Digital Brasileira / Diário Oficial (União, Pará, São Paulo) for naturalization, obituary, arrival-list mentions of Alfredo/Alfred Schonberger in 1949–2010s; check DOU for any name change.",
+   "record": "Hemeroteca / Imprensa Oficial / in.gov.br",
+   "why": "Naturalization and notice evidence; not yet searched."
+  },
+  {
+   "priority": 10,
+   "action": "For the Krausz question, view the Geni 'Stanislaw-Laszlo-Kraus' / Unknown profile via a human session; search Oradea marriage/divorce registers and Hungarian newspapers 1934–1941 for Krausz László/Magda Schönberger.",
+   "record": "Geni (human view); Oradea Romanian civil registers; Arcanum",
+   "why": "Tests the placeholder lead for Marta's father; not Fredi-specific."
+  },
+  {
+   "priority": 11,
+   "action": "Confirm Klara Koller and Emeric Schönberger via Yad Vashem/Oradea registers/Israeli records; check if Yizkor 'SCHONBERGER IMRE'/'ELLA' belong to Jenő & Janka.",
+   "record": "Yad Vashem; Oradea archives",
+   "why": "Fills the sibling picture beyond a user tree."
+  },
+  {
+   "priority": 12,
+   "action": "Cemeteries outside São Paulo: Cemitério Israelita Novo do Guamá (Belém) burial register 1997–present; Swedish/British cemeteries in Belém (Eivor).",
+   "record": "Belém Jewish community / cemetery administration",
+   "why": "Burial of Alfredo/Eivor."
+  }
+ ]
+}

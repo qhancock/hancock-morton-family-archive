@@ -1,0 +1,9 @@
+QUERY: site:geni.com "Alfredo Schönberger"
+URL: https://search.brave.com/search?q=site%3Ageni.com%20%22Alfredo%20Sch%C3%B6nberger%22&source=web
+
+Verificando se você não é um robô
+Uma verificação rápida antes de continuar a pesquisa.
+Verificar
+Mudar para captcha tradicional
+Por que estou vendo isto?
+A Pesquisa Brave usa métricas de uso privadas para estimar a atividade e o desempenho gerais. Você pode desativar essa opção nas Configurações. Saiba mais.

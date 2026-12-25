@@ -1,0 +1,18 @@
+APESP — Delegacia de Estrangeiros card image / certificate — pass-2 check (25 Dec 2026)
+
+Pages checked:
+- Search page: https://web.arquivoestado.sp.gov.br/web/acervo/solicitacao_certidoes/delegacia (captured: apesp_delegacia_page_pass2.html, 87,358 bytes)
+- JS: https://web.arquivoestado.sp.gov.br/web/scripts/js/delegacia_estrangeiros.js (6,040 bytes)
+
+Findings:
+- The public APESP Delegacia interface exposes only the transcription search (pesquisaLivroDelegaciaEstrangeiro), detail endpoint (buscarDadosDelegaciaEstrangeiros), certificate request (insertCertidaoDelegacia + gerarProtocolo), login validation (validateLoginApesp), session and logout.
+- There is NO public image / PDF viewer / "visualizar ficha" endpoint for the Delegacia cards in this interface. The result pages show transcribed fields only (name, parents, nationality, R.E. issue year, certificate/registration numbers, page, physical location) and a "Solicitar certidão" button.
+- "Solicitar certidão" requires a logged-in APESP user session (page shows "Entrar"; JS calls validateLoginApesp / insertCertidaoDelegacia). No login was attempted and no certificate was requested/purchased.
+- The FamilySearch Catalog route to the same collection (2140223) redirects to FamilySearch sign-in (see familysearch_catalog_2140223_signin.txt). Not attempted.
+
+Targets for a future authorized request (not obtained here):
+- Alfred Schonberger, id 3273460, certidão 1809431, registro 406252, página 163, volume range Schomburg–Schoonhoven.
+- Madeleine Joan Schonberger Justus, id 2062279, R.E. 1961, página 33, volume range Justschenko–Justra.
+- Eivor Teresia Margareta Schonberger, ids 2683746 / 2683728 (1953 cards), 3278489 (1953, cert. 1816159, reg. 410626), plus 1967/1972/1977 renewals.
+
+Conclusion: the original card images remain unseen; APESP search index data only; obtaining the image needs a logged-in certificate request (possibly paid) or a FamilySearch account/visit.

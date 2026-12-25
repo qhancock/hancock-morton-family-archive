@@ -1,0 +1,33 @@
+const { chromium } = require('playwright');
+const fs = require('fs');
+(async () => {
+  const term = process.argv[2] || 'Schönberger';
+  const outBase = process.argv[3] || 'research/schonberger/evidence_fredi_europe/arolsen_t';
+  const b = await chromium.launch({ headless: true });
+  const ctx = await b.newContext({ locale: 'en', userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' });
+  const p = await ctx.newPage();
+  const reqs = [];
+  p.on('request', r => { if (/arolsen|api|search/i.test(r.url()) && !/\.(js|css|png|jpe?g|svg|woff2?|ico)(\?|$)/.test(r.url())) reqs.push({ m: r.method(), u: r.url().slice(0, 250), d: (r.postData() || '').slice(0, 1200) }); });
+  await ctx.route(/optimonk|fullstory|google-analytics|doubleclick|ccm19|qualtrics/, r => r.abort());
+  await p.goto('https://collections.arolsen-archives.org/en/search', { waitUntil: 'domcontentloaded', timeout: 90000 });
+  await p.waitForTimeout(7000);
+  // reject cookies by JS removing overlay
+  await p.evaluate(() => { const b = document.getElementById('consent_blackbar') || document.querySelector('.ccm-root'); if (b) b.remove(); document.querySelectorAll('.ccm-overlay,.truste-overlay').forEach(e => e.remove()); });
+  const inp = p.locator('input[placeholder*="search term"]').first();
+  await inp.click();
+  await inp.pressSequentially(term, { delay: 60 });
+  await p.waitForTimeout(2500);
+  console.log('VAL', await inp.inputValue());
+  const body0 = await p.locator('body').innerText();
+  console.log('AFTER TYPE snippet', body0.slice(0, 700).replace(/\s+/g, ' '));
+  await p.locator('button.search-btn').first().click({ force: true });
+  await p.waitForTimeout(15000);
+  console.log('URL', p.url());
+  const body = await p.locator('body').innerText();
+  console.log(body.slice(0, 5000));
+  fs.writeFileSync(outBase + '.txt', body.slice(0, 400000));
+  fs.writeFileSync(outBase + '.reqs.json', JSON.stringify(reqs, null, 1).slice(0, 1000000));
+  console.log('REQS', reqs.map(r => r.m + ' ' + r.u).slice(-15).join('\n'));
+  await p.screenshot({ path: outBase + '.png' }).catch(() => { });
+  await b.close();
+})().catch(e => { console.error('ERR', e.message); process.exit(1); });

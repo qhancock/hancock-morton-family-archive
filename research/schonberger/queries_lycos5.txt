@@ -1,0 +1,9 @@
+"Alfredo Schönberger" Oradea 1920
+"Alfredo Schönberger" Belém
+"Alfredo Schonberger" Belém
+"Schönberger" Belém Pará judeu OR israelita OR cemitério
+"Alfredo Schönberger" 2002 OR 2003 OR 2004 OR 2005 OR 2006 OR 2007 OR 2008 OR 2009
+site:findagrave.com Schonberger "São Paulo"
+site:findagrave.com "Schönberger" Brazil
+"Eivor" Schönberger Belém
+"Suzanne Margareta Schönberger" OR "Krister Eugenio" OR "Curt Olof" Schönberger

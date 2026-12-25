@@ -1,0 +1,97 @@
+CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA — CNPJ 63.883.748/0001-08
+Public CNPJ / Receita Federal derived data. Captured 25 Dec 2026 from search-engine-rendered pages and one direct mirror.
+
+--------------------------------------------------------------------
+1) Brasil CNPJs page (search-index rendering; direct fetch was Cloudflare 403)
+URL: https://brasilcnpjs.com.br/empresas/pa-para/belem/427/63883748000108/camexim-captura-exportacao-e-importacao-ltda
+
+CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA — CNPJ 63.883.748/0001-08
+MATRIZ / Inapta / Data da Situação Cadastral 06/11/2018 / Belém (PA)
+
+Informações da Empresa
+Razão Social: CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA
+Nome Fantasia: CAMEXIM
+Data de Abertura: 20/11/1991
+Porte da Empresa: Empresa de Pequeno Porte
+Capital Social: R$ 0,00
+Natureza Jurídica: 2062 - Sociedade Empresária Limitada
+Atividade Principal: 0311602 - Pesca de crustáceos e moluscos em água salgada
+
+Quadro de Sócios e Administradores
+- ALFRED SCHONBERGER — Sócio-Administrador — Entrada na sociedade: 20/11/1991 — Faixa Etária: 80 anos ou mais — Tipo: Pessoa Física
+- EIVOR TERESIA MARGARETA SCHONBERGER — Sócio-Administrador — Entrada na sociedade: 26/01/1996 — Faixa Etária: 80 anos ou mais — Tipo: Pessoa Física
+- PEDRO FERREIRA DA CUNHA — Sócio-Administrador — Entrada na sociedade: 25/02/1999 — Faixa Etária: 71 a 80 anos — Tipo: Pessoa Física
+
+Endereço: LOC ESTRADA DO TAPANA, 339 — ICOARACI — Belém - PA — CEP: 66825-010
+
+"Quem são os sócios da empresa CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA?
+O quadro de sócios e administradores da empresa CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA é composto por: ALFRED SCHONBERGER (Sócio-Administrador), EIVOR TERESIA MARGARETA SCHONBERGER (Sócio-Administrador), PEDRO FERREIRA DA CUNHA (Sócio-Administrador)."
+
+--------------------------------------------------------------------
+2) cnpj.biz (search-index rendering; direct fetch was an "Aguarde um Momento" JS challenge page)
+URL: https://cnpj.biz/63883748000108
+
+CNPJ: 63.883.748/0001-08
+Razão Social: Camexim Captura Exportacao e Importacao LTDA
+Nome Fantasia: Camexim
+Data da Abertura: 20/11/1991
+Porte: Empresa de Pequeno Porte
+Natureza Jurídica: Sociedade Empresária Limitada
+Tipo: Matriz
+Situação: Inapta
+Data Situação Cadastral: 06/11/2018
+Motivo Situação Cadastral: Omissão de Declarações
+Localização: Município de Belém, Estado de Pará
+
+Quadro de Sócios e Administradores:
+Alfred Schonberger - Sócio-Administrador
+Eivor Teresia Margareta Schonberger - Sócio-Administrador
+Pedro Ferreira da Cunha - Sócio-Administrador
+Qualificação do responsável pela empresa: Sócio-Administrador
+
+Atividades:
+Principal: 03.11-6-02 - Pesca de crustáceos e moluscos em água salgada
+Secundária: 03.12-4-02 - Pesca de crustáceos e moluscos em água doce
+
+--------------------------------------------------------------------
+3) Receita Federal official CNPJ consultation link (not fetched directly; requires interactive captcha)
+https://solucoes.receita.fazenda.gov.br/Servicos/cnpjreva/Cnpjreva_Solicitacao.asp?cnpj=63883748000108
+Search-index summary: "CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA ... Status: suspended ... Activity started: 1991-11-20 ... LOC ESTRADA DO TAPANA, 339, ICOARACI, BELEM, 66825010, PA, BR ... Source: Receita Federal do Brasil ... CNPJ open data ... retrieved 2026-11-23, CC BY 3.0 BR"
+
+--------------------------------------------------------------------
+4) Casa dos Dados mirror (direct fetch succeeded; saved HTML: casadosdados_camexim_63883748000108.html)
+URL: https://casadosdados.com.br/solucao/cnpj/camexim-captura-exportacao-e-importacao-ltda-63883748000108
+
+CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA - 63.883.748/0001-08
+INAPTA
+Data e hora da última consulta dos dados na Receita Federal: 12/12/2026 21:00
+CNPJ: 63883748000108
+Razão Social: CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA
+Nome Fantasia: CAMEXIM
+Situação Cadastral: INAPTA
+Data da Situação: 06/11/2018
+Motivo da Situação: OMISSAO DE DECLARACOES
+Data de Abertura: 20/11/1991
+Matriz ou Filial: MATRIZ
+Natureza Jurídica: 2062 - SOCIEDADE EMPRESARIA LIMITADA
+Empresa MEI: Não
+Capital Social: R$ 0
+Logradouro: LOC ESTRADA DO TAPANA ...
+(Partner names are not in the server-rendered text of this mirror.)
+
+--------------------------------------------------------------------
+5) ConsultaSocio snippet (search-index rendering; direct fetch Cloudflare 403)
+URL: https://www.consultasocio.com/q/sa/alfred-schonberger
+
+"Alfred Schonberger ... pode não ser mais sócio da empresa Camexim (Camexim Captura Exportacao e Importacao Ltda) pois ela não está mais ativa. Data de entrada de Alfred Schonberger na sociedade: 20/11/1991. CNPJ: 63.883.748/0001-08 Razão social: Camexim Captura Exportacao e Importacao Ltda Nome fantasia: Camexim."
+(Masked CPF shown on the source page is deliberately NOT reproduced here.)
+
+--------------------------------------------------------------------
+6) Diário Oficial da União / ANATEL (unrelated to genealogy, but same CNPJ)
+ATO Nº 16.393, DE 23 DE NOVEMBRO DE 2023, DOU 27/11/2023, seção 1, p. 12:
+"CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA 63.883.748/0001-08 Serviço Limitado Privado ... extinguir, por cassação, as autorizações ..." (company held a telecom licence; not used for genealogy).
+
+--------------------------------------------------------------------
+ASSESSMENT
+- Independent public registration data: Alfred Schonberger and Eivor Teresia Margareta Schonberger were co-administrator partners in a Belém (Pará) company from 1991 (Alfred since opening 20/11/1991; Eivor from 26/01/1996 until her death in 2001; the registry was not updated after death). A third partner joined 25/02/1999. The company became "inapta" on 06/11/2018 for omission of declarations; the Receita snapshot still lists all three partners, so this does not show when Alfred died or ceased activity.
+- Direct verification of the official Receita CNPJ page would need an interactive captcha; not attempted.

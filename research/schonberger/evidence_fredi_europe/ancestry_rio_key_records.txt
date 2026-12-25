@@ -1,0 +1,47 @@
+ANCESTRY - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 (index only; images/paywalled record pages not viewed)
+Source: Ancestry.com, collection 9800; index derived from FamilySearch collection 1932363; originals Arquivo Nacional, Rio de Janeiro.
+
+==== 4949749 - PRIMARY BRAZIL RECORD FOR FREDI/ALFREDO CANDIDATE ====
+URL: https://www.ancestry.com/search/collections/9800/records/4949749
+  Name: Alfred Schõnberger
+  Birth Date: 31 de mar de 1920 (31 Mar 1920)
+  Birth Place: Orada Romania
+  Arrival Date: 1953
+
+==== 5349839 - MADELEINE JOAN JUSTUS - BRAZIL CARD ====
+URL: https://www.ancestry.com/search/collections/9800/records/5349839
+  Name: Madeleine Joan Justus
+  Birth Date: 2 de out de 1916 (2 Oct 1916)
+  Birth Place: Rumania (Romania)
+  Arrival Date: 1961
+  Relative(s): Eugene,Johanna
+
+==== 848195 - EXCLUDED SAME-NAME CANDIDATE (Novi Sad, parents Sigmund & Irene) ====
+URL: https://www.ancestry.com/search/collections/9800/records/848195
+  Name: Alfred Schonberger
+  Birth Date: 20 de fev de 1930 (20 Feb 1930)
+  Birth Place: Novi Sad
+  Arrival Date: 1954
+  Relative(s): Sigmund,Irene
+
+==== 878287 - EXCLUDED SAME-NAME CANDIDATE (duplicate/related card for 848195) ====
+URL: https://www.ancestry.com/search/collections/9800/records/878287
+  Name: Alfred Schonberger
+  Birth Date: 20 de fev de 1930 (20 Feb 1930)
+  Birth Place: Novi Sad
+  Arrival Date: 1954
+  Relative(s): Sigmund,Irene
+
+==== 4327318 - UNRELATED PHONETIC MATCH (Elvira Schenberger) ====
+URL: https://www.ancestry.com/search/collections/9800/records/4327318
+  Name: Elvira Schenberger
+  Birth Date: 19 de jan de 1928 (19 Jan 1928)
+  Birth Place: Gobernador Urquiza
+  Arrival Date: 1954
+
+==== 5299801 - UNRELATED PHONETIC MATCH (Elvira Schenberger) ====
+URL: https://www.ancestry.com/search/collections/9800/records/5299801
+  Name: Elvira Schenberger
+  Birth Date: 19 de jan de 1928 (19 Jan 1928)
+  Birth Place: E Rios
+  Arrival Date: 1954

@@ -1,0 +1,16 @@
+QUERY: Israelita
+URL: https://lite.duckduckgo.com/lite/?q=Israelita&kl=br-pt
+
+-->
+ DuckDuckGo
+DuckDuckGo
+Unfortunately, bots use DuckDuckGo too.
+Please complete the following challenge to confirm this search was made by a human.
+Select all squares containing a duck:
+Submit
+Images not loading?
+Please email the following code to:
+error-lite+aab3@duckduckgo.com
+Code: aab3
+here
+. //-->

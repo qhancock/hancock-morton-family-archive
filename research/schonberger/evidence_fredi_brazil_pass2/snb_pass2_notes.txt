@@ -1,0 +1,37 @@
+SNB (Sociedade Numismática Brasileira) — pass-2 check for later bulletins / death or tribute notes (25 Dec 2026)
+
+1) Current Boletins page: https://snb.org.br/arquivos/boletins/ (captured in temp; HTTP 200, 196,854 bytes).
+   Bulletin numbers present in page text: [58, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89].
+   Latest is 89 (PDF upload path dated 2026/08). No bulletin 90 or later exists on the page at capture time.
+
+2) WordPress REST search API (site search):
+   - /wp-json/wp/v2/search?search=Schönberger -> 1 result: "Boletins" (https://snb.org.br/arquivos/boletins/) only.
+   - /wp-json/wp/v2/search?search=Schonberger -> 1 result: "Boletins" only.
+   - /wp-json/wp/v2/search?search=Alfredo -> 5 results:
+       * Nova diretoria da SNB toma posse (2025/03) — fetched, 0 occurrences of Schonberger/Schönberger
+       * Museu Numismático Julius Meili — 0 occurrences
+       * SNB marca presença na exposição numismática do Itaú Cultural (2024/02) — 0 occurrences
+       * Boletins — 4 occurrences (the article-title lists: "Duas Moedas Turcas de Belgrado – Alfredo Schönberger", "Alfabeto Glagolítico (Quarta Parte) – Alfredo Schönberger", etc.)
+       * Diretoria — 0 occurrences
+   Captured JSON: snb_wp_search_schonberger.json, snb_wp_search_schonberger_ascii.json, snb_wp_search_alfredo.json.
+   => No 2022–2026 SNB news item, nota de falecimento or tribute mentioning Alfredo Schönberger was found in the site index.
+
+3) Full-text search of SNB Boletim PDFs 81–89 (downloaded from snb.org.br in pass 1; re-extracted with PyMuPDF now):
+   81: 144 pp — 0 hits for Schönberger/Schonberger
+   82: 136 pp — 0
+   83: 148 pp — 0
+   84: 156 pp — 0
+   85: 144 pp — 0
+   86: 152 pp — 0
+   87: 128 pp — 0
+   88: 160 pp — 0
+   89: 124 pp — 0
+   (Pass 1 had also found: Boletim 80 (2021), article by Oswaldo M. Rodrigues Jr., author tally "Alfredo Schönberger ... 4"; Boletins 78, 79, 81–89 zero. No in memoriam/death notice in 57–89.)
+
+4) Web searches for an obituary / death notice (Lycos pass 2):
+   - "Alfredo Schonberger" obituary OR obituário OR falecimento OR "in memoriam" -> no relevant result.
+   - "Alfredo Schonberger" "Sociedade Numismática Brasileira" 2010/2012/2015/2020 -> no relevant result.
+   - "Alfredo Schönberger" Belém/Pará/Guamá -> no relevant result.
+   - Only unrelated obituaries.
+
+Conclusion: no death, tribute or biography of Alfredo Schönberger in SNB material after 2021; the SNB author tally remains the latest SNB trace (his four articles 2002–2004).

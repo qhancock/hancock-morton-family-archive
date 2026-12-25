@@ -1,0 +1,275 @@
+{
+  "project": "Schonberger/Berger family of Nagyvarad (Oradea): Fredi / Alfredo Schonberger Brazil follow-up",
+  "researched_on": "2026-12-25",
+  "scope": "Public sources only; no accounts created, no logins, no purchases, no living people contacted. Living same-name people are described only from public/semi-public indexes and no private contact details are recorded. Files written only under research/schonberger/.",
+  "confidence_guide": {
+    "high": "A record directly names the fact; or two independent records converge. For testimonial lists, high confidence in what the list says, not necessarily in its accuracy.",
+    "medium-high": "A strong chain of records supports the fact, with one link still inferred or index-only.",
+    "medium": "A credible index or secondary source supports the fact; the original image/document was not read, or an identity link is plausible but unconfirmed.",
+    "low": "A single-name or onomastic convergence, or an unverified same-name lead; not proof.",
+    "unresolved": "The reviewed evidence does not settle the question."
+  },
+  "headline": {
+    "strongest_record": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 (Ancestry collection 9800, record 4949749): 'Alfred Schonberger' (indexed with o-tilde), born 31 Mar 1920 at 'Orada, Romania', arrival year 1953, no relatives indexed.",
+    "identity_assessment": "Probable (not proved) that this is Fredi Schonberger, the brother said to have lived in Brazil; the user's statement that Fredi was also known as Alfredo is the main identity bridge apart from the country match.",
+    "probable_new_family_link": "Madeleine Joan Justus herself has a Rio immigration card (record 5349839): born 2 Oct 1916, Romania, arrival year 1961, relative(s)/parents 'Eugene, Johanna'. This directly links Madeleine to Brazil eight years after Alfred's 1953 arrival and corroborates that her parents were Jeno (=Eugene) and Janka (=Johanna).",
+    "holocaust_era": "No Holocaust-era or DP record for Fredi/Alfred was located. He is absent from the Oradea Yizkor necrology and from Yad Vashem victim lists, consistent with survival. His wartime and 1945-1953 movements remain undocumented."
+  },
+  "people": [
+    {
+      "id": "fredi_alfredo_schonberger",
+      "display_name": "Fredi Schonberger / Alfredo Schonberger (probably Alfred Schonberger, b. 31 Mar 1920 Oradea)",
+      "type": "family-tradition person, now linked to a probable Brazil immigration record",
+      "names": ["Fredi Schonberger (family tradition)", "Alfredo Schonberger (family/user statement; Brazilian Portuguese form)", "Alfred Schonberger / Alfred Schonberger (indexed 'Alfred Schõnberger', i.e., Schönberger, on the 1953 Rio card)", "Alfredo Schonberger (later same-name public records in São Paulo; see unlinked candidates)"],
+      "claimed_relationships": {"father": "Jeno Schonberger (probable, not documented on his own record)", "mother": "Janka Berger (probable, not documented on his own record)", "siblings": ["Madeleine Joan Justus (nee Magdalena Schonberger)", "Gabriela Ela Stern (nee Schonberger)", "Imre Schonberger (possible; Yizkor only)", "Ella Schonberger (possible; Yizkor only)"]},
+      "vitals": {"birth_date": "1920-03-31", "birth_place": "Oradea, Romania (Rio card index reads 'Orada Romania')", "arrival_brazil": "1953", "death": null},
+      "confidence": "Probable for the identity Fredi = Alfred Schonberger (1920-03-31, Oradea) = 1953 Brazil arrival; high for the content of the Rio card index; unresolved for his parents on this specific record and for Holocaust-era history."
+    },
+    {
+      "id": "madeleine_joan_justus",
+      "display_name": "Madeleine Joan Justus, nee Magdalena/Magda Schonberger (also Madeleine Krausz)",
+      "type": "sibling; index person",
+      "vitals": {"birth_date": "1916-10-02", "birth_place": "Nagyvarad/Oradea, Romania (Rio card index: 'Rumania')", "death": "2015 per prior project (not rechecked)"},
+      "parents": ["Jeno Schonberger (Eugene)", "Janka Berger (Johanna)"],
+      "confidence": "High for identity/birth date (sources: prior project + Rio card 5349839); high that parents were Jeno and Janka (Janka is a Hungarian diminutive of Johanna); the Rio card names only 'Eugene, Johanna', not the surname."
+    },
+    {
+      "id": "jeno_schonberger",
+      "display_name": "Jeno (Jeno) Schonberger of Nagyvarad/Oradea",
+      "type": "father (family tradition, Yizkor, Yad Vashem)",
+      "vitals": {"birth": null, "death": "murdered in the Shoah (Yizkor/Yad Vashem; no date or place)", "marriage": "Candidate index entry: 'Schonberger Jeno', Oradea marriage register 1914-03-29, book BH-F-00032-01509-00033, p. 169, image 00033_0171.TIFF; other registrar/paper not yet read"},
+      "confidence": "High that a Jeno Schonberger married to Janka nee Berger existed and was murdered; medium that the 1914-03-29 Oradea marriage index entry is his marriage (other Jeno Schonbergers existed)."
+    },
+    {
+      "id": "janka_berger",
+      "display_name": "Janka Schonberger nee Berger (Johanna)",
+      "type": "mother (family tradition, Yizkor, Yad Vashem); 'Johanna' given as mother's name on Madeleine's 1961 Rio card",
+      "vitals": {"birth": null, "death": "murdered in the Shoah (Yizkor/Yad Vashem; no date or place)", "alias_given_name": "Johanna (traditional Hungarian diminutive/formal pair Janka/Johanna)"},
+      "confidence": "High that she existed, was married to Jeno and was murdered; medium-high that she is the 'Johanna' on Madeleine's Rio card."
+    },
+    {
+      "id": "gabriela_ela_stern",
+      "display_name": "Gabriela Ela Stern nee Schonberger",
+      "type": "sister",
+      "vitals": {"birth_date": "1918-04-18 (Descopera/Hungarian Records index; Yad Vashem says 1918)", "birth_place": "Nagyvarad/Oradea", "husband": "Tibor Stern", "death": "1945, Auschwitz, death march (Yad Vashem PoT 3916937)"},
+      "confidence": "High for identity/parents/fate; the new index entry 'Schonberger Gabriella, 1918-04-18, Birth, Oradea, BH-F-00032-01509-00060, p. 270' matches her, image not yet read."
+    },
+    {
+      "id": "imre_schonberger_possible",
+      "display_name": "Imre Schonberger (Yizkor necrology only)",
+      "type": "possible sibling; unlinked candidate",
+      "vitals": {"dates": null, "parents": null},
+      "confidence": "Low/unresolved. Yizkor lists 'SCHONBERGER IMRE' immediately after Jeno/Janka and before Ella; no parents, age or other record found. If child of Jeno & Janka he would be one of the family's two brothers, but this is inference only."
+    },
+    {
+      "id": "ella_schonberger_possible",
+      "display_name": "Ella Schonberger (Yizkor necrology; prewar Nagyvarad NAC tennis player)",
+      "type": "possible sibling; unlinked candidate",
+      "vitals": {"dates": null, "parents": null},
+      "confidence": "Low/unresolved. Yizkor 'SCHONBERGER ELLA' follows Imre; the Yizkor book's sports chapter names 'Schonberger Ella' as a NAC tennis player before the war. Could be a daughter of Jeno & Janka (second sister) or of Armin & Juliska or another Schonberger; no record names her parents."
+    },
+    {
+      "id": "kalman_schonberger_unlinked",
+      "display_name": "Kalman Schonberger (Oradea, b. 1909-01-13 per civil index; Yizkor)",
+      "type": "unlinked Schonberger of Oradea",
+      "vitals": {"birth_date": "1909-01-13", "birth_place": "Oradea"},
+      "confidence": "Unlinked. Could be Armin & Juliska's son or another relative; no parents found."
+    },
+    {
+      "id": "alfred_schonberger_1930_novi_sad",
+      "display_name": "Alfred Schonberger b. 20 Feb 1930, Novi Sad",
+      "type": "excluded same-name candidate",
+      "vitals": {"birth_date": "1930-02-20", "birth_place": "Novi Sad", "arrival_brazil": "1954", "parents": ["Sigmund", "Irene"]},
+      "confidence": "Excluded: different birth date/place and parents named in the index; two Rio cards (848195, 878287)."
+    },
+    {
+      "id": "alfred_schonberger_1989_oral_history",
+      "display_name": "Alfred Schonberger, oral history interviewee (Raoul Wallenberg Project, 7 Nov 1989)",
+      "type": "unlinked same-name candidate",
+      "vitals": {"birth": null, "place": null, "interview_date": "1989-11-07"},
+      "confidence": "Unlinked. USHMM catalog irn509863 (RG-50.244.0098) records an English-language Holocaust survivor interview from Hungary, 74 min. No biographical data in the catalog record; published online Wallenberg Project transcripts (49 of 52 listed downloaded; 3 URLs 404) do not mention Schonberger/Oradea. A 2015 NYT obituary for an Alfred Schonberger (Manhattan/Stockbridge, formerly Teaneck NJ, NYC insurance) may or may not be this interviewee and cannot be tied to Oradea or Brazil. Not merged."
+    },
+    {
+      "id": "alfredo_schonberger_sao_paulo",
+      "display_name": "Alfredo Schonberger (São Paulo public/professional records; including 'Alfredo Schonberger Junior' and a 2010 STF appeal)",
+      "type": "unlinked living same-name people (Brazil)",
+      "vitals": {"birth": null},
+      "confidence": "Unlinked to Fredi. The existence of adult Alfredo Schonberger(s) in São Paulo (e.g., 'Alfredo Schonberger Junior' with FAAP 1980-1984 and ABN AMRO 2001-2009; 'Alfredo Schonberger' purchaser; STF AI 546875 (2010) Alfredo Schonberger v. INSS) is consistent with Fredi having Brazilian descendants or using Alfredo, but no record connects any of them to the 1920 Oradea-born man. No contact details recorded."
+    }
+  ],
+  "relationships": [
+    {"id": "R1", "from": "fredi_alfredo_schonberger", "to": "jeno_schonberger", "type": "son", "basis": "Family tradition, Yizkor family reconstruction; not stated on his 1953 Rio card index. Needs 1920 birth record or full card parents.", "confidence": "probable (not proved)"},
+    {"id": "R2", "from": "fredi_alfredo_schonberger", "to": "janka_berger", "type": "son", "basis": "same as R1", "confidence": "probable (not proved)"},
+    {"id": "R3", "from": "fredi_alfredo_schonberger", "to": "madeleine_joan_justus", "type": "brother", "basis": "Family tradition (brother Fredi in Brazil); Madeleine's own 1961 Rio card; both in Rio immigration card collection, 1953 and 1961, from Oradea/Romania.", "confidence": "probable / medium-high"},
+    {"id": "R4", "from": "madeleine_joan_justus", "to": "jeno_schonberger", "type": "daughter", "basis": "Rio card 5349839 lists 'Eugene, Johanna' (parents); sister Gabriella's Page of Testimony names Jeno and Janka; 1951 statute name 'nee Magdalena Schonberger'; 1961 card birth date 2 Oct 1916 exact.", "confidence": "high (chain) / medium-high for the Rio card's 'Eugene, Johanna' = Jeno and Janka"},
+    {"id": "R5", "from": "madeleine_joan_justus", "to": "janka_berger", "type": "daughter", "basis": "same as R4; Janka is a traditional diminutive of Johanna", "confidence": "high (chain) / medium-high for 'Johanna' = Janka"},
+    {"id": "R6", "from": "gabriela_ela_stern", "to": "jeno_schonberger", "type": "daughter", "basis": "Yad Vashem PoT 3916937 (Tibor Stern) names Jeno and Janka; index entry for Gabriella birth 1918-04-18", "confidence": "high"},
+    {"id": "R7", "from": "gabriela_ela_stern", "to": "janka_berger", "type": "daughter", "basis": "same as R6", "confidence": "high"},
+    {"id": "R8", "from": "imre_schonberger_possible", "to": "jeno_schonberger", "type": "possible son", "basis": "Yizkor list adjacency only", "confidence": "low/unresolved"},
+    {"id": "R9", "from": "imre_schonberger_possible", "to": "janka_berger", "type": "possible son", "basis": "Yizkor list adjacency only", "confidence": "low/unresolved"},
+    {"id": "R10", "from": "ella_schonberger_possible", "to": "jeno_schonberger", "type": "possible daughter", "basis": "Yizkor list adjacency only; prewar NAC tennis player", "confidence": "low/unresolved"},
+    {"id": "R11", "from": "ella_schonberger_possible", "to": "janka_berger", "type": "possible daughter", "basis": "Yizkor list adjacency only", "confidence": "low/unresolved"},
+    {"id": "R12", "from": "fredi_alfredo_schonberger", "to": "imre_schonberger_possible", "type": "possible brother", "basis": "If Imre is a son of Jeno & Janka; would complete the 'two brothers' count. Unproved.", "confidence": "low"},
+    {"id": "R13", "from": "fredi_alfredo_schonberger", "to": "ella_schonberger_possible", "type": "possible brother-sister", "basis": "If Ella is a daughter of Jeno & Janka; would complete the 'two sisters' count. Unproved.", "confidence": "low"}
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "subject": "fredi_alfredo_schonberger",
+      "predicate": "Brazil immigration card (Rio de Janeiro collection index)",
+      "value": {"indexed_name": "Alfred Schõnberger (Schönberger)", "birth_date": "1920-03-31", "birth_place_indexed": "Orada Romania", "arrival_year": 1953, "relatives_indexed": null, "record_id": "4949749", "collection": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965"},
+      "confidence": "high for the index content; probable that this is Fredi/Alfredo; unresolved for parents and full card details",
+      "evidence": ["B1"],
+      "notes": "This is the single strongest document found for Fredi. It fits the family account (Brazil) and the user's 'Alfredo' (record uses Alfred, the root of Alfredo). Born 1920 in Oradea, he would be a younger brother of Madeleine (1916) and Gabriella (1918). The index says 'Orada' (transcriber error for Oradea). No parents indexed. Record page/image paywalled and not viewed."
+    },
+    {
+      "id": "F2",
+      "subject": "madeleine_joan_justus",
+      "predicate": "Brazil immigration card (Rio de Janeiro collection index)",
+      "value": {"indexed_name": "Madeleine Joan Justus", "birth_date": "1916-10-02", "birth_place_indexed": "Rumania", "arrival_year": 1961, "relatives_indexed": ["Eugene", "Johanna"], "record_id": "5349839"},
+      "confidence": "high",
+      "evidence": ["B2"],
+      "notes": "Birth date exact (2 Oct 1916) and name match; not a coincidence. Arrival 1961 is best read as a visit/entry card (she was living in Seattle from 1948/50), eight years after Alfred's 1953 arrival in Brazil. 'Eugene, Johanna' are in the parents/relatives field; they match Jeno (=Eugene) and Janka (a diminutive of Johanna). The card is the first record found that places Madeleine herself in Brazil."
+    },
+    {
+      "id": "F3",
+      "subject": "jeno_schonberger",
+      "predicate": "possible marriage record index entry in Oradea",
+      "value": {"name_indexed": "Schonberger Jeno", "event": "Marriage", "date": "1914-03-29", "place": "Nagyvarad/Oradea", "book": "Oradea - căsătoriți, BH-F-00032-01509-00033", "page": 169, "image_tiff": "BH-FD-00032-01509-00033_0171.TIFF", "descopera_cid": "9747032"},
+      "confidence": "medium (index only; could be another Jeno Schonberger)",
+      "evidence": ["H1", "H2"],
+      "notes": "The date fits our Jeno's known family: first known child Magdalen/Madeleine born 1916. But another Jeno Schonberger (b. 1891, wife Hanni nee Berger) also lived in Oradea and could have married around then. The register image is needed to see the bride and parents; download attempt from Descopera was abandoned because the PDF parts (~95-100 MB each) downloaded too slowly and stalled at ~32 MB. RAW-filename links and IDX index saved."
+    },
+    {
+      "id": "F4",
+      "subject": "gabriela_ela_stern",
+      "predicate": "birth register index entry in Oradea",
+      "value": {"name_indexed": "Schonberger Gabriella", "event": "Birth", "date": "1918-04-18", "place": "Nagyvarad/Oradea", "book": "Oradea - născuți, BH-F-00032-01509-00060", "page": 270, "image_tiff": "BH-FD-00032-01509-00060_0342.TIFF", "descopera_cid": "9919012"},
+      "confidence": "high that this is Gabriella (name, place, 1918 birth); parents not yet read from the image",
+      "evidence": ["H1", "H2"],
+      "notes": "Matches Yad Vashem PoT (Gabriela Ela Stern nee Schonberger, b. 1918 Nagyvarad to Jeno and Janka). The birth certificate image would name her parents directly; part download not completed."
+    },
+    {
+      "id": "F5",
+      "subject": "fredi_alfredo_schonberger",
+      "predicate": "absent from Oradea Holocaust victim necrology; survived",
+      "value": {"listed_in_yizkor_necrology": false, "listed_in_yadvashem_victims": false, "survived": true},
+      "confidence": "high that he survived (Brazil arrival 1953 + family in Brazil); unresolved for wartime path",
+      "evidence": ["H3", "Y1", "B1"],
+      "notes": "The Oradea Yizkor necrology names Jeno, Janka, Imre, Ella, Armin, Juliska, Kalman, Andor, and Gabriella (as Stern Tiborne) but not Alfred/Fredi. Yad Vashem has no Alfred/Alfredo/Fredi Schonberger of Oradea; hits under those first names are in Subotica, Vamosmikola, Presov, Szabadka, etc., or unrelated."
+    },
+    {
+      "id": "F6",
+      "subject": "imre_ella_schonberger",
+      "predicate": "possible children of Jeno and Janka; Yizkor necrology names only",
+      "value": {"yizkor_entries": {"Imre": "Yad Vashem 9476942; Oradea Yizkor p. 390", "Ella": "Yad Vashem 9476943; Oradea Yizkor p. 390"}, "parents_recorded": null},
+      "confidence": "low/unresolved",
+      "evidence": ["Y1", "H3"],
+      "notes": "If both were children of Jeno & Janka, the sibling set is exactly five: Madeleine (Magda), Gabriella, Alfred/Fredi, Imre, Ella = two sisters and two brothers, matching the family documentary's 'two sisters and two brothers'. That is a promising fit but not proof; both names could belong to the adjacent Armin & Juliska household or another family. No birth records yet located for Imre/Ella in Oradea 1919-1925."
+    },
+    {
+      "id": "F7",
+      "subject": "fredi_alfredo_schonberger",
+      "predicate": "name 'Alfredo' vs 'Fredi' vs 'Alfred'",
+      "value": {"family_names": ["Fredi", "Alfredo"], "record_1953": "Alfred (Schönberger)", "birth_place": "Oradea"},
+      "confidence": "medium-high that Alfredo is the Brazilian Portuguese form of Alfred/Alfred; unresolved whether his birth name was Alfréd (Hungarian) or another name",
+      "evidence": ["B1", "family tradition/user"],
+      "notes": "Hungarian Jewish families commonly used Alfréd, rendered Alfredo in Portuguese. Fredi is a familiar diminutive. No birth record found yet; do not assume Alfréd until documented."
+    }
+  ],
+  "events": [
+    {"date": "1914-03-29", "place": "Oradea", "event": "Marriage of 'Schonberger Jeno' (index; identity pending image)", "source": "H1/H2"},
+    {"date": "1916-10-02", "place": "Oradea", "event": "Birth of Magdalena (Magda) Schonberger, later Madeleine Justus", "source": "prior project; B2"},
+    {"date": "1918-04-18", "place": "Oradea", "event": "Birth of Gabriella Schonberger", "source": "H1/H2"},
+    {"date": "1920-03-31", "place": "Oradea", "event": "Birth of Alfred Schonberger (probable Fredi/Alfredo)", "source": "B1"},
+    {"date": "1944", "place": "Oradea", "event": "Jeno, Janka, Gabriella, Imre, Ella (and others) caught up in ghetto/deportation; Jeno & Janka murdered; Gabriella died 1945 on death march", "source": "prior project/Yad Vashem"},
+    {"date": "1953", "place": "Brazil (Rio de Janeiro immigration card)", "event": "Arrival of Alfred Schonberger, b. 31 Mar 1920 Oradea", "source": "B1"},
+    {"date": "1961", "place": "Brazil (Rio de Janeiro immigration card)", "event": "Arrival/entry of Madeleine Joan Justus, b. 2 Oct 1916, parents Eugene/Johanna", "source": "B2"},
+    {"date": "1990s-2000s", "place": "Brazil", "event": "Family photographs of Fredi with Madeleine ('Nano'), Marta and others in Brazil", "source": "site/assets/photos"}
+  ],
+  "sources": [
+    {"id": "B1", "title": "Ancestry.com, Rio de Janeiro, Brazil, Immigration Cards, 1900-1965, record 4949749 (Alfred Schonberger)", "url": "https://www.ancestry.com/search/collections/9800/records/4949749", "search_url": "https://www.ancestry.com/search/collections/9800/?name=Alfredo_Schonberger", "type": "Database index (original: Arquivo Nacional, Rio de Janeiro; FamilySearch collection 1932363)", "quotes": ["Alfred Schõnberger", "31 de mar de 1920 (31 Mar 1920)", "Orada Romania", "1953"], "captures": ["evidence_fredi_europe/ancestry_alfredo.html", "evidence_fredi_europe/ancestry_alfredo.txt", "evidence_fredi_europe/ancestry_family_results.json", "evidence_fredi_europe/ancestry_variants_results.json", "evidence_fredi_europe/ancestry_rio_key_records.json", "evidence_fredi_europe/ancestry_rio_key_records.txt"], "limitations": "Index only; record page and card image are paywalled/login-gated and were not viewed. Index values were read from the public search-results page data."},
+    {"id": "B2", "title": "Ancestry.com, Rio de Janeiro, Brazil, Immigration Cards, 1900-1965, record 5349839 (Madeleine Joan Justus)", "url": "https://www.ancestry.com/search/collections/9800/records/5349839", "search_url": "https://www.ancestry.com/search/collections/9800/?name=Madeleine_Joan_Justus", "type": "Database index", "quotes": ["Madeleine Joan Justus", "2 de out de 1916 (2 Oct 1916)", "Rumania (Romania)", "1961", "Eugene,Johanna"], "captures": ["evidence_fredi_europe/ancestry_family_results.json", "evidence_fredi_europe/ancestry_family_results.log", "evidence_fredi_europe/ancestry_rio_key_records.txt"], "limitations": "Index only; card image not viewed."},
+    {"id": "B3", "title": "Ancestry.com, Rio records 848195 and 878287 (Alfred Schonberger b. 20 Feb 1930 Novi Sad)", "url": "https://www.ancestry.com/search/collections/9800/records/848195", "type": "Database index", "quotes": ["Alfred Schonberger", "20 de fev de 1930", "Novi Sad", "1954", "Sigmund,Irene"], "captures": ["evidence_fredi_europe/ancestry_rio_key_records.json"], "limitations": "Excluded same-name person, not Fredi."},
+    {"id": "H1", "title": "Hungarian Records, name index: Schönberger in Nagyvárad (from National Archives of Romania, Descoperă portal)", "url": "https://hungarianrecords.com/name-index/?q=Sch%C3%B6nberger&t=Nagyv%C3%A1rad&sp=exact", "type": "Index of civil-register entries and Arolsen entries", "quotes": ["We found 45 entries for “Schönberger” in Nagyvárad: 44 in the civil registers of Romania and 1 in wartime and post-war lists.", "Schonberger Jeno · Nagyvárad · 1914-03-29 · Marriage · Oradea - căsătoriți, BH-F-00032-01509-00033, page 169", "Schonberger Gabriella · Nagyvárad · 1918-04-18 · Birth · Oradea - născuți, BH-F-00032-01509-00060, page 270", "Schonberger Magdolna · 1916-09-02 · Birth · BH-F-00032-01509-00059", "Schonberger Magdolna · 1916-11-26 · Death · BH-F-00032-01509-00072, page 234", "No entry for “Schönberger Alfred” in Nagyvárad yet", "No entry for “Schönberger Alfréd” in Nagyvárad yet", "SCHÖNBERGER born AUSPITZ Sara 1910 Nagyvarad ... Files with names from SCHNIPKE, 1.1.41.2/ 4631714/ ITS Digital Archive, Arolsen Archives"], "captures": ["evidence_fredi_europe/hungarianrecords_results.json", "evidence_fredi_europe/hungarianrecords_results.log", "evidence_fredi_europe/hungarianrecords_extract.txt", "evidence_fredi_europe/hungarianrecords_nagyvarad_rows.json", "evidence_fredi_europe/hungarianrecords_schonberger.txt"], "limitations": "Index only; no parents/spouses shown. The typed Descoperă index appears not to include Alfred/Alfréd b. 1920 (it may not cover all 1920 register pages, or the name was read differently)."},
+    {"id": "H2", "title": "Descoperă Arhivele Naționale (Romania), cota pages and IDX PDFs for the Oradea registers", "url": "https://descopera.arhivelenationale.ro/cota/?cid=9919012", "url2": "https://descopera.arhivelenationale.ro/cota/?cid=9747032", "type": "Archive register inventory + page index", "quotes": ["Oradea - născuți; Date extreme: 1916.12.22-1918.06.25; Cota UD: BH-F-00032-01509-00060; files BH-FD-00032-01509-0060_01.PDF ... _07.PDF + _IDX.pdf", "Oradea - căsătoriți; Date extreme: 1913.06.15-1914.10.27; Cota UD: BH-F-00032-01509-00033; files ..._0033_01.PDF ... _06.PDF + _IDX.pdf", "IDX: Schonberger Gabriella | Nagyvárad | 270 | BH-FD-00032-01509-00060_0342.TIFF | 1918-04-18", "IDX: Schonberger Jeno | Nagyvárad | 169 | BH-FD-00032-01509-00033_0171.TIFF | 1914-03-29"], "captures": ["evidence_fredi_europe/descopera_gabriella.txt", "evidence_fredi_europe/descopera_jeno_marriage.txt", "evidence_fredi_europe/descopera_gabriella_IDX.pdf", "evidence_fredi_europe/descopera_jeno_marriage_IDX.pdf", "evidence_fredi_europe/descopera_idx_key_rows.txt"], "limitations": "Register page images not read: PDF parts are ~95-100 MB each and server throughput was too low; a parallel attempt fetched only 32 MB of part 07 (birth book) before stalling, and the file was removed as incomplete."},
+    {"id": "H3", "title": "Oradea Yizkor book (A Tegnap városa, Tel Aviv 1981): necrology and full Hungarian OCR", "url": "https://www.jewishgen.org/yizkor/oradea/oradea390.html", "url2": "https://archive.org/download/nybc314216/nybc314216_djvu.txt", "type": "Yizkor book necrology (name list, no dates/parents)", "quotes": ["SCHONBERGER JENO SCHONBERGER JENONE, NEE BERGER JANKA SCHONBERGER IMRE SCHONBERGER ELLA SCHONBERGER ARMIN ... SCHONBERGER KALMAN SCHONBERGER ANDOR", "A tenisz-sport Európa-hirű zsidó teniszezőket adott Nagyváradnak... Élvonalbeli teniszezői voltak még a NAC-nak: Steiner Bandi, Schönberger Ella, Gerő Magda"], "captures": ["evidence_fredi_europe/tegnap_varosa_nybc314216_djvu.txt"], "limitations": "Name list only; no parents or dates; order clusters families but is not a proof of relationship. Full OCR contains no mention of Fredi/Alfréd/Alfred Schonberger or of Brazil in connection with the family (only one unrelated Brazil mention: Andor Blau)."},
+    {"id": "Y1", "title": "Yad Vashem Central Database of Shoah Victims' Names - Playwright queries", "url": "https://collections.yadvashem.org/en/names", "type": "Database search results", "quotes": ["Alfred Schonberger query: 10 results; none born 1920 Oradea. Top results: Alfréd Schönberger survived (List of Victims Recorded in Righteous among the Nations Files) 9524702; Alfréd Schönberger 1933 survived (List of survivors) 11720185; Alfred Schonberger b. 1900 Bisztra; Alfred Schoenberger b. 1925 Presov; etc.", "Fredi Schonberger query: 6 results; Fridjes Schönberger Subotica; Frigyes Schönberger survived (persecuted); Frigyes Schoenberger 1927 Vamosmikola survived; Friedrich Schonberger 1894 Subotica; none Oradea", "Imre Schonberger: Imre Schoenberger Nagyvarad Romania murdered, List of murdered Jews from Yizkor books, /en/names/9476942", "Ella Schonberger: Ella Schoenberger Nagyvarad Romania murdered, List of murdered Jews from Yizkor books, /en/names/9476943", "Kalman Schonberger: Kalman Schoenberger Nagyvarad Romania murdered, Yizkor /en/names/9476946; plus unrelated Kalman Schonberger 1909 Vác", "last Schonberger place Brazil: 0 results; last Schoenberger place Brazil: 0 results"], "captures": ["evidence_fredi_europe/yadvm_fredi_queries.json", "evidence_fredi_europe/yadvm_fredi_queries.log", "evidence_fredi_europe/yadvm_fredi_results_summary.txt"], "limitations": "Yad Vashem search results only; no original Pages of Testimony images reviewed for Imre/Ella/Kalman (the entries are Yizkor-book list entries with no parents)."},
+    {"id": "G1", "title": "Gidó Attila & Sólyom Zsuzsa, Kolozsvár, Nagykároly és Nagyvárad zsidó túlélői. A Zsidó Világkongresszus 1946-os észak-erdélyi felmérése (ISPMN Working Paper 35, Cluj-Napoca 2010)", "url": "https://www.ispmn.gov.ro/uploads/35%20pt%20web%20final.pdf", "type": "Scholarly edition with list of 418 WJC 1946 survey respondents (228 Cluj/Nagykároly/Oradea)", "quotes": ["418 kérdőívet... Kolozsvárról 228 ... Nagykároly 78 ... Nagyvárad 112", "Respondent table: 866. Kolozsvár/Cluj 650 Schönberger Andor 1912 Nagyvárad/Oradea (a Cluj respondent born in Oradea in 1912; not Alfred)"], "captures": ["evidence_fredi_europe/Gido_Solyom_1946_WJC_survey_Oradea.pdf", "evidence_fredi_europe/Gido_Solyom_1946.txt"], "limitations": "Only 112 of thousands of Oradea survivors are in the published questionnaire list, so absence of Alfred is weak negative evidence; no Alfred/Fredi and no Oradea-resident Schönberger respondent."},
+    {"id": "U1", "title": "USHMM Collections Search: Oral history interview with Alfred Schonberger, 7 Nov 1989", "url": "https://collections.ushmm.org/search/catalog/irn509863", "type": "Archival catalog record (Raoul Wallenberg Project Archive, RG-50.244.0098, accession 1995.A.0023.98; 1 sound cassette, 74 min, English; digitized, not downloadable online)", "quotes": ["Interviewee: Alfred Schonberger; Date: interview: 1989 November 07", "Consists of interviews and transcripts collected and compiled by the Raoul Wallenberg Project containing testimony of Holocaust survivors from Hungary"], "captures": ["captured via webfetch (no local copy); see report"], "limitations": "No birth date/place in catalog record; cannot be assigned to Fredi. Uppsala Raoul Wallenberg archive's online sample: 49 of 52 listed transcripts downloaded (3 URLs 404) to evidence_fredi_europe/rwa_transcripts/; none mentions Schonberger or Oradea."},
+    {"id": "N1", "title": "Same-name public traces in Brazil: STF AI 546875 (2010); professional/business listings for Alfredo Schonberger / Alfredo Schonberger Junior, São Paulo", "url": "https://jurisprudencia.stf.jus.br/pages/search/despacho140887/false", "type": "Public court decision; professional profiles; company registries", "quotes": ["Ag.reg. no Agravo de Instrumento 546.875 São Paulo; Agte.(s): Alfredo Schonberger; Agdo.(a/s): Instituto Nacional do Seguro Social - Inss (STF docket, decision 7 Apr 2010 on pension/benefit revision)", "Alfredo Schonberger Junior - São Paulo (FAAP 1980-1984; FGV 1987-1990; ABN AMRO 2001-2009)", "Alfredo Schonberger - purchaser at ABN AMRO, São Paulo"], "captures": ["not captured locally; URLs in report"], "limitations": "No age/birth data in the STF decision; no evidence these people are sons/descendants of Fredi. Living people; do not treat as family without a record naming parents."},
+    {"id": "P1", "title": "Family photographs (pre-existing)", "url": "site/assets/photos/nano_fredi_brazil_1990s.jpg", "url2": "site/assets/photos/fredi_marta_nano_2000s.jpg", "type": "Family photographs", "quotes": ["File names label the man as Fredi in Brazil (1990s) and with Marta and Nano (2000s)."], "captures": ["site/assets/photos/nano_fredi_brazil_1990s.jpg", "site/assets/photos/fredi_marta_nano_2000s.jpg"], "limitations": "Photographs carry no date/place metadata; they support the family tradition of Fredi in Brazil but do not name him or give a birth date."},
+    {"id": "F1", "title": "FamilySearch 1950 US census household of George R. Justus (prior project capture)", "url": "https://www.familysearch.org/ark:/61903/1:1:6X1W-35ZV", "type": "Census index (prior capture, not re-searched here)", "notes": "Confirms Madeleine (Madeline J Justus, 33, Hungary) was in Seattle by April 1950; supports that her 1961 Rio card is an arrival/visit, not emigration from the US."}
+  ],
+  "artifacts": [
+    {"id": "A1", "type": "capture", "path": "research/schonberger/evidence_fredi_europe/ancestry_rio_key_records.txt", "text": "Clean extract of six key Rio immigration-card index records (Alfred b. 1920; Madeleine b. 1916; excluded Novi Sad Alfred; unrelated Elvira Schenberger)."},
+    {"id": "A2", "type": "capture", "path": "research/schonberger/evidence_fredi_europe/ancestry_rio_key_records.json", "text": "Structured extract of the same records with URLs and indexed fields."},
+    {"id": "A3", "type": "capture", "path": "research/schonberger/evidence_fredi_europe/yadvm_fredi_results_summary.txt", "text": "All Yad Vashem name-database queries and results rows."},
+    {"id": "A4", "type": "capture", "path": "research/schonberger/evidence_fredi_europe/hungarianrecords_results.json", "text": "Full rendered Hungarian Records pages for Schönberger in Nagyvárad and filtered given-name queries."},
+    {"id": "A5", "type": "capture", "path": "research/schonberger/evidence_fredi_europe/descopera_gabriella_IDX.pdf", "text": "Descoperă IDX index (111 pages) for Oradea births 1916-1918, with the Schonberger Gabriella row on IDX page 99."},
+    {"id": "A6", "type": "capture", "path": "research/schonberger/evidence_fredi_europe/descopera_jeno_marriage_IDX.pdf", "text": "Descoperă IDX index (110 pages) for Oradea marriages 1913-1914, with the Schonberger Jeno row on IDX page 63."},
+    {"id": "A7", "type": "capture", "path": "research/schonberger/evidence_fredi_europe/Gido_Solyom_1946_WJC_survey_Oradea.pdf", "text": "ISPMN 2010 edition of the 1946 WJC survivor survey, with the respondent list."},
+    {"id": "A8", "type": "capture", "path": "research/schonberger/evidence_fredi_europe/tegnap_varosa_nybc314216_djvu.txt", "text": "Full OCR of A Tegnap városa (1981), searched for Schönberger, Alfréd, Brazil."},
+    {"id": "A9", "type": "capture", "path": "site/assets/photos/nano_fredi_brazil_1990s.jpg", "text": "Family photo labelled Fredi in Brazil 1990s."},
+    {"id": "A10", "type": "capture", "path": "site/assets/photos/fredi_marta_nano_2000s.jpg", "text": "Family photo labelled Fredi, Marta, Nano 2000s."},
+    {"id": "A11", "type": "capture", "path": "research/schonberger/evidence_fredi_europe/rwa_transcripts/", "text": "49 of 52 listed Raoul Wallenberg Project interview transcripts (HTML) downloaded (3 URLs 404) and grepped: no Schonberger/Oradea."}
+  ],
+  "open_questions": [
+    {"id": "Q1", "question": "Is the 1953 Rio immigrant Alfred Schonberger (b. 31 Mar 1920, Oradea) the same man as Fredi/Alfredo? What does the original card say about his parents, marital status, occupation, last residence and ship?", "why_it_matters": "The index gives no parents; seeing 'Jeno and Janka' (or otherwise) on the card would turn probability into proof.", "next_step": "Obtain FamilySearch image for record 4949749 / Ancestry card image; search FamilySearch collection 1932363 for any later visa-request cards for him."},
+    {"id": "Q2", "question": "What are the details of the 29 Mar 1914 Oradea marriage of 'Schonberger Jeno' (book BH-F-00032-01509-00033, p. 169)? Is the bride Janka Berger, and who are the couple's parents?", "why_it_matters": "Would confirm Jeno + Janka's marriage and extend both lines; would distinguish our Jeno from the other Jeno (b. 1891, wife Hanni).", "next_step": "Read register page 169 (TIFF 00033_0171) in Descoperă PDF part covering that image, or request the page from SJAN Bihor/Arhivele Naționale; try part downloads at lower load or on-site."},
+    {"id": "Q3", "question": "What does Gabriella's 18 Apr 1918 Oradea birth record (book BH-F-00032-01509-00060, p. 270, TIFF 00060_0342) name as her parents and their ages/residences?", "why_it_matters": "Directly documents Jeno & Janka as parents of a sibling and helps reconstruct the family's 1918 residence and ages.", "next_step": "Read the register page; expected in Descoperă PDF part 07 (mediaId 593820), but download stalled."},
+    {"id": "Q4", "question": "Where is Fredi/Alfred's 1920 Oradea birth record (31 Mar 1920), and does it name Alfréd/Alfréd or Alfred and parents Jeno & Janka?", "why_it_matters": "Direct birth record would tie Alfred to Jeno/Janka and give his exact registered name and both parents' details.", "next_step": "Search Oradea civil birth register for 1920 (SJAN Bihor; Descoperă; Hungarian civil duplicates if held in Hungary); try JewishGen Hungary Database (needs free login, not done); MACSE; request copy via Hungarian Records/Descoperă."},
+    {"id": "Q5", "question": "What did Fredi/Alfred do during the Holocaust and in 1945-1953? Was he in a Hungarian labour battalion, hiding, in a DP camp, or did he leave Europe earlier?", "why_it_matters": "The assignment asks for Holocaust-era and pre-Brazil emigration history; nothing found yet.", "next_step": "Search Arolsen Archives DP camp/care lists and CNI manually (site search malfunctioned headless; use browser/on-site); Hungarian labour battalion records; ITS tracing files; JewishGen Holocaust database; 1945-46 survivor lists for Budapest/Transylvania; Brazilian consular/emigration records."},
+    {"id": "Q6", "question": "Are Imre and Ella Schönberger children of Jeno & Janka? Who were they (birth years, parents)?", "why_it_matters": "Would complete the five-child sibling set and corroborate Fredi as one of two brothers; would honour two previously unresolved siblings.", "next_step": "Look for their births in Oradea civil registers c. 1919-1925; search Yizkor book page images, Pages of Testimony, Arolsen, and Oradea Jewish community submissions; search 'Schönberger Imre/Ella' in Hungarian/Romanian sources."},
+    {"id": "Q7", "question": "What happened to Fredi/Alfred in later life and when did he die? Did he marry/have children in Brazil (possibly the Alfredo Schonberger(s) in São Paulo)?", "why_it_matters": "Would confirm the Brazilian life story and might name his parents on a death/burial record.", "next_step": "Search Brazilian civil registration/death indexes, Chevra Kadisha burial records (Butantã/Embu, Rio), RNE Modelo 19 (Arquivo Nacional; requires parents), São Paulo foreigner registration and naturalization; investigate the 2010 STF AI 546875 party's birth data from court records."},
+    {"id": "Q8", "question": "Who is the Alfred Schonberger interviewed by the Raoul Wallenberg Project on 7 Nov 1989 (USHMM RG-50.244.0098)?", "why_it_matters": "If he was born 31 Mar 1920 in Oradea, the recording could contain his Holocaust and emigration story; if not, the candidate should be excluded.", "next_step": "Consult the Uppsala Raoul Wallenberg archive register/finding aid or USHMM for the interviewee's biographical data; on-site listening (not online)."},
+    {"id": "Q9", "question": "Does the 1916 Magdolna Schönberger birth (2 Sep 1916) and infant death (26 Nov 1916) in Oradea belong to Jeno & Janka or another family, and how does it relate to Madeleine's stated 2 Oct 1916 birth?", "why_it_matters": "Could reveal an earlier daughter or an indexing/date issue; warns against conflating Magdolna records.", "next_step": "Read the two register entries (book 00059 and 00072) to see parents."}
+  ],
+  "unlinked_candidates": [
+    {"name": "Alfred Schonberger", "birth": "1930-02-20 Novi Sad", "record": "Ancestry Rio cards 848195, 878287 (arrival 1954; parents Sigmund and Irene)", "status": "excluded", "reason": "Different birth date/place and parents."},
+    {"name": "Alfred Schonberger", "record": "USHMM oral history irn509863 (Raoul Wallenberg Project, 7 Nov 1989; RG-50.244.0098)", "status": "unlinked", "reason": "No birth/place in catalog; no Oradea/Schonberger mention in the 49 of 52 listed online RWA transcripts (3 URLs 404). May be a US-based Hungarian survivor (possibly the NY insurance man whose 2015 NYT obituary names wife Carole and daughters Julie/Lesley, but that itself is unconfirmed)."},
+    {"name": "Alfredo Schonberger / Alfredo Schonberger Junior", "record": "São Paulo professional/company records; STF AI 546875 (2010) Alfredo Schonberger v. INSS", "status": "unlinked", "reason": "Name only; could be Fredi's adult son/grandson or unrelated; no birth/parent data. Living people; no contact details recorded."},
+    {"name": "Alfréd Schönberger", "birth": "1933", "record": "Yad Vashem 11720185 (List of survivors; survived)", "status": "unlinked", "reason": "Born 1933 (13 years too late), place not Oradea in result; no tie."},
+    {"name": "Alfréd Schönberger", "record": "Yad Vashem 9524702 (List of Victims Recorded in Righteous among the Nations Files; survived)", "status": "unlinked", "reason": "No Oradea/1920 data; unrelated context."},
+    {"name": "Imre Schoenberger", "record": "Yad Vashem 9476942 / Oradea Yizkor necrology, no parents", "status": "unlinked", "reason": "Possible sibling of Madeleine if child of Jeno & Janka; no proof."},
+    {"name": "Ella Schoenberger", "record": "Yad Vashem 9476943 / Oradea Yizkor necrology, no parents; NAC tennis player", "status": "unlinked", "reason": "Possible sibling; no proof."},
+    {"name": "Kalman Schoenberger", "record": "Yad Vashem 9476946 / Oradea Yizkor necrology; civil index birth 1909-01-13 Oradea", "status": "unlinked", "reason": "Possibly son of Armin & Juliska or other relative; no parents."},
+    {"name": "Sara Schönberger (born Auspitz)", "birth": "1910 Nagyvarad", "record": "Arolsen Archives 1.1.41.2/4631714 (Files with names from SCHNIPKE)", "status": "unlinked", "reason": "The sole Arolsen hit in Nagyvárad for Schönberger; not Alfred."},
+    {"name": "Andor Schönberger", "birth": "1912 Oradea", "record": "WJC 1946 survey respondent no. 650, resident Cluj", "status": "unlinked", "reason": "Not Alfred; may or may not be related."}
+  ],
+  "negative_searches": [
+    {"target": "Rio de Janeiro immigration cards: Fredi/Fred Schonberger (exact given name)", "result": "0 hits for Fredi/Fred. Alfredo_Schonberger search returned 3 Alfred Schonberger(s) + 2 phonetic Elvira Schenberger; only record 4949749 is Oradea-born 1920."},
+    {"target": "Rio cards for other family members", "result": "No card for Jeno, Janka, Gabriella Schonberger, Tibor Stern, Martha/Marta Justus, Peter Justus, or George Robert Justus. 'Jorge Justus' (b. 1895 Pecs, arrival 1952, parents Michel/Adèle) is not George R. Justus (b. 1913 Hogyesz)."},
+    {"target": "Yad Vashem names DB: Alfred/Alfredo/Fredi/Frigyes/Ferenc + Schonberger/Schoenberger/Schönberger", "result": "No Oradea-born 1920 Alfred or Fredi. Hits were unrelated places (Subotica, Vamosmikola, Presov, Szabadka, Siklos, Bisztra) or a 1933 survivor."},
+    {"target": "Yad Vashem names DB: Schonberger/Schoenberger with place Brazil", "result": "0 results each."},
+    {"target": "Yad Vashem: Imre, Ella, Kalman Schonberger", "result": "Only Yizkor-book list entries (9476942, 9476943, 9476946), no parents/dates; other same-name hits unrelated (e.g., Imre b. 1932 Mezocsat; Kalman b. 1909 Vác)."},
+    {"target": "Hungarian Records / Descoperă + Arolsen index: Schönberger in Nagyvárad", "result": "44 Romanian civil-register entries + 1 Arolsen entry (Sara Auspitz b. 1910); no Alfred/Alfréd/Fredi entry among the 45; no parents shown in index. Jeno marriage 1914 and Gabriella birth 1918 located."},
+    {"target": "Hungarian Records given-name queries in Nagyvárad", "result": "Jeno: 1 entry (the 1914 marriage). Janka: 0. Imre: 0. Ella: 0. Alfred: 0. Alfréd: 0. Fredi: 0. Note: index coverage is incomplete; absence is not proof no record exists."},
+    {"target": "Arolsen Archives site search for Schönberger/Oradea/Alfred", "result": "Site front-end search did not execute in headless browser (typed terms not accepted; page returned all-records counts) and was not used directly. Arolsen coverage checked only through Hungarian Records index (one Sara Auspitz entry for Nagyvárad) and web search; web search found no Arolsen/ITS person page for Alfred/Fredi Schönberger of Oradea."},
+    {"target": "WJC 1946 survivor survey (Gidó-Sólyom 2010)", "result": "No Alfred/Fredi Schonberger among 418 respondents; only Schönberger is Andor (b. 1912 Oradea), a respondent in Cluj. Only 112/3500 Oradea survivors surveyed, so weak negative."},
+    {"target": "Oradea Yizkor book full OCR (A Tegnap városa 1981) and Yizkor necrology", "result": "No Fredi/Alfréd/Alfred Schonberger; no mention of the family in connection with Brazil. Necrology lists Jeno, Janka, Imre, Ella, Armin, Juliska, Kalman, Andor, Gabriella (as Stern Tibor ne); no Alfred."},
+    {"target": "Oradea Yizkor book 'Additional names' (oradea430.html)", "result": "No Schonberger/Schoenberger entries."},
+    {"target": "USC Shoah Foundation / USHMM catalog via web search", "result": "No Alfred Schonberger of Oradea. USC testimonies found are unrelated Schonbergers: Ervin (b. 1931 Lubisa, Mexico), Menhart (b. 1911 Hlivistia), Susann (b. 1936 Budapest, NY), Vassile-Laszlo (b. 1924 Cluj, Tel Aviv), Miguel (b. 1927 Prague, Mexico). The only 'Alfred Schonberger' is the 1989 Raoul Wallenberg Project audio (USHMM irn509863), unlinked."},
+    {"target": "Alfred Schonberger in Hungarian civil registration index on Ancestry (collection 9895)", "result": "0 hits for Alfred/Alfred b. 1920, Gabriella 1918, Magdolna 1916, Jeno, Janka Berger 1914; 1 unrelated Blanka Schönberger. Collection does not index Oradea records."},
+    {"target": "Ancestry global search / Brazil São Paulo collection", "result": "Ancestry's global name search was too fuzzy to be useful and is dominated by US/European trees. Ancestry does not host the São Paulo state immigration cards (MyHeritage/FamilySearch do); MyHeritage collection page did not render for logged-out automation, so São Paulo cards were NOT searched. This is the main remaining Brazil source."},
+    {"target": "FamilySearch record search logged out", "result": "All FamilySearch record-search URLs now redirect to ident.familysearch.org sign-in; no account created, so no FamilySearch index/image could be viewed. Record pages/images remain key next step via a free account or on-site."},
+    {"target": "Geni/MyHeritage/WikiTree public trees for Alfred/Fredi Schonberger of Oradea", "result": "Web searches found no tree/profile for Alfred/Fredi of Oradea; MyHeritage name pages did not render in headless browser; no relevant hits in Google-indexed MyHeritage/Geni pages."},
+    {"target": "Newspaper/blog searches for 'Alfredo Schonberger' or 'Fredi Schonberger' in Brazil/Portugal", "result": "Only living same-name professionals in São Paulo; no historical news, obituary, cemetery or naturalization item."}
+  ],
+  "next_steps": [
+    "Read Descoperă register pages: Jeno marriage 1914-03-29 (BH-F-00032-01509-00033, p. 169 / TIFF _0171) and Gabriella birth 1918-04-18 (BH-F-00032-01509-00060, p. 270 / TIFF _0342). PDF parts ~95-100 MB each at https://descopera.arhivelenationale.ro/api/media/file?id=9747032&type=fisiere&mediaId=593676 (tentative part 04) and id=9919012&mediaId=593820 (tentative part 07); server did not honour HTTP Range and throughput stalled. Try another network/time or request copies from SJAN Bihor.",
+    "Get original Rio immigration cards for Alfred (Ancestry 4949749 / FamilySearch collection 1932363) and Madeleine (5349839) through a free FamilySearch account or Ancestry access; extract parents, marital status, occupation, photo, last residence and ship, and check for later visa-request cards.",
+    "Find Alfred's 1920 Oradea birth record: Oradea civil births 1920 (SJAN Bihor, Descoperă; Hungarian duplicates if any); JewishGen Hungarian Vital Records (free account; Oradea 3,571 names) and MACSE. Also search for siblings Imre/Ella births c. 1919-1925.",
+    "Search São Paulo state immigration cards (MyHeritage collection 11005; FamilySearch collection 2140223) for Alfredo/Alfred/Fredi Schonberger and Madeleine/Justus; a São Paulo card may list his parents.",
+    "Brazilian follow-up: RNE Modelo 19 and naturalization processes at Arquivo Nacional (needs full name + parents); São Paulo state foreigner registration (APESP); Chevra Kadisha burial indexes (Butantã/Embu, Rio) for Alfredo Schonberger; civil death indexes; the 2010 STF AI 546875 court file for the plaintiff's age/parents.",
+    "Holocaust-era follow-up: manual Arolsen search (CNI, DP camp/care lists, Romanian/Hungarian survivor lists 1945-46) for Schönberger/Schonberger Alfred born 31.03.1920 Oradea; Hungarian labour battalion records; JewishGen Holocaust Database and 1945-46 Hungarian survivor lists; request Yad Vashem scans of 9476942/9476943 (Imre/Ella) and original Yizkor pages.",
+    "Check the 1989 Raoul Wallenberg Project interview RG-50.244.0098 / Uppsala archive register to see whether the interviewee was born 1920 Oradea; if so treat as a major Holocaust testimony lead, if not exclude.",
+    "Look for family members who might know Fredi's Brazilian surname/spouse/children (e.g., the São Paulo 'Alfredo Schonberger Junior' profile could be approached only through lawful genealogical records, not direct contact without authorization)."
+  ],
+  "captures_inventory": {
+    "main_deliverables": ["research/schonberger/fredi_europe_followup.md", "research/schonberger/fredi_europe_followup_findings.json"],
+    "evidence_dir": "research/schonberger/evidence_fredi_europe/",
+    "key_files": ["ancestry_rio_key_records.txt", "ancestry_rio_key_records.json", "ancestry_alfredo.html", "ancestry_family_results.json", "ancestry_variants_results.json", "yadvm_fredi_results_summary.txt", "yadvm_fredi_queries.json", "hungarianrecords_results.json", "hungarianrecords_extract.txt", "hungarianrecords_nagyvarad_rows.json", "descopera_gabriella_IDX.pdf", "descopera_jeno_marriage_IDX.pdf", "descopera_idx_key_rows.txt", "Gido_Solyom_1946_WJC_survey_Oradea.pdf", "Gido_Solyom_1946.txt", "tegnap_varosa_nybc314216_djvu.txt", "rwa_transcripts/"],
+    "scripts_created_in_schonberger": ["yad_fredi.js", "yad_fredi_queries.json", "fs_fredi_probe.js", "fs_ancestors_probe.js", "fs_chrome_probe.js", "pw_fetch.js", "arolsen_query.js", "arolsen_inspect.js", "arolsen_search.js", "arolsen_try2.js", "mh_probe.js", "ancestry_probe.js", "ancestry_batch.js", "ancestry_preview.js", "ancestry_queries_family.json", "ancestry_queries_variants.json", "ancestry_queries_global.json", "ancestry_queries_huncivil.json", "hungarianrecords_chrome.js", "hungarianrecords_inspect.js", "hungarianrecords_batch.js", "hungarianrecords_queries.json", "hungarianrecords_links.js", "descopera_find_pdf.py", "descopera_hier.py", "descopera_children.py", "build_fredi_evidence_summaries.py"]
+  }
+}

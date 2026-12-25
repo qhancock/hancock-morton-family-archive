@@ -1,0 +1,4977 @@
+[
+ {
+  "q": {
+   "label": "Madeleine Joan Justus",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Madeleine_Joan_Justus"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Madeleine_Joan_Justus",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Madeleine_Joan_Justus",
+  "data": {
+   "hitCount": 21,
+   "items": [
+    {
+     "recordId": "5349839",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Madeleine Joan Justus",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Madeleine Joan Schonberger"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de out de 1916 (2 Oct 1916)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Rumania (Romania)",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1961",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Eugene,Johanna",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1176266",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Marie Madeleine Dumont",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Marie Madeleine Jean"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "13 de abr de 1895 (13 Apr 1895)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Agen",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Lacombe,Touranjou Catherine",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4870084",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Helene M Varicle Ou Joan Shannon",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "9 de jul de 1910 (9 Jul 1910)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Seattle",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1941",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Marcel,Hazel",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "402668",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Fanny Christina Madaleine Jones",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Fanny Christina Madaleine Scott"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "28 de ago de 1919 (28 Aug 1919)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Kent",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1950",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "William,Alice",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1923112",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Enriqueta M de Jona",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "year",
+       "unveiled": "1914",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Italia (Italy)",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1946",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Emanuel,Maria",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1838919",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Ruth Magel Jones",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Ruth Magel Helns"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "29 de out de 1920 (29 Oct 1920)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Hollywood",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1950",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Conrad,Ruth",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "430724",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Ruth Magel Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "29 de out de 1920 (29 Oct 1920)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Hollywood",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1950",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Conrad,Ruth",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1706256",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Joan M Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "4 de ago de 1941 (4 Aug 1941)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Rochester New York",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1963",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "Stafford M,<br>given name",
+       "unveiled": "Stafford M,Ethel J",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1927676",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Edna M Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "15 de mar de 1892 (15 Mar 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Bryan Ohio",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1961",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Elmer,Mary Elizabeth",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2868180",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Dorothy M. Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "13 de mai de 1934 (13 May 1934)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Eua",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1957",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Eliase,Sammie",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2990639",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Dorothy M Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "13 de mai de 1934 (13 May 1934)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Eua",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1957",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "3193661",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Mabel M Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "22 de jul de 1896 (22 Jul 1896)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Eua",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1955",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "John,Mary",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "3220499",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Lumava M Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "11 de set de 1925 (11 Sep 1925)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Tiplersville MissUSA",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1961",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "3995177",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Elsie M Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "5 de jan de 1902 (5 Jan 1902)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Eua",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1952",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Owen,Marian",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4033390",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Ruth M Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "5 de ago de 1939 (5 Aug 1939)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Nebraska",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1962",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Virgil,Lavevne",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4674822",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "John M Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1950",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name",
+       "unveiled": "Marie",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5348568",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Joseph M Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1951",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name",
+       "unveiled": "Eugenie",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5404851",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Opal M Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "6 de out de 1912 (6 Oct 1912)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Hinton West Virginia",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1959",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Thomas Allen,Lulu Fink",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "989534",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Dorothy M Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "13 de mai de 1934 (13 May 1934)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mount Claire",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1957",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Samine,Eleasie",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2845198",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Barrie Maitland Keil Jones",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "17 de dez de 1932 (17 Dec 1932)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Christchurch N.Zelandia",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1957",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "William Jones,<br>given name",
+       "unveiled": "William Jones,Alice",
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Madeleine Joan Justus - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Madeleine Justus",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Madeleine_Justus"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Madeleine_Justus",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Madeleine_Justus",
+  "data": {
+   "hitCount": 1,
+   "items": [
+    {
+     "recordId": "5349839",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Madeleine Joan Justus",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Madeleine Joan Schonberger"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de out de 1916 (2 Oct 1916)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Rumania (Romania)",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1961",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Eugene,Johanna",
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Madeleine Justus - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Madeleine Krausz",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Madeleine_Krausz"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Madeleine_Krausz",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Madeleine_Krausz",
+  "data": {
+   "hitCount": 13,
+   "items": [
+    {
+     "recordId": "1035015",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalena Krause",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Magdalena Klomfass"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de set de 1892 (24 Sep 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mensguth",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1952",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Magdalena",
+       "unveiled": "August,Magdalena",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1190553",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalena Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de set de 1892 (24 Sep 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mensguth",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1952",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Magdalena",
+       "unveiled": "August,Magdalena",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1410273",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalena Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de set de 1892 (24 Sep 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mensguth",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1950",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Magdalena",
+       "unveiled": "August,Magdalena",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2108956",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalena Krause Née Pollklaesne",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "23 de set de 1902 (23 Sep 1902)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Westing",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1947",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Adolf,Elisabeth",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2321587",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalena Pollklaesner Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "23 de set de 1902 (23 Sep 1902)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Westing",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1947",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Adolf,Elisabeth",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2655857",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalene Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de set de 1892 (24 Sep 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mensguth",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1958",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Magdalene",
+       "unveiled": "August,Magdalene",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "3398355",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magda Schnabbe",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Magda Krause"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "4 de jan de 1898 (4 Jan 1898)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Berlin",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1962",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Paul,Anna",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4367890",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalene Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de set de 1892 (24 Sep 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mensguth",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1958",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Magdalene",
+       "unveiled": "August,Magdalene",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5870984",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalena Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de set de 1892 (24 Sep 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mensguth",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1950",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Magdalena",
+       "unveiled": "August,Magdalena",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2133314",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Elida M Ruiz Kraus",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de jun de 1918 (2 Jun 1918)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Buenos Aires",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1960",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Abel,Elida",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2466958",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Edith M Cottell",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Edith M Krause"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "31 de dez de 1923 (31 Dec 1923)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Stettin Germany",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1960",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Erich E,Frida E",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2688983",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Maria Ou Irmã M Jolenta Kraus",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de out de 1910 (2 Oct 1910)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Traunfeld",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1939",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Joseph,Katharina",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4972617",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Bertha M Clausen De Krauss",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "7 de mar de 1887 (7 Mar 1887)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "La Paz",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1955",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Madeleine Krausz - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Magda Krausz",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Magda_Krausz"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Magda_Krausz",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Magda_Krausz",
+  "data": {
+   "hitCount": 13,
+   "items": [
+    {
+     "recordId": "3398355",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magda Schnabbe",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Magda Krause"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "4 de jan de 1898 (4 Jan 1898)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Berlin",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1962",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Paul,Anna",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1035015",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalena Krause",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Magdalena Klomfass"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de set de 1892 (24 Sep 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mensguth",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1952",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Magdalena",
+       "unveiled": "August,Magdalena",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1190553",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalena Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de set de 1892 (24 Sep 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mensguth",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1952",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Magdalena",
+       "unveiled": "August,Magdalena",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1410273",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalena Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de set de 1892 (24 Sep 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mensguth",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1950",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Magdalena",
+       "unveiled": "August,Magdalena",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2108956",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalena Krause Née Pollklaesne",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "23 de set de 1902 (23 Sep 1902)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Westing",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1947",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Adolf,Elisabeth",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2321587",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalena Pollklaesner Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "23 de set de 1902 (23 Sep 1902)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Westing",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1947",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Adolf,Elisabeth",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2655857",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalene Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de set de 1892 (24 Sep 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mensguth",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1958",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Magdalene",
+       "unveiled": "August,Magdalene",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4367890",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalene Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de set de 1892 (24 Sep 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mensguth",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1958",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Magdalene",
+       "unveiled": "August,Magdalene",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5870984",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Magdalena Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de set de 1892 (24 Sep 1892)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mensguth",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1950",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Magdalena",
+       "unveiled": "August,Magdalena",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2133314",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Elida M Ruiz Kraus",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de jun de 1918 (2 Jun 1918)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Buenos Aires",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1960",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Abel,Elida",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2466958",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Edith M Cottell",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Edith M Krause"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "31 de dez de 1923 (31 Dec 1923)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Stettin Germany",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1960",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Erich E,Frida E",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2688983",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Maria Ou Irmã M Jolenta Kraus",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de out de 1910 (2 Oct 1910)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Traunfeld",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1939",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Joseph,Katharina",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4972617",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Bertha M Clausen De Krauss",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "7 de mar de 1887 (7 Mar 1887)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "La Paz",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1955",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Magda Krausz - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Marta Justus",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Marta_Justus"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Marta_Justus",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Marta_Justus",
+  "data": {
+   "hitCount": 0,
+   "items": []
+  },
+  "title": "Marta Justus - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Marta Krausz",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Marta_Krausz"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Marta_Krausz",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Marta_Krausz",
+  "data": {
+   "hitCount": 25,
+   "items": [
+    {
+     "recordId": "3710685",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Marta Kraus",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de nov de 1940 (2 Nov 1940)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Eldorado Misiones",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1960",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Adolfo,Guillerma Vasquez De",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1864711",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Martha Reneé Franco Kraus",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Martha Reneé Franco Franco"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "3 de fev de 1943 (3 Feb 1943)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Assunção",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1962",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Luis,Hilda",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2570095",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Martha Anna Krause",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Martha Anna Neuendorf"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "25 de mai de 1895 (25 May 1895)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Berlin Weissensee",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1948",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Hermann,Anna",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2915196",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Martha Renee Franco Kraus",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "3 de fev de 1943 (3 Feb 1943)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Assunção",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1961",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Luis,Hilda",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "3530303",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Martha Pinilla Krauss",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "6 de fev de 1934 (6 Feb 1934)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Potosí",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1955",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Claudio,Elsa",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4125114",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Martha Detomasi More De Karausz",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Martha Detomasi More De Detomasi"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "24 de mar de 1929 (24 Mar 1929)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Montevideo",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1955",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Atilio,Maria",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5591184",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Martha Frida Charlotte Krauss Lommatzsch",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "6 de abr de 1913 (6 Apr 1913)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Muhlberg",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1960",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Heinrich,Luise",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5746239",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Martha Lingnau",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Martha Krause"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "15 de dez de 1903 (15 Dec 1903)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Bischofstein",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1951",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Anton,Philomena",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5752677",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Martha Hermine Van Swieten-Kraus",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Martha Hermine Van Kraus"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "23 de mai de 1896 (23 May 1896)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Brunswijk",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1962",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Herman,Colestine",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "731332",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Martha Stein",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Martha Krause"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "25 de jun de 1872 (25 Jun 1872)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Posen Polonia (Poland)",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1940",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Salim,Anna",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1187091",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Vera Anneliese Martha Krause",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Vera Anneliese Martha Kuehnemann"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "21 de jul de 1909 (21 Jul 1909)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Berlin",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>Martha",
+       "unveiled": "Fritz,Martha",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1589",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Charlotte Martha Frida Krauss De Lommatzsch",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "6 de abr de 1913 (6 Apr 1913)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Mulelborg",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1956",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Heinrich,Luise",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1978119",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Marietta Kraus",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4453764",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Marietta Kraus",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5095342",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Marietta E Gilman",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Marietta E Kraus"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "29 de set de 1923 (29 Sep 1923)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Rochester",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1958",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Jacob,Mary",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "3289270",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Ilse Martha Krauss",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de jul de 1909 (2 Jul 1909)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Saarbruecken (Regionalverband Saarbrücken)",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1961",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Adolf,Emma",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "3858732",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Ilse Martha Krauss",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de jul de 1909 (2 Jul 1909)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Saarbruecken (Regionalverband Saarbrücken)",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1963",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Adolf,Emma",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5001491",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Vera Anneliese Martha Krause",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "21 de jul de 1909 (21 Jul 1909)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Berlin",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2757591",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Hedwig Martha Pasinski Kraas",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "11 de mai de 1902 (11 May 1902)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Kulmsee",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1955",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Ignaz,Apolonja",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5242558",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Hedwig Martha Kraas",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Hedwig Martha Pasnski"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "11 de mai de 1902 (11 May 1902)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Kulmsee",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Ignacy,Apolonia",
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Marta Krausz - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "George Justus",
+   "url": "https://www.ancestry.com/search/collections/9800?name=George_Justus"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=George_Justus",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=George_Justus",
+  "data": {
+   "hitCount": 1,
+   "items": [
+    {
+     "recordId": "4583533",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Jorge Justus",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "20 de out de 1895 (20 Oct 1895)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Pecs Hungria (Hungary)",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1952",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Michel,Adèle",
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "George Justus - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "George Robert Justus",
+   "url": "https://www.ancestry.com/search/collections/9800?name=George_Robert_Justus"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=George_Robert_Justus",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=George_Robert_Justus",
+  "data": {
+   "hitCount": 16,
+   "items": [
+    {
+     "recordId": "3573173",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "George Robert Aitken",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "19 de mai de 1912 (19 May 1912)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Eua",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1949",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Samuel H,Margaret",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1518552",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Georg Robert",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "27 de mai de 1938 (27 May 1938)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1952",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name",
+       "unveiled": "Arthur Oskar",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "1135442",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "George McKenzie Roberts",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "28 de dez de 1886 (28 Dec 1886)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Vergemes VT",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1947",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "George,<br>given name",
+       "unveiled": "George,Florence",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "357436",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "George Mckenzie Roberts",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "28 de dez de 1886 (28 Dec 1886)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Vergemes VT",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1947",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "George,<br>given name",
+       "unveiled": "George,Florence",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4120242",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "George Mckenzie Roberts",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "28 de dez de 1886 (28 Dec 1886)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Vermont",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1946",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "George,<br>given name",
+       "unveiled": "George,Florence",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4605044",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "George McKenzie Roberts",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "28 de dez de 1886 (28 Dec 1886)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Vermont",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1946",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5214876",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "George Michael Roberts",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "30 de mar de 1904 (30 Mar 1904)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Boston Mass",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1957",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "John,Mary Mccolgan",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4583533",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Jorge Justus",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "20 de out de 1895 (20 Oct 1895)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Pecs Hungria (Hungary)",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1952",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Michel,Adèle",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "3257643",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Mouton Georges René Robert",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "3 de out de 1926 (3 Oct 1926)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Tourcoing",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1950",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Auguste,Jeanne",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "3663717",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Georges Robert Delbart",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "11 de abr de 1899 (11 Apr 1899)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Francesa",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Charles,Euphrasie Thérese",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2046705",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Jorge Enrique Roberti Castro",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "19 de mai de 1940 (19 May 1940)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Montevidéu",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1963",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Emilio,Celica",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5469213",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Jorge Roberto",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "3551111",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Paul J G Robert",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "18 de fev de 1939 (18 Feb 1939)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Liège",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1963",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Paul,Simone",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4002715",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Ruben Jorge Caprioli Roberto",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "13 de set de 1945 (13 Sep 1945)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Montevidéu",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1963",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Gabino,Maria",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "2185251",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "John Craig Roberts",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "1 de dez de 1930 (1 Dec 1930)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Newton Kans",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1957",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Erskine,Thelama",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4670045",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "John Craig Roberts",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "1 de dez de 1930 (1 Dec 1930)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Newton Kans",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1957",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Erskine,Thelma",
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "George Robert Justus - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Peter Justus",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Peter_Justus"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Peter_Justus",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Peter_Justus",
+  "data": {
+   "hitCount": 0,
+   "items": []
+  },
+  "title": "Peter Justus - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Magda Schonberger",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Magda_Schonberger"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Magda_Schonberger",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Magda_Schonberger",
+  "data": {
+   "hitCount": 1,
+   "items": [
+    {
+     "recordId": "5349839",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Madeleine Joan Justus",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Madeleine Joan Schonberger"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de out de 1916 (2 Oct 1916)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Rumania (Romania)",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1961",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Eugene,Johanna",
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Magda Schonberger - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Magdalena Schonberger",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Magdalena_Schonberger"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Magdalena_Schonberger",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Magdalena_Schonberger",
+  "data": {
+   "hitCount": 1,
+   "items": [
+    {
+     "recordId": "5349839",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Madeleine Joan Justus",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Madeleine Joan Schonberger"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de out de 1916 (2 Oct 1916)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Rumania (Romania)",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1961",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Eugene,Johanna",
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Magdalena Schonberger - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Jeno Schonberger",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Jeno_Schonberger"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Jeno_Schonberger",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Jeno_Schonberger",
+  "data": {
+   "hitCount": 6,
+   "items": [
+    {
+     "recordId": "5349839",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Madeleine Joan Justus",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Madeleine Joan Schonberger"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de out de 1916 (2 Oct 1916)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Rumania (Romania)",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1961",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Eugene,Johanna",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "13368",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Anna Schonberg Landau",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de abr de 1898 (2 Apr 1898)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Gorlice",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1940",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Michal,Gisele",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "3134479",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Anna Schonberg Landau",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de abr de 1898 (2 Apr 1898)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Gorlice",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1940",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Michal Pinkas,Gisele Wiener",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "3467738",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Anna Landau-Schonberg",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Anna Landau"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de abr de 1898 (2 Apr 1898)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Gorlice",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1953",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Michel,Gittel",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4998265",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Anna Landau De Schonberg",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de abr de 1898 (2 Apr 1898)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Gorlice",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1956",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5683736",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Anna Landau-Schonberg",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Anna Landau"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "2 de abr de 1898 (2 Apr 1898)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Gorlice",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1953",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Michel,Gittel",
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Jeno Schonberger - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Janka Schonberger",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Janka_Schonberger"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Janka_Schonberger",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Janka_Schonberger",
+  "data": {
+   "hitCount": 0,
+   "items": []
+  },
+  "title": "Janka Schonberger - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Gabriella Schonberger",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Gabriella_Schonberger"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Gabriella_Schonberger",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Gabriella_Schonberger",
+  "data": {
+   "hitCount": 1,
+   "items": [
+    {
+     "recordId": "5286972",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Gabriel Tachauer Schönberger",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "8 de jun de 1903 (8 Jun 1903)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Feldioara Romênia",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1959",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Gabriella Schonberger - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Tibor Stern",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Tibor_Stern"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Tibor_Stern",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Tibor_Stern",
+  "data": {
+   "hitCount": 4,
+   "items": [
+    {
+     "recordId": "2924364",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Margaret T Schatzki",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Margaret T Stern"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "1 de out de 1899 (1 Oct 1899)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Frankfurt Am Mein",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1951",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Emil,Bella",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "682211",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Margaret T Schatzki",
+       "unveiled": null,
+       "alt": [
+        {
+         "text": "Margaret T Stern"
+        }
+       ]
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "1 de out de 1899 (1 Oct 1899)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Frankfurt",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1951",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Emil,Bella",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4836052",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Fajga Deborah Sztern De Schachter",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "10 de out de 1925 (10 Oct 1925)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Varsovia",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1958",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5421508",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Fanny Debora Sztern de Schachter Broide",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "10 de out de 1925 (10 Oct 1925)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Varsovia",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1964",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Jose,Blima",
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Tibor Stern - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Fredi Schonberger",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Fredi_Schonberger"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Fredi_Schonberger",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Fredi_Schonberger",
+  "data": {
+   "hitCount": 0,
+   "items": []
+  },
+  "title": "Fredi Schonberger - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Alfred Schoenberger",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Alfred_Schoenberger"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Alfred_Schoenberger",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Alfred_Schoenberger",
+  "data": {
+   "hitCount": 5,
+   "items": [
+    {
+     "recordId": "4949749",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Alfred Schõnberger",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "31 de mar de 1920 (31 Mar 1920)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Orada Romania",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1953",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "848195",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Alfred Schonberger",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "20 de fev de 1930 (20 Feb 1930)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Novi Sad",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Sigmund,Irene",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "878287",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Alfred Schonberger",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "20 de fev de 1930 (20 Feb 1930)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Novi Sad",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Sigmund,Irene",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4327318",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Elvira Schenberger",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "19 de jan de 1928 (19 Jan 1928)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Gobernador Urquiza",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5299801",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Elvira Schenberger",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "19 de jan de 1928 (19 Jan 1928)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "E Rios",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Alfred Schoenberger - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Alfredo Schoenberger",
+   "url": "https://www.ancestry.com/search/collections/9800?name=Alfredo_Schoenberger"
+  },
+  "url": "https://www.ancestry.com/search/collections/9800?name=Alfredo_Schoenberger",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9800?name=Alfredo_Schoenberger",
+  "data": {
+   "hitCount": 5,
+   "items": [
+    {
+     "recordId": "4949749",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Alfred Schõnberger",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "31 de mar de 1920 (31 Mar 1920)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Orada Romania",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1953",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "848195",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Alfred Schonberger",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "20 de fev de 1930 (20 Feb 1930)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Novi Sad",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Sigmund,Irene",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "878287",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Alfred Schonberger",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "20 de fev de 1930 (20 Feb 1930)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Novi Sad",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "given name,<br>given name",
+       "unveiled": "Sigmund,Irene",
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "4327318",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Elvira Schenberger",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "19 de jan de 1928 (19 Jan 1928)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "Gobernador Urquiza",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    },
+    {
+     "recordId": "5299801",
+     "collectionId": "9800",
+     "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Elvira Schenberger",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Birth Date",
+       "text": "dd mm year",
+       "unveiled": "19 de jan de 1928 (19 Jan 1928)",
+       "alt": []
+      },
+      {
+       "label": "Birth Place",
+       "text": "location",
+       "unveiled": "E Rios",
+       "alt": []
+      },
+      {
+       "label": "Arrival Date",
+       "text": "year",
+       "unveiled": "1954",
+       "alt": []
+      },
+      {
+       "label": "Relative(s)",
+       "text": "",
+       "unveiled": null,
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Alfredo Schoenberger - Rio de Janeiro, Brazil, Immigration Cards, 1900-1965 - Ancestry.com"
+ }
+]

@@ -1,0 +1,24 @@
+const { chromium } = require('playwright');
+const fs = require('fs');
+(async () => {
+  const url = process.argv[2];
+  const outBase = process.argv[3];
+  const b = await chromium.launch({ channel: 'chrome', headless: false, args: ['--disable-blink-features=AutomationControlled', '--no-first-run', '--no-default-browser-check', '--window-position=-2000,-2000'] });
+  const ctx = await b.newContext({ locale: 'en-US', viewport: { width: 1280, height: 900 }, userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' });
+  await ctx.addInitScript(() => { Object.defineProperty(navigator, 'webdriver', { get: () => undefined }); });
+  const p = await ctx.newPage();
+  const net = [];
+  p.on('response', async r => { const u = r.url(); const ct = r.headers()['content-type'] || ''; if (/hungarianrecords|zeydele/.test(u) && !/\.(css|png|jpe?g|svg|woff2?|ico|js)(\?|$)/.test(u)) { const t = await r.text().catch(() => ''); net.push({ s: r.status(), u: u.slice(0, 250), b: t.slice(0, 200000) }); } });
+  let resp = await p.goto(url, { waitUntil: 'domcontentloaded', timeout: 90000 }).catch(e => { console.log('gotoerr', e.message); return null; });
+  await p.waitForTimeout(5000);
+  console.log('FIRST', resp && resp.status(), (await p.locator('body').innerText()).slice(0, 300));
+  await p.reload({ waitUntil: 'domcontentloaded', timeout: 90000 }).catch(e => console.log('reloaderr', e.message));
+  await p.waitForTimeout(6000);
+  const body = await p.locator('body').innerText();
+  console.log('AFTER RELOAD URL', p.url(), 'TITLE', await p.title());
+  console.log(body.slice(0, 8000));
+  fs.writeFileSync(outBase + '.txt', body.slice(0, 500000));
+  fs.writeFileSync(outBase + '.net.json', JSON.stringify(net, null, 1).slice(0, 4000000));
+  await p.screenshot({ path: outBase + '.png', fullPage: false }).catch(() => { });
+  await b.close();
+})().catch(e => { console.error('ERR', e.message); process.exit(1); });

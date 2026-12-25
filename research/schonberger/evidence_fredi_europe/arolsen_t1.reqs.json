@@ -1,0 +1,42 @@
+[
+ {
+  "m": "GET",
+  "u": "https://collections.arolsen-archives.org/en/search",
+  "d": ""
+ },
+ {
+  "m": "POST",
+  "u": "https://www.google-analytics.com/g/collect?v=2&tid=G-0YS72VWNYL&gtm=45je6cg1v874147011za20ozb811954339zd811954339xf1&_p=1798234640698&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1233834793.1798234641&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1280x720&uaa=x86&uab=64&uaf",
+  "d": ""
+ },
+ {
+  "m": "POST",
+  "u": "https://www.google.com/g/collect?v=2&tid=G-0YS72VWNYL&gtm=45je6cg1v874147011za20ozb811954339zd811954339xf1&_p=1798234640698&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1233834793.1798234641&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1280x720&uaa=x86&uab=64&uafvl=Headles",
+  "d": ""
+ },
+ {
+  "m": "POST",
+  "u": "https://www.google-analytics.com/g/collect?v=2&tid=G-0YS72VWNYL&gtm=45je6cg1v874147011za20gzb811954339zd811954339xf1&_p=1798234640698&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=1233834793.1798234641&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1280x720&u",
+  "d": ""
+ },
+ {
+  "m": "POST",
+  "u": "https://www.google.com/g/collect?v=2&tid=G-0YS72VWNYL&gtm=45je6cg1v874147011za20gzb811954339zd811954339xf1&_p=1798234640698&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=1233834793.1798234641&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1280x720&uaa=x86&uab",
+  "d": ""
+ },
+ {
+  "m": "GET",
+  "u": "https://collections.arolsen-archives.org/assets/fonts/GT-America-Mono-Regular.ttf",
+  "d": ""
+ },
+ {
+  "m": "GET",
+  "u": "https://collections.arolsen-archives.org/assets/fonts/GT-America-Mono-Bold.ttf",
+  "d": ""
+ },
+ {
+  "m": "GET",
+  "u": "https://collections.arolsen-archives.org/assets/i18n/en.json",
+  "d": ""
+ }
+]

@@ -4,7 +4,7 @@ ROOT=r'C:\Users\Quinn\HancockFamilyHistory'
 out=os.path.join(ROOT,'Hancock_Morton_Christmas_Archive.zip')
 inc_roots=['site','research']
 exclude_parts=['work','captures','__pycache__','node_modules']
-keep_research_files={'editorial_brief.md','assets_manifest.json','docs_manifest.json','lipscombe_notes.md','story_draft.md','story_draft.json','story_chapters.json','goldstein_addendum.md','clara_addendum.md','followup_dec25.md','followup_findings.json','lipscombe_followup.md','lipscombe_followup_findings.json','hungary_followup.md','hungary_followup_findings.json','america_followup.md','america_followup_findings.json'}
+keep_research_files={'editorial_brief.md','assets_manifest.json','docs_manifest.json','lipscombe_notes.md','story_draft.md','story_draft.json','story_chapters.json','goldstein_addendum.md','clara_addendum.md','followup_dec25.md','followup_findings.json','lipscombe_followup.md','lipscombe_followup_findings.json','hungary_followup.md','hungary_followup_findings.json','america_followup.md','america_followup_findings.json','fredi_brazil_followup.md','fredi_brazil_followup_findings.json','fredi_europe_followup.md','fredi_europe_followup_findings.json','fredi_brazil_pass2.md','fredi_brazil_pass2_findings.json','fredi_europe_pass2.md','fredi_europe_pass2_findings.json'}
 count=0; total=0
 with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED,compresslevel=8) as z:
     for rel in ['README.md','Hancock_Morton_Family_History.pdf','family.ged']:

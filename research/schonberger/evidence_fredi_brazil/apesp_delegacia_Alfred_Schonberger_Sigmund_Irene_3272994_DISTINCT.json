@@ -1,0 +1,18 @@
+[
+  {
+    "id_estrangeiro_pk": "3272994",
+    "primeiro_nome_original": "Alfred",
+    "sobrenome_original": "Schonberger",
+    "nome_completo_original": "Alfred Schonberger",
+    "estado_civil": "S",
+    "numero_certificado": "2091232",
+    "numero_registro": "473916",
+    "nacionalidade_original": "Israeliana",
+    "nome_completo_pai_original": "Sigmund Schonberger",
+    "nome_completo_mae_original": "Irene Schonberger",
+    "ano_entrada_alterado": "1955",
+    "idioma": "Portuguese",
+    "localizacao_ficha_fisica": "{\"source_surn_range\": \"Schomburg-Schoonhoven\"}",
+    "numero_pagina": "161"
+  }
+]

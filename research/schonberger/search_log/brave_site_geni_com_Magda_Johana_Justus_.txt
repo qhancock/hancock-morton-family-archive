@@ -1,0 +1,8 @@
+QUERY: site:geni.com "Magda Johana Justus"
+URL: https://search.brave.com/search?q=site%3Ageni.com%20%22Magda%20Johana%20Justus%22&source=web
+
+Verificando se você não é um robô
+Uma verificação rápida antes de continuar a pesquisa.
+Verificar
+Mudar para captcha tradicional
+Por que estou vendo isto?

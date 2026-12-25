@@ -1,0 +1,28 @@
+Obituaries / death notices / namesakes — pass-2 checks (25 Dec 2026)
+
+1) ALFRED SCHONBERGER obituary, New York Times, 4 Aug 2015 (legacy.com) — DIFFERENT MAN (excluded)
+URL: https://www.legacy.com/us/obituaries/nytimes/name/alfred-schonberger-obituary?id=21922810
+Text: "SCHONBERGER--Alfred, of Manhattan and Stockbridge, MA, formerly of Teaneck, NJ, died peacefully on August 2nd. Loving and devoted husband of Carole, adoring father of Julie and Lesley ... Retired after a long career in the NYC insurance industry ..."
+Wife's 2023 obituary names her "Carole-Ann (nee Pellis) ... Predeceased by her loving husband Alfred." (NYT 23 Feb 2023, legacy.com id=48063087).
+=> Clearly a New York insurance professional, not the Oradea-born Alfredo living in Belém/São Paulo. Excluded.
+
+2) Other US same-name records (context only):
+- US 1950 Census: Alfred Schonberger b. 1919 NY, Queens Village (FamilySearch ark 6XYS-WWJ7 etc.) — different man.
+- PFC Alfred A. Schonberger Sr. (1918–2000), Calverton National Cemetery, NY — different man.
+- Alfred Schonberger, Manhattan insurance, d. 2 Aug 2015 — above.
+=> No US record merged.
+
+3) Brazilian obituaries / death notices searched via Lycos (12 queries):
+- "Alfredo Schönberger" Belém OR Pará OR Guamá
+- "Alfredo Schonberger" Belém
+- "Schönberger" "O Liberal" Belém
+- "Alfredo Schonberger" obituary OR obituário OR falecimento OR "in memoriam"
+- "Alfredo Schonberger" "Sociedade Numismática Brasileira" 2010/2012/2015/2020
+- "Eivor" Schonberger/Schönberger Belém 2001; "Eivor Nilsson" Belém 2001
+- "Alfredo Schönberger" Araçá/Consolação/Quarta Parada/Redentor/Vila Mariana
+- "Alfredo Schonberger" naturalização/naturalizado/"Diário Oficial"
+- "Alfredo Schonberger" passageiro/navio/desembarque Santos 1953
+Result: no obituary, death notice, probate or burial item for our Alfredo/Eivor. Returns were generic or unrelated (linked contemporary namesakes, other states, unrelated Portuguese obituaries). (Full texts in lycos_pass2_all_queries.txt.)
+
+4) "Alfred Schonberger" / "Camexim" — ConsultaSocio result found (see camexim_cnpj_search_excerpts.txt) but no death data.
+5) No "Alfredo Schonberger" entry in public municipal cemetery indexes searched (see cemetery_indexes_pass2.txt).

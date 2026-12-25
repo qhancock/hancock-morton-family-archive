@@ -1,0 +1,32 @@
+USHMM oral history candidate — irn509863 — pass-2 check (25 Dec 2026)
+
+Source: https://collections.ushmm.org/search/catalog/irn509863 (captured: ushmm_irn509863_catalog.html)
+Accession: 1995.A.0023.98 · RG Number: RG-50.244.0098 · Collection: Raoul Wallenberg Project Archive (Jeff and Toby Herr Oral History Archive)
+
+Catalogue fields (verbatim):
+- Interviewee: Alfred Schonberger
+- Date: interview: 1989 November 07
+- Credit Line: Cite Uppsala Universtets Arkiv as the appropriate archive as holder of the original
+- Language: English
+- Extent: 1 sound cassette (74 min.)
+- Personal Name: Schomberger, Alfred--Interviews.
+- Topical Term: Holocaust, Jewish (1939-1945)--Personal narratives.
+- Provenance: audio-taped interviews, transcripts and other documents collected by the Raoul Wallenberg Project 1989–1992; acquired by USHMM Archives Nov 1994.
+- Access: digitized but "cannot be downloaded online"; "Available for Research".
+
+No summary, biographical note, birthplace, birth year, parents or interview location appears in the catalogue HTML. (Search for Summary / Biographical / Scope / Birth / Oradea / Romania returned no relevant field.)
+
+USHMM Holocaust Survivors and Victims Database ("Names from the Oral History Collection", SourceId 42789) search-results rendering (captured via search engine):
+- "10385. Schomberger, Alfred — Source: Names from the Oral History Collection" — NO birth date displayed.
+- Neighbouring entries DO show birth dates where known (e.g. 10386 Schonbach, Fritz — Birth date 1920; 10388 Schonberg, Sami — 1917; 10390 Schonberger, Trudy — 1926).
+=> The oral-history name index has no birth date for Alfred Schomberger/Schonberger, so it cannot be tied to 1920/Oradea from published metadata.
+
+Audio/transcript check:
+- Audio file in page playlist: https://oralhistory-assets.ushmm.org/RG-50.244.0098.01.01.mp3
+  HEAD: HTTP 200, Content-Type audio/mpeg, Content-Length 72,115,646 bytes, Last-Modified 2014-07-14.
+- HTTP Range request first 400,000 bytes: ID3v2.3 tag contains only TRCK "1", TYER "2014", TENC "Fraunhofer IIS MP3 v04.01.02 (fast)". No title/comment/description tags.
+- Chapter track listed in page: https://oralhistory-assets.ushmm.org/WebVTT/chapter/RG-50.244.0098.01.01.mp3.chp.vtt — HTTP 403 AccessDenied (S3).
+- Page playlist has no transcript track; no transcript URL found in catalogue HTML.
+- EHRI portal page for the same unit returned a bot-check ("Making sure you're not a bot!") and was not pursued.
+
+Conclusion: unlinked candidate. Public metadata does not name birthplace or birth year. To test, one would need to listen to the 74-min English interview at 0:00–few minutes for the interviewer's name/birthplace questions, or request the Uppsala University archive / USHMM copy. It is not proof either way.

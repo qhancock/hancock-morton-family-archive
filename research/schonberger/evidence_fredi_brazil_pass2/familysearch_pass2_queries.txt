@@ -1,0 +1,29 @@
+FamilySearch — pass-2 public queries for Alfredo/Alfred, Eivor, Pará/Belém and the São Paulo immigration-card image
+
+Method: public FamilySearch search-result URLs were opened through the r.jina.ai reader proxy (no login attempted, no CAPTCHA/Incapsula challenge solved). Some queries returned pages; several redirected to ident.familysearch.org sign-in.
+
+Queries and outputs (raw text files saved beside this note):
+
+1) q.givenName=Eivor&q.surname=Schonberger
+   URL: https://www.familysearch.org/search/record/results?q.givenName=Eivor&q.surname=Schonberger
+   Result: "Search Results - Eivor Schonberger - Page 1 of 15" but all listed hits are fuzzy US 1950 Census people named "… E Schonberger" (June E, Henry E, Maurice E, Charles E etc.), no Eivor, no Brazil. => useless (fuzzy surname matching dominated).
+   Raw: familysearch_eivor_schonberger_fuzzy.txt
+
+2) q.givenName=Alfredo&q.surname=Schonberger&q.anyPlace=Brazil
+   Result: "Historical Record Search Results (0) — No Results Found".
+   Raw: familysearch_alfredo_schonberger_brazil.txt
+
+3) q.givenName=Alfred&q.surname=Schonberger&q.anyPlace=Belém
+   Result: 1 hit — Frank A Schoenberg, US 1950 Census, Webb, Texas. No Brazil record. (The Belém place filter was evidently ignored in the rendered result.)
+   Raw: familysearch_alfred_schonberger_belem.txt
+
+4) q.surname=Schonberger&q.anyPlace=Pará
+   Result: "Historical Record Search Results (0) — No Results Found" (Final URL shown as …q.surname=Schonberger).
+   Raw: familysearch_schonberger_para.txt
+
+5) FamilySearch Catalog collection 2140223 ("Brasil, São Paulo, Cartões de Imigração, 1902–1980"):
+   URL https://www.familysearch.org/en/search/catalog/2140223 -> redirected to https://ident.familysearch.org/en/identity/login?state=… (Sign-in to your account).
+   Raw: familysearch_catalog_2140223_signin.txt
+   (Pass 1 likewise: collection-filtered search URLs for 1932363, 2140223, 2765317, 4473609 were partial or redirected to sign-in.)
+
+No login or paywall bypass was attempted. Conclusion: FamilySearch did not provide the Pará marriage/death records or the São Paulo immigration-card image to an anonymous session.

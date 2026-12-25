@@ -1,0 +1,26 @@
+Cemetery / burial index checks — Belém (Pará) and São Paulo — pass 2 (25 Dec 2026)
+
+A. BELÉM (PARÁ)
+Municipal cemeteries (Prefeitura de Belém / Sezel-Dane): Santa Izabel (Av. José Bonifácio, Guamá; active, c. 47–50k graves; "serviço de localização" offered in person on weekdays per Agência Belém/Seurb and DOL 2024/2025), São Jorge (Marambaia; c. 25k graves), plus São José (Benguí), Parque Tapanã, Santa Izabel-Icoaraci, Santa Maria-Mosqueiro etc.
+- No public online name-search index / "consulta de sepultados" was found for these cemeteries in searches (websearch/Lycos: Belém cemitério consulta sepultados nome prefeitura; official pages describe in-person service and recadastramento, not web search).
+- Belém municipal cemetery list source: Agência Belém / DOL 2025 ("Prefeitura de Belém centraliza gestão de cemitérios públicos", 06/03/2025) and 2021/2024 Agência Belém pages; Infraestrutura Belém (Seurb) page listing Santa Izabel/São Jorge and "serviço de localização".
+- Cannot be searched by name remotely; a request would go to the cemetery administration / Dane (Sezel).
+
+Jewish cemeteries of Belém (historical):
+- Cemitério Judeu Antigo do Guamá (c. 1883–1969; 566 Jewish graves per Benchimol / 387 per JewishGen JOWBR display BRA-03737), Rua José Bonifácio.
+- Cemitério Israelita Novo do Guamá (inaugurated 1940; 492 burials as of 1997; JOWBR BRA-03736 shows 486), Av. José Bonifácio 66065-108, Guamá — still in use for Belém's Jewish community (Centro Israelita do Pará).
+- No online post-1997 burial index was found. JewishGen JOWBR (built from Samuel Benchimol, Eretz Amazônia) covers up to c. 1998 and its search API requires login (observed pass 1: searchjson.php -> NOT_LOGGED_IN; no account created). The "zeydele.com/towns/br/belem" finding aid lists CAHJP (Archives of the Jewish People) registers: deaths 1922–1948 (BR-Pa-48) and deaths 1934–1962 (BR-Pa-49), births 1944–1951 (BR-Pa-50) — all "not online"; no Jewish marriage books known there. None covers 2001+.
+- Find a Grave / BillionGraves via Lycos (queries for Alfredo Schonberger / Schönberger findagrave, billiongraves, Belém): no Brazilian grave result. (Lycos may not index these dynamically; a direct Find a Grave search was not possible here.)
+
+B. SÃO PAULO
+Chevra Kadisha — Associação Cemitério Israelita de São Paulo (Butantã, Embu, Vila Mariana, Cubatão): re-used pass-1 public grave search (https://chevrakadisha.org.br/localize, POST /localize/resultados):
+- sobrenome Schonberger -> 0; Schönberger -> 0; Schoenberger -> no Schonberger; Schonberg -> only Chaim, Dora, Herschel Schonberg (unrelated); prefix Schon -> 46 names incl. Schonenberg/Schonberg etc., no Schonberger.
+- nome Alfredo -> 62 burials, none surnamed Schonberger/Schönberger; nome Fredi -> 2 burials, neither Schonberger.
+=> no Alfredo Schonberger/Schönberger burial in the four São Paulo Jewish cemeteries. (Same result as pass 1; new file must not edit old capture.)
+
+São Paulo municipal cemeteries:
+- Arquivo Histórico Municipal (AHM) holds burial books only for limited periods (e.g. Araçá 1897–1960; Consolação 1858–1960; Vila Mariana 1904–1927; Quarta Parada 1893–1941; São Miguel to 1977; others), research by electronic form, not an online name index (prefeitura.sp.gov.br "Pesquisa de sepultamentos nos registros dos cemitérios da cidade de São Paulo", updated 13 Feb 2025). Post-1977 records are with the cemeteries themselves (Serviço Funerário).
+- Araçá / Santo Amaro / São Paulo cemetery concession locator (Cortel, Wix site https://www.cemiteriodoaraca.com): direct site search https://www.cemiteriodoaraca.com/en/search?q=Schonberger returns "No results found for 'Schonberger'. Try a new search." (captured: araca_cortel_site_search_schonberger.html). Caveat: this is Wix site search over indexed content, not necessarily the complete dynamic grave database; the interactive "Localize" app was not run.
+- No public online name index found for Consolação or municipal Vila Mariana modern records.
+
+Conclusion: no burial or grave for Alfredo/Alfred Schönberger or Eivor Schonberger found in any searchable public cemetery index; Belém's active Jewish and municipal cemeteries have no public remote name index, so a negative cannot be asserted there.

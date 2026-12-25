@@ -1,0 +1,10 @@
+DESOPERA (National Archives of Romania) register index rows - extracted from IDX PDFs
+
+==== Oradea - născuți, BH-F-00032-01509-00060 (1916.12.22-1918.06.25), cota page https://descopera.arhivelenationale.ro/cota/?cid=9919012 ====
+IDX PDF page 10: 00060_0036.TIFF | 1917-02-05 | Schonberger Pal | Nagyvárad | 27 | BH-FD-00032-01509- | 00060_0036.TIFF | 1917-01-21 | Szmedre Szules | Nagyvárad | 27
+IDX PDF page 20: 00060_0073.TIFF | 1917-03-24 | Schonberger Fridolin | - | 56 | BH-FD-00032-01509- | 00060_0073.TIFF | 1917-03-20 | Szilagyi Ida | Nagyvárad | 56
+IDX PDF page 99: 00060_0341.TIFF | 1918-04-24 | Schonberger Gabriella | Nagyvárad | 270 | BH-FD-00032-01509- | 00060_0342.TIFF | 1918-04-18 | Maczko Karoly Laszlo | Nagyvárad | 270
+
+==== Oradea - căsătoriți, BH-F-00032-01509-00033 (1913.06.15-1914.10.27), cota page https://descopera.arhivelenationale.ro/cota/?cid=9747032 ====
+IDX PDF page 63: 00033_0171.TIFF | 1914-03-29 | Schonberger Jeno | Nagyvárad | 169 | BH-FD-00032-01509- | 00033_0171.TIFF | 1914-03-29 | Dombai Andras | Bojt | 170
+IDX PDF page 109: 00033_0299.TIFF | 1914-10-25 | Schonberger Etelka | Nagyvárad | 297 | BH-FD-00032-01509- | 00033_0299.TIFF | 1914-10-25 | Portik Istvan | Nagyvárad | 297

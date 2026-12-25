@@ -1,0 +1,25 @@
+Title: Sign-in to your account
+
+URL Source: https://www.familysearch.org/en/search/catalog/2140223
+
+Final URL: https://ident.familysearch.org/en/identity/login/?state=https://www.familysearch.org/en/search/catalog/2140223
+
+Markdown Content:
+[Continue with Google](https://ident.familysearch.org/oauth2/authorization/google)
+
+[Continue with Facebook](https://ident.familysearch.org/oauth2/authorization/facebook)
+
+[Continue with Apple](https://ident.familysearch.org/oauth2/authorization/apple)
+
+[![Image 1](https://edge.fscdn.org/assets/static/media/church-symbol-new-46.7b4e672a10b119f73cf1.png) Continue with Church Account](https://ident.familysearch.org/oauth2/authorization/churchAccount)
+
+or
+
+Username
+
+Password
+
+[Forgot username or password](https://www.familysearch.org/en/identity/recovery/find-my-account?password=true&state=https%3A%2F%2Fwww.familysearch.org%2Fen%2Fsearch%2Fcatalog%2F2140223)
+New to FamilySearch? [Sign Up](https://www.familysearch.org/en/identity/signup/?state=https%3A%2F%2Fwww.familysearch.org%2Fen%2Fsearch%2Fcatalog%2F2140223)
+
+I have read and expressly consent to the [Terms of Use](https://www.familysearch.org/en/legal/terms) and the [Privacy Notice](https://www.familysearch.org/en/legal/privacy).

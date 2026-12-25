@@ -1,0 +1,18 @@
+[
+  {
+    "id_estrangeiro_pk": "3273460",
+    "primeiro_nome_original": "Alfred",
+    "sobrenome_original": "Schonberger",
+    "nome_completo_original": "Alfred Schonberger",
+    "estado_civil": "C",
+    "numero_certificado": "1809431",
+    "numero_registro": "406252",
+    "nacionalidade_original": "Rumena",
+    "nome_completo_pai_original": "Eugen Schonberger",
+    "nome_completo_mae_original": "Hanna Berger",
+    "ano_entrada_alterado": "1953",
+    "idioma": "Portuguese",
+    "localizacao_ficha_fisica": "{\"source_surn_range\": \"Schomburg-Schoonhoven\"}",
+    "numero_pagina": "163"
+  }
+]

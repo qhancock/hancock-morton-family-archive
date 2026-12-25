@@ -1,0 +1,98 @@
+{
+ "5349839": {
+  "recordId": "5349839",
+  "collectionId": "9800",
+  "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+  "recordUrl": "https://www.ancestry.com/search/collections/9800/records/5349839",
+  "fields_as_indexed": {
+   "Name": "Madeleine Joan Justus",
+   "Birth Date": "2 de out de 1916 (2 Oct 1916)",
+   "Birth Place": "Rumania (Romania)",
+   "Arrival Date": "1961",
+   "Relative(s)": "Eugene,Johanna"
+  },
+  "source_search": "https://www.ancestry.com/search/collections/9800?name=_Justus&p=2",
+  "source_search_label": "Justus surname page2",
+  "capture_file": "ancestry_variants_results.json"
+ },
+ "4949749": {
+  "recordId": "4949749",
+  "collectionId": "9800",
+  "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+  "recordUrl": "https://www.ancestry.com/search/collections/9800/records/4949749",
+  "fields_as_indexed": {
+   "Name": "Alfred Schõnberger",
+   "Birth Date": "31 de mar de 1920 (31 Mar 1920)",
+   "Birth Place": "Orada Romania",
+   "Arrival Date": "1953",
+   "Relative(s)": ""
+  },
+  "source_search": "https://www.ancestry.com/search/collections/9800?name=Alfred_Schonberger&name_x=0_1",
+  "source_search_label": "Schonberger given Alfred exact page1",
+  "capture_file": "ancestry_variants_results.json"
+ },
+ "848195": {
+  "recordId": "848195",
+  "collectionId": "9800",
+  "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+  "recordUrl": "https://www.ancestry.com/search/collections/9800/records/848195",
+  "fields_as_indexed": {
+   "Name": "Alfred Schonberger",
+   "Birth Date": "20 de fev de 1930 (20 Feb 1930)",
+   "Birth Place": "Novi Sad",
+   "Arrival Date": "1954",
+   "Relative(s)": "Sigmund,Irene"
+  },
+  "source_search": "https://www.ancestry.com/search/collections/9800?name=Alfred_Schonberger&name_x=0_1",
+  "source_search_label": "Schonberger given Alfred exact page1",
+  "capture_file": "ancestry_variants_results.json"
+ },
+ "878287": {
+  "recordId": "878287",
+  "collectionId": "9800",
+  "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+  "recordUrl": "https://www.ancestry.com/search/collections/9800/records/878287",
+  "fields_as_indexed": {
+   "Name": "Alfred Schonberger",
+   "Birth Date": "20 de fev de 1930 (20 Feb 1930)",
+   "Birth Place": "Novi Sad",
+   "Arrival Date": "1954",
+   "Relative(s)": "Sigmund,Irene"
+  },
+  "source_search": "https://www.ancestry.com/search/collections/9800?name=Alfred_Schonberger&name_x=0_1",
+  "source_search_label": "Schonberger given Alfred exact page1",
+  "capture_file": "ancestry_variants_results.json"
+ },
+ "4327318": {
+  "recordId": "4327318",
+  "collectionId": "9800",
+  "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+  "recordUrl": "https://www.ancestry.com/search/collections/9800/records/4327318",
+  "fields_as_indexed": {
+   "Name": "Elvira Schenberger",
+   "Birth Date": "19 de jan de 1928 (19 Jan 1928)",
+   "Birth Place": "Gobernador Urquiza",
+   "Arrival Date": "1954",
+   "Relative(s)": ""
+  },
+  "source_search": "https://www.ancestry.com/search/collections/9800?name=_Schenberger",
+  "source_search_label": "Schenberger surname page1",
+  "capture_file": "ancestry_variants_results.json"
+ },
+ "5299801": {
+  "recordId": "5299801",
+  "collectionId": "9800",
+  "collectionTitle": "Rio de Janeiro, Brazil, Immigration Cards, 1900-1965",
+  "recordUrl": "https://www.ancestry.com/search/collections/9800/records/5299801",
+  "fields_as_indexed": {
+   "Name": "Elvira Schenberger",
+   "Birth Date": "19 de jan de 1928 (19 Jan 1928)",
+   "Birth Place": "E Rios",
+   "Arrival Date": "1954",
+   "Relative(s)": ""
+  },
+  "source_search": "https://www.ancestry.com/search/collections/9800?name=_Schenberger",
+  "source_search_label": "Schenberger surname page1",
+  "capture_file": "ancestry_variants_results.json"
+ }
+}

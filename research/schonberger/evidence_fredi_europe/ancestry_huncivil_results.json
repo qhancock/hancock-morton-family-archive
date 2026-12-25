@@ -1,0 +1,158 @@
+[
+ {
+  "q": {
+   "label": "Hungary civil 9895 Jeno Schonberger",
+   "url": "https://www.ancestry.com/search/collections/9895/?name=Jeno_Schonberger"
+  },
+  "url": "https://www.ancestry.com/search/collections/9895/?name=Jeno_Schonberger",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9895?name=Jeno_Schonberger",
+  "data": {
+   "hitCount": 0,
+   "items": []
+  },
+  "title": "Jeno Schonberger - Hungary, Civil Registration, 1895-1978 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Hungary civil 9895 Jeno Schoenberger",
+   "url": "https://www.ancestry.com/search/collections/9895/?name=Jeno_Schoenberger"
+  },
+  "url": "https://www.ancestry.com/search/collections/9895/?name=Jeno_Schoenberger",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9895?name=Jeno_Schoenberger",
+  "data": {
+   "hitCount": 0,
+   "items": []
+  },
+  "title": "Jeno Schoenberger - Hungary, Civil Registration, 1895-1978 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Hungary civil 9895 Jeno marriage 1914",
+   "url": "https://www.ancestry.com/search/collections/9895/?name=Jeno_Schonberger&marriage=1914"
+  },
+  "url": "https://www.ancestry.com/search/collections/9895/?name=Jeno_Schonberger&marriage=1914",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9895?name=Jeno_Schonberger&marriage=1914",
+  "data": {
+   "hitCount": 0,
+   "items": []
+  },
+  "title": "Jeno Schonberger - Hungary, Civil Registration, 1895-1978 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Hungary civil 9895 Gabriella Schonberger 1918",
+   "url": "https://www.ancestry.com/search/collections/9895/?name=Gabriella_Schonberger&birth=1918"
+  },
+  "url": "https://www.ancestry.com/search/collections/9895/?name=Gabriella_Schonberger&birth=1918",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9895?name=Gabriella_Schonberger&birth=1918",
+  "data": {
+   "hitCount": 0,
+   "items": []
+  },
+  "title": "Gabriella Schonberger - Hungary, Civil Registration, 1895-1978 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Hungary civil 9895 Magdolna Schonberger 1916",
+   "url": "https://www.ancestry.com/search/collections/9895/?name=Magdolna_Schonberger&birth=1916"
+  },
+  "url": "https://www.ancestry.com/search/collections/9895/?name=Magdolna_Schonberger&birth=1916",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9895?name=Magdolna_Schonberger&birth=1916",
+  "data": {
+   "hitCount": 0,
+   "items": []
+  },
+  "title": "Magdolna Schonberger - Hungary, Civil Registration, 1895-1978 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Hungary civil 9895 Alfred Schonberger 1920",
+   "url": "https://www.ancestry.com/search/collections/9895/?name=Alfred_Schonberger&birth=1920"
+  },
+  "url": "https://www.ancestry.com/search/collections/9895/?name=Alfred_Schonberger&birth=1920",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9895?name=Alfred_Schonberger&birth=1920",
+  "data": {
+   "hitCount": 0,
+   "items": []
+  },
+  "title": "Alfred Schonberger - Hungary, Civil Registration, 1895-1978 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Hungary civil 9895 Janka Berger 1914",
+   "url": "https://www.ancestry.com/search/collections/9895/?name=Janka_Berger&marriage=1914"
+  },
+  "url": "https://www.ancestry.com/search/collections/9895/?name=Janka_Berger&marriage=1914",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9895?name=Janka_Berger&marriage=1914",
+  "data": {
+   "hitCount": 0,
+   "items": []
+  },
+  "title": "Janka Berger - Hungary, Civil Registration, 1895-1978 - Ancestry.com"
+ },
+ {
+  "q": {
+   "label": "Hungary civil 9895 Schonberger 1920",
+   "url": "https://www.ancestry.com/search/collections/9895/?name=_Schonberger&birth=1920"
+  },
+  "url": "https://www.ancestry.com/search/collections/9895/?name=_Schonberger&birth=1920",
+  "status": 200,
+  "finalUrl": "https://www.ancestry.com/search/collections/9895?name=_Schonberger&birth=1920",
+  "data": {
+   "hitCount": 1,
+   "items": [
+    {
+     "recordId": "645204",
+     "collectionId": "9895",
+     "collectionTitle": "Hungary, Civil Registration, 1895-1978",
+     "fields": [
+      {
+       "label": "View Record",
+       "text": "View Record",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Name",
+       "text": "Blanka Schönberger",
+       "unveiled": null,
+       "alt": []
+      },
+      {
+       "label": "Event Type",
+       "text": "Event Type",
+       "unveiled": "Születtek (Birth)",
+       "alt": []
+      },
+      {
+       "label": "Event Date",
+       "text": "Event Date",
+       "unveiled": "02 Jul 1915",
+       "alt": []
+      },
+      {
+       "label": "Event Place",
+       "text": "Event Place",
+       "unveiled": "Tiszalök, Szabolcs, Hungary",
+       "alt": []
+      },
+      {
+       "label": "Relatives",
+       "text": "given name,<br>given name",
+       "unveiled": "Vilmos,Margit",
+       "alt": []
+      }
+     ]
+    }
+   ]
+  },
+  "title": "Schonberger - Hungary, Civil Registration, 1895-1978 - Ancestry.com"
+ }
+]

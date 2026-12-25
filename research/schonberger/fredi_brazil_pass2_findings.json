@@ -1,0 +1,479 @@
+{
+ "project": "Fredi/Alfredo Schonberger — Brazil pass 2 (proof points and end of life)",
+ "date": "2026-12-25",
+ "follows_from": [
+  "research/schonberger/fredi_brazil_followup.md",
+  "research/schonberger/fredi_brazil_followup_findings.json"
+ ],
+ "scope": "Public sources only; no purchases, logins, CAPTCHA solving, or living-person contact. New files only: fredi_brazil_pass2.md, fredi_brazil_pass2_findings.json, evidence_fredi_brazil_pass2/.",
+ "bottom_line": "No marriage, death, burial, arrival or card-image record was obtained. One new independent public record was found: the Receita Federal CNPJ data for Camexim Captura Exportacao e Importacao Ltda (Belém, PA; CNPJ 63.883.748/0001-08) lists ALFRED SCHONBERGER (partner since 20/11/1991) and EIVOR TERESIA MARGARETA SCHONBERGER (partner since 26/01/1996) as co-administrator partners, with a third partner from 25/02/1999. The company became inapta on 06/11/2018 for omission of declarations. This corroborates the couple's Belém life but provides no birth, parentage, marriage or death data. Public card images (APESP/FamilySearch), Pará civil records, Belém cemetery registers and the USHMM transcript remain inaccessible or offline.",
+ "new_findings": [
+  {
+   "id": "N1",
+   "type": "public company registration data (Receita Federal CNPJ, mirrored)",
+   "statement": "Alfred Schonberger and Eivor Teresia Margareta Schonberger were co-administrator partners (sócio-administrador) of Camexim Captura Exportacao e Importacao Ltda in Belém, Pará.",
+   "company": {
+    "razao_social": "CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA",
+    "nome_fantasia": "CAMEXIM",
+    "cnpj": "63.883.748/0001-08",
+    "data_abertura": "1991-11-20",
+    "situacao": "INAPTA",
+    "data_situacao": "2018-11-06",
+    "motivo": "OMISSAO DE DECLARACOES",
+    "municipio": "Belém, PA",
+    "endereco": "LOC ESTRADA DO TAPANA, 339, ICOARACI, BELEM, 66825-010",
+    "cnae_principal": "0311602 - Pesca de crustáceos e moluscos em água salgada",
+    "cnae_secundaria": "0312402 - Pesca de crustáceos e moluscos em água doce",
+    "natureza_juridica": "2062 - Sociedade Empresária Limitada",
+    "porte": "Empresa de Pequeno Porte"
+   },
+   "partners": [
+    {
+     "name": "ALFRED SCHONBERGER",
+     "role": "Sócio-Administrador",
+     "entry": "1991-11-20",
+     "age_band": "80 anos ou mais",
+     "type": "Pessoa Física"
+    },
+    {
+     "name": "EIVOR TERESIA MARGARETA SCHONBERGER",
+     "role": "Sócio-Administrador",
+     "entry": "1996-01-26",
+     "age_band": "80 anos ou mais",
+     "type": "Pessoa Física"
+    },
+    {
+     "name": "PEDRO FERREIRA DA CUNHA",
+     "role": "Sócio-Administrador",
+     "entry": "1999-02-25",
+     "age_band": "71 a 80 anos",
+     "type": "Pessoa Física"
+    }
+   ],
+   "confidence": "high that the public CNPJ data say this; medium-high that these are our Alfredo/Alfred and Eivor (exact name match with APESP/Segerstedt; same city Belém; same couple); not a proof of birth/death/parents",
+   "significance": "Independent confirmation of Alfred + Eivor as a couple in Belém from 1991 (matching the 1953 Belém marriage in Segerstedt and Eivor's full name in APESP rows).",
+   "limitations": [
+    "The Receita snapshot still lists Eivor (died 2001) as a partner; age bands are computed from birth date without death update.",
+    "INAPTA 06/11/2018 reflects omitted declarations, not a death; no partner-exit date is shown.",
+    "Official Receita CNPJ page requires interactive captcha and was not fetched; content read from mirrors/search-index renderings.",
+    "No CPF or personal tax numbers reproduced."
+   ],
+   "sources": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+   ]
+  }
+ ],
+ "goal_results": [
+  {
+   "goal": "1. Belém marriage 1953; Eivor death 2001; Alfredo death/burial after 2001",
+   "status": "partly new (company partnership); targets not found",
+   "found": [
+    "Camexim CNPJ partnership of Alfred Schonberger and Eivor Teresia Margareta Schonberger in Belém (1991/1996)."
+   ],
+   "not_found": [
+    "Belém civil or religious marriage record 1953",
+    "Eivor death record (20 Mar 2001, Belém) or burial",
+    "Alfredo death record or burial after 2001",
+    "obituaries / probate / cemetery entries"
+   ],
+   "attempted": [
+    "Lycos ~18 targeted queries",
+    "websearch for Belém cemetery online indexes, O Liberal, DOL, Morashá, CIP/Sherit Hapleitá",
+    "Araçá/Cortel site search",
+    "São Paulo AHM burial-book policy pages",
+    "Camexim CNPJ aggregators"
+   ],
+   "access_limits": [
+    "Belém municipal cemeteries: no public online name search (in-person service)",
+    "Belém Jewish cemeteries: no online index after 1997; JOWBR needs login",
+    "Pará civil registration: FamilySearch login wall",
+    "Newspaper archives: not searchable here (Hemeroteca 403 in pass 1)"
+   ]
+  },
+  {
+   "goal": "2. APESP Delegacia card images for Alfred (id 3273460) and Madeleine (id 2062279)",
+   "status": "not obtained / blocked by login; no public image endpoint",
+   "details": "APESP public JS exposes only typed search, detail JSON, certificate request (requires login), login/session/logout. No image viewer. FamilySearch catalog 2140223 redirects to ident.familysearch.org sign-in.",
+   "targets": [
+    "Alfred: cert. 1809431, reg. 406252, p. 163, range Schomburg-Schoonhoven",
+    "Madeleine: R.E. 1961, p. 33, range Justschenko-Justra",
+    "Eivor: ids 2683746, 2683728, 3278489, renewals 1967/1972/1977"
+   ]
+  },
+  {
+   "goal": "3. SNB later bulletins; obituaries; SP cemetery indexes",
+   "status": "negative",
+   "details": [
+    "SNB latest bulletin on site is 89 (2026); none after 80 mentions Schonberger except the author tally in 80 (2021)",
+    "0 hits in full text of 81–89",
+    "WP search Schönberger/Schonberger -> only Boletins page",
+    "Alfredo search -> 4 other pages, 0 Schonberger mentions",
+    "no obituary found",
+    "Araçá/Cortel site search: No results found for Schonberger; municipal Consolação/Vila Mariana not name-searchable online; Chevra Kadisha zero (pass 1)"
+   ]
+  },
+  {
+   "goal": "4. USHMM oral history irn509863",
+   "status": "checked; no birthplace/birth year; remains unlinked",
+   "details": [
+    "catalogue has no summary/birthplace/DOB",
+    "HSV 'Names from the Oral History Collection' entry 10385 Schomberger, Alfred has no birth date",
+    "mp3 ID3 tags only track/year/encoder",
+    "chapter VTT 403 AccessDenied",
+    "no transcript link in page"
+   ]
+  },
+  {
+   "goal": "5. Naturalization / 1953 arrival list (optional)",
+   "status": "not found / not searched",
+   "details": [
+    "Lycos naturalização/Diário Oficial/Santos 1953 queries returned nothing relevant",
+    "Hemeroteca Digital not retried (403 to curl in pass 1)"
+   ]
+  }
+ ],
+ "access_failures": [
+  {
+   "source": "FamilySearch catalog/collection pages (e.g. 2140223)",
+   "failure": "redirect to ident.familysearch.org/en/identity/login (sign-in); not bypassed"
+  },
+  {
+   "source": "FamilySearch public record search via reader proxy",
+   "failure": "fuzzy US 1950 census matches only; 0 results for Alfredo Schonberger Brazil and Schonberger Pará; catalog redirects to sign-in"
+  },
+  {
+   "source": "APESP card image / certidão",
+   "failure": "no public image endpoint; certificate request requires logged-in APESP session (page shows Entrar; JS validateLoginApesp/insertCertidaoDelegacia)"
+  },
+  {
+   "source": "cnpj.biz, Brasil CNPJs, ConsultaSocio, Informe Cadastral",
+   "failure": "Cloudflare 403 / JS challenge; Econodata query-limit page; content read only via search-index renderings"
+  },
+  {
+   "source": "USHMM chapter track / transcript",
+   "failure": "chp.vtt 403 AccessDenied; no transcript link; mp3 has no descriptive tags"
+  },
+  {
+   "source": "Araçá/Cortel localize",
+   "failure": "https://www.cemiteriodoaraca.com/localize returns 404; Wix site search only (not dynamic grave DB)"
+  },
+  {
+   "source": "JewishGen JOWBR",
+   "failure": "searchjson.php returns NOT_LOGGED_IN (pass 1; not retried)"
+  },
+  {
+   "source": "Hemeroteca Digital / DOU / newspapers",
+   "failure": "not searched this pass; 403 to curl in pass 1"
+  },
+  {
+   "source": "Geni / GenealogieOnline",
+   "failure": "not retried (hCaptcha / 429 human check in pass 1)"
+  }
+ ],
+ "namesakes_excluded": [
+  {
+   "name": "Alfred Schonberger (Manhattan/Stockbridge, formerly Teaneck NJ; NYC insurance; d. 2 Aug 2015)",
+   "source": "New York Times obituary via legacy.com, 4 Aug 2015, https://www.legacy.com/us/obituaries/nytimes/name/alfred-schonberger-obituary?id=21922810",
+   "why": "Different family (wife Carole-Ann nee Pellis; children named in obituary), US insurance career; not the Oradea-born Alfredo of Belém/São Paulo."
+  },
+  {
+   "name": "Alfred Schonberger b. 1919 New York (US 1950 Census, Queens Village)",
+   "source": "FamilySearch 1950 census (ark 6XYS-WWJ7 etc.)",
+   "why": "US person; different."
+  },
+  {
+   "name": "PFC Alfred A. Schonberger Sr. (1918–2000), Calverton National Cemetery NY",
+   "source": "Find a Grave 52646988",
+   "why": "US veteran; different."
+  }
+ ],
+ "sources": [
+  {
+   "id": "C1",
+   "title": "Brasil CNPJs — CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA (CNPJ 63.883.748/0001-08)",
+   "url": "https://brasilcnpjs.com.br/empresas/pa-para/belem/427/63883748000108/camexim-captura-exportacao-e-importacao-ltda",
+   "type": "CNPJ aggregator of Receita Federal open data; content via search-index rendering (direct fetch Cloudflare 403)",
+   "key_quotes": [
+    "ALFRED SCHONBERGER — Sócio-Administrador — Entrada na sociedade: 20/11/1991 — Faixa Etária: 80 anos ou mais",
+    "EIVOR TERESIA MARGARETA SCHONBERGER — Sócio-Administrador — Entrada na sociedade: 26/01/1996 — Faixa Etária: 80 anos ou mais",
+    "PEDRO FERREIRA DA CUNHA — Sócio-Administrador — Entrada na sociedade: 25/02/1999 — Faixa Etária: 71 a 80 anos",
+    "Inapta; Data da Situação Cadastral 06/11/2018; Data de Abertura 20/11/1991; Belém - PA; CEP: 66825-010"
+   ],
+   "files": [
+    "research/schonberger/evidence_fredi_brazil_pass2/camexim_cnpj_search_excerpts.txt"
+   ]
+  },
+  {
+   "id": "C2",
+   "title": "cnpj.biz — Camexim Captura Exportacao e Importacao LTDA",
+   "url": "https://cnpj.biz/63883748000108",
+   "type": "CNPJ aggregator; content via search-index rendering (direct fetch JS challenge)",
+   "key_quotes": [
+    "Situação: Inapta",
+    "Data Situação Cadastral: 06/11/2018",
+    "Motivo Situação Cadastral: Omissão de Declarações",
+    "Data da Abertura: 20/11/1991",
+    "Alfred Schonberger - Sócio-Administrador Eivor Teresia Margareta Schonberger - Sócio-Administrador Pedro Ferreira da Cunha - Sócio-Administrador"
+   ],
+   "files": [
+    "research/schonberger/evidence_fredi_brazil_pass2/camexim_cnpj_search_excerpts.txt"
+   ]
+  },
+  {
+   "id": "C3",
+   "title": "Casa dos Dados — CAMEXIM (direct mirror)",
+   "url": "https://casadosdados.com.br/solucao/cnpj/camexim-captura-exportacao-e-importacao-ltda-63883748000108",
+   "type": "CNPJ mirror; direct fetch HTTP 200",
+   "key_quotes": [
+    "INAPTA",
+    "Data da Situação: 06/11/2018",
+    "Motivo da Situação: OMISSAO DE DECLARACOES",
+    "Data de Abertura: 20/11/1991",
+    "Ultima Atualização … 12/12/2026 21:00"
+   ],
+   "files": [
+    "research/schonberger/evidence_fredi_brazil_pass2/casadosdados_camexim_63883748000108.html"
+   ]
+  },
+  {
+   "id": "C4",
+   "title": "Consultasocio — Alfred Schonberger (Camexim)",
+   "url": "https://www.consultasocio.com/q/sa/alfred-schonberger",
+   "type": "CNPJ aggregator snippet (direct Cloudflare 403)",
+   "key_quotes": [
+    "Data de entrada de Alfred Schonberger na sociedade : 20/11/1991. CNPJ: 63.883.748/0001-08 Razão social: Camexim Captura Exportacao e Importacao Ltda"
+   ],
+   "files": [
+    "research/schonberger/evidence_fredi_brazil_pass2/camexim_cnpj_search_excerpts.txt"
+   ]
+  },
+  {
+   "id": "C5",
+   "title": "Receita Federal CNPJ consultation (official link, not fetched)",
+   "url": "https://solucoes.receita.fazenda.gov.br/Servicos/cnpjreva/Cnpjreva_Solicitacao.asp?cnpj=63883748000108",
+   "type": "official Receita Federal page requiring interactive captcha",
+   "limitations": "not fetched"
+  },
+  {
+   "id": "C6",
+   "title": "APESP Delegacia page and delegacia_estrangeiros.js",
+   "url": "https://web.arquivoestado.sp.gov.br/web/acervo/solicitacao_certidoes/delegacia",
+   "type": "official state archive interface",
+   "key_quotes": [
+    "public endpoints: pesquisaLivroDelegaciaEstrangeiro, buscarDadosDelegaciaEstrangeiros, insertCertidaoDelegacia, gerarProtocolo, validateLoginApesp, getSession, logout; no image viewer"
+   ],
+   "files": [
+    "research/schonberger/evidence_fredi_brazil_pass2/apesp_pass2_notes.txt",
+    "research/schonberger/evidence_fredi_brazil_pass2/apesp_delegacia_page_pass2.html"
+   ]
+  },
+  {
+   "id": "C7",
+   "title": "FamilySearch pass-2 public queries and catalog 2140223 sign-in redirect",
+   "type": "FamilySearch public pages via reader proxy",
+   "key_quotes": [
+    "Alfredo Schonberger Brazil: 0 results",
+    "Schonberger Pará: 0 results",
+    "catalog 2140223: Sign-in to your account"
+   ],
+   "files": [
+    "research/schonberger/evidence_fredi_brazil_pass2/familysearch_pass2_queries.txt",
+    "research/schonberger/evidence_fredi_brazil_pass2/familysearch_alfredo_schonberger_brazil.txt",
+    "research/schonberger/evidence_fredi_brazil_pass2/familysearch_schonberger_para.txt",
+    "research/schonberger/evidence_fredi_brazil_pass2/familysearch_eivor_schonberger_fuzzy.txt",
+    "research/schonberger/evidence_fredi_brazil_pass2/familysearch_alfred_schonberger_belem.txt",
+    "research/schonberger/evidence_fredi_brazil_pass2/familysearch_catalog_2140223_signin.txt"
+   ]
+  },
+  {
+   "id": "C8",
+   "title": "SNB (Sociedade Numismática Brasileira) current boletins list and site search",
+   "url": "https://snb.org.br/arquivos/boletins/",
+   "type": "official society website + WP REST search + PDF full text",
+   "key_quotes": [
+    "Bulletin numbers present: 58, 77–89 (latest 89, 2026); no 90",
+    "WP search Schönberger/Schonberger -> only Boletins page",
+    "0 hits in Boletim PDFs 81–89"
+   ],
+   "files": [
+    "research/schonberger/evidence_fredi_brazil_pass2/snb_pass2_notes.txt",
+    "research/schonberger/evidence_fredi_brazil_pass2/snb_wp_search_schonberger.json",
+    "research/schonberger/evidence_fredi_brazil_pass2/snb_wp_search_schonberger_ascii.json",
+    "research/schonberger/evidence_fredi_brazil_pass2/snb_wp_search_alfredo.json",
+    "research/schonberger/evidence_fredi_brazil_pass2/snb_alfredo_search_pages.txt"
+   ]
+  },
+  {
+   "id": "C9",
+   "title": "USHMM Collections — Oral history interview with Alfred Schonberger (irn509863); HSV DB Names from the Oral History Collection",
+   "url": "https://collections.ushmm.org/search/catalog/irn509863",
+   "type": "archival catalogue + audio",
+   "key_quotes": [
+    "Interviewee Alfred Schonberger; interview 1989 November 07; English; 1 sound cassette (74 min.); no birthplace/DOB in record",
+    "HSV DB 10385 Schomberger, Alfred — no birth date shown",
+    "chp.vtt 403 AccessDenied; mp3 ID3 only track/year/encoder"
+   ],
+   "files": [
+    "research/schonberger/evidence_fredi_brazil_pass2/ushmm_irn509863_pass2_notes.txt",
+    "research/schonberger/evidence_fredi_brazil_pass2/ushmm_irn509863_catalog.html"
+   ]
+  },
+  {
+   "id": "C10",
+   "title": "New York Times obituary, Alfred Schonberger (2015) — excluded namesake",
+   "url": "https://www.legacy.com/us/obituaries/nytimes/name/alfred-schonberger-obituary?id=21922810",
+   "type": "newspaper obituary",
+   "key_quotes": [
+    "SCHONBERGER--Alfred, of Manhattan and Stockbridge, MA, formerly of Teaneck, NJ, died peacefully on August 2nd ... retired after a long career in the NYC insurance industry."
+   ],
+   "files": [
+    "research/schonberger/evidence_fredi_brazil_pass2/obituary_namesakes_pass2.txt"
+   ]
+  },
+  {
+   "id": "C11",
+   "title": "São Paulo municipal cemetery records policy (AHM) and Araçá/Cortel search",
+   "url": "https://prefeitura.sp.gov.br/web/cultura/w/arquivo_historico/servicos/pesquisa-registro-cemiterios",
+   "type": "municipal archive policy page + cemetery website search",
+   "key_quotes": [
+    "AHM burial books only for stated periods (Consolação 1858–1960; Vila Mariana 1904–1927; Araçá 1897–1960 etc.); request by electronic form",
+    "Araçá site search: No results found for 'Schonberger'"
+   ],
+   "files": [
+    "research/schonberger/evidence_fredi_brazil_pass2/cemetery_indexes_pass2.txt",
+    "research/schonberger/evidence_fredi_brazil_pass2/araca_cortel_site_search_schonberger.html"
+   ]
+  },
+  {
+   "id": "C12",
+   "title": "Belém Jewish records finding aid (zeydele.com) and JOWBR cemetery displays BRA-03736/BRA-03737",
+   "url": "https://zeydele.com/towns/br/belem",
+   "type": "finding aid + JewishGen cemetery metadata",
+   "key_quotes": [
+    "Deaths 1922–1948 Pará - Jewish Community (CAHJP BR-Pa-48), not online",
+    "Deaths 1934–1962 Pará - Jewish Community (BR-Pa-49), not online",
+    "Births 1944–1951 (BR-Pa-50), not online",
+    "Cemitero Judeu Novo de Guama: 486 burials; Cemitero Judeu Antigo de Guama: 387"
+   ],
+   "files": [
+    "research/schonberger/evidence_fredi_brazil_pass2/cemetery_indexes_pass2.txt"
+   ]
+  },
+  {
+   "id": "C13",
+   "title": "Pass-2 Lycos query log (18 queries)",
+   "type": "search-engine snippets",
+   "files": [
+    "research/schonberger/evidence_fredi_brazil_pass2/lycos_pass2_all_queries.txt"
+   ]
+  },
+  {
+   "id": "C14",
+   "title": "Pass-1 files (context only; not modified)",
+   "files": [
+    "research/schonberger/fredi_brazil_followup.md",
+    "research/schonberger/fredi_brazil_followup_findings.json",
+    "research/schonberger/evidence_fredi_brazil/"
+   ]
+  }
+ ],
+ "evidence_files": [
+  "README.md",
+  "camexim_cnpj_search_excerpts.txt",
+  "casadosdados_camexim_63883748000108.html",
+  "apesp_pass2_notes.txt",
+  "apesp_delegacia_page_pass2.html",
+  "familysearch_pass2_queries.txt",
+  "familysearch_eivor_schonberger_fuzzy.txt",
+  "familysearch_alfredo_schonberger_brazil.txt",
+  "familysearch_alfred_schonberger_belem.txt",
+  "familysearch_schonberger_para.txt",
+  "familysearch_catalog_2140223_signin.txt",
+  "snb_pass2_notes.txt",
+  "snb_wp_search_schonberger.json",
+  "snb_wp_search_schonberger_ascii.json",
+  "snb_wp_search_alfredo.json",
+  "snb_alfredo_search_pages.txt",
+  "cemetery_indexes_pass2.txt",
+  "araca_cortel_site_search_schonberger.html",
+  "obituary_namesakes_pass2.txt",
+  "lycos_pass2_all_queries.txt",
+  "ushmm_irn509863_pass2_notes.txt",
+  "ushmm_irn509863_catalog.html"
+ ],
+ "open_questions": [
+  {
+   "id": "Q1",
+   "question": "When and where did Alfredo (Alfred) Schonberger die, and where is he buried?",
+   "status": "unresolved",
+   "notes": "Not in São Paulo Chevra Kadisha cemeteries; no public Belém cemetery/Jewish index; company inapta 2018 does not date death."
+  },
+  {
+   "id": "Q2",
+   "question": "Do the APESP/FamilySearch card images show birth 31.03.1920 Oradea and parents Eugen/Hanna?",
+   "status": "blocked behind login/purchase",
+   "priority": "highest"
+  },
+  {
+   "id": "Q3",
+   "question": "Does the 1953 Belém marriage record name Alfredo's parents and birthplace?",
+   "status": "blocked by FamilySearch sign-in / offline cartório",
+   "priority": "highest"
+  },
+  {
+   "id": "Q4",
+   "question": "When did Eivor Nilsson die and where is she buried (20 Mar 2001 Belém per Segerstedt)?",
+   "status": "not found in public records"
+  },
+  {
+   "id": "Q5",
+   "question": "Is the USHMM 1989 interviewee 'Alfred Schonberger' our Alfredo? Public metadata gives no birthplace/birth year.",
+   "status": "unlinked candidate"
+  },
+  {
+   "id": "Q6",
+   "question": "Was Alfred still alive at the 2018 CNPJ inactivity date or did he die earlier and the company/registry was not updated?",
+   "status": "open"
+  },
+  {
+   "id": "Q7",
+   "question": "Did Alfredo/Eivor naturalize Brazilian? No record found; R.E. renewals until 1977 suggest not.",
+   "status": "not found / Hemeroteca not searched"
+  },
+  {
+   "id": "Q8",
+   "question": "How did Alfredo reach Brazil and when (no 1953 arrival list or Hospedaria record found)?",
+   "status": "unresolved"
+  }
+ ],
+ "next_steps": [
+  {
+   "priority": 1,
+   "action": "Authorized APESP certificate request / FamilySearch login or visit for the Delegacia cards (Alfred id 3273460; Madeleine id 2062279; Eivor rows).",
+   "why": "Only direct route to birth data, parents, arrival details and photo."
+  },
+  {
+   "priority": 2,
+   "action": "Obtain Belém civil marriage 1953 and death records via Pará civil registration (FamilySearch collection 4473609 / Belém cartórios): Eivor 2001 and Alfredo after 2001.",
+   "why": "Marriage would name Alfredo's parents; death record would give date/place and burial."
+  },
+  {
+   "priority": 3,
+   "action": "Contact Belém cemetery administrations (Sezel/Dane; Santa Izabel, São Jorge) and the Centro Israelita do Pará / Cemitério Israelita Novo do Guamá for burial registers 2001+ (institutional public contact only).",
+   "why": "Only source for Belém burial."
+  },
+  {
+   "priority": 4,
+   "action": "Listen to / order USHMM irn509863 (or Uppsala University archive copy) first minutes to check birthplace/birth year.",
+   "why": "Would link or exclude the 1989 interviewee."
+  },
+  {
+   "priority": 5,
+   "action": "Hemeroteca Digital / DOU / DO Pará / DO SP searches (authorized/accessible access) for naturalization, obituary or company notices; SNB Boletim 90+ later check.",
+   "why": "No naturalization/death notice yet; SNB latest is 89."
+  }
+ ]
+}

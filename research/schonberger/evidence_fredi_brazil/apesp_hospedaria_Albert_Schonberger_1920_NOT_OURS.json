@@ -1,0 +1,40 @@
+{
+  "query": {
+    "sobrenome": "Schonberger"
+  },
+  "result": {
+    "id_hospedaria_pk": "1233016",
+    "nome": "ALBERT",
+    "sobrenome": "SCHÖNBERGER",
+    "idade": "39",
+    "num_familia": "44080",
+    "dt_chegada": "1920-09-09",
+    "parentesco": "CHEFE",
+    "nacionalidade": "HUNGARA",
+    "num_livro": "093",
+    "num_pag": "086",
+    "vapor": "PLATA",
+    "estado_civil": "CASADO",
+    "religiao": "ACATHOLICA",
+    "profissao": "JORNALEIRO",
+    "procedencia": "BUDA-HUNGRIA/GENOVA-RIO"
+  },
+  "family_members": [
+    {
+      "nome": "TILA",
+      "idade": "28",
+      "parentesco": "MULHER"
+    },
+    {
+      "nome": "MARGARIDA",
+      "idade": "10",
+      "parentesco": "FILHO"
+    },
+    {
+      "nome": "ALEXANDRE",
+      "idade": "8",
+      "parentesco": "FILHO"
+    }
+  ],
+  "assessment": "Non-Jewish Hungarian family from Buda via Genoa/Rio; almost certainly unrelated to Jeno/Janka Schonberger of Oradea. Only Hospedaria hit for surname Schonberger."
+}
