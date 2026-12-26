@@ -23,4 +23,7 @@ with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED,compresslevel=8) as z:
                 if f.endswith(('.pyc','.tmp')): continue
                 p=os.path.join(dp,f); arc='Hancock_Morton_Christmas_Archive/'+os.path.relpath(p,ROOT).replace(os.sep,'/')
                 z.write(p,arc); count+=1; total+=os.path.getsize(p)
+    for rel in ['research/schonberger/browse_madeleine_dec25.md','research/schonberger/browse_madeleine_dec25_findings.json','research/justus/browse_dec25.md','research/justus/browse_dec25_findings.json']:
+        p=os.path.join(ROOT,rel)
+        if os.path.exists(p): z.write(p,'Hancock_Morton_Christmas_Archive/'+rel.replace(os.sep,'/')); count+=1; total+=os.path.getsize(p)
 print('WROTE',out,'files',count,'uncompressed MB',round(total/1048576,1),'zip MB',round(os.path.getsize(out)/1048576,1))

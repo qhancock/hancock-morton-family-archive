@@ -1,0 +1,632 @@
+{
+  "project": "Justus / Friedenthal / Goitein - Hancock-Morton family archive",
+  "researched_on": "2026-12-25",
+  "companion_markdown": "research/justus/browse_dec25.md",
+  "scope": "Browser-assisted re-pass in the user's real Chrome (opencode browse), read-only. Existing research files were read only; this file, browse_dec25.md and evidence_browse/ are the only new outputs. No purchases, account changes, CAPTCHA solving or contact with living people.",
+  "evidence_classes": {
+    "image": "original register, certificate or testimony scan read directly",
+    "index": "database, printed-index page or transcription read in browser; not the original record",
+    "compiled": "compiled family book or secondary web article",
+    "snippet": "search-engine result text only (page paywalled or site moved)",
+    "negative": "searched with no result",
+    "blocked": "login wall, challenge or outage; exact message recorded"
+  },
+  "corrections_to_prior_reports": [
+    {
+      "id": "C1",
+      "what": "Rafael Friedenthal's father in the 1913 Kecskemét death entry (no. 1028) is Saul Friedenthal, not Lajos Friedenthal.",
+      "evidence": "Original entry parents' cell reads 'néhai Friedenthal Saul' and 'néhai Mandel Róza'. Earlier hungary_followup.md read 'Lajos'. Zoom in evidence_browse/1913_death_Rafael_parents_Saul_Friedenthal_Roza_Mandel_zoom.jpg.",
+      "conflict": "OFB Hőgyész I28584 agrees father = Saul FRIEDENTHAL but gives mother = Helena MEISEL (d. bef. 1880), conflicting with Róza Mandel in the death entry. Unresolved (possibly two wives/stepmother/error)."
+    },
+    {
+      "id": "C2",
+      "what": "Ferenc's 1940 Budapest marriage entry 1644: the first witness signature reads 'Jusztus János p.k.' while the witness column names 'Jusztusz Lajos'; the 1950-dated marginal note is a court annotation, most probably a divorce note.",
+      "evidence": "Original scan L1LP-74H_src0.jpg crops: witness signature clear; note in column 9 'Utólagos bejegyzések. Kiigazítások.' cites '1950. márc. 7-én megkezdett a bpesti I. ker. bír. előtt 96/1950 sz. 1957. máj. 8-án Török Sándor bírói h. által'. Uncertain abbreviations flagged."
+    },
+    {
+      "id": "C3",
+      "what": "The 1948 New York index row 'Georges Justus' is not certainly George Robert Justus (b. 1913): Arolsen index lists a separate 'Justus Georges' born 1895 in Pécs with an emigration record.",
+      "evidence": "hungarianrecords.com/name-index/justus/ Arolsen table: 'JUSTUS Georges 1895 Pecs ... Emigration record ... 3.1.3.1/ 80199294/ ITS Digital Archive, Arolsen Archives'."
+    },
+    {
+      "id": "C4",
+      "what": "Sándor Jusztusz of Budapest (b. 1897 Hőgyész) is not shown to be Lajos's brother; the 1946 Budapest survivor register gives his mother as Guttmann Linka, so he is not a son of Móricz and Nina on that record.",
+      "evidence": "hungarianrecords.com/name-index/jusztusz/ 1946 survivor row; a 2002 Genforum/JewishGen message calling Sándor Lajos's brother is family memory only."
+    },
+    {
+      "id": "C5",
+      "what": "Janos's 1989 Pages of Testimony give June 1944 as the deportation month ('DEPORTALAS 1944 JUN. AVSZWITZ.') and his São Paulo address 'AV. G. SAVILLE DODD 642' (Viktor's page spells it 'AV. GEORGE SAVILLE DODD 642')."
+    }
+  ],
+  "leads": [
+    {
+      "number": 1,
+      "title": "1889 birth registers for Lajos Jusztus and Frida/Friderika Friedenthal",
+      "status": "blocked",
+      "status_detail": "Original 1889 entries not viewed. Register identified (index/search snippet): MNL OL X 5416, doboz A3535, kötet 370/4, 'Izraelita egyház - Hőgyész - izraelita - születési - 1886-1895', Mormon film 4651, record 29437. Mucsi was a filia of the Hőgyész Jewish registration district, so both 1889 births should be in this volume.",
+      "sources": [
+        "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29437",
+        "https://www.familysearch.org/search/record/results?q.surname=Jusztusz&q.givenName=Lajos&q.birthLikePlace=Hogyesz",
+        "https://www.online-ofb.de/famreport.php?ofb=hoegyesz&lang=en&ID=I28582",
+        "https://www.online-ofb.de/famreport.php?ofb=hoegyesz&lang=en&ID=I28583"
+      ],
+      "quoted_values": {
+        "register_metadata": "Izraelita egyház - Hőgyész - izraelita - születési - 1886 - 1895; A3535 - X 5416 - 370 / 4; Mormon fsz. 4651; Felvétel szám 33; Kezdő felvétel száma 227",
+        "OFB_Lajos": "Lajos JUSTUS, ✶ 20 Sep 1889 in Hőgyész; Birth: Hőgyész 407; Occupation: Lohnkutscher",
+        "OFB_Friderika": "Friderika FRIEDENTHAL, ✶ 03 May 1889 in Mucsi",
+        "YV_PoT_Lajos": "1889 SZEPTEMBER 12; HOGYESZ HUNGARIA",
+        "YV_PoT_Friderica": "1889 MAJUS 1; HUNGARIA MUCSI"
+      },
+      "viewed": "metadata/index pages and compiled OFB; YV PoT original scans; no birth-register image",
+      "blocked": [
+        "MNL AdatbázisokOnline page triggered Cloudflare Turnstile challenge (challenges.cloudflare.com/.../turnstile) and HTTP 403; page never loaded. Not bypassed.",
+        "FamilySearch logged out: header shows SIGN IN; record search returned 'Historical Record Search Results (0)' for Jusztusz Lajos Hogyesz; images require login.",
+        "JewishGen Hungarian database results now require login: 'Log in to see results'; searchjson.php returned 401.",
+        "MACSE indexes restricted to members/contributors."
+      ],
+      "evidence_files": [
+        "research/justus/evidence_browse/fs_search_jusztusz.png",
+        "research/justus/evidence_browse/yad_PoT_arch_16031914_325_4452_117.jpg",
+        "research/justus/evidence_browse/yad_PoT_arch_16031914_325_4452_118.jpg",
+        "research/justus/evidence_browse/ofb_I28582.png",
+        "research/justus/evidence_browse/ofb_I28583.png"
+      ],
+      "confidence": "high that the conflict (20 vs 12 Sep 1889; 3 vs 1 May 1889) remains unresolved; compiled weights favour 20 Sep and 3 May; no image evidence"
+    },
+    {
+      "number": 2,
+      "title": "Móricz Jusztusz & Nina Guthmann: marriage, parents, dates, places; OFB Hőgyész family reports",
+      "status": "compiled/index",
+      "status_detail": "OFB Hőgyész pages opened in the real browser and read; primary registers not viewed (blocked as lead 1).",
+      "sources": [
+        "https://www.online-ofb.de/famreport.php?ofb=hoegyesz&lang=en&ID=I28149",
+        "https://www.online-ofb.de/famreport.php?ofb=hoegyesz&lang=en&ID=I28150",
+        "https://www.online-ofb.de/famreport.php?ofb=hoegyesz&lang=en&ID=I26778",
+        "https://www.online-ofb.de/famreport.php?ofb=hoegyesz&lang=en&ID=I26780"
+      ],
+      "quoted_values": {
+        "Moritz_JUSTUS": "✶ 13 Jan 1858 in Hőgyész; † 24 Mar 1929; Religion isr; Occupation Kleinhändler, Mietwageninhaber, Lohnkutscher; Residence betw. 1894 and 1908 in Hőgyész, Kalaser Gasse - HNr. 114; Spouse Nina GUTHMANN, ⚭ 12 Dec 1882 in Hőgyész; Father Jakob JUSTITZ (✶ abt. 1833 Hőgyész, † 08 Aug 1914 Hőgyész); Mother Rosi BIEN (✶ abt. 1836 Hőgyész, † bef. 1914)",
+        "Nina_GUTHMANN": "also called Lina /Guthmann/; ✶ 29 Mar 1856 in Hőgyész; † 16 Jul 1935 in Hőgyész; Death informant: Miksa Justus; Cause: Blutarmut; Father Abraham GUTHMANN (✶ abt. 1799 in Stupava, Slowakei; † 28 Dec 1890 Hőgyész); Mother Pepi WEIß (✶ abt. 1818 in Szakály; † 08 Feb 1892 Hőgyész)",
+        "Jakob_JUSTITZ": "✶ abt. 1833 Hőgyész; † 08 Aug 1914 Hőgyész; Hausierer, Fischhändler; ⚭ Rosi BIEN 24 Feb 1857 in Hőgyész; Father Hermann JUSTITZ; Mother Hani ENGEL; death informant Moritz Justus; cause Darmverschlingung",
+        "Rosi_BIEN": "also called Sali /Bien/; ✶ abt. 1836; † bef. 1914; Father Salamon BIEN; Mother Esther KOHN"
+      },
+      "children_of_Moritz_and_Nina": [
+        "Etel JUSTUS b. 02 Apr 1884 Hőgyész, d. 02 Dec 1942 Hőgyész",
+        "Berta JUSTUS b. 29 Sep 1885 Hőgyész, d. 15 Aug 1944 Auschwitz",
+        "Charlotte JUSTUS b. 09 Jan 1887 Hőgyész, d. Auschwitz",
+        "Armin JUSTUS b. 16 Jun 1888 Hőgyész",
+        "Lajos JUSTUS b. 20 Sep 1889 Hőgyész, d. 1944 Auschwitz",
+        "Adolf JUSTUS b. 26 Jan 1893 Hőgyész",
+        "Miksa JUSTUS b. 24 Apr 1894 Hőgyész, d. 1976 (Kozma Street burial index)",
+        "Josef JUSTUS b. 16 Sep 1895 Hőgyész, d. 16 Jul 1916 Hodonin",
+        "Salamon JUSTUS b. 22 Feb 1897 Hőgyész",
+        "Paula JUSTUS b. 14 Jun 1898 Hőgyész, d. 15 Aug 1944 Auschwitz",
+        "Imre JUSTUS b. 09 Aug 1902 Hőgyész, d. Bolgyirevka, Russia"
+      ],
+      "viewed": "compiled OFB pages (browser screenshots); prior original 1912 marriage entry remains primary evidence for Móricz & Nina as Lajos's parents",
+      "evidence_files": [
+        "research/justus/evidence_browse/ofb_I28149.png",
+        "research/justus/evidence_browse/ofb_I28150.png",
+        "research/justus/evidence_browse/ofb_I26778.png",
+        "research/justus/evidence_browse/ofb_I26780.png",
+        "research/justus/evidence_browse/ofb_I39988.png",
+        "research/justus/evidence_browse/ofb_I28582.png"
+      ],
+      "confidence": "medium-high for the family-book data as compiled; primary records for the new generation (Jakob Justitz & Rosi Bien; Abraham Guthmann & Pepi Weiß) not viewed"
+    },
+    {
+      "number": 3,
+      "title": "Verona Goitein: birth c.1840/1846, death Kecskemét 1920, parents, first marriage, burials",
+      "status": "probable-high (parents/death) with burial index; no birth or death register image",
+      "status_detail": "OFB + CDEC + Kecskemét cemetery indexes agree on Verona Goitein as Rafael Friedenthal's wife; direct register naming her parents still not viewed.",
+      "sources": [
+        "https://www.online-ofb.de/famreport.php?ofb=hoegyesz&lang=en&ID=I28585",
+        "https://www.online-ofb.de/famreport.php?ofb=hoegyesz&lang=en&ID=I28584",
+        "https://www.findagrave.com/memorial/165661389/rafaelne-friedenthal",
+        "https://www.findagrave.com/memorial/165661388/rafael-friedenthal",
+        "https://digital-library.cdec.it/cdec-opac/person/detail/person-CDEC201-4457/friedenthal-raphael",
+        "https://digital-library.cdec.it/cdec-opac/person/detail/person-CDEC201-829/friedenthal-ermanno-2",
+        "https://digital-library.cdec.it/cdec-opac/person/detail/person-CDEC201-4504/bano-gabor",
+        "https://digital-library.cdec.it/cdec-opac/photo/detail/IT-CDEC-FT0001-0000057755/"
+      ],
+      "quoted_values": {
+        "OFB_Verona": "Verona GOITEIN; Name after marriage: Verona /Rubin/; ✶ 05 Feb 1846 in Hőgyész; † 1920 in Kecskemét; Spouse Adolf RUBIN ✶ abt. 1834 Bonyhád, ⚭ 31 Mar 1868 Hőgyész; Spouse Rafael FRIEDENTHAL, ⚭ 23 May 1880 Hőgyész; Father Zwi Hirsch Hermann GOITEIN (✶ abt. 1800 Balassagyarmat, † 24 Jul 1859 Hőgyész); Mother Sarolta TELLER (✶ abt. 1810 Komárom, † 17 Feb 1891 Hőgyész)",
+        "OFB_Rafael": "✶ 1836 in Bonyhád; † 1913 in Kecskemét; Occupation 1880 Kaufmann in Bátaszék; Father Saul FRIEDENTHAL; Mother Helena MEISEL († bef. 1880); Spouse Verona GOITEIN ⚭ 23 May 1880 Hőgyész",
+        "FindAGrave_Rafaelne": "Rafaelne Friedenthal; BIRTH 1845; DEATH 1920; BURIAL Kecskeméti zsidó temető; PLOT Section: 11/978; Memorial ID 165661389; Created by JOHN SVADBIK; Added 22 Jun 2016; No grave photo",
+        "FindAGrave_Rafael": "Rafael Friedenthal; BIRTH 1836; DEATH 1913; PLOT Section: 11/721; Memorial ID 165661388",
+        "Oroklet_snippet": "11/978 | Friedenthal Rafaelné Goitein Verona | 1845-1920",
+        "CDEC_Raphael": "Raphael Friedenthal è produttore di vini in Ungheria. Sposa Verona Goitein ed è padre di 13 figli tra cui Ermanno Friedenthal. Fonte: Archivio CDEC, Fondo fotografico Richetti Elia Enrico (n. 597). Data di nascita 1835; data di morte 1924 (dates conflict with civil death record 1913).",
+        "CDEC_Ermanno": "Ermanno Friedenthal nasce a Bátaszék il 10 marzo 1881 ... Nel 1908 sposa Amelia Anna Laura Benedetta Campagnano ... Rabbino Capo di Cuneo e poi, dal 1910 al 1914, di Gorizia ... Dal 1916 è Rabbino capo di Kecskemét e nella città ungherese nasce l'ultimogenita Adele. Dal 1945 fino alla sua morte, avvenuta il 26 settembre 1970, è Rabbino Capo della Comunità ebraica di Milano.",
+        "CDEC_Bano": "Bano, Gabor; forme alternative del nome Friedenthal, Gabor; coniuge di Gruner, Alice; figlio/figlia di Rafael Friedenthal - Verona Goitein; nato 22 agosto 1888; morto 10 febbraio 1964; luogo di morte Zurigo",
+        "CDEC_Verona_photo": "Ritratto di Verona Goitein in Friedenthal; numero inventario 597-002; cronologia 1910-1920; Anonimo"
+      },
+      "conflicts_preserved": [
+        "Verona birth: OFB 5 Feb 1846; Kecskemét burial index 1845; German Wikipedia's Goitein family dates differ from OFB (Zvi Hirsch/Hermann 1805-1860 vs abt. 1800-1859; Szoli Teller 1815-1895 vs abt. 1810-1891).",
+        "OFB says no children from Verona x Adolf Rubin, but Adolfine Rubin (d. 1927) is proved by her death entry to be daughter of 'néhai Rubin Adolf' and 'néhai Goitein Veronika'.",
+        "OFB gives Rafael's mother Helena Meisel; 1913 death entry gives Róza Mandel; father Saul now agrees.",
+        "CDEC dates for Raphael (1835-1924) conflict with proved death 15 Nov 1913.",
+        "OFB lists a sibling 'Fany GOITEIN' with the same birth date (05 Feb 1846) as Verona; twin or duplicate needs checking.",
+        "Ignác Friedenthal (b. 25 Jul 1875 Bátaszék, son of Rafael & Natália Braun, m. Matilda Berger 1902) died 1912 (Find a Grave 165661383, plot 11/681; ÖRÖKLÉT snippet 'Friedenthal Ignácz 1875-1912'); widow Matilda Berger d. 1921 (ÖRÖKLÉT 'Friedenthal Izidorné Berger Matild 1881-1921', plot 11/998)."
+      ],
+      "viewed": "OFB pages; Find a Grave search and memorial pages; CDEC person pages; ÖRÖKLÉT only as search-engine snippet (oroklet.hu returned 404 at visit)",
+      "evidence_files": [
+        "research/justus/evidence_browse/ofb_I28585.png",
+        "research/justus/evidence_browse/ofb_I28584.png",
+        "research/justus/evidence_browse/findagrave_165661388.png",
+        "research/justus/evidence_browse/findagrave_165661389.png",
+        "research/justus/evidence_browse/cdec_raphael_friedenthal.png",
+        "research/justus/evidence_browse/cdec_friedenthal_ermanno.png",
+        "research/justus/evidence_browse/cdec_bano_gabor.png",
+        "research/justus/evidence_browse/1913_death_Rafael_parents_Saul_Friedenthal_Roza_Mandel_zoom.jpg"
+      ],
+      "confidence": "high that Verona Goitein = Rafael Friedenthal's wife and is buried Kecskemét plot 11/978 (1845/1846-1920); probable-high that her parents were Hermann Goitein & Sarolta Teller; no direct birth/death register image seen"
+    },
+    {
+      "number": 4,
+      "title": "Holocaust-era local records: YV Hebrew/Hungarian Pages of Testimony, Harc, HDKE, DEGOB, Arolsen",
+      "status": "partly proved (original YV scans and Harc book page viewed); partly blocked/open (Harc 1944 lists, Arolsen site)",
+      "sources": [
+        "https://collections.yadvashem.org/en/names/1235279",
+        "https://collections.yadvashem.org/en/names/1724006",
+        "https://collections.yadvashem.org/en/names/16855450",
+        "https://collections.yadvashem.org/en/names/10264669",
+        "https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/16031914_325_4452/117.jpg",
+        "https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/16031914_325_4452/118.jpg",
+        "https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/16031914_325_4452/116.jpg",
+        "https://library.hungaricana.hu/hu/view/TOLM_Lf_07/?pg=259",
+        "https://www.nevek.hdke.hu/",
+        "https://www.degob.hu/?extsearch",
+        "https://hungarianrecords.com/name-index/jusztusz/",
+        "https://hungarianrecords.com/name-index/justus/",
+        "https://hungarianrecords.com/name-index/friedenthal/",
+        "https://hungarianrecords.com/name-index/goitein/"
+      ],
+      "quoted_values": {
+        "YV_PoT_Lajos_scan117": "Form 2115676; JUSTUS LAJOS; HOGYESZ HUNGARIA; 1889 SZEPTEMBER 12; father MOR JUSTUS; mother REGINA JUSTUS; spouse FRIDERICA FRIEDENTHAL; HUNGARIA HARC TOLNA MEGYE; DEPORTALAS 1944 JUN. AVSZWITZ.; submitter JANOS JUSTUS; address SAO-PAULO, BRAZIL AV. G. SAVILLE DODD 642; relationship ÉDESAPÁM; dated SAO-PAULO, BRAZIL 4 OKTOBER 1989",
+        "YV_PoT_Friderica_scan118": "Form 2115677; JUSTUS FRIDERICA; maiden FRIDERICA FRIDENTHAL; HUNGARIA MUCSI; 1889 MAJUS 1; father FRIDEDENTHAL; spouse LAJOS JUSTUS; HUNGARIA HARC TOLNA MEGYE; DEPORTALAS 1944 JUN. AVSZWITZ.; submitter JANOS JUSTUS SAO-PAULO BRAZIL AV. G. SAVILLE DODD 642; relationship ÉDESANYÁM; dated SAO-PAULO BRAZIL 4 OKTOBER 1989",
+        "YV_PoT_Viktor_scan116": "Form 2115675; VIKTOR JUSTUS; HUNGARIA BUDAPEST 1928 FEBRUAR 27; mother ELISABET JUSTUS; father SANDOR JUSTUS; BUDAPEST CSAVADI U 5; MAUTHAZEN DEPORTALAS 1944 OKT. 15 ÉN; submitter ELISABET JUSTUS; SAO PAULO BRAZIL AV. GEORGE SAVILLE DODD 642; FIAM; SAO PAULO BRAZIL 4 OCT 1989",
+        "YV_Janos_alive_16855450": "Record 1 Item 15931682; Record 2 Item 16362479; Janos Justus / Iustus; father Lajos/Laiosh; mother Friderica/Frederika; maiden Fridenthal/Fridental; residence Harc, Tolna; Post War Location Brazil; status alive post war; Source Pages of Testimony; no submitter shown",
+        "YV_Ferenc_10264669": "Record 1 Item 5287725: b. 19/03/1915 Hőgyész; Mother's First Name Frida; Mother's Maiden Name Friedenthal; Unit 101/52 TMSZ; status missing. Record 2 Item 7491654: Jusztusz Ferencz; b. 1915 Hőgyész; mother Frida; profession builder; survived; DEGOB card file of survivors. Record 3 Item 14069703: Photograph of Jusztusz, Ferentz; Hall of Names; 15000/14069703; digital file p244656.",
+        "Harc_book_p259": "A II. Világháború hősi halottai és áldozatai 1939-1945. ... Horváth János, Jusztusz Lajos, Jusztusz Lajosné, Körösi János, ... Purger József",
+        "HDKE_Jusztusz": "5 results: Jusztusz Ármin (Kaposvár; deportált; 1944), Jusztusz Árminné (Kaposvár; deportált; 1944), Jusztusz Imre (Szob; munkaszolgálat), Jusztusz Lajos (Szekszárd; Deportálták: Nem), Jusztusz Lajosné (Szekszárd; Deportálták: Nem)",
+        "DEGOB": "Nincs találat for Jusztusz, Justus, Jusztus, Justusz, Hőgyész; control searches Auschwitz = 1895, Budapest = 1121",
+        "Arolsen_direct": "The service is unavailable. / navigation timeout on https://collections.arolsen-archives.org/en/search/?s=Justus",
+        "Arolsen_via_HungarianRecords": "Justus György 1929 Högyez/Hőgyész — Mauthausen entry/death lists (ITS 1.1.26.1/ 1279863, 1296908, 1297490, 1299793, 1299806, 1302223, 1319985, 1287067); no Lajos/Friderika/Verona/Rafael of Harc"
+      },
+      "viewed": "original scans 117, 118, 116 downloaded and read; YV item pages 1235279, 1724006, 16855450, 10264669; Hungaricana OCR page; HDKE pages; HungarianRecords index pages",
+      "blocked_or_open": [
+        "Harc 1944 Jewish resident name lists are on MNL Tolna County Archives microfilm rolls 132, 166-168, 171 (Braham endnote 31); not online. Kaposvár-Auschwitz transport list not located online.",
+        "Arolsen Archives search site unavailable.",
+        "Janos Iustus 'alive postwar' PoT scan and submitter not found; only index record."
+      ],
+      "evidence_files": [
+        "research/justus/evidence_browse/yad_PoT_arch_16031914_325_4452_117.jpg",
+        "research/justus/evidence_browse/yad_PoT_arch_16031914_325_4452_118.jpg",
+        "research/justus/evidence_browse/yad_PoT_arch_16031914_325_4452_116.jpg",
+        "research/justus/evidence_browse/yad_1235279.png",
+        "research/justus/evidence_browse/yad_16855450.png",
+        "research/justus/evidence_browse/yad_10264669.png",
+        "research/justus/evidence_browse/hungaricana_TOLM_Lf_07_pg259.png",
+        "research/justus/evidence_browse/hr_jusztusz_page.png",
+        "research/justus/evidence_browse/arolsen_search_justus.png"
+      ],
+      "confidence": "high for contents of the original YV scans and Harc book list; Arolsen/Harc 1944 lists remain open"
+    },
+    {
+      "number": 5,
+      "title": "Hőgyész-area Jusztusz households and Károly Friedenthal",
+      "status": "compiled links for Miksa/Hermann branches; Sándor and Teréz née Kohn unlinked; Károly Friedenthal not linked to Rafael",
+      "sources": [
+        "https://www.online-ofb.de/famreport.php?ofb=hoegyesz&lang=en&ID=I39471",
+        "https://www.online-ofb.de/famreport.php?ofb=hoegyesz&lang=en&ID=I29711",
+        "https://www.nevek.hdke.hu/person/78016",
+        "https://www.nevek.hdke.hu/person/73656",
+        "https://www.nevek.hdke.hu/person/40843",
+        "https://database.budapestjewishcemetery.com/",
+        "https://hungarianrecords.com/name-index/jusztusz/"
+      ],
+      "quoted_values": {
+        "OFB_Miksa": "Miksa JUSTUS; ✶ 24 Apr 1894 in Hőgyész; Birth: Hőgyész 122; Occupation Textilhändler; Father Moritz JUSTUS; Mother Nina GUTHMANN; Spouse Elisabeth WEIß (✶ 1893, † 08 Jul 1944 Auschwitz); children Jenő 1921, Zsuzsanna 1922, Terézia 1924, Görgy 03 Nov 1929-31 Mar 1945 Mauthausen; second spouse Margit LINKSZ (✶ 01 Mar 1895 Karád), ⚭ 11 Aug 1946 Hőgyész",
+        "OFB_Hermann": "Hermann JUSTUS; ✶ 20 May 1860 Hőgyész; † 27 May 1921 Hőgyész; Schneidermeister; Father Jakob JUSTITZ; Mother Rosi BIEN; spouse 1 Berta ZEILER (✶ abt. 1874, † 02 Aug 1910): children Margaretha 1899, Rosalia 1901, Elisabeth 1907; spouse 2 Rosa BREUER (✶ 08 Mar 1877, † 08 Jul 1944 Auschwitz), ⚭ 19 Mar 1911 Hőgyész: son Béla",
+        "Kozma_burial_index": "Jusztusz Miksa 82 1894 1976 B / 8 / 24; Jusztusz Miksáné Linksz Margit 70 1895 1965 23 / 28 / 16",
+        "HDKE_Agnes": "Friedenthal Ágnes; b. 1934. Május 20.; Hőgyész; anyja Gerőfi Margit; apja Friedenthal Károly; utolsó lakhely Hőgyész vagy Gyönk; halál Auschwitz 1944. Július 7.",
+        "HDKE_Karolyne": "Friedenthal Károlyné; leánykori név Gerőfi Margit; b. 1900. Június 23. Szekszárd; anyja Weisz Janka; apja Gerőfi Lipót; utolsó lakhely Hőgyész vagy Gyönk; halál Auschwitz 1944. Július 7.",
+        "HDKE_Jozsef": "Friedenthal József; b. 1891. Március 12. Kereki; anyja Blau Gizella; apja Friedenthal Ignác; utolsó lakhely Budapest, 7. kerület Nefelejts utca 55; halál 1944. Július 1. Budapest",
+        "1946_Sandor": "Jusztusz Sándor; Mother: Guttmann Linka; Budapest; 1897; birthplace Hőgyész; address in 1945: VII., Garay u. 21. Jusztusz Sándorné; Mother: Bechtl Fanni; 1908; born Broin Erzsébet; birthplace Kaposvár; same address."
+      },
+      "conflicts_preserved": [
+        "György b. 1929 Hőgyész: OFB lists as son of Miksa & Elisabeth Weiß; YV 13427061 lists him as son of Béla and Beila. Same birth/death dates and place; unresolved.",
+        "Béla b. 1899 Hőgyész: OFB lists as son of Hermann & Rosa Breuer; YV DEGOB card 7491639 gives mother Berta (probably Berta Zeiler). Unresolved.",
+        "Rachel Jusztusz (YV 13427062) widow of Hermann b. 1877 d. Auschwitz 8 Jul 1944 is probably Rosa Breuer (b. 8 Mar 1877, d. 8 Jul 1944); 'Rachel' possibly Hebrew name.",
+        "Károly Friedenthal: YV b. 1901 Kereki, mother Gizella, survived; his likely brother József b. 1891 Kereki has parents Ignác Friedenthal & Gizella Blau (HDKE 40843). This Ignác is probably a different man from Rafael's son Ignác (b. 1875, m. 1902 Matilda Berger, d. 1912). No link to Rafael proved; not conclusively excluded."
+      ],
+      "viewed": "OFB pages; HDKE person pages; Kozma cemetery database search results; 1946 survivor transcription",
+      "evidence_files": [
+        "research/justus/evidence_browse/ofb_I39471.png",
+        "research/justus/evidence_browse/ofb_I29711.png",
+        "research/justus/evidence_browse/budapestjewishcemetery_search_justus.png",
+        "research/justus/evidence_browse/hr_jusztusz_page.png"
+      ],
+      "confidence": "medium (OFB compiled) for Miksa/Hermann links; high that Sándor (b.1897) is not shown as Móricz's son; Károly Friedenthal link not established"
+    },
+    {
+      "number": 6,
+      "title": "Ferenc's 1940 Budapest marriage entry 1644: 1950s note and witness signature",
+      "status": "new reading of original image",
+      "sources": [
+        "local original scan research/justus/evidence_hungary/fs_sources/L1LP-74H_src0.jpg (FamilySearch image attached to profile L1LP-74H i/0; entries 1643-1645)",
+        "https://www.familysearch.org/ark:/61903/1:1:6YBD-6YVM"
+      ],
+      "quoted_values": {
+        "witness_column": "Jusztusz Lajos, Budapest IV. Rákóczi út 40.",
+        "witness_signature": "Jusztus János p.k. (clearly 'János'; not Lajos)",
+        "second_witness_signature": "Billitzer Dezső p.k.",
+        "marginal_note_column": "Utólagos bejegyzések. Kiigazítások.",
+        "marginal_note_literal": "L. foly. [or L. fej.; first word uncertain] 1950. márc. 7-én megkezdett a bpesti I. ker. bír. előtt 96/1950 sz. 1957. máj. 8-án Török Sándor bírói h. által.",
+        "marginal_note_interpretation": "Budapest I district court case no. 96/1950; proceedings begun 7 March 1950; decision dated 8 May 1957 associated with the name Török Sándor (bírói h.[atározat] által = by judicial decision). In Hungarian marriage registers this column records divorce/dissolution by court judgment, so the note most probably records the divorce of Ferenc Jusztusz and Etelka Billitzer."
+      },
+      "viewed": "original register image (local file, 4990x3369) re-cropped at 4-6x zoom",
+      "evidence_files": [
+        "research/justus/evidence_browse/1940_marriage_e1644_1950note_zoom.jpg",
+        "research/justus/evidence_browse/1940_marriage_e1644_1950note_region.jpg",
+        "research/justus/evidence_browse/1940_marriage_e1644_entry1644_signatures.jpg",
+        "research/justus/evidence_browse/1940_e1644_witness1_JusztusJanos_zoom.jpg",
+        "research/justus/evidence_browse/1940_e1644_note_line1_zoom4x.jpg",
+        "research/justus/evidence_browse/1940_e1644_note_line2_zoom4x.jpg",
+        "research/justus/evidence_browse/1940_e1644_note_line2b_zoom4x.jpg",
+        "research/justus/evidence_browse/1940_e1644_note_line3_zoom4x.jpg",
+        "research/justus/evidence_browse/1940_e1644_note_lines34_zoom4x.jpg",
+        "research/justus/evidence_browse/1940_e1644_note_firstword_zoom6x.jpg",
+        "research/justus/evidence_browse/1940_e1644_note_lastline_zoom6x.jpg"
+      ],
+      "confidence": "high for witness signature text; medium-high that note is a divorce/court annotation; medium for exact abbreviated wording"
+    },
+    {
+      "number": 7,
+      "title": "America: 1948 arrival manifest, naturalization, SS-5, Washington death record, obituary, business addresses",
+      "status": "death certificate found and read (image); naturalization index found (index only); manifest and SS-5 still blocked/open",
+      "sources": [
+        "https://digitalarchives.wa.gov/Record/View/34EAC0F314DB39D05320FF36E20A3A07",
+        "https://digitalarchives.wa.gov/DigitalObject/Download/aa75be3a-576e-4f92-a577-40f91ddd2113",
+        "https://digitalarchives.wa.gov/Record/View/0F81428FBF39467FF6F0E36B5ABD6C86",
+        "https://www.familysearch.org/ark:/61903/1:1:6ZRF-S1XC?lang=en",
+        "https://www.familysearch.org/ark:/61903/1:1:24PR-FMC?lang=en",
+        "https://www.familysearch.org/ark:/61903/1:1:24PR-FMH?lang=en",
+        "https://www.familysearch.org/ark:/61903/1:1:QVP8-8XGV?lang=en",
+        "https://www.familysearch.org/ark:/61903/1:1:7DH6-6KPZ?lang=en",
+        "https://www.familysearch.org/ark:/61903/1:1:7DH6-62MM?lang=en",
+        "https://www.ellisisland.org/arrival-search",
+        "https://www.germanroots.com/ny1944.html"
+      ],
+      "quoted_values": {
+        "WA_death_certificate": "Reference Number DE_1995025934; Local file no. 8057; State file no. 5 25934; GEORGE R. JUSTUS; death 8/30/95; age 82; birth 8/14/13; birthplace HOGYESZ, HUNGARY; place of death 36601 Pacific Hwy South, Federal Way, King, WA; married; surviving spouse MADELEINE J. SCHONBERGER; SSN 532-30-4770; usual occupation C.E.O.; kind of business CEDAR HOME MFG.; residence 36601 Pacific Hwy So., Federal Way, King, WA 98003; 47 years in county; father's name LOUIZ JUSZTUSZ; mother's maiden name FREDERIKA FRIEDENTHAL; informant MADELEINE J. JUSTUS, 36601 Pacific Hwy South, Federal Way, WA 98003; disposition CREMATION 9/1/95; crematory BONNEY-WATSON CREMATORY, SEATTLE, WA; facility BONNEY-WATSON FEDERAL WAY, 1535 SW Dash Pt Rd; cause chronic renal failure due to cardiomyopathy due to coronary artery disease, hypertension; ME case NJA#2841-95; received Aug 31 1995",
+        "WA_death_index_Madeleine": "Reference DOH_Death_2015_2017_77492; Firstname MADELEINE; Middlename J; Lastname JUSTUS; Deathlocation King County; Deathdate 5/3/2016; Sex F; Residence County King County; Age-Primary 99",
+        "FS_naturalization_index": "George Robert Justus; Migration; Washington, Naturalization Records, 1850-1994; Naturalization 15 Feb 1954, Seattle, King, Washington, United States; Birth 14 Aug 1913; Certificate Number 7165452; Image Unavailable",
+        "manifest_access": "All five FamilySearch manifest/Soundex arks redirect to https://ident.familysearch.org/en/identity/login/?state=... ('Sign-in to your account'). Ellis Island new search: 'We're having trouble fetching the results right now. Please try again in a moment.'",
+        "M1417_J232": "M1417 roll 42: J-212 Freidel--J-525 Aruid (germanroots list; Soundex J232 falls in roll 42)",
+        "business_addresses": "1950 home/business 2827 30th Ave W Seattle (prior census); 1951 school at Seattle's Grosvenor House; 1954 prefab home factory on tide flats of Tacoma; 2116 Taylor Way, Tacoma (Northwest ORCA); Justus Co., Inc. General Office Lakewood Tacoma Industrial Park, Tacoma, WA 98499 (postcard); 1969 Justus Log Homes Inc. 4300 S 104th Pl Seattle; 1978 CA registration 12604 N/E 39th St, Bellevue WA; 1995 residence 36601 Pacific Hwy S, Federal Way."
+      },
+      "viewed": "WA death certificate PDF/PNG (original certificate image); WA Digital Archives record pages and index; FamilySearch naturalization index page; Ancestry home (SIGN IN/SIGN UP); Ellis Island search page",
+      "blocked_or_open": [
+        "1948 New York manifest: FamilySearch passenger-list/Soundex arks redirect to sign-in; Ellis Island Foundation search errors; no ship, exact date, ages or contact. NARA T715 and M1417 roll 42 still needed.",
+        "'Georges Justus' 1948 identity ambiguous because of Arolsen 'Justus Georges b. 1895 Pécs' emigration record (3.1.3.1/ 80199294).",
+        "Washington naturalization: image 6ZRF-S1XC login-restricted; WSDA county naturalization search no results; Ancestry not logged in.",
+        "Madeleine's naturalization petition not found.",
+        "Original SS-5 not viewed; derivative transcript only (form 67270600190, Oct 1949, SSN 532-30-4770)."
+      ],
+      "evidence_files": [
+        "research/justus/evidence_browse/WA_death_certificate_George_R_Justus_1995_DE_1995025934.pdf",
+        "research/justus/evidence_browse/WA_death_certificate_George_R_Justus_1995_p1.png",
+        "research/justus/evidence_browse/wa_death_record_george_r_justus_detail.png",
+        "research/justus/evidence_browse/wa_death_index_madeleine_justus_detail.png",
+        "research/justus/evidence_browse/fs_wa_nat_george_index_page.png",
+        "research/justus/evidence_browse/wa_digitalarchives_death_george_justus.png",
+        "research/justus/evidence_browse/ellisisland_search_magdalena_justus.png"
+      ],
+      "confidence": "high for death certificate fields and cremation; high for naturalization index values (index, not image); manifest open"
+    },
+    {
+      "number": 8,
+      "title": "Janos Justus in São Paulo; proof of Roberto Justus link; Janos/Lidia death and Butantã burial",
+      "status": "probable-strong link; burial confirmed by press notices; FamilySearch images still unavailable",
+      "sources": [
+        "https://hungarianrecords.com/name-index/jusztusz/",
+        "https://www.familysearch.org/ark:/61903/1:1:6X8S-MTFX?lang=en",
+        "https://www.familysearch.org/ark:/61903/1:1:WHTS-HSPZ?lang=en",
+        "https://www1.folha.uol.com.br/fsp/cotidian/ff0210200524.htm",
+        "https://www1.folha.uol.com.br/fsp/cotidiano/113630-mortes.shtml",
+        "https://www1.folha.uol.com.br/fsp/cotidiano/132425-mortes.shtml",
+        "https://mandadb.hu/tetel/682024/Budapesti_tulelok_nevjegyzeke_1946"
+      ],
+      "quoted_values": {
+        "1946_survivor_János": "Jusztusz János; Mother: Friedenthal Frida; Budapest; 1920; survivor list of 1946 (year of birth); birthplace: Pécs; address in 1945: VII., Szövetség u. 45",
+        "1946_survivor_Jánosné": "Jusztusz Jánosné; Mother: Schwartz Helén; Budapest; 1920; born Weisz Lívia; birthplace: Eger; address in 1945: VII., Szövetség utca 45",
+        "1946_survivor_József": "Jusztusz József; Mother: Friedenthal Frida; Budapest; 1918; birthplace: Pécs; address in 1945: VII., Nagyatádi Szabó utca 32",
+        "FS_6X8S-MTFX": "Jams Justos [sic] Mentioned in the Record of Eldy Alberto Cury (Jams Justos's Son-in-law); Marriage 6 Dec 1966, Consolação, São Paulo; Certificate Number 13154; Julianne Justos Daughter; Licia Justos Wife; Image Unavailable",
+        "FS_WHTS-HSPZ": "Janos Justus Mentioned in the Record of Adalberto Fischer (Janos Justus's Son-in-law); Marriage 23 May 1972, Perdizes, São Paulo; Certificate Number 23559; Catarina Justus Daughter; Lidia Justus Wife; Image Unavailable",
+        "Folha_2005-10-02": "Lidia Justus - Hoje, às 11h30, no Cemitério Israelita do Butantã, q. 114, sep. 50, set. I.",
+        "Folha_2013-06-12": "JANOS JUSTUS - Aos 93, viúvo de Lidia Justus. Deixa filhos, netos e bisnetos. Cemitério Israelita do Butantã.",
+        "Folha_2013-10-05": "MATZEIVA - CEMITÉRIO ISRAELITA DO BUTANTÃ ... JANO JUSTUS - Amanhã, às 12h, q. 114, sep. 51, set. I.",
+        "Folha_2005-12-18": "Elizabeth Justus - Hoje, às 11h, no Cemitério Israelita do Butantã, q. 180, sep. 16, set. B.; Ludwig Justus - Hoje, às 11h, no Cemitério Israelita do Butantã, q. 180, sep. 17, set. B."
+      },
+      "viewed": "HungarianRecords 1946-survivor transcription (index); FamilySearch index pages (image unavailable); Folha de S.Paulo public pages (screenshots)",
+      "confidence": "high that the 1946 survivor János Jusztusz (b. 1920 Pécs, mother Friedenthal Frida) with wife Lívia née Weisz (b. 1920 Eger) is the Brazilian Janos & Lidia; high for Butantã burial plot q.114 sep.50/51; still no single record naming the Brazilian Janos's parents; link to Roberto Justus probable-strong, not absolute",
+      "blocked_or_open": [
+        "FamilySearch Brazil civil record images (6X8S-MTFX, WHTS-HSPZ) unavailable logged out; death record of Janos (2013) or Lidia (2005) naming parents not found.",
+        "Printed 'Counted Remnant' original entry not viewed; OR-ZSE library/USHMM copy or HungarianRecords page preview would confirm."
+      ],
+      "evidence_files": [
+        "research/justus/evidence_browse/hr_jusztusz_page.png",
+        "research/justus/evidence_browse/fs_brazil_janos_marriage_index_page.png",
+        "research/justus/evidence_browse/fs_brazil_janos_catarina_marriage_index_page.png",
+        "research/justus/evidence_browse/folha_2005-10-02_mortes_LIDIA_JUSTUS.png",
+        "research/justus/evidence_browse/folha_2005-12-18_mortes_Elizabeth_Ludwig_Justus.png",
+        "research/justus/evidence_browse/folha_2013-06-12_mortes_JANOS_JUSTUS.png",
+        "research/justus/evidence_browse/folha_2013-10-05_mortes_JANO_JUSTUS_matzeiva.png"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Ferenc's death 21 Nov 2003 Budapest and József's death 28 Jul 1976 Haifa",
+      "status": "József proved (Hevra Kadisha index + press notice); Ferenc unverified/tree-only",
+      "sources": [
+        "https://gravez.me/en/search?firstName=%D7%99%D7%95%D7%A1%D7%A3&lastName=%D7%99%D7%95%D7%A1%D7%98%D7%95%D7%A1",
+        "https://gravez.me/en/deceased/779BA885-F666-4E3C-8D8C-7E529524544F",
+        "https://adt.arcanum.com/en/view/UjKelet_1976_07/?pg=192",
+        "https://adt.arcanum.com/en/view/UjKelet_1977_07/?pg=96",
+        "https://database.budapestjewishcemetery.com/",
+        "https://www.findagrave.com/memorial/search?firstname=Ferenc&lastname=Justus&deathyear=2003",
+        "https://sirhely.vkszrt.hu/kereso"
+      ],
+      "quoted_values": {
+        "Gravez_Jozsef": "יוסף יוסטוס; Son of לייב; Date of death: א׳ אב ה׳ תשל״ו | 28 Jul 1976; Haifa - Sde Yehoshua (K.Samir); Block ללא גוש, Plot ו, Row 30, Spot 62; Hevra Kadisha Haifa",
+        "UjKelet_1976-07-29_snippet": "Mély fájdalommal tudatjuk, hogy szeretett drágánk ... Jusztusz József Jóska ... ERZSI FIA AVI GYURI FERI JANCSI ... Haifa Kármel Jecov ... Budapest Haifa Amerika Budapest Brazília",
+        "UjKelet_1977-07-13_snippet": "People include JUSTUS JÓZSEF JOSZKE; locations Kármel parti temetőben, kfár számiri temetőben Haifán",
+        "Ferenc_negative": "Kozma Street Jewish cemetery database: Justus 26 results, Jusztusz 15, Jusztus 19; no Ferenc, no 2003 burial. Find a Grave Ferenc Justus died 2003: No matches found."
+      },
+      "viewed": "Gravez search and detail page (index); Arcanum only search-engine snippets (document access requires subscription); Kozma database; Find a Grave",
+      "blocked_or_open": [
+        "Ferenc Jusztus death 21 Nov 2003 Budapest not confirmed by any record; burial/cremation place unknown; BTI/Újköztemető central lookup requires magyarorszag.hu form/phone.",
+        "Uj Kelet page image not viewed (subscription); notice text known only from search-index terms."
+      ],
+      "confidence": "high for József d. 28 Jul 1976 Haifa, son of Leib/Lajos, buried Sde Yehoshua Kfar Samir (index); medium for Uj Kelet notice details (snippet); Ferenc open/tree-only",
+      "evidence_files": [
+        "research/justus/evidence_browse/gravez_yosef_yustus_detail.png",
+        "research/justus/evidence_browse/gravez_search_yosef_yustus_result.png",
+        "research/justus/evidence_browse/arcanum_ujkelet_1977_07_pg96.png"
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Other 1947-49 Justus arrivals and DP/emigration records",
+      "status": "open/unlinked; manifest access blocked",
+      "sources": [
+        "https://hungarianrecords.com/name-index/justus/",
+        "https://hungarianrecords.com/name-index/jusztusz/",
+        "https://hungarianrecords.com/name-index/friedenthal/",
+        "https://hungarianrecords.com/name-index/goitein/",
+        "https://collections.arolsen-archives.org/en/search/?s=Justus"
+      ],
+      "quoted_values": {
+        "Arolsen_candidates": "JUSTUS Istvan 1898 survivor list 3.1.1.3/ 78775854; Justus Stefan 1898 Buchenwald survivor lists 1.1.5.1/ 5356108 and 5358990; JUSTUS JOSEF 1923 Budapest post-war relief/emigration file 3.2.2.1/ 81408865; JUSTUS Anna 1908 Arad emigration 3.1.3.1/ 80199293; JUSTUS Georges 1895 Pécs emigration 3.1.3.1/ 80199294; JUSTUS Janos 1892 Pécs emigration 3.1.3.1/ 80199295; JUSTUS Lidia 1892 Eger emigration 3.1.3.1/ 80199296; Jusztusz Rudolf 1900 Pécs Arbeitskopien 1.1.8.1/ 10795860",
+        "Arolsen_Jusztusz_others": "Jusztusz born Paunz Catherine 1911; Jusztusz born Leive Philippine 1900; Jusztusz Théodore Barthelemy 1906 — Paris wartime registers (not our family)"
+      },
+      "viewed": "HungarianRecords name-index pages (Arolsen index, transcription); Arolsen search site unavailable",
+      "blocked_or_open": [
+        "No manifests viewed; none of the 1947-49 arrivals is linked to Lajos's family.",
+        "Arolsen site 'The service is unavailable.'",
+        "Georges Justus b. 1895 Pécs Arolsen emigration record is a caution for the 1948 NY 'Georges' index row."
+      ],
+      "confidence": "low for any connection; candidates only"
+    }
+  ],
+  "new_facts": [
+    {
+      "fact": "George R. Justus death certificate (WA, 30 Aug 1995) names father Louiz Jusztusz and mother Frederika Friedenthal; informant Madeleine J. Justus; disposition cremation 1 Sep 1995 at Bonney-Watson Crematory, Seattle; usual occupation C.E.O. Cedar Home Mfg.; 47 years in King County.",
+      "people": ["George Robert Justus", "Lajos Jusztusz", "Friderika Friedenthal", "Madeleine J. Justus"],
+      "source": "WA Digital Archives DE_1995025934",
+      "evidence_class": "image",
+      "confidence": "high"
+    },
+    {
+      "fact": "George Robert Justus naturalization 15 Feb 1954, Seattle, King, Washington; birth 14 Aug 1913; certificate number 7165452.",
+      "people": ["George Robert Justus"],
+      "source": "FamilySearch ark 6ZRF-S1XC index page",
+      "evidence_class": "index",
+      "confidence": "high (index values); image not viewed"
+    },
+    {
+      "fact": "Madeleine J. Justus died 3 May 2016, King County, Washington, age 99.",
+      "people": ["Madeleine J. Justus"],
+      "source": "WA Digital Archives DOH_Death_2015_2017_77492",
+      "evidence_class": "index",
+      "confidence": "high"
+    },
+    {
+      "fact": "József Jusztusz (Yosef son of Leib) died 28 Jul 1976 (1 Av 5776) and is buried Haifa Sde Yehoshua (Kfar Samir), Block ללא גוש, Plot ו, Row 30, Spot 62.",
+      "people": ["József Jusztusz"],
+      "source": "Gravez / Hevra Kadisha Haifa 779BA885-F666-4E3C-8D8C-7E529524544F",
+      "evidence_class": "index",
+      "confidence": "high"
+    },
+    {
+      "fact": "Uj Kelet 29 July 1976 death notice for Jusztusz József Jóska names mourners in Budapest, Haifa, America and Brazil and burial place 'Haifa Kármel Jecov'.",
+      "people": ["József Jusztusz", "Erzsébet Jusztusz", "Ferenc Jusztusz", "George Justus", "János Justus"],
+      "source": "Arcanum UjKelet_1976_07 pg=192 (search snippet)",
+      "evidence_class": "snippet",
+      "confidence": "medium"
+    },
+    {
+      "fact": "1946 Budapest survivor register (transcription): Jusztusz János, mother Friedenthal Frida, b. 1920 Pécs, address VII. Szövetség u. 45; Jusztusz Jánosné née Weisz Lívia, mother Schwartz Helén, b. 1920 Eger, same address; Jusztusz József, mother Friedenthal Frida, b. 1918 Pécs, address VII. Nagyatádi Szabó u. 32, with wife Józsefné née Fisch Erzsébet.",
+      "people": ["János Jusztusz", "Lídia Weisz", "József Jusztusz", "Erzsébet Fisch"],
+      "source": "hungarianrecords.com/name-index/jusztusz/ transcribing Counted Remnant (1946)",
+      "evidence_class": "index",
+      "confidence": "high as transcription; original printed entry not viewed"
+    },
+    {
+      "fact": "FamilySearch São Paulo civil marriage index: Julianne Justus (daughter of Janos/Jams Justos and Licia/Lidia Justos) married Eldy Alberto Cury on 6 Dec 1966, Consolação, São Paulo (cert. 13154); Catarina Justus (daughter of Janos Justus and Lidia Justus) married Adalberto Fischer on 23 May 1972, Perdizes, São Paulo (cert. 23559).",
+      "people": ["Janos Justus", "Lidia Justus", "Julianne Justus", "Catarina Justus"],
+      "source": "FamilySearch arks 6X8S-MTFX and WHTS-HSPZ index pages",
+      "evidence_class": "index",
+      "confidence": "high (index values); images unavailable"
+    },
+    {
+      "fact": "Lidia Justus buried Cemitério Israelita do Butantã q. 114 sep. 50 set. I (notice 2 Oct 2005); Jano/Janos Justus buried q. 114 sep. 51 set. I (matzeiva notice 5 Oct 2013); Folha 12 Jun 2013: 'JANOS JUSTUS - Aos 93, viúvo de Lidia Justus. Deixa filhos, netos e bisnetos. Cemitério Israelita do Butantã.'",
+      "people": ["Janos Justus", "Lidia Justus"],
+      "source": "Folha de S.Paulo public notices",
+      "evidence_class": "index (newspaper notice pages viewed)",
+      "confidence": "high"
+    },
+    {
+      "fact": "Original 1989 Pages of Testimony by Janos Justus (São Paulo, Av. G. Saville Dodd 642, 4 Oct 1989) for father Lajos and mother Friderica say 'DEPORTALAS 1944 JUN. AVSZWITZ.' and give parents' names Mor & Regina (Lajos page) and birth 12 Sep 1889 / 1 May 1889.",
+      "people": ["Lajos Justus", "Friderica Friedenthal", "Janos Justus"],
+      "source": "Yad Vashem scans 117 & 118",
+      "evidence_class": "image",
+      "confidence": "high"
+    },
+    {
+      "fact": "Viktor Justus PoT (form 2115675) by mother Elisabet Justus, same São Paulo address (Av. George Saville Dodd 642), 4 Oct 1989; Viktor b. 27 Feb 1928 Budapest, father Sándor Justus, deported to Mauthausen 15 Oct 1944.",
+      "people": ["Viktor Justus", "Elisabet Justus", "Sándor Justus"],
+      "source": "Yad Vashem scan 116",
+      "evidence_class": "image",
+      "confidence": "high"
+    },
+    {
+      "fact": "Harc község krónikája (1999) p. 259 lists Jusztusz Lajos and Jusztusz Lajosné among Harc's WWII heroic dead and victims 1939-1945.",
+      "people": ["Lajos Jusztusz", "Friderika Jusztusz"],
+      "source": "Hungaricana TOLM_Lf_07 pg=259",
+      "evidence_class": "index (book OCR and page view)",
+      "confidence": "high as contents of the list"
+    },
+    {
+      "fact": "OFB Hőgyész: Moritz Justus (13 Jan 1858-24 Mar 1929) son of Jakob Justitz & Rosi Bien; Nina Guthmann (29 Mar 1856-16 Jul 1935) daughter of Abraham Guthmann & Pepi Weiß; married 12 Dec 1882 Hőgyész; 11 children.",
+      "people": ["Moritz Justus", "Nina Guthmann", "Jakob Justitz", "Rosi Bien", "Abraham Guthmann", "Pepi Weiß"],
+      "source": "OFB Hőgyész I28149, I28150, I26778, I26780",
+      "evidence_class": "compiled",
+      "confidence": "medium-high"
+    },
+    {
+      "fact": "OFB Hőgyész: Verona Goitein b. 5 Feb 1846 Hőgyész, d. 1920 Kecskemét; parents Zwi Hirsch Hermann Goitein & Sarolta Teller; married Adolf Rubin 31 Mar 1868 and Rafael Friedenthal 23 May 1880; Rafael's parents Saul Friedenthal & Helena Meisel.",
+      "people": ["Verona Goitein", "Hermann Goitein", "Sarolta Teller", "Adolf Rubin", "Rafael Friedenthal", "Saul Friedenthal", "Helena Meisel"],
+      "source": "OFB Hőgyész I28584, I28585",
+      "evidence_class": "compiled",
+      "confidence": "medium-high for names, conflicts on dates/mother noted"
+    },
+    {
+      "fact": "Kecskemét Jewish cemetery index: Rafael Friedenthal (1836-1913) plot 11/721; Rafaelne Friedenthal [Goitein Verona] (1845-1920) plot 11/978; Ignacz Friedenthal (1875-1912) plot 11/681; Friedenthal Izidorné Berger Matild (1881-1921) plot 11/998.",
+      "people": ["Rafael Friedenthal", "Verona Goitein", "Ignác Friedenthal", "Matilda Berger"],
+      "source": "Find a Grave 165661388, 165661389, 165661383; ÖRÖKLÉT Kecskemét list (snippet)",
+      "evidence_class": "index",
+      "confidence": "high for burial data"
+    },
+    {
+      "fact": "CDEC/Richetti archive: Raphael Friedenthal married Verona Goitein and had 13 children including Ermanno Friedenthal (b. 10 Mar 1881 Bátaszék, d. 26 Sep 1970 Milan, Chief Rabbi of Kecskemét 1916- then Milan) and Gabor Bano Friedenthal (b. 22 Aug 1888, d. 10 Feb 1964 Zurich); portrait of Verona Goitein in Friedenthal (Inv. 597-002).",
+      "people": ["Rafael Friedenthal", "Verona Goitein", "Ermanno Friedenthal", "Gabor Bano Friedenthal"],
+      "source": "digital-library.cdec.it person records CDEC201-4457, CDEC201-829, CDEC201-4504; photo IT-CDEC-FT0001-0000057755",
+      "evidence_class": "compiled/index",
+      "confidence": "medium-high for relationships; CDEC dates unreliable"
+    },
+    {
+      "fact": "OFB Hőgyész: Miksa Justus (b. 24 Apr 1894 Hőgyész) is son of Moritz Justus & Nina Guthmann; wife Elisabeth Weiß; children Zsuzsanna, Terézia, György; second wife Margit Linksz m. 11 Aug 1946. Kozma Street burial index: Jusztusz Miksa 1894-1976 plot B/8/24; Jusztusz Miksáné Linksz Margit 1895-1965 plot 23/28/16.",
+      "people": ["Miksa Justus", "Elisabeth Weiß", "Zsuzsanna Justus", "Terézia Justus", "György Justus", "Margit Linksz"],
+      "source": "OFB I39471; Kozma database",
+      "evidence_class": "compiled + index",
+      "confidence": "medium-high for relationship; György's parentage conflict"
+    },
+    {
+      "fact": "OFB Hőgyész: Hermann Justus (b. 20 May 1860, d. 27 May 1921) son of Jakob Justitz & Rosi Bien is brother of Moritz; wives Berta Zeiler and Rosa Breuer; son Béla.",
+      "people": ["Hermann Justus", "Berta Zeiler", "Rosa Breuer", "Béla Justus"],
+      "source": "OFB I29711",
+      "evidence_class": "compiled",
+      "confidence": "medium; Béla's mother conflict"
+    },
+    {
+      "fact": "1946 Budapest survivor register: Jusztusz Sándor b. 1897 Hőgyész, mother Guttmann Linka, address VII. Garay u. 21; wife Sándorné née Broin Erzsébet b. 1908 Kaposvár, mother Bechtl Fanni.",
+      "people": ["Sándor Jusztusz", "Erzsébet Broin"],
+      "source": "hungarianrecords.com/name-index/jusztusz/",
+      "evidence_class": "index",
+      "confidence": "high as transcription"
+    },
+    {
+      "fact": "HDKE: Friedenthal Ágnes b. 20 May 1934 Hőgyész, parents Károly Friedenthal & Margit Gerőfi, died Auschwitz 7 Jul 1944; Friedenthal Károlyné née Gerőfi Margit b. 23 Jun 1900 Szekszárd, d. Auschwitz 7 Jul 1944; Friedenthal József b. 12 Mar 1891 Kereki, parents Friedenthal Ignác & Blau Gizella, d. 1 Jul 1944 Budapest.",
+      "people": ["Ágnes Friedenthal", "Károly Friedenthal", "Margit Gerőfi", "József Friedenthal", "Ignác Friedenthal", "Gizella Blau"],
+      "source": "nevek.hdke.hu person 78016, 73656, 40843, 34273",
+      "evidence_class": "index",
+      "confidence": "high"
+    },
+    {
+      "fact": "Ferenc Jusztus & Etelka Billitzer marriage entry 1644 marginal note: Budapest I district court case 96/1950, begun 7 Mar 1950, decision 8 May 1957 (Török Sándor, bírói h. által); most probably divorce annotation. First witness signature 'Jusztus János p.k.' though column names Jusztusz Lajos.",
+      "people": ["Ferenc Jusztus", "Etelka Billitzer", "János Jusztus", "Lajos Jusztusz"],
+      "source": "original entry image L1LP-74H_src0.jpg",
+      "evidence_class": "image",
+      "confidence": "high signature; medium-high divorce interpretation"
+    }
+  ],
+  "blocked_or_unavailable": [
+    {
+      "site": "MNL AdatbázisokOnline (aol.mnl.gov.hu)",
+      "url": "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29437",
+      "reason": "Cloudflare Turnstile interactive challenge and HTTP 403; page not loaded; not bypassed.",
+      "user_action": "In own browser complete the Cloudflare check, open the Hőgyész Jewish birth register 1886-1895 (X 5416, box A3535, vol. 370/4), read 1889 entries for Lajos Jusztus (p. 407) and Frida Friedenthal (Mucsi)."
+    },
+    {
+      "site": "FamilySearch",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:24PR-FMC?lang=en and sister arks; https://www.familysearch.org/ark:/61903/1:1:6ZRF-S1XC image",
+      "reason": "Not signed in; passenger-list/Soundex and image pages redirect to ident.familysearch.org sign-in. Index pages for the WA naturalization and Brazil marriages were readable logged out, images not.",
+      "user_action": "Sign in to FamilySearch, open arks 24PR-FMC, 24PR-FMH, QVP8-8XGV, 7DH6-6KPZ, 7DH6-62MM and the naturalization image 6ZRF-S1XC; view/attach the manifest and petition images. Alternatively NARA T715 and M1417 roll 42."
+    },
+    {
+      "site": "Arolsen Archives",
+      "url": "https://collections.arolsen-archives.org/en/search/?s=Justus",
+      "reason": "'The service is unavailable.' and later navigation timeout.",
+      "user_action": "Retry collections.arolsen-archives.org search later or use hungarianrecords.com indexed document IDs for Arolsen copies."
+    },
+    {
+      "site": "JewishGen",
+      "url": "https://www.jewishgen.org/search-results.php",
+      "reason": "'Log in to see results'; searchjson.php 401.",
+      "user_action": "Log in to JewishGen and search Hungarian Births for Jusztusz/Justus Lajos 1889 and Friedenthal Frida 1889."
+    },
+    {
+      "site": "Ancestry",
+      "url": "https://www.ancestry.com/",
+      "reason": "Shows LOG IN / SIGN UP; subscription/login required for record images and hints (petitions, passenger lists).",
+      "user_action": "If user has an Ancestry session/subscription, open hints on Find a Grave memorial 173752386 (Madeleine) and search New York passenger lists 1948 and Washington petitions."
+    },
+    {
+      "site": "Statue of Liberty-Ellis Island Foundation",
+      "url": "https://www.ellisisland.org/arrival-search",
+      "reason": "'We're having trouble fetching the results right now. Please try again in a moment.'",
+      "user_action": "Retry later or use FamilySearch/NARA manifest as above."
+    },
+    {
+      "site": "Arcanum (Uj Kelet)",
+      "url": "https://adt.arcanum.com/en/view/UjKelet_1976_07/?pg=192; https://adt.arcanum.com/en/view/UjKelet_1977_07/?pg=96",
+      "reason": "Document access requires subscription; only search-engine snippets obtained.",
+      "user_action": "With an Arcanum/library subscription view page 192 of 29 July 1976 and page 96 of 13 July 1977 to transcribe the full death/memorial notice."
+    },
+    {
+      "site": "ÖRÖKLÉT (oroklet.hu)",
+      "url": "https://oroklet.hu/cgi-bin/temeto_ez.cgi?elso=_&igy=&nyelv=&tkod=127",
+      "reason": "404 page not found at visit; data seen only in search-engine snippet (corroborated by Find a Grave).",
+      "user_action": "Retry or use Find a Grave memorials 165661388/165661389."
+    }
+  ],
+  "open_questions": [
+    "What do the original 1889 Hőgyész Jewish birth entries (Lajos p. 407; Friderika, Mucsi) state for dates, parents' ages/occupation/residence? (MNL X 5416 / A3535 / 370-4; film 4651)",
+    "Was Rafael Friedenthal's mother Róza Mandel (1913 death entry) or Helena Meisel (OFB)? Was Saul Friedenthal married twice?",
+    "What is the original 1920 Kecskemét death entry for Verona Goitein, and does the 1846 Hőgyész birth entry name her parents?",
+    "Can the printed 'Counted Remnant' (1946) original page be inspected to confirm the Janos/Lívia and József/Erzsébet entries from HungarianRecords?",
+    "What do the 1948 New York T715 manifest and M1417 Soundex card (J232, roll 42) say for Magdalena, Marta and Georges Justus — and is 'Georges' George Robert (b.1913) or the older Georges Justus (b.1895 Pécs)?",
+    "What are the full details on George Robert Justus's 15 Feb 1954 naturalization certificate/petition (cert. 7165452; image 6ZRF-S1XC) and Madeleine's naturalization petition?",
+    "What does the original SS-5 (form 67270600190, Oct 1949) state for address, employer and parents?",
+    "Do the 1944 Harc name list (MNL Tolna microfilm rolls 132, 166-168, 171) and Kaposvár-Auschwitz transport list name Lajos, Friderika and other Hőgyész Jusztusz relatives?",
+    "Who submitted the Janos Iustus 'alive postwar' Page of Testimony (items 15931682 / 16362479), and what scan/address does it carry?",
+    "Where was Ferenc Jusztus buried or cremated after 21 Nov 2003, and can his death be confirmed from Budapest civil records?",
+    "Does any Brazilian civil death record or immigration card for Janos Justus (2013) or Lidia Justus (2005) name his parents Lajos and Friderika?",
+    "Are Béla (b.1899) and György (b.1929) sons of Hermann & Berta / of Béla & Beila, or of Miksa & Elisabeth Weiß? (YV vs OFB conflict)",
+    "Is Sándor Jusztusz (b.1897, mother Guttmann Linka) related to Móricz/Nina through the Guthmann family, and is 'Ludwig Justus' (d. before Dec 2005, buried Butantã q.180) his son?",
+    "Can Károly Friedenthal (b.1901 Kereki, son of Ignác Friedenthal & Gizella Blau) be connected to Rafael Friedenthal's wider family, or is the shared surname coincidental/distant?"
+  ],
+  "evidence_files_directory": "research/justus/evidence_browse/"
+}

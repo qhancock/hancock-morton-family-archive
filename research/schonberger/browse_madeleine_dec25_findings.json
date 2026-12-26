@@ -1,0 +1,323 @@
+{
+  "title": "Madeleine (Magda) Schonberger / Krausz / Justus - remaining gaps follow-up (real Chrome browse)",
+  "date": "2026-12-25",
+  "scope": "Madeleine and her family's remaining gaps only; Fredi/Alfredo records, Eivor, Belem, APESP card and Oradea register index posts were not re-researched.",
+  "report_file": "research/schonberger/browse_madeleine_dec25.md",
+  "evidence_dir": "research/schonberger/evidence_browse2",
+  "headline": [
+    "Madeleine's Oradea birth entry 931 (2 Sep 1916) read: daughter of Schonberger Jeno (shop assistant, 25) and Berger Jani/Hani (26), Nagyvarad, Templomter 13.",
+    "Marginal annotations on that entry: married Ladislau Krausz 7 May 1935 in Oradea (act 254-1935); divorced by Tribunal Oradea Mare judgment 1445, Sec. II, 9 Jan 1946; married George Justus 28 Feb 1946 in Satu Mare (act 68-1946).",
+    "The competing death entry (Schonberger Magdolna, 26 Nov 1916) is a 73-year-old woman, Mrs. Mihaly Schonberger nee Klein Magdolna - not the infant.",
+    "Gabriella's birth entry 385: born 18 Apr 1918 to Schonberger Jeno and Berger Jani; death annotated 29 Apr 1945 (death act 1132/1946).",
+    "Marriage entry 141 (29 Mar 1914): Schonberger Jeno b. 18 May 1891, son of Schonberger Samu(el) and Bleier Johanna, marries Berger Hani b. 4 Apr 1890, daughter of Berger Salamon and Leitmann Regina. This matches YV 17492892 - the 'two Jenos' are one man.",
+    "Yizkor 'Ella' = Gabriella Ela (marriage notice to Tibor Stern, Jan 1941). 'Schonberger Imre' married Eva Adler in Oradea, April 1944 (probable brother, not proved).",
+    "1984 Yizkor book necrology pp. 450-451 lists only Schonberger Chaim/Lea and Rudolf/Esther/Anna/Kato; not Jeno/Janka/Imre/Ella.",
+    "NARA KC A-file index: A-6989540 not present; no family matches. 1948 manifest and naturalization remain blocked/open."
+  ],
+  "leads": {
+    "oradea_civil_registers": {
+      "status": "proved (birth, death-resolution, sister birth, parents' marriage read as images); underlying 1935/1946 acts not viewed",
+      "records": [
+        {
+          "id": "A1",
+          "type": "Birth register entry",
+          "person": "Magdolna Schonberger (Madeleine/Magda)",
+          "status": "proved",
+          "portal": "Descopera Arhivele Nationale",
+          "cota": "BH-F-00032-01509-00059",
+          "cota_url": "https://descopera.arhivelenationale.ro/cota/?cid=9919011",
+          "cid": "9919011",
+          "file": "BH-FD-00032-01509-0059_05.PDF (mediaId 593811, 98.86 MB)",
+          "local_file": "evidence_browse2/descopera_00059_part05.pdf",
+          "pdf_page": 34,
+          "printed_page": "236",
+          "entry_no": "931",
+          "recorded_date": "1916-10-03",
+          "event_date": "1916-09-02",
+          "viewed": "register page image (Hungarian printed form, handwritten), zoomed crops, facing annotations page",
+          "fields": {
+            "child": "Magdolna, leany, izr.",
+            "father": "Schonberger Jeno, kereskedoseged [shop assistant], izr., 25",
+            "mother": "Berger Jani [Hani/Janka], izr., 26",
+            "residence": "Nagyvarad, Templomter 13",
+            "declarant_signature": "Schonberger Jeno"
+          },
+          "annotations_ro": [
+            "Casatorita cu Ladislau Krausz in comuna Oradea la 7 Maiu 1935. Actul No. 254-1935, la 9 Maiu 1935.",
+            "Casatoria s'a desfacut prin sentinta de divort No. 1445 a Tribunalului Oradea Mare, Sectia II-a, la 9 Ianuarie 1946.",
+            "Casatorita cu George Justus in comuna Satu-Mare, la 28 Februarie 1946. Act. No. 68-1946, la 4 Martie 1946."
+          ],
+          "annotations_en": [
+            "Married to Ladislau Krausz in Oradea commune on 7 May 1935; act no. 254-1935, [recorded] 9 May 1935.",
+            "Marriage dissolved by divorce judgment no. 1445 of the Oradea Mare Tribunal, Section II, on 9 January 1946.",
+            "Married to George Justus in Satu Mare commune on 28 February 1946; act no. 68-1946, [recorded] 4 March 1946."
+          ],
+          "evidence": [
+            "evidence_browse2/magdolna_birth931_034.png",
+            "evidence_browse2/magdolna_birth931_entry_crop.png",
+            "evidence_browse2/magdolna_birth931_zoom.png",
+            "evidence_browse2/magdolna_birth931_rightpage.png",
+            "evidence_browse2/magdolna_birth931_annotations.png",
+            "evidence_browse2/magdolna_birth931_annot_top.png"
+          ],
+          "confidence": "high for text as read; identity with Madeleine Joan Justus high (annotation names Ladislau Krausz and George Justus; 65 Stat. B32 and 1961 Rio card agree)",
+          "notes": "Family/Rio-card birth date is 2 Oct 1916; register says 2 Sep 1916, registered 3 Oct 1916. Mother's given name written with an ambiguous initial (Jani/Hani); marriage entry and signature read 'Berger Hani'. The annotation is written in Romanian by a delegated civil-status officer on her birth entry."
+        },
+        {
+          "id": "A2",
+          "type": "Death register entry",
+          "person": "Schonberger Mihalyne nee Klein Magdolna (aged 73) - NOT the infant",
+          "status": "resolved (different person)",
+          "cota": "BH-F-00032-01509-00072",
+          "cota_url": "https://descopera.arhivelenationale.ro/cota/?cid=9919030",
+          "cid": "9919030",
+          "file": "BH-FD-00032-01509-0072_05.PDF (mediaId 593864, 98.35 MB)",
+          "local_file": "evidence_browse2/descopera_00072_part05.pdf",
+          "pdf_page": 27,
+          "printed_page": "234",
+          "entry_no": "2025",
+          "event_date": "1916-11-26",
+          "recorded_date": "1916-11-27",
+          "viewed": "register page image and zoom of entry 2025",
+          "quotes": [
+            "Schonberger Mihalyne szul. Klein Magdolna",
+            "73 eves",
+            "ferje Schonberger Mihaly",
+            "szulei neh. Klein Farkas es neh. ismeretlen",
+            "halal oka: tudogyulladas, vegkimerules"
+          ],
+          "meaning": "The 26 Nov 1916 death of a 'Magdolna Schonberger' is an unrelated 73-year-old wife of Mihaly Schonberger, daughter of the late Farkas Klein. It does not cancel the infant Magdolna born 2 Sep 1916.",
+          "evidence": [
+            "evidence_browse2/d1916_p5_027.png",
+            "evidence_browse2/d1916_p5_027_left.png",
+            "evidence_browse2/death2025_zoom.png"
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "A3",
+          "type": "Birth register entry",
+          "person": "Gabriella Schonberger (Gabriela Ela Stern)",
+          "status": "proved",
+          "cota": "BH-F-00032-01509-00060",
+          "cota_url": "https://descopera.arhivelenationale.ro/cota/?cid=9919012",
+          "cid": "9919012",
+          "file": "BH-FD-00032-01509-0060_07.PDF (mediaId 593820, 91.08 MB)",
+          "local_file": "evidence_browse2/descopera_00060_part07.pdf",
+          "pdf_page": 17,
+          "entry_no": "385",
+          "recorded_date": "1918-04-29",
+          "event_date": "1918-04-18",
+          "viewed": "register page image, entry crop, facing annotation crop",
+          "fields": {
+            "child": "Gabriella, leany, izr.",
+            "father": "Schonberger Jeno, kereskedoseged, izr., 28",
+            "mother": "Berger Jani [Hani], izr., 27",
+            "residence": "Nagyvarad, Szacsvay u. 10"
+          },
+          "annotation_ro": "Inscrisa din viata la 29 Aprilie 1945. Actul de moarte No. 1132 din 2 Septemvrie 1946. 19 Decemvrie 1946.",
+          "annotation_en": "Deregistered as deceased on 29 April 1945. Death act no. 1132 of 2 September 1946; annotation 19 December 1946.",
+          "evidence": [
+            "evidence_browse2/gabriella_birth385_017.png",
+            "evidence_browse2/gabriella_birth385_entry_crop.png",
+            "evidence_browse2/gabriella_birth385_annot.png"
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "A4",
+          "type": "Marriage register entry",
+          "persons": "Schonberger Jeno x Berger Hani",
+          "status": "proved",
+          "cota": "BH-F-00032-01509-00033",
+          "cota_url": "https://descopera.arhivelenationale.ro/cota/?cid=9747032",
+          "cid": "9747032",
+          "file": "BH-FD-00032-01509-0033_04.PDF (mediaId 593676, 98.85 MB)",
+          "local_file": "evidence_browse2/descopera_00033_part04.pdf",
+          "pdf_page": 5,
+          "entry_no": "141",
+          "event_date": "1914-03-29",
+          "place": "Nagyvarad (Oradea)",
+          "viewed": "register page image, left and right high-resolution crops",
+          "fields": {
+            "groom": "Schonberger Jeno, kereskedoseged (shop assistant), izr., born 1891 May 18, residence Nagyvarad [street unclear] u. 28",
+            "groom_parents": "Schonberger Samu(el) and Bleier Johanna",
+            "bride": "Berger Hani, varrone (seamstress), izr., born 1890 Apr 4, residence Nagyvarad [Romer/Rozsa?] u. 5",
+            "bride_parents": "Berger Salamon and Leitmann Regina",
+            "signatures": "groom 'Schonberger Jeno' (ferj); bride 'Berger Hani' (feleseg); witnesses partly illegible"
+          },
+          "consequence": "Groom's birth date and parents match Yad Vashem item 17492892 (Jeno b. 18 May 1891, parents Szamuel and Johanna nee Bleier, wife Hanni nee Berger, daughter Magda b. 1918). The previously assumed 'other Jeno' is the same man; Hanni/Hani/Jani/Janka nee Berger is one wife. Extends both families one generation: Schonberger Samu(el) + Bleier Johanna; Berger Salamon + Leitmann Regina.",
+          "evidence": [
+            "evidence_browse2/marr1914_entry141_005.png",
+            "evidence_browse2/marr1914_entry141_left_crop.png",
+            "evidence_browse2/marr1914_entry141_left_zoom.png",
+            "evidence_browse2/marr1914_entry141_right_crop.png"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "not_found_or_not_done": [
+        "Birth of Alfred/Alfredo (31 Mar 1920) is outside the 1916-1918 register read; no 1919-1925 Oradea birth register examined.",
+        "No birth entry for Imre or Klara searched.",
+        "Marta's July 1937 Oradea birth registration not searched.",
+        "Underlying act 254/1935, divorce judgment 1445/1946 and Satu Mare marriage act 68/1946 not viewed (only the marginal notes)."
+      ]
+    },
+    "yad_vashem_pages_of_testimony": {
+      "status": "proved (original images viewed); no new names beyond index",
+      "records": [
+        {
+          "item_id": "3916937",
+          "url": "https://collections.yadvashem.org/en/names/3916937",
+          "image_url": "https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/200005091159_384_7515/172.jpg",
+          "evidence": "evidence_browse2/yv_3916937_gabriella_pot.jpg",
+          "viewed": "original handwritten Page of Testimony scan",
+          "quotes": [
+            "Stern, Gabriela (Ela), maiden name Schonberger",
+            "born April 1918, Nagyvarad, Bihor, Hungary",
+            "father Jeno Schonberger; mother Janka",
+            "husband Tibor Stern",
+            "permanent residence 13 Sztarovesszky, Nagyvarad",
+            "Ghetto, deportation",
+            "Auschwitz, Poland, 1945; died during death march at the end of war",
+            "submitter Tibor Stern, husband, 2 Becheshvan 16, Ramat Hasharon 47220, Israel; date 13/9/99"
+          ],
+          "confidence": "high"
+        },
+        {
+          "item_id": "7701924",
+          "url": "https://collections.yadvashem.org/en/names/7701924",
+          "image_url": "https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/NEW_APP/20090104_1557_452_8364/190.jpg",
+          "evidence": "evidence_browse2/yv_7701924_janka_pot.jpg",
+          "viewed": "typed English Page of Testimony scan",
+          "quotes": [
+            "Schonberger, Janka, maiden name Berger; husband Jeno; permanent residence Nagyvarad, Romania; circumstances of death Shoah",
+            "submitter Xavier Messalati, Yafo 97/37, Jerusalem, Israel; relationship to victim Other; date 21-06-2008"
+          ],
+          "confidence": "high that it is a researcher form, not family testimony"
+        }
+      ],
+      "list_items_checked": ["9476940", "9476941", "9476942", "9476943", "9477422"],
+      "list_items_note": "All say source 'Nagyvarad; (Hebrew, Hungarian). Tel Aviv, 1984'; no images, no parents/ages; Yizkor list type."
+    },
+    "yizkor_1984": {
+      "status": "negative/partial (original scan read for main necrology)",
+      "item": "https://archive.org/details/nybc314215",
+      "book": "Sefer zikaron le-yahadut Grosvardain-Oradeah-Nagvarad, ed. Zvi Grossman, Tel Aviv 1984, 526 leaves",
+      "viewed": "original page images of Hebrew necrology pp. 450-451 (archive leaves n453, n454); OCR of all leaves searched",
+      "evidence": [
+        "evidence_browse2/nybc314215_leaf453.jpg",
+        "evidence_browse2/nybc314215_leaf454.jpg",
+        "evidence_browse2/nybc314215_leaf521.jpg",
+        "evidence_browse2/nybc314215_djvu.xml",
+        "evidence_browse2/nybc314215_djvu.txt"
+      ],
+      "entries_found": {
+        "p450": ["שנברג חיים 65 לאה 56 (Chaim 65, Lea 56)"],
+        "p451": ["שנברגר רודולף 70, אסתר 50 (Rudolf 70, Esther 50)", "שנברגר אננא 40 (Anna 40)", "שנברגר קטו 32 (Kato 32)"]
+      },
+      "not_found": ["Jeno/Schonberger Jeno", "Janka", "Imre", "Ella"],
+      "note": "Leaf n521 is printed page 1 of a supplementary Hebrew list (Hungarian intro); no names on it; following leaves are blank/placeholder in this scan. YV's '1984' source label for 9476940-9476943 is not supported by the 1984 main necrology; those names are in the 1981 'A Tegnap varosa' list (pp. 388-429)."
+    },
+    "arrival_1948": {
+      "status": "blocked (FamilySearch sign-in; Ancestry paywall); unchanged index-only rows",
+      "existing_index_rows": [
+        "Magdalena Justus, 1948 NY (M1417 7DH6-6KPZ; passenger list 24PR-FMC)",
+        "Marta Justus, 1948 NY (M1417 7DH6-62MM; passenger list 24PR-FMH)",
+        "Georges Justus, 1948 NY (passenger list QVP8-8XGV)"
+      ],
+      "not_obtained": ["ship", "exact arrival date", "ages", "last residence", "nearest relative", "Peter George Justus NYC birth record", "NYC marriage index 1947-48"],
+      "note": "Civil marriage took place 28 Feb 1946 in Satu Mare, so a separate 1947-48 NYC marriage for George x Madeleine is probably unnecessary."
+    },
+    "naturalization_a_file": {
+      "status": "negative in NARA KC index; open with USCIS; blocked at FamilySearch",
+      "a_number": "A-6989540",
+      "nara_series": "NAID 5821836 / file unit NAID 201263996",
+      "nara_url": "https://catalog.archives.gov/id/201263996",
+      "zip_url": "https://catalog.archives.gov/medialz/electronic-records/rg-566/KCIndex/KCIndexFiles_2026.zip",
+      "local_zip": "evidence_browse2/KCIndexFiles_2026.zip",
+      "result": "A-6989540: 0 hits; surname query KRAUSZ/KRAUS/SCHONBERGER/SCHOENBERGER/SCHONBERG/SCHOENBERG with family first names: 236 surname rows, none matching",
+      "logs": ["evidence_browse2/kcindex_search_6989540.txt", "evidence_browse2/kcindex_query_family_names.txt"],
+      "federal_record": "H.Con.Res. 62, passed 4 May 1951, 65 Stat. B28-B32: 'A-6989540, Justus, Madeleine or Magda, formerly Madeleine Krausz (nee Magdalena Schonberger)'; names/A-numbers only, no arrival data",
+      "next": "USCIS Genealogy Program G-1041/G-1041A; FamilySearch collection 2540918 after sign-in"
+    },
+    "testimony_databases": {
+      "vha": {
+        "status": "index-only",
+        "search_url": "https://vha.usc.edu/search",
+        "results": [
+          {"name": "Tibor Stern", "code": "35601", "language": "Hungarian", "group": "Jewish Survivor", "place": "Oradea", "index_terms": "person Schonberger - Wives (34, 41, 46, 130, 132); person Imre Stern - Brothers, Biological (21, 44)", "note": "almost certainly Gabriella's husband"},
+          {"name": "Emil Shonberger (indexed '´emil Shonberger')", "code": "10022", "language": "Hebrew", "group": "Jewish Survivor", "place": "Oradea", "note": "relationship unknown"},
+          {"name": "Eva Speter", "code": "17879", "language": "English", "index_terms": "Kuli Schonberger - Friends (11); Oradea", "note": "unrelated/unknown"}
+        ],
+        "negatives": ["Justus + Oradea: 0", "Krausz + Oradea: 14 broad, no relevant card", "Krausz + Magda: 45 broad", "Schonberger + Alfred: 2 unrelated"],
+        "log": "evidence_browse2/vha_search_log.txt"
+      },
+      "degob": {
+        "status": "negative for our names",
+        "url": "https://degob.org/index.php?listjk",
+        "result": "Schonberger/Schönberger: 1 hit, protocol 699 (Ulicskriva/Kolbaszova witnesses; Schönberger on Ungvar ghetto Jewish Council) - not our family. Krausz Magda 0; Justus 0; Stern Tibor 0."
+      },
+      "ushmm": {
+        "status": "blocked/limited",
+        "detail": "browser navigation failed (ERR_CONTENT_DECODING_FAILED / HTTP error); curl --compressed search returned only collection-level hits (HO 396, AFSC case files, MOL Z records, Australian Jewish Welfare, DEGOB-related collections); no individual testimony for the family surfaced"
+      },
+      "arolsen_claims": "not searched in this pass"
+    },
+    "newspapers_arcanum": {
+      "status": "proved snippets for two family notices; negative for Krausz-Schonberger notice; full pages paywalled",
+      "log": "evidence_browse2/adt_search_log.txt",
+      "notices": [
+        {"quote": "HÁZASSÁG Schönberger Ella és Stern Tibor szívesen látják rokonaikat jóbarátaikat és [...]", "paper": "Nagyvárad", "date": "1941-01-11", "meaning": "Ella Schonberger marries/celebrates with Tibor Stern; Ella = Gabriella Ela"},
+        {"quote": "Házasságok: Schönberger Imre kötő szövő segéd és Ádler Éva", "papers": ["Nagyvárad 1944-04-24", "Erdélyi Néplap 1944-04-25", "Magyar Lapok 1944-04-25"], "meaning": "an Imre Schonberger, stocking-weaver journeyman, married Eva Adler in Oradea; probably Yizkor's SCHONBERGER IMRE, but parents/age not shown"},
+        {"quote": "WIZO leánycsoport ... Krausz Magda", "paper": "Uj Kelet", "date": "1933-02-15", "meaning": "possible reference to Madeleine at 16; unlinked"},
+        {"quote": "Krausz László nőiszabó", "paper": "Új Élet (Nagyvárad)", "date": "1948-04-11", "meaning": "women's tailor in a trade list; possibly the former husband; unlinked"}
+      ],
+      "negatives": ["no Krausz-Schonberger / Schonberger-Krausz marriage or divorce notice", "Krausz László és Krausz Magda: 0", "Schonberger Magda 1943 list is a different younger Magda b. 1920"]
+    }
+  },
+  "corrections_to_baseline": [
+    {"baseline": "Madeleine born 2 Oct 1916; Magdolna b. 2 Sep 1916 / d. 26 Nov 1916 unresolved", "new": "Birth register: Magdolna b. 2 Sep 1916 to Jeno Schonberger & Berger Jani; death 26 Nov 1916 is a 73-year-old Mrs. Mihaly Schonberger nee Klein Magdolna", "revised": "Born 2 Sep 1916; family/Rio date 2 Oct 1916 likely an error (registration 3 Oct 1916). Record both."},
+    {"baseline": "First husband 'Mr. Krausz' unidentified; divorce unknown", "new": "Ladislau Krausz; married 7 May 1935 Oradea act 254-1935; divorced 9 Jan 1946 Tribunal Oradea Mare no. 1445", "revised": "First husband identified; acts to be ordered"},
+    {"baseline": "Married George Justus 28 Feb 1936", "new": "Married George Justus 28 Feb 1946 in Satu Mare, act 68-1946", "revised": "Obituary/Find a Grave year 1936 is ten years too early"},
+    {"baseline": "Two Jenos, two Berger wives: separation proved", "new": "1914 marriage: Jeno b. 18 May 1891, parents Schonberger Samu(el) & Bleier Johanna, bride Hani Berger b. 4 Apr 1890, parents Berger Salamon & Leitmann Regina", "revised": "One Jeno, one wife (Hanni/Hani/Jani/Janka); matches YV 17492892; YV 17492892's death data now attach to Madeleine's father, subject to 'Magda b. 1918' discrepancy"},
+    {"baseline": "Ella possibly a separate sibling", "new": "1941 marriage notice Ella x Tibor Stern; 1981 list has both SCHONBERGER ELLA and STERN TIBORNE NEE SCHONBERGER GABRIELLA", "revised": "Ella = Gabriella Ela; not an extra sibling"},
+    {"baseline": "Imre unlinked", "new": "1944 marriage notice Schonberger Imre (stocking weaver) x Adler Eva, Oradea", "revised": "Probable brother; parentage still not proved"},
+    {"baseline": "YV items Jeno/Janka/Imre/Ella sourced to 1984 book", "new": "1984 necrology pp. 450-451 has only Chaim/Lea and Rudolf/Esther/Anna/Kato Schonberger", "revised": "Those four names are in the 1981 list; YV source label unreliable"}
+  ],
+  "open_questions": [
+    "Original 1945 deportation list behind YV 17492892/12611449 ('Magda b. 1918, mother Hani nee Berger') vs civil records (Magdolna b. 1916, Gabriella b. 1918).",
+    "Exact birth day 2 Sep (register) vs 2 Oct (family/Rio card).",
+    "Whether Imre Schonberger (b. c. 1918-1924?) is a son of Jeno & Janka; his birth record not searched.",
+    "Marta's 1937 birth record and paternity; underlying Krausz marriage, divorce and Justus marriage acts.",
+    "1948 NY manifest, Peter's NYC birth record, Madeleine's A-file/naturalization."
+  ],
+  "sources": [
+    {"id": "A1", "citation": "Oradea births BH-F-00032-01509-00059, entry 931, p. 236; Descopera cid 9919011, file BH-FD-00032-01509-0059_05.PDF (mediaId 593811), PDF p. 34", "url": "https://descopera.arhivelenationale.ro/cota/?cid=9919011"},
+    {"id": "A2", "citation": "Oradea deaths BH-F-00032-01509-00072, entry 2025, p. 234; cid 9919030, file ..._0072_05.PDF (mediaId 593864), PDF p. 27", "url": "https://descopera.arhivelenationale.ro/cota/?cid=9919030"},
+    {"id": "A3", "citation": "Oradea births BH-F-00032-01509-00060, entry 385; cid 9919012, file ..._0060_07.PDF (mediaId 593820), PDF p. 17", "url": "https://descopera.arhivelenationale.ro/cota/?cid=9919012"},
+    {"id": "A4", "citation": "Oradea marriages BH-F-00032-01509-00033, entry 141; cid 9747032, file ..._0033_04.PDF (mediaId 593676), PDF p. 5", "url": "https://descopera.arhivelenationale.ro/cota/?cid=9747032"},
+    {"id": "B", "citation": "Yad Vashem items 3916937 and 7701924 (images viewed); list items 9476940-9476943, 9477422", "url": "https://collections.yadvashem.org/en/names/3916937"},
+    {"id": "C", "citation": "Sefer zikaron le-yahadut Grosvardain-Oradeah-Nagvarad (Tel Aviv 1984), scan nybc314215, pp. 450-451, leaf n521", "url": "https://archive.org/details/nybc314215"},
+    {"id": "D", "citation": "NARA NAID 5821836 / 201263996, KCIndexFiles_2026.zip (public); docs 593_1-7ND.pdf", "url": "https://catalog.archives.gov/id/201263996"},
+    {"id": "E", "citation": "65 Stat. B28-B32, H.Con.Res. 62 (4 May 1951)", "url": "https://www.govinfo.gov/content/pkg/STATUTE-65/pdf/STATUTE-65-PgB28.pdf"},
+    {"id": "F", "citation": "USC Shoah Foundation VHA public search, index cards (Tibor Stern 35601; Emil Shonberger 10022; Eva Speter 17879)", "url": "https://vha.usc.edu/search"},
+    {"id": "G", "citation": "DEGOB protocol 699 and keyword searches", "url": "https://degob.org/index.php?showjk=699"},
+    {"id": "N1", "citation": "Nagyvarad, 11 Jan 1941, marriage notice Schonberger Ella x Stern Tibor (Arcanum ADT snippet)", "url": "https://adt.arcanum.com/hu/search/results/?query=%22Sch%C3%B6nberger+Ella+%C3%A9s+Stern+Tibor%22", "note": "full page paywalled"},
+    {"id": "N2", "citation": "Nagyvarad 24 Apr 1944, Erdelyi Neplap and Magyar Lapok 25 Apr 1944, marriage notice Schonberger Imre x Adler Eva (Arcanum ADT snippets)", "url": "https://adt.arcanum.com/hu/search/results/?query=%22Sch%C3%B6nberger+Imre%22+k%C3%B6t%C5%91", "note": "full page paywalled"}
+  ],
+  "blocked_or_limited": [
+    {"site": "FamilySearch", "reason": "signed out; record pages redirect to ident.familysearch.org sign-in; passenger-list collection filter returned 'Something Went Wrong'", "what_user_can_do": "sign in to a free FamilySearch account in Chrome and open arks 24PR-FMC, 24PR-FMH, QVP8-8XGV and collection 2540918"},
+    {"site": "Ancestry", "reason": "signed out; collection 7488 results masked; record links redirect to /offers/join membership page; not purchased", "what_user_can_do": "use an existing subscription or library access for NY passenger lists, U.S. Index to Alien Case Files (62493), Washington naturalization petitions, NYC birth index"},
+    {"site": "MyHeritage", "reason": "research page rendered blank"},
+    {"site": "USHMM collections", "reason": "browser ERR_CONTENT_DECODING_FAILED / HTTP error on HSV search; curl only collection-level hits"},
+    {"site": "Arcanum ADT", "reason": "full page images require subscription; only public snippets read"},
+    {"site": "USCIS Genealogy Program", "reason": "not an online index; requires paid G-1041 request; not submitted"},
+    {"site": "Arolsen / Claims Conference", "reason": "not searched in this pass"}
+  ],
+  "files_written": [
+    "research/schonberger/browse_madeleine_dec25.md",
+    "research/schonberger/browse_madeleine_dec25_findings.json",
+    "research/schonberger/evidence_browse2/ (captures listed in report section 7 and notes_key_findings.md)"
+  ]
+}

@@ -15,9 +15,9 @@ const { chromium } = require('playwright');
 
   // stats on tree page (25 Dec Fredi / Alfredo integration)
   const treeText = await page.locator('body').innerText();
-  check(/PEOPLE\s+228/i.test(treeText), 'tree stats show 228 people');
-  check(/SOURCES\s+228/i.test(treeText), 'tree stats show 228 sources');
-  check(/PLACES\s+28/i.test(treeText), 'tree stats show 28 places');
+  check(/PEOPLE\s+240/i.test(treeText), 'tree stats show 240 people');
+  check(/SOURCES\s+244/i.test(treeText), 'tree stats show 244 sources');
+  check(/PLACES\s+30/i.test(treeText), 'tree stats show 30 places');
   check(/GENERATIONS\s+14/i.test(treeText), 'tree stats show 14 generations');
   await page.screenshot({ path: root + '/site/screenshots/final-tree.png' });
 
@@ -93,9 +93,12 @@ const { chromium } = require('playwright');
   check(/entry no\. 94/.test(t) && /14 August 1913/.test(t), 'George drawer records 1913 Hőgyész birth entry no. 94');
   check(/bérkocsis|cabman/.test(t) && /Friedenthal Friderika/.test(t), 'George drawer names parents Lajos (cabman) and Friderika');
   check(/2827 30th Ave W/.test(t) && /frozen[- ]foods/i.test(t), 'George drawer records 1950 census address and frozen-foods business');
-  check(/Justus Solid Cedar Homes/.test(t) && /28 February 1936/.test(t), 'George drawer records 1995 obituary business titles and 1936 marriage date');
+  check(/Justus Solid Cedar Homes/.test(t) && /28 February 1946/.test(t) && /Satu Mare/.test(t) && /ten years early/.test(t), 'George drawer records 1995 obituary titles and corrected 28 February 1946 Satu Mare marriage');
   check(/György Justus/.test(t) && /9 February 1913/.test(t), 'George drawer separates the same-name cousin György Justus');
   check(/entry no\. 94/.test(t) && /not the same man/.test(t), 'George drawer keeps entry 94 and cousin warning');
+  check(/DE_1995025934/.test(t) && /cremated/i.test(t) && /Bonney-Watson/.test(t), 'George drawer records WA death certificate and 1 September 1995 cremation');
+  check(/15 February 1954/.test(t) && /7165452/.test(t), 'George drawer records 1954 Seattle naturalization index');
+  check(/1895/.test(t) && /not proved/.test(t), 'George drawer notes “Georges” 1948 index row matches a different Georges born 1895');
   const gFam = page.getByRole('button', { name: /^Family/ }).first();
   if (await gFam.count()) {
     await gFam.click(); await page.waitForTimeout(700);
@@ -111,6 +114,7 @@ const { chromium } = require('playwright');
   check(/20 September 1889/.test(t) && /12 September 1889/.test(t), 'Lajos drawer keeps 20 vs 12 September 1889 date conflict');
   check(/Móricz/.test(t) && /Nina Guthmann/.test(t), 'Lajos drawer names parents Móricz and Nina Guthmann');
   check(/bérkocsis|cabman/.test(t) && /Harc/.test(t) && /Auschwitz/.test(t), 'Lajos drawer records cabman occupation, Harc and Auschwitz');
+  check(/June 1944/.test(t) && /Av\. G\. Saville Dodd 642/.test(t) && /4 October 1989/.test(t) && /Harc village chronicle/.test(t) && /Jakob Justitz/.test(t), 'Lajos drawer carries June 1944, 1989 PoT address, Harc chronicle and OFB grandparents');
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Friderica', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
@@ -123,8 +127,10 @@ const { chromium } = require('playwright');
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
   check(/15 November 1913/.test(t) && /Kecskemét/.test(t), 'Rafael drawer records 1913 Kecskemét death');
-  check(/Lajos Friedenthal/.test(t) && /Róza Mandel/.test(t) && /Verona Goitein/.test(t), 'Rafael drawer names parents Lajos Friedenthal and Róza Mandel and wife Verona');
+  check(/Saul Friedenthal/.test(t) && /Róza Mandel/.test(t) && /Verona Goitein/.test(t), 'Rafael drawer names parents Saul Friedenthal and Róza Mandel and wife Verona');
+  check(/Helena Meisel/.test(t) && /conflict/i.test(t), 'Rafael drawer keeps the OFB Helena Meisel vs Róza Mandel conflict');
   check(/retired merchant/i.test(t) && /1913/.test(t), 'Rafael drawer records retired-merchant occupation');
+  check(/Ermanno/.test(t) && /Gabor Bano/.test(t) && /CDEC/.test(t), 'Rafael drawer records CDEC children Ermanno and Gabor Bano');
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Verona', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
@@ -132,6 +138,7 @@ const { chromium } = require('playwright');
   check(/Hermann/.test(t) && /Sarolta Teller/.test(t), 'Verona drawer names parents Hermann Goitein and Sarolta Teller');
   check(/Adolf Rubin/.test(t) && /Rafael Friedenthal/.test(t), 'Verona drawer records both husbands Adolf Rubin and Rafael Friedenthal');
   check(/Adolfine/.test(t) && /Friderika/.test(t), 'Verona drawer names children Adolfine and Friderika');
+  check(/11\/978/.test(t) && /5 February 1846/.test(t), 'Verona drawer records 5 February 1846 birth and burial plot 11/978');
 
   await page.goto('file:///' + root + '/site/index.html#person=J_HermannGoitein', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
@@ -146,25 +153,28 @@ const { chromium } = require('playwright');
   check(/13 January 1858/.test(t) && /24 March 1929/.test(t), 'Móricz drawer records OFB dates 1858–1929');
   check(/eleven children/.test(t) && /Nina Guthmann/.test(t), 'Móricz drawer records eleven children and wife Nina Guthmann');
   check(/Regina/.test(t) && /unexplained/i.test(t), 'Móricz drawer keeps “Regina” conflict visible');
+  check(/Jakob Justitz/.test(t) && /Rosi Bien/.test(t) && /Kalaser Gasse 114/.test(t), 'Móricz drawer carries OFB parents Jakob Justitz & Rosi Bien and Kalaser Gasse 114');
+  check(/12 December 1882/.test(t), 'Móricz drawer records 12 December 1882 Hőgyész marriage');
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Ferenc', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
   check(/19 March 1915/.test(t) && /Etelka Billitzer/.test(t) && /17 December 1940/.test(t), 'Ferenc drawer records 1915 birth and 1940 Budapest marriage');
   check(/DEGOB/.test(t) && /missing/i.test(t) && /survived/i.test(t), 'Ferenc drawer keeps labour-battalion “missing” vs DEGOB “survived” conflict');
+  check(/96\/1950/.test(t) && /divorce/i.test(t) && /Jusztus János/.test(t), 'Ferenc drawer records 1940 entry court annotation (probably divorce) and János witness signature');
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Jozsef', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
   check(/10 February 1918/.test(t) && /pécsváradi országút 54/.test(t), 'József drawer records 1918 Pécs birth entry and address');
-  check(/Haifa/.test(t) && /13 November 1938/.test(t), 'József drawer records 1938 Budapest marriage and 1976 Haifa death');
+  check(/Haifa/.test(t) && /13 November 1938/.test(t) && /Sde Yehoshua/.test(t) && /28 July 1976/.test(t) && /Gravez/.test(t), 'József drawer records 1938 Budapest marriage, 1976 Haifa death and Sde Yehoshua burial');
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Janos', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
   check(/1 March 1920/.test(t) && /Pécs/.test(t) && /Brazil/.test(t), 'János drawer records 1920 Pécs birth and Brazil');
-  check(/Roberto/.test(t) && /probable/i.test(t), 'János drawer names Roberto Justus link as probable');
-  check(/10 June 2013/.test(t) && /Butantã/.test(t), 'János drawer records 2013 São Paulo death and Butantã burial');
+  check(/Roberto/.test(t) && /probable/i.test(t) && /probable-strong/.test(t), 'János drawer names Roberto Justus link as probable-strong, still not proved');
+  check(/1946 Budapest survivor register/.test(t) && /10 June 2013/.test(t) && /Butantã/.test(t), 'János drawer records 1946 survivor register and 2013 São Paulo death/Butantã burial');
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Lidia', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
@@ -203,7 +213,7 @@ const { chromium } = require('playwright');
   await page.goto('file:///' + root + '/site/index.html#person=J_Salamon', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
-  check(/not merged/.test(t) && /Sándor/.test(t), 'Salamon drawer keeps Sándor Jusztusz as an unmerged same-birth-date lead');
+  check(/not merged/.test(t) && /Sándor/.test(t) && /Guttmann Linka/.test(t) && /unproven relative/i.test(t), 'Salamon drawer keeps Sándor Jusztusz unmerged, unproven relative (mother Guttmann Linka)');
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Imre', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
@@ -232,7 +242,7 @@ const { chromium } = require('playwright');
   if (await fFam.count()) {
     await fFam.click(); await page.waitForTimeout(700);
     t = await page.locator('body').innerText();
-    check(/Eivor Theresia Margareta Schönberger/.test(t) && /Klara Koller/.test(t) && /Emeric Schönberger/.test(t) && /Magdolna Schönberger/.test(t), 'Fredi Family tab lists Eivor, Klara, Emeric and Magdolna');
+    check(/Eivor Theresia Margareta Schönberger/.test(t) && /Klara Koller/.test(t) && /Emeric Schönberger/.test(t) && !/Magdolna Schönberger/.test(t), 'Fredi Family tab lists Eivor, Klara, Emeric and no separate Magdolna');
     check(/Jenő \(Eugen\) Schonberger/.test(t) && /Janka \(Hani \/ Johanna\) Schonberger/.test(t), 'Fredi Family tab lists parents Jenő and Janka (Hani/Johanna)');
   }
 
@@ -263,41 +273,76 @@ const { chromium } = require('playwright');
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
   check(/Jenő \(Eugen\) Schonberger/.test(t) && /18 May 1891/.test(t) && /Sámuel Schönberger/.test(t) && /Johanna Bleier/.test(t), 'Jenő drawer shows 18 May 1891, parents Sámuel Schönberger and Johanna Bleier');
-  check(/29 March 1914/.test(t) && /entry 141/.test(t) && /Hani Berger/.test(t) && /kereskedősegéd/.test(t), 'Jenő drawer carries 1914 entry 141 and Hani Berger, shop assistant');
+  check(/29 March 1914/.test(t) && /entry 141/.test(t) && /Hani Berger/.test(t) && /4 April 1890/.test(t) && /kereskedősegéd/.test(t), 'Jenő drawer carries 1914 entry 141, Hani Berger b. 4 April 1890, shop assistant');
   check(/9 February 1945/.test(t) && /Wille/.test(t) && /17492892/.test(t) && /not a civil death record/i.test(t), 'Jenő drawer carries Yad Vashem 17492892 death at Wille 9 Feb 1945 as testimony');
-  check(/Templomtér 13/.test(t) && /Szacsvay u\. 10/.test(t) && /Magdolna/.test(t), 'Jenő drawer carries 1916 Magdolna and 1918 Gabriella entries/addresses');
-  check(/probably the same/.test(t) || /probably Madeleine/.test(t) || /probably forms of the same woman/i.test(t), 'Jenő drawer states probable identification with Madeleine/Fredi');
-  check(!/must not be confused with a different Jenő/.test(t), 'Jenő drawer drops old other-Jenő warning');
+  check(/Templomtér 13/.test(t) && /Szacsvay u\. 10/.test(t) && /Magdolna/.test(t) && /entry 931/.test(t), 'Jenő drawer carries Madeleine entry 931 (Templomtér 13) and Gabriella entry 385 (Szacsvay u. 10)');
+  check(/one woman/.test(t) && /Hani, Jani, Janka and Johanna/.test(t), 'Jenő drawer states Hani/Jani/Janka/Johanna are one woman documented by entry 931');
+  check(!/must not be confused with a different Jenő/.test(t) && !/has not been found/.test(t), 'Jenő drawer drops old other-Jenő and missing-birth-record statements');
   await page.goto('file:///' + root + '/site/index.html#person=J_Janka', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
-  check(/Janka \(Hani \/ Johanna\) Schonberger/.test(t) && /Hani/.test(t) && /Hanni/.test(t) && /Johanna/.test(t), 'Janka drawer explains Hani/Hanni/Johanna/Janka name forms');
-  check(/c\. 1890/.test(t) && /Salamon Berger/.test(t) && /Regina Leitmann/.test(t) && /Rómer u\. 5/.test(t), 'Janka drawer shows c. 1890, parents Salamon Berger and Regina Leitmann');
-  check(/probably/.test(t) && /not directly proved/i.test(t) && /central open question/i.test(t), 'Janka drawer keeps Hani=Janka probable, not proved');
+  check(/Janka \(Hani \/ Johanna\) Schonberger/.test(t) && /Hani/.test(t) && /Hanni/.test(t) && /Jani/.test(t) && /Johanna/.test(t), 'Janka drawer explains Hani/Hanni/Jani/Johanna/Janka name forms');
+  check(/4 April 1890/.test(t) && /Salamon Berger/.test(t) && /Regina Leitmann/.test(t) && /Rómer u\. 5/.test(t), 'Janka drawer shows 4 April 1890, parents Salamon Berger and Regina Leitmann');
+  check(/one woman under naming variants/i.test(t) && /entry 931/.test(t) && !/central open question/i.test(t), 'Janka drawer states naming variants are one woman, supported by Madeleine’s entry 931');
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Gabriella', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
-  check(/18 April 1918/.test(t) && /entry 385/.test(t) && /Szacsvay u\. 10/.test(t) && /Berger Hani/.test(t), 'Gabriella drawer carries birth entry 385, Hani Berger and Szacsvay u. 10');
-  check(/29 April 1945/.test(t) && /death act no\. 1132/.test(t) && /not itself the date of death/i.test(t), 'Gabriella drawer carries 1945 ex officio annotation caveat');
-  check(/Yad Vashem/.test(t) && /not janka/i.test(t), 'Gabriella drawer keeps Janka testimony and Hani-not-Janka distinction');
+  check(/18 April 1918/.test(t) && /entry 385/.test(t) && /Szacsvay u\. 10/.test(t) && /Berger Jani\/Hani/.test(t) && /age 28/.test(t) && /age 27/.test(t), 'Gabriella drawer carries birth entry 385, Berger Jani/Hani, ages 28/27 and Szacsvay u. 10');
+  check(/29 April 1945/.test(t) && /death act no\. 1132/.test(t) && /2 September 1946/.test(t) && /19 December 1946/.test(t), 'Gabriella drawer carries corrected civil-death annotation (act of 2 September 1946, entered 19 December 1946)');
+  check(/Yad Vashem/.test(t) && /Ella/.test(t) && /11 January 1941/.test(t) && !/age 26/.test(t), 'Gabriella drawer identifies Ella (1941 marriage notice) and drops the old age 26');
   await page.screenshot({ path: root + '/site/screenshots/final-drawer-gabriella-pass2.png' });
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Madeleine', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
-  check(/2062279/.test(t) && /1961/.test(t) && /5349839/.test(t), 'Madeleine drawer adds 1961 São Paulo R.E. and Rio card indices');
-  check(/Eugene, Johanna/.test(t) && /visit/i.test(t) && /interpretation remains open/i.test(t), 'Madeleine drawer marks 1961 Brazil visit as likely but open');
-  check(/2 September 1916/.test(t) && /26 November 1916/.test(t) && /birth record/i.test(t) && /remains missing/i.test(t), 'Madeleine drawer carries 2 Sep 1916 Magdolna conflict and missing birth record');
-  check(/Hani\/Janka/.test(t) && /not directly proved/i.test(t), 'Madeleine drawer marks probable parents Jenő & Hani/Janka as not directly proved');
+  check(/2 September 1916/.test(t) && /entry 931/.test(t) && /printed page 236/.test(t) && /Templomtér 13/.test(t), 'Madeleine drawer carries own birth entry 931: 2 September 1916, printed p. 236, Templomtér 13');
+  check(/2 October 1916/.test(t) && /probably an error/i.test(t), 'Madeleine drawer keeps the family 2 October 1916 date labelled probably an error');
+  check(/Ladislau/.test(t) && /Krausz/.test(t) && /7 May 1935/.test(t) && /9 January 1946/.test(t) && /1445/.test(t), 'Madeleine drawer carries Ladislau Krausz marriage 7 May 1935 and divorce 9 January 1946');
+  check(/28 February 1946/.test(t) && /Satu Mare/.test(t) && /68-1946/.test(t) && /ten years early/.test(t), 'Madeleine drawer carries George marriage 28 February 1946 at Satu Mare; obituary 1936 ten years early');
+  check(/entry 2025/.test(t) && /aged 73/.test(t) && /unrelated/i.test(t), 'Madeleine drawer explains the unrelated 1916 death entry 2025 (aged 73)');
+  check(/2062279/.test(t) && /1961/.test(t) && /5349839/.test(t) && /Eugene, Johanna/.test(t) && /interpretation remains open/i.test(t), 'Madeleine drawer keeps 1961 São Paulo R.E. and Rio card, visit open');
+  check(/entry 431/.test(t) === false && !/remains missing/i.test(t) && !/not directly proved/i.test(t), 'Madeleine drawer drops entry 431, missing-birth-record and unproved-parents statements');
+  await page.screenshot({ path: root + '/site/screenshots/final-drawer-madeleine-pass2.png' });
 
   await page.goto('file:///' + root + '/site/index.html#person=J_Magdolna', { waitUntil: 'load' });
+  await page.waitForTimeout(1400);
+  t = await page.locator('body').innerText();
+  const magOpen = await page.evaluate(() => !!document.querySelector('#personDrawer.is-open'));
+  check(!magOpen && !/entry 431/.test(t), 'removed J_Magdolna deep link opens no separate-person drawer');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_LadislauKrausz', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
-  check(/Magdolna Schönberger/.test(t) && /2 September 1916/.test(t) && /26 November 1916/.test(t), 'Magdolna drawer shows 2 Sep 1916 birth and 26 Nov 1916 death index');
-  check(/entry 431/.test(t) && /Templomtér 13/.test(t) && /aged 25/.test(t) && /aged 26/.test(t), 'Magdolna drawer carries entry 431, Templomtér 13 and parents’ ages');
-  check(/not Madeleine/i.test(t) && /image has not been read|image unread|death image has not been read/i.test(t), 'Magdolna drawer separates her from Madeleine and flags unread death image');
+  check(/Ladislau \(László\) Krausz/.test(t) && /7 May 1935/.test(t) && /9 January 1946/.test(t) && /1445/.test(t), 'Krausz drawer records 7 May 1935 marriage and 9 January 1946 divorce from entry 931 annotation');
+  check(/Romanian marginal annotation/i.test(t) && /254-1935/.test(t) && /entry 931/.test(t), 'Krausz drawer cites the Romanian marginal annotation on entry 931');
+  check(/No dates, parents or occupation are stated|Not stated in any record read/i.test(t), 'Krausz drawer states no dates are known');
+  await page.screenshot({ path: root + '/site/screenshots/final-drawer-krausz.png' });
 
+  await page.goto('file:///' + root + '/site/index.html#person=J_LajosFriedenthal', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Saul Friedenthal/.test(t) && /4× zoom/.test(t) && /Helena Meisel/.test(t) && /Róza Mandel/.test(t) && !/Lajos Friedenthal/.test(t), 'Saul Friedenthal drawer records correction from Lajos and Helena Meisel/Róza Mandel conflict');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_JakobJustitz', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Jakob Justitz/.test(t) && /Hőgyész/.test(t) && /fisch/i.test(t) && /Hermann Justitz/.test(t) && /Hani Engel/.test(t) && /Rosi Bien/.test(t), 'Jakob Justitz drawer carries OFB parents, fish dealer occupation and wife Rosi Bien');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_HermannJustus', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Hermann Justus/.test(t) && /Schneidermeister/i.test(t) && /Móricz/.test(t) && /20 May 1860/.test(t) && /27 May 1921/.test(t), 'Hermann Justus drawer records master tailor, brother of Móricz, 1860–1921');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_HermannErmanno', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Ermanno \(Hermann\) Friedenthal/.test(t) && /CDEC/.test(t) && /Chief Rabbi of Kecskemét/i.test(t) && /Milan/.test(t) && /26 September 1970/.test(t), 'Ermanno Friedenthal drawer records CDEC rabbinate and 1970 death');
+
+  await page.goto('file:///' + root + '/site/index.html#person=J_Janos', { waitUntil: 'load' });
+  await page.waitForTimeout(1500);
+  t = await page.locator('body').innerText();
+  check(/Av\. G\. Saville Dodd 642/.test(t) && /4 October 1989/.test(t) && /1946 Budapest survivor register/.test(t), 'János drawer carries 1989 PoT São Paulo address and 1946 survivor register');
   await page.goto('file:///' + root + '/site/index.html#person=J_Samuel', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   t = await page.locator('body').innerText();
@@ -310,8 +355,14 @@ const { chromium } = require('playwright');
     ['a_justus_birth_1913_entry94', [/Folyó szám \(entry no\.\): 94/, /György, fiú, izr\./, /bérkocsis/, /Friedenthal Friderika/], 'Hőgyész 1913 birth entry no. 94'],
     ['a_justus_marriage_1912_entry34', [/Folyó szám: 34/, /Jusztus Móricz/, /Guthmann Nina/, /Goitein Verona/, /Friedenthal Frida/], 'Hőgyész 1912 marriage entry no. 34'],
     ['a_jozsef_birth_1918_entry124', [/Folyó szám: 124/, /József, fiú, izr\./, /pécsváradi országút 54/, /27 February 1918/], 'Pécs 1918 birth entry no. 124'],
-    ['a_rafael_friedenthal_death_1913', [/Folyó szám: 1028/, /Friedenthal Rafael/, /Friedenthal Lajos/, /Mandel Róza/, /77 éves/], 'Kecskemét 1913 Rafael Friedenthal death entry'],
-    ['a_ferenc_etelka_marriage_1940', [/Folyószám: 1644/, /Billitzer Etelka/, /Friedenthal Frida/, /építési rajzoló/], 'Budapest 1940 Ferenc–Etelka marriage entry'],
+    ['a_rafael_friedenthal_death_1913', [/Folyó szám: 1028/, /Friedenthal Rafael/, /Friedenthal Saul/, /Mandel Róza/, /77 éves/, /Helena Meisel/], 'Kecskemét 1913 Rafael Friedenthal death entry (Saul corrected)'],
+    ['a_rafael_friedenthal_death_1913_parents_zoom', [/Friedenthal Saul/, /Mandel Róza/, /not Lajos/, /4× zoom/], 'Kecskemét 1913 parents’ cell zoom (Saul / Róza)'],
+    ['a_ferenc_etelka_marriage_1940', [/Folyószám: 1644/, /Billitzer Etelka/, /Friedenthal Frida/, /építési rajzoló/, /96\/1950/, /Jusztus János/], 'Budapest 1940 Ferenc–Etelka marriage entry with 1950s court note'],
+    ['a_ferenc_etelka_marriage_1940_note', [/96\/1950/, /1950\. márc\. 7/, /1957\. máj\. 8/, /Török Sán/, /divorce/i, /Jusztus János/], 'Budapest 1940 entry 1644 court annotation zoom'],
+    ['a_george_justus_death_certificate_1995', [/DE_1995025934/, /HOGYESZ/, /LOUIZ JUSZTUSZ/, /FREDERIKA FRIEDENTHAL/, /Madeleine J\. Justus/, /CREMATION/, /BONNEY-WATSON/], 'Washington 1995 George R. Justus death certificate'],
+    ['a_george_justus_naturalization_index_1954', [/15 Feb 1954/, /7165452/, /Seattle/, /Image Unavailable/], 'FamilySearch 1954 naturalization index for George Justus'],
+    ['a_jozsef_justus_gravez_haifa_1976', [/28 Jul 1976/, /Sde Yehoshua/, /Row 30/, /Spot 62/, /Hevra Kadisha Haifa/], 'Gravez / Hevra Kadisha Haifa burial record for József'],
+    ['a_hogyesz_ofb_moricz_justus_nina_guthmann', [/Moritz JUSTUS/, /13 Jan 1858/, /Kalaser Gasse/, /Jakob JUSTITZ/, /Rosi BIEN/, /Nina GUTHMANN/, /Abraham GUTHMANN/, /Pepi WEIß/, /12 Dec 1882/], 'Online-OFB Hőgyész Móricz and Nina family reports'],
     ['a_benedek_goitein_death_1921', [/Folyó szám: 1202/, /Goitein Benedek/, /Teller Sarolta/, /órasműves/], 'Budapest 1921 Benedek Goitein death entry'],
     ['a_ancestry_rio_alfredo_search', [/results for Alfredo Schonberger/, /Alfred Schönberger/, /Elvira Schenberger/, /1–5 of 5/, /4949749/], 'Ancestry Rio card search results (blurred index)'],
     ['a_descopera_jeno_marriage_index', [/Oradea - căsătoriți/, /BH-F-00032-01509-00033/, /Schonberger Jeno/, /29 March 1914/, /candidate/i, /bride is not shown/i], 'Descoperă Oradea marriage index for Jenő'],
@@ -320,8 +371,11 @@ const { chromium } = require('playwright');
     ['a_segerstedt_alfredo_eivor', [/Alfredo Schönberger/, /1920-03-31/, /Eivor Theresia Margareta/, /2001-03-20/, /Vigda 1953/, /name and year withheld/, /redacted/i], 'Segerstedt genealogy capture (children redacted)'],
     ['a_camexim_cnpj_alfred_eivor', [/CAMEXIM CAPTURA EXPORTACAO E IMPORTACAO LTDA/, /63\.883\.748\/0001-08/, /ALFRED SCHONBERGER/, /EIVOR TERESIA MARGARETA SCHONBERGER/, /20\/11\/1991/, /26\/01\/1996/, /INAPTA/, /06\/11\/2018/, /not a death record/i], 'Camexim CNPJ rendered table (Alfred + Eivor, Belém)'],
     ['a_schonberger_marriage_1914_entry141', [/entry \(Folyó szám\) 141/, /Schönberger Jenő/, /kereskedősegéd/, /1891\. május 18/, /Schönberger Sámuel/, /Bleier Johanna/, /Berger Hani/, /varrónő/, /1890/, /Berger Salamon/, /Leitmann Regina/, /Rómer u\. 5/], 'Oradea marriage entry 141 (Jenő × Hani, 1914)'],
-    ['a_gabriella_birth_1918_entry385', [/entry \(Folyó szám\) 385/, /1918\. ápr\. 18/, /Gabriella/, /Schönberger Jenő/, /age 26/, /Berger Hani/, /age 27/, /Szacsvay u\. 10/, /29 Aprilie 1945/, /Actul de moarte No\. 1132/, /2 Septembrie 1945/], 'Oradea Gabriella birth entry 385 (1918)'],
-    ['a_magdolna_birth_1916_entry431', [/entry \(Folyó szám\) 431/, /1916\. okt\. 3/, /1916\. szept\. 2/, /Magdolna/, /Schönberger Jenő/, /age 25/, /Berger Hani/, /age 26/, /Templomtér 13/, /not Madeleine/i, /26 November 1916/], 'Oradea Magdolna birth entry 431 (1916)'],
+    ['a_gabriella_birth_1918_entry385', [/entry \(Folyó szám\) 385/, /1918\. ápr\. 18/, /1918\. ápr\. 29/, /Gabriella/, /Schönberger Jenő/, /age 28/, /Berger Jani\/Hani/, /age 27/, /Szacsvay u\. 10/, /29 Aprilie 1945/, /Actul de moarte No\. 1132/, /2 Septemvrie 1946/, /19 Decemvrie 1946/], 'Oradea Gabriella birth entry 385 (1918) with corrected annotation'],
+    ['a_gabriella_birth_1918_entry385_annotation', [/29 Aprilie 1945/, /1132/, /2 Septemvrie 1946/, /19 Decemvrie 1946/], 'Oradea Gabriella entry 385 death annotation'],
+    ['a_madeleine_birth_1916_entry931', [/entry \(Folyó szám\) 931/, /printed page 236/i, /1916\. okt\. 3/, /1916\. szept\. 2/, /Magdolna/, /Schönberger Jenő/, /Berger Jani \[Hani\]/, /Templomtér 13/, /Madeleine’s own birth entry/, /entry 2025/], 'Oradea Madeleine own birth entry 931 (1916)'],
+    ['a_madeleine_birth_1916_entry931_annotations', [/Ladislau Krausz/, /7 Maiu 1935/, /254-1935/, /1445/, /9 Ianuarie 1946/, /George Justus/, /Satu-Mare/, /28 Februarie 1946/, /68-1946/, /4 Martie 1946/], 'Oradea entry 931 marginal annotations (Krausz 1935/1946; Justus 1946 Satu Mare)'],
+    ['a_death_1916_entry2025_unrelated', [/entry \(Folyó szám\) 2025/, /26 November 1916/, /73/, /Klein Magdolna/, /Mihály/, /tüdőgyulladás/, /unrelated/], 'Oradea 1916 death entry 2025 (unrelated 73-year-old)'],
   ];
   for (const [aid, res, label] of artifactCases) {
     await page.goto('file:///' + root + '/site/index.html#artifact=' + aid, { waitUntil: 'load' });
@@ -396,8 +450,14 @@ const { chromium } = require('playwright');
   check(/São Paulo foreigner registration card \(R\.E\.\) issued to Alfred Schonberger/.test(t), 'timeline contains the 1953 APESP R.E. event');
   check(/Eivor Theresia Margareta Schönberger is said to have died at Belém/.test(t), 'timeline contains the 2001 Eivor death event');
   check(/“Alfredo Schonberger” publishes a numismatic article/.test(t), 'timeline contains the 2002 SNB article event');
-  check(/Magdolna Schönberger is born at Oradea \(entry 431\)/.test(t), 'timeline contains the 1916 Magdolna birth event');
-  check(/Magdolna Schönberger death index entry, Oradea/.test(t), 'timeline contains the 1916 Magdolna death-index event');
+  check(/Magdolna \(Madeleine\) Schönberger is born at Oradea — entry 931/.test(t), 'timeline contains the 1916 Madeleine entry 931 birth event');
+  check(/Death of Mrs Mihály Schönberger née Klein Magdolna, aged 73 \(entry 2025\) — not Madeleine/.test(t), 'timeline contains the unrelated 1916 death entry 2025 event');
+  check(/Madeleine \(Magdolna\) Schönberger marries Ladislau Krausz at Oradea/.test(t), 'timeline contains the 1935 Krausz marriage event');
+  check(/Madeleine and Ladislau Krausz are divorced by the Oradea tribunal/.test(t), 'timeline contains the 1946 Krausz divorce event');
+  check(/Madeleine \(Magdolna\) Schönberger marries George Justus at Satu Mare/.test(t), 'timeline contains the 1946 Satu Mare George–Madeleine marriage event');
+  check(/Móricz Justus marries Nina Guthmann at Hőgyész/.test(t), 'timeline contains the 1882 Móricz–Nina marriage event');
+  check(/József Justus dies at Haifa and is buried in the Sde Yehoshua cemetery/.test(t), 'timeline contains the 1976 József Haifa burial event');
+  check(!/entry 431/.test(t) && !/death index entry, Oradea/.test(t), 'timeline no longer shows the removed Magdolna entry-431 birth or death-index events');
   check(/Jenő Schönberger is said to have died at Wille/.test(t), 'timeline contains the 1945 Jenő death at Wille event');
   check(/Jenő Schönberger marries Hani Berger at Oradea \(entry 141\)/.test(t), 'timeline contains the corrected 1914 marriage event');
   await page.screenshot({ path: root + '/site/screenshots/final-timeline.png', fullPage: false });
@@ -413,12 +473,14 @@ const { chromium } = require('playwright');
   await page.goto('file:///' + root + '/site/index.html#story/ch2', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
   t = await page.locator('body').innerText();
-  check(/28 February 1936/.test(t) && /family-supplied/i.test(t), 'story chapter 2 marks the 1936 marriage date family-supplied');
-  check(/Madeleine Krausz/.test(t) && /5 July 1937/.test(t), 'story chapter 2 keeps the Krausz record and Marta’s 1937 birth');
+  check(/2 September 1916/.test(t) && /entry 931/.test(t) && /printed page 236/.test(t) && /2 October 1916/.test(t) && /probably an error/i.test(t), 'story chapter 2 carries entry 931, 2 September 1916 and the family 2 October date labelled probably an error');
+  check(/Ladislau/.test(t) && /7 May 1935/.test(t) && /9 January 1946/.test(t) && /28 February 1946/.test(t) && /Satu Mare/.test(t) && /entry 2025/.test(t) && /aged 73/.test(t), 'story chapter 2 carries Krausz 1935–1946, George 1946 Satu Mare and unrelated death entry 2025');
+  check(/Madeleine Krausz/.test(t) && /5 July 1937/.test(t) && /strongest lead/i.test(t), 'story chapter 2 keeps the Krausz record, Marta’s 1937 birth and Ladislau as strongest lead');
   check(!/No record of Fredi/.test(t) && /Alfredo \(Alfred\) Schönberger/.test(t) && /Klara Koller/.test(t) && /Emeric/.test(t), 'story chapter 2 replaces the old Fredi claim with probable Alfredo, Klara and Emeric');
-  check(/18 April 1918/.test(t) && /entry 385/.test(t) && /Magdolna/.test(t) && /Templomtér 13/.test(t) && /Szacsvay u\. 10/.test(t), 'story chapter 2 carries entry 385, Magdolna, Templomtér 13 and Szacsvay u. 10');
-  check(/entry 141/.test(t) && /Hani Berger/.test(t) && /Hani = Janka is not directly proved/.test(t) && /BH-F-00032-01509-00062/.test(t), 'story chapter 2 carries entry 141, Hani Berger, unproved equation and non-digitised 1920 register');
-  check(!/another Jenő Schönberger/.test(t) && !/their records are not this family/.test(t) && !/No record of Fredi/.test(t), 'story chapter 2 drops old two-Jenős / no-Fredi statements');
+  check(/18 April 1918/.test(t) && /entry 385/.test(t) && /Magdolna/.test(t) && /Templomtér 13/.test(t) && /Szacsvay u\. 10/.test(t) && /registered on 29 April 1918/.test(t) && /19 December 1946/.test(t), 'story chapter 2 carries entry 385, registration 29 April 1918, Templomtér 13, Szacsvay u. 10 and corrected annotation');
+  check(/entry 141/.test(t) && /4 April 1890/.test(t) && /one woman/.test(t) && /parents are documented/i.test(t) && /BH-F-00032-01509-00062/.test(t) && !/not directly proved/i.test(t), 'story chapter 2 carries entry 141, 4 April 1890, one woman documented and non-digitised 1920 register');
+  check(/Ella/.test(t) && /11 January 1941/.test(t) && /Schönberger Imre/.test(t) && /unlinked probable brother/i.test(t) && /1984/.test(t) && /1981/.test(t), 'story chapter 2 carries Ella=Gabriella, Imre probable/unlinked and the 1984/1981 Yizkor correction');
+  check(!/another Jenő Schönberger/.test(t) && !/their records are not this family/.test(t) && !/No record of Fredi/.test(t) && !/Mr\. Krausz/.test(t) && !/entry 431/.test(t), 'story chapter 2 drops old two-Jenős / no-Fredi / Mr. Krausz / entry 431 statements');
 
   await page.goto('file:///' + root + '/site/index.html#story/ch3', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
@@ -426,27 +488,32 @@ const { chromium } = require('playwright');
   check(/Lajos Justus/.test(t) && /Friderica/.test(t) && /Harc/.test(t), 'story chapter 3 names Lajos and Friderica of Harc');
   check(/Blanka/.test(t) && /Sarolta Deutsch/.test(t) && /Paula Fürst/.test(t), 'story chapter 3 names Lajos’s sisters murdered at Auschwitz');
   check(/Erzsébet \(Beila\) Weiss/.test(t) && /4,790/.test(t), 'story chapter 3 records Beila Weiss and the 4,790 Tolna Jews');
-  check(/Mor and Nina/.test(t), 'story chapter 3 explains the Mor-and-Nina corroboration');
+  check(/Mor and Nina/.test(t) && /June 1944/.test(t) && /4 October 1989/.test(t) && /Av\. G\. Saville Dodd 642/.test(t), 'story chapter 3 carries Mor/Nina, June 1944 deportation and 1989 PoT address');
+  check(/Ella/.test(t) && /1984/.test(t) && /1981/.test(t) && /civil death recorded on 29 April 1945/.test(t), 'story chapter 3 carries Ella, 1984/1981 Yizkor correction and 29 April 1945 civil death');
 
   await page.goto('file:///' + root + '/site/index.html#story/ch4', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
   t = await page.locator('body').innerText();
   check(/entry no\. 94/.test(t) && /14 August 1913/.test(t), 'story chapter 4 carries George’s 1913 birth entry no. 94');
   check(/bérkocsis/.test(t) && /Jusztus Lajos/.test(t) && /Friedenthal Friderika/.test(t), 'story chapter 4 names Lajos the cabman and Friderika');
-  check(/3 November 1912/.test(t) && /Goitein Verona/.test(t) && /Róza Mandel/.test(t), 'story chapter 4 carries the 1912 marriage and grandparents');
+  check(/3 November 1912/.test(t) && /Goitein Verona/.test(t) && /Róza Mandel/.test(t) && /Saul Friedenthal/.test(t) && /Helena Meisel/.test(t), 'story chapter 4 carries the 1912 marriage, Saul Friedenthal/Róza Mandel and OFB Helena Meisel conflict');
+  check(/Jakob Justitz/.test(t) && /Rosi Bien/.test(t) && /Abraham Guthmann/.test(t) && /Pepi Weiß/.test(t) && /Ermanno/.test(t) && /Gabor Bano/.test(t) && /11\/978/.test(t), 'story chapter 4 carries OFB grandparents, CDEC brothers and Verona burial plot 11/978');
   check(/20 September 1889/.test(t) && /3 May 1889/.test(t) && /12 September/.test(t), 'story chapter 4 keeps Lajos and Friderica birth-date conflicts');
   check(/2827 30th Avenue W/.test(t) && /frozen-foods/.test(t), 'story chapter 4 carries the 1950 Seattle census and frozen foods');
-  check(/Justus Solid Cedar Homes/.test(t) && /28 February 1936/.test(t), 'story chapter 4 carries 1995 obituary titles and 1936 date');
-  check(/Roberto Justus/.test(t) && /probable/.test(t), 'story chapter 4 labels the Roberto Justus link probable');
+  check(/Justus Solid Cedar Homes/.test(t) && /28 February 1946/.test(t) && /ten years later/.test(t), 'story chapter 4 carries 1995 obituary titles and 28 February 1946 Satu Mare marriage (obituary 1936 ten years early)');
+  check(/Roberto Justus/.test(t) && /probable-strong/.test(t), 'story chapter 4 labels the Roberto Justus link probable-strong');
+  check(/DE_1995025934/.test(t) && /cremated/.test(t) && /15 February 1954/.test(t) && /96\/1950/.test(t) && /Jusztus János/.test(t), 'story chapter 4 carries WA death certificate/cremation, 1954 naturalization and 1940 entry court note');
+  check(/Sde Yehoshua/.test(t) && /1946 Budapest survivor register/.test(t) && /June 1944/.test(t) && /Satu Mare/.test(t), 'story chapter 4 carries Haifa Sde Yehoshua burial, 1946 survivor register, June 1944 deportation and Satu Mare');
+  check(/Hani\/Jani\/Janka Berger/.test(t) && /naming variants of one woman/.test(t) && !/not directly proved/.test(t), 'story chapter 4 states Hani/Jani/Janka are one woman (old not-proved caveat gone)');
   check(!/George is linked to them by convergence/.test(t), 'story chapter 4 drops the old convergence-only parentage claim');
   check(!/No passenger manifest has been found/.test(t), 'story chapter 4 drops the old “no passenger manifest” paragraph');
   check(!/a birth record would make it proof/.test(t), 'story chapter 4 drops the old “a birth record would make it proof” sentence');
   check(/Fredi/.test(t) && /Alfredo Schönberger/.test(t) && /31 March 1920/.test(t) && /Eivor Theresia Margareta Nilsson/.test(t), 'story chapter 4 carries Fredi/Alfredo, 31 March 1920 and Eivor');
   check(/Eugen Schonberger/.test(t) && /Hanna Berger/.test(t) && /Belém/.test(t) && /1953/.test(t), 'story chapter 4 carries APESP parents and the 1953 Belém marriage');
   check(/Eugene, Johanna/.test(t) && /1961/.test(t) && /Sociedade Numismática/.test(t) && /Chevra Kadisha/.test(t), 'story chapter 4 carries 1961 Brazil records, numismatics and cemetery negative');
-  check(/not directly proved/.test(t) && /three children born 1956–1959/.test(t), 'story chapter 4 labels identity probable-not-proved and withholds children details');
-  check(/BH-F-00032-01509-00062/.test(t) && /Sámuel Schönberger/.test(t) && /Johanna Bleier/.test(t) && /Hani Berger/.test(t), 'story chapter 4 adds non-digitised 1920 register and probable parents Sámuel/Bleier and Hani');
-  check(/Hani = Janka is not directly proved/.test(t) && /29 March 1914/.test(t), 'story chapter 4 keeps 1914 marriage and Hani=Janka unproved');
+  check(/not directly proved/.test(t) === false && /three children born 1956–1959/.test(t), 'story chapter 4 drops the old not-proved caveat and withholds children details');
+  check(/BH-F-00032-01509-00062/.test(t) && /Sámuel Schönberger/.test(t) && /Johanna Bleier/.test(t) && /Hani\/Jani\/Janka Berger/.test(t), 'story chapter 4 adds non-digitised 1920 register and documented parents Sámuel/Johanna and Hani/Jani/Janka');
+  check(/29 March 1914/.test(t) && /no record yet names Fredi as their son/i.test(t), 'story chapter 4 keeps 1914 marriage and Fredi’s own 1920 record unread');
   check(!/Krister|Curt Olof|Suzanne Margareta|1957-10-29/.test(t), 'story chapter 4 does not name Alfredo/Eivor’s living children');
   await page.screenshot({ path: root + '/site/screenshots/final-story-ch4.png' });
 
@@ -468,8 +535,8 @@ const { chromium } = require('playwright');
   check(/2827 30th Avenue W/.test(t) && /frozen-foods/.test(t), 'story chapter 7 carries the 1950 Seattle address and frozen foods');
   check(/Belém and São Paulo/.test(t) && /Eivor Nilsson at Belém in 1953/.test(t) && /1961/.test(t), 'story chapter 7 carries Belém, São Paulo and the 1961 visit');
   check(/Eugen Schonberger/.test(t) && /Hanna Berger/.test(t) && /three living children born 1956–1959/.test(t), 'story chapter 7 summarizes APESP parents and redacted children');
-  check(/entry 141/.test(t) && /Templomtér 13/.test(t) && /Szacsvay u\. 10/.test(t) && /Magdolna/.test(t), 'story chapter 7 Oradea paragraph carries entry 141, Templomtér 13, Szacsvay u. 10 and Magdolna');
-  check(/Wille/.test(t) && /9 February 1945/.test(t) && /Hani/.test(t) && /equation is unproved/.test(t), 'story chapter 7 carries Wille 1945 death and Hani/Janka caveat');
+  check(/entry 931/.test(t) && /entry 2025/.test(t) && /Templomtér 13/.test(t) && /Szacsvay u\. 10/.test(t) && /Magdolna/.test(t) && /Ladislau Krausz/.test(t) && /Satu Mare/.test(t), 'story chapter 7 Oradea paragraph carries entry 931, entry 2025, Templomtér 13, Szacsvay u. 10, Ladislau Krausz and Satu Mare');
+  check(/Wille/.test(t) && /9 February 1945/.test(t) && /one woman under naming variants/.test(t) && /11\/978/.test(t) && /Sde Yehoshua/.test(t), 'story chapter 7 carries Wille 1945, one-woman naming variants, plot 11/978 and Sde Yehoshua');
 
   await page.goto('file:///' + root + '/site/index.html#story/ch8', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
@@ -479,14 +546,15 @@ const { chromium } = require('playwright');
   check(/entry 94/.test(t) && /entry 34/.test(t), 'story chapter 8 explains the entry 94 / entry 34 correction');
   check(/9 February 1913/.test(t), 'story chapter 8 warns about the same-name cousin György Justus');
   check(!/When did the Justus family land in New York/.test(t), 'story chapter 8 drops the resolved Justus arrival question');
-  check(/probable only/.test(t) && /manifest/.test(t), 'story chapter 8 keeps the 1948 manifest and Roberto link open questions');
-  check(/The 1914 marriage entry 141/.test(t) && /reading the image corrected that inference/.test(t) && /no longer supported/.test(t), 'story chapter 8 explains the register-image correction of the two-Jenős separation');
+  check(/probable-strong/.test(t) && /manifest/.test(t) && /ambiguous/.test(t), 'story chapter 8 keeps the 1948 manifest ambiguity and Roberto probable-strong link');
+  check(/The browser re-pass of 25 December 2026 went back to the register images/.test(t) && /the entry is her own birth record/.test(t) && /proved on the image to be entry 2025/.test(t) && /is withdrawn/.test(t), 'story chapter 8 explains the browser re-pass corrections (entry 931 own birth record, entry 2025 unrelated, withdrawal of old separation)');
   check(/downloaded and read three Oradea register images/.test(t) && /catalogued but not digitised/.test(t) && /read only in snippets/.test(t), 'story chapter 8 distinguishes read register images from indices/unread 1920 register/snippets');
-  check(/Is Hani\/Hanni Berger of the Oradea civil registers/.test(t) && /Where is Madeleine's own birth record/.test(t) && /BH-F-00032-01509-00062/.test(t), 'story chapter 8 opens questions on Hani=Janka, Madeleine’s birth and the 1920 register');
-  check(/Klara Koller née Schönberger and Emeric Schönberger are named only/.test(t) && /Yizkor/.test(t) && /6 January 1915/.test(t), 'story chapter 8 narrows the sibling question to Klara/Emeric vs Yizkor and notes 1915 index row');
-  check(!/another Jenő Schönberger in Oradea/.test(t) && !/their records are not this family/.test(t) && !/must not be confused with a different Jenő/.test(t), 'story chapter 8 drops the old other-Jenő warning');
+  check(/Who was Marta Justus’s biological father/.test(t) && /Ladislau/.test(t) && /BH-F-00032-01509-00062/.test(t) && !/Where is Madeleine's own birth record/.test(t) && !/Is Hani\/Hanni Berger/.test(t), 'story chapter 8 opens questions on Marta’s father and the 1920 register; old birth-record/Hani questions removed');
+  check(/Klara Koller née Schönberger and Emeric Schönberger are named only/.test(t) && /Yizkor/.test(t) && /6 January 1915/.test(t) && /The Yizkor “Ella” is Gabriella/.test(t) && /“Schönberger Imre”/.test(t), 'story chapter 8 narrows the sibling question, identifies Ella=Gabriella and keeps Imre probable/unlinked');
+  check(/Saul Friedenthal/.test(t) && /Helena Meisel/.test(t) && /DE_1995025934/.test(t) && /Sde Yehoshua/.test(t) && /96\/1950/.test(t) && /Guttmann Linka/.test(t), 'story chapter 8 records the Justus re-pass corrections');
+  check(!/another Jenő Schönberger in Oradea/.test(t) && !/their records are not this family/.test(t) && !/must not be confused with a different Jenő/.test(t) && !/Who was Mr\. Krausz/.test(t), 'story chapter 8 drops old other-Jenő and Mr. Krausz statements');
   check(!/Who were Madeleine's other two siblings/.test(t) && !/Who were Madeleine’s other two siblings/.test(t), 'story chapter 8 drops the old unnamed-sibling question');
-  check(/Alfred Schonberger \(id 3272994/.test(t) && /Novi Sad/.test(t) && /remain unlinked candidates/.test(t), 'story chapter 8 carries Fredi lookalike warnings and unlinked Yizkor Imre/Ella');
+  check(/Alfred Schonberger \(id 3272994/.test(t) && /Novi Sad/.test(t) && /are unlinked candidates/.test(t), 'story chapter 8 carries Fredi lookalike warnings and unlinked Yizkor Imre/Ella');
   check(/three living children \(born 1956–1959\) are not named in this archive/.test(t), 'story chapter 8 states living children are not named');
   await page.screenshot({ path: root + '/site/screenshots/final-story-ch8.png' });
 
@@ -498,8 +566,20 @@ const { chromium } = require('playwright');
   check(/Wolfville/.test(t) && /Riseberga/.test(t) && /Windsor/.test(t), 'places view includes Wolfville, Riseberga and Windsor');
   check(/Pécs/.test(t) && /Kecskemét/.test(t), 'places view includes Pécs and Kecskemét');
   check(/São Paulo/.test(t) && /New York/.test(t) && /Budapest/.test(t), 'places view includes São Paulo, New York and Budapest');
-  check(/Belém/.test(t) && /Rio de Janeiro/.test(t), 'places view includes Belém and Rio de Janeiro');
+  check(/Belém/.test(t) && /Rio de Janeiro/.test(t) && /Satu Mare/.test(t) && /Haifa/.test(t), 'places view includes Belém, Rio de Janeiro, Satu Mare and Haifa');
   await page.screenshot({ path: root + '/site/screenshots/final-places.png' });
+
+  await page.goto('file:///' + root + '/site/index.html#places/place=satu_mare', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/28 February 1946/.test(t) && /68-1946/.test(t) && /Madeleine/.test(t) && /George/.test(t), 'Satu Mare place panel carries the 28 February 1946 marriage');
+  await page.keyboard.press('Escape'); await page.waitForTimeout(300);
+
+  await page.goto('file:///' + root + '/site/index.html#places/place=haifa', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/28 July 1976/.test(t) && /Sde Yehoshua/.test(t) && /József/.test(t), 'Haifa place panel carries József’s 1976 death and Sde Yehoshua burial');
+  await page.keyboard.press('Escape'); await page.waitForTimeout(300);
 
   await page.goto('file:///' + root + '/site/index.html#places/place=hovgyesz', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
@@ -513,8 +593,8 @@ const { chromium } = require('playwright');
   await page.goto('file:///' + root + '/site/index.html#places/place=oradea', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
   t = await page.locator('body').innerText();
-  check(/29 March 1914/.test(t) && /entry 141/.test(t) && /Templomtér 13/.test(t) && /Szacsvay u\. 10/.test(t), 'Oradea place panel carries 1914 marriage, Templomtér 13 and Szacsvay u. 10');
-  check(/Magdolna/.test(t) && /9 February 1945/.test(t) && /Wille/.test(t) && /00062/.test(t), 'Oradea place panel carries Magdolna, Wille 1945 death and 1920 register note');
+  check(/entry 931/.test(t) && /entry 2025/.test(t) && /Templomtér 13/.test(t) && /Szacsvay u\. 10/.test(t), 'Oradea place panel carries entry 931, entry 2025, Templomtér 13 and Szacsvay u. 10');
+  check(/Ladislau Krausz/.test(t) && /Satu Mare/.test(t) && /28 February 1946/.test(t) && /9 February 1945/.test(t) && /Wille/.test(t) && /00062/.test(t) && /aged 73/.test(t), 'Oradea place panel carries Krausz, Satu Mare 1946, Wille 1945, 1920 register and unrelated entry 2025');
   await page.screenshot({ path: root + '/site/screenshots/final-place-oradea-pass2.png' });
   await page.keyboard.press('Escape'); await page.waitForTimeout(300);
 
@@ -543,9 +623,11 @@ const { chromium } = require('playwright');
   await page.waitForTimeout(1500);
   await page.locator('#evidenceOpen').click(); await page.waitForTimeout(900);
   t = await page.locator('body').innerText();
-  check(/Sources/.test(t) && /\b228\b/.test(t), 'Sources panel shows 228 sources');
+  check(/Sources/.test(t) && /\b244\b/.test(t), 'Sources panel shows 244 sources');
   check(/APESP Delegacia index/.test(t) && /Segerstedt genealogy/.test(t) && /Oradea civil marriage register 1914, entry 141/.test(t), 'Sources panel lists Fredi/APESP/Segerstedt and the 1914 marriage source');
   check(/X167/.test(t) || /Same-name public traces in Brazil/.test(t) || /pre-Brazil transit check/.test(t), 'Sources panel includes the latest Fredi sources');
+  check(/marginal annotations \(Romanian\)/i.test(t) || /Ladislau Krausz/.test(t), 'Sources panel includes the entry 931 annotations source X168');
+  check(/Online-OFB Hőgyész|Gravez|DE_1995025934/.test(t), 'Sources panel includes the browser re-pass sources (OFB, Gravez, WA death certificate)');
   await page.keyboard.press('Escape'); await page.waitForTimeout(400);
 
   // book.html
@@ -564,9 +646,9 @@ const { chromium } = require('playwright');
   check(/APESP|Delegacia/.test(bt) && /Sociedade Numismática/.test(bt) && /Klara Koller/.test(bt) && /Emeric/.test(bt), 'book.html includes APESP, SNB, Klara and Emeric');
   check(!/No record of Fredi has been found/.test(bt) && !/Who were Madeleine's other two siblings/.test(bt), 'book.html drops superseded Fredi statements');
   check(!/Krister|Curt Olof|Suzanne Margareta|1957-10-29/.test(bt), 'book.html withholds Alfredo/Eivor living children details');
-  check(/entry 141/.test(bt) && /Berger Hani/.test(bt) && /Magdolna/.test(bt) && /Templomtér 13/.test(bt) && /Wille/.test(bt), 'book.html includes the Europe pass-2 register readings and corrected Jenő/Hani/Magdolna account');
-  check(/BH-F-00032-01509-00062/.test(bt) && /17492892/.test(bt) && /Hani = Janka is not directly proved/.test(bt), 'book.html includes 1920 register negative, YV 17492892 and Hani=Janka caveat');
-  check(!/their records are not this family/.test(bt) && !/must not be confused with a different Jenő/.test(bt) && !/another Jenő Schönberger in Oradea/.test(bt), 'book.html drops the old other-Jenő separation statements');
+  check(/entry 931/.test(bt) && /Berger Jani\/Hani/.test(bt) && /Magdolna/.test(bt) && /Templomtér 13/.test(bt) && /Wille/.test(bt) && /Ladislau Krausz/.test(bt) && /Satu Mare/.test(bt), 'book.html includes the browser re-pass register readings (entry 931, Krausz, Satu Mare)');
+  check(/BH-F-00032-01509-00062/.test(bt) && /17492892/.test(bt) && /one woman/.test(bt) && /Saul Friedenthal/.test(bt) && /DE_1995025934/.test(bt) && /Sde Yehoshua/.test(bt), 'book.html includes 1920 register negative, YV 17492892, one woman, Saul Friedenthal, WA death certificate and Haifa burial');
+  check(!/their records are not this family/.test(bt) && !/must not be confused with a different Jenő/.test(bt) && !/another Jenő Schönberger in Oradea/.test(bt) && !/entry 431/.test(bt) && !/Lajos Friedenthal/.test(bt) && !/Hani = Janka is not directly proved/.test(bt), 'book.html drops old other-Jenő/entry-431/Lajos/Hani-unproved statements');
   check(berr.length === 0, 'book.html has zero console/page errors');
   await bp.close();
 

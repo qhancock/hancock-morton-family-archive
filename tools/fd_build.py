@@ -9,6 +9,7 @@ from fd_extra import *  # 25 Dec 2026 addendum: Goldstein/Morton and Ahnfeldt/St
 from fd_followup import *  # 25 Dec 2026 follow-up: sources X39-X88, parents, censuses, artifacts
 from fd_justus import *  # 25 Dec 2026 Justus/Friedenthal/Goitein: sources X89-X131, generation fix, extended family
 from fd_fredi import *  # 25 Dec 2026 Fredi/Alfredo Schönberger: sources X132-X155, Brazil/Europe follow-up
+from fd_browse_dec25 import *  # 25 Dec 2026 browser re-pass ("Pass A"): sources X168-X183, Madeleine entry 931, Krausz, Justus/Friedenthal corrections
 
 OUT = os.path.join(ROOT, 'site', 'data', 'family.json')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
@@ -180,7 +181,8 @@ era_map={
  # 25 Dec Justus / Friedenthal / Goitein events
  'e_ignac_marriage_1902':'long19','e_lajos_friderika_marriage_1912':'long19','e_rafael_death_1913':'long19','e_ferenc_birth_1915':'long19',
  'e_josef_hodonin_1916':'interwar','e_jozsef_birth_1918':'interwar','e_janos_birth_1920':'interwar','e_benedek_death_1921':'interwar',
- 'e_adolfine_death_1927':'interwar','e_hogyesz_kehillah_1929':'interwar','e_george_madeleine_marriage_1936':'interwar',
+ 'e_adolfine_death_1927':'interwar','e_hogyesz_kehillah_1929':'interwar',
+ 'e_george_madeleine_marriage_1946':'newlife','e_krausz_divorce_1946':'newlife','e_krausz_madeleine_marriage_1935':'interwar','e_moricz_nina_marriage_1882':'long19',
  'e_jozsef_erzsebet_marriage_1938':'interwar','e_ferenc_etelka_marriage_1940':'interwar',
  'e_tolna_deportation_1944':'war','e_lajos_friderica_murdered':'war','e_sisters_auschwitz_1944':'war','e_miksa_family_1944':'war','e_ferenc_war_1945':'war',
  'e_janos_brazil_1952':'newlife','e_roberto_birth_1955':'newlife','e_gabor_arrival_1956':'newlife','e_jozsef_haifa_1976':'newlife','e_george_death_1995':'newlife',
@@ -190,7 +192,9 @@ era_map={
  'e_fredi_marriage_1953':'newlife','e_alfred_rio_arrival_1953':'newlife','e_alfred_resp_1953':'newlife','e_madeleine_brazil_1961':'newlife',
  'e_eivor_death_2001':'recent','e_snb_article_2002':'recent','e_snb_articles_2004':'recent',
  # 25 Dec Europe pass-2 correction events
- 'e_magdolna_birth':'interwar','e_magdolna_death':'interwar','e_jeno_death_1945':'war'
+ 'e_jeno_death_1945':'war',
+ # 25 Dec 2026 browser re-pass ("Pass A")
+ 'e_schonberger_klein_death_1916':'interwar'
 }
 for e in events:
     e['era']=era_map.get(e['id'],'recent')
@@ -223,6 +227,8 @@ place_meta={
  'budapest':('Hungary','Central Hungary','justus','Buda · Pest · Óbuda'),
  'belem':('Brazil','Pará','justus','Belém · Belém do Pará'),
  'rio_de_janeiro':('Brazil','Rio de Janeiro','justus','Rio de Janeiro'),
+ 'satu_mare':('Romania','Satu Mare County','justus','Satu Mare · Szatmárnémeti · Satmar'),
+ 'haifa':('Israel','Haifa District','justus','Haifa · חֵיפָה'),
 }
 for pl in places:
     m=place_meta.get(pl['id'],('','','',''))
@@ -271,11 +277,8 @@ for p in people_list:
         sp.setdefault('status','')
         sp.setdefault('note','')
         sp.setdefault('confidence','documented')
-    if p['id']=='J_Madeleine':
-        if not any(sp.get('id')=='J_Krausz_unknown' for sp in p.get('spouses',[])):
-            p['spouses'].append({'id':'J_Krausz_unknown','name':'Mr Krausz — first husband','date':'','place':'','note':'Forename and dates unknown. The 1951 federal record calls Madeleine “formerly Madeleine Krausz.”','confidence':'lead'})
     if p['id']=='J_Marta':
-        p['parentNotes']=[{'name':'Not yet identified','role':'Father','note':'Marta’s biological father is not named in surviving records. Her mother’s earlier married name, Krausz (1951 federal record), is the strongest lead; no first name or birth record has been found.','confidence':'unknown'}]
+        p['parentNotes']=[{'name':'Not named in any record','role':'Father','note':'Marta’s biological father is not named in surviving records. Ladislau (László) Krausz, Madeleine’s husband from 7 May 1935 to 9 January 1946, is the strongest lead; no record names him as her father.','confidence':'unknown'}]
 data={'meta':meta,'lines':lines,'people':people_list,'sources':sources,'artifacts':artifacts,'events':events,'places':places,'chapters':chapters,'downloads':downloads,'eras':eras}
 
 with open(OUT,'w',encoding='utf-8') as f:
