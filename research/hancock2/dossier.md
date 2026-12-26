@@ -1,5 +1,7 @@
 # Hancock–Lipscombe expansion dossier
 
+> **UPDATE — 25 December 2026 (browser re-pass, Pass B):** the 1930, 1940 and 1950 census households show Sidney and Violet with only **two** children — Jacqueline A. (b. 1931, later Mrs. Ernest Ziegler) and Robert (b. 1933/34; the 1940 index says Robert F., the 1956 marriage record Robert S.). **No John Hancock child appears in either the 1940 or 1950 household**, and the MyHeritage “3 children: John Hancock and 2 other children” snippet is unsupported. “Archibald” still appears in no primary record. **Charles and Sarah Lipscombe had a fourth child, Jack Wilfred Lipscombe (3 July 1914 – 8 February 2008)**, and Winifred Geraldine Lipscombe Fix died on 26 December 1955 (shared marker with Leo Fix, Evergreen-Washelli). The earlier “three children only / no other children” statements are corrected. See **`browse_dec25.md`** and **`browse_dec25_findings.json`** in this folder; statements below reflect the 24–25 December passes before the re-pass.
+
 > **UPDATE — 25 December 2026:** Sidney A. Hancock's mother has been identified as **Clara B. Ahnfeldt**, later **Clara B. Steinbock**. See **`clara_addendum.md`** in this folder. Her 1930 Seattle death certificate (Washington State Archives) gives her birth in Sweden on 17 Feb 1876, father “Ahnfeldt,” mother “Anna,” and husband Harry C. Steinbock. Derivative MyHeritage index snippets add an 1898 Montana marriage to John Hancock (born 1862), the name Sidney Archibald Hancock, and her later Steinbock marriage; those details remain leads until the original records are viewed. Statements below calling her “Clarabell Ahnsefeldt” of unknown origin reflect the earlier pass and are superseded by the addendum.
 
 Research date: 24 December 2026  
@@ -12,7 +14,7 @@ Status: **Deadline-bounded research pass.** The three certificates below were in
 2. **Violet May Hancock** is established by her death certificate as born **11 September 1898 in England**, died **4 August 1968** at Northgate Hospital, Seattle. The certificate names her parents as **Charles Lipscombe** and **Sarah Ann Burgess**, and her surviving husband as **Sidney Hancock**. [S3]
 3. A newly obtained King County marriage certificate proves that **Sidney A. Hancock** and **Violet M. Lipscombe**, both then of King County, married **6 June 1926** at the bride's home in Seattle. The bride's witness was **Winifred S. Lipscombe**. The certificate does not state ages, birthplaces, or parents. [S2]
 4. **No parentage or origin for John Hancock, Clarabell Ahnsefeldt, Charles Lipscombe, or Sarah Ann Burgess is proved here.** Their names are known only as the parents reported on their children's death certificates. John Hancock's and Clarabell's own parents, marriage, and origins are unknown. Charles Lipscombe's and Sarah Ann Burgess's own parents, marriage, and origins are unknown; Violet's English birth is the only English-origin fact in the inspected evidence.
-5. A low-confidence derivative search snippet suggests Sidney's middle name may have been **Archibald**, and that he and Violet had three children including a **John Hancock**. Neither lead was independently verified, so it is not entered as fact. [S6]
+5. ~~A low-confidence derivative search snippet suggests Sidney's middle name may have been **Archibald**, and that he and Violet had three children including a **John Hancock**.~~ **Corrected 25 Dec 2026 (browse_dec25.md):** the 1930, 1940 and 1950 census households show Sidney and Violet with only two children — Jacqueline A. (b. 1931, later Mrs. Ernest Ziegler) and Robert (b. 1933/34; the 1940 index says Robert F., the 1956 marriage record Robert S.) — and no John. The MyHeritage “3 children: John Hancock and 2 other children” snippet is unsupported. “Archibald” still appears in no primary record. [S6]
 6. For the next generation down, the family identification of **Robert S. Hancock** as Sidney and Violet's son is consistent with the death-certificate informant and the known 1956 marriage, but no birth record directly naming his parents was obtained in this pass. [S4]
 
 ## Evidence and proof table
@@ -25,7 +27,7 @@ Status: **Deadline-bounded research pass.** The three certificates below were in
 | Charles Lipscombe and Sarah Ann Burgess were Violet's parents | Same death certificate, fields 15 and 16; informant Sidney Hancock. [S3] | **High** that the certificate reports these parents; **not proved** that this couple's marriage, parentage, or English locality has been independently documented. |
 | John Hancock and Clarabell Ahnsefeldt were Sidney's parents | Sidney death certificate, fields 15 and 16; informant “R. S. Hancock,” 616 NW 81st St, Seattle. [S1] | **High** that the certificate reports these parents; **not proved** that John and Clarabell married, lived in a particular Montana place, or had any other children. |
 | Robert S. Hancock is Sidney and Violet's son | Sidney's 1974 death-certificate informant is “R. S. Hancock” at 616 NW 81st St. [S1] Violet's 1968 informant is her husband Sidney. [S3] The separate 1956 King County record identifies a Seattle-born Robert S. Hancock, age 22, marrying Marta Justus. [S4] | **High-confidence convergence and family identification**, but no direct birth record naming Robert's parents was located in this pass. Treat paternity as strongly supported but not civilly proved here. |
-| Sidney's middle name was Archibald; Sidney and Violet had three children including John | Derivative snippet on a MyHeritage name page: “Violet married Sidney Archibald Hancock … They had 3 children: John Hancock and 2 other children.” [S6] | **Low / lead only.** The underlying tree or record was not viewed. Does not conflict with the certificates, which give only “A.” |
+| Sidney's middle name was Archibald; Sidney and Violet had three children including John | Derivative snippet on a MyHeritage name page: “Violet married Sidney Archibald Hancock … They had 3 children: John Hancock and 2 other children.” [S6] | **Superseded 25 Dec 2026.** The 1940 and 1950 census households show only Jacqueline A. and Robert (no John). “Archibald” remains unproved; the certificates and census indexes give only “A.” |
 | Sidney or Violet had a prior marriage | No evidence seen. Sidney is called “widowed” in 1974; Violet is called “married” in 1968. [S1, S3] | Consistent with no known remarriage, but not proof about earlier marriages. The 1926 certificate does not ask for marital status. |
 
 ## Transcriptions of inspected records
@@ -93,8 +95,9 @@ John Hancock ── Clarabell Ahnsefeldt        [only named on Sidney's death ce
         │        direct birth record not yet obtained]
         │       married 31 Aug 1956, King County, Marta Justus [separate record, S4]
         │
-        └── 2 other children suggested only by derivative MyHeritage snippet [S6]; one possibly named John
-            [LOW CONFIDENCE — unverified]
+        ├── daughter: Jacqueline A. Hancock (b. abt 1931, Washington; 1940 index; 1950 census Jacqueline Ziegler, m. Ernest Ziegler)
+        │       [1940 and 1950 census households; original 1950 sheet read, browse_dec25.md]
+        └── no John Hancock child appears in the 1940 or 1950 household; the MyHeritage “3 children” snippet [S6] is unsupported
 ```
 
 ## Open gaps and prioritized next steps
@@ -149,6 +152,7 @@ Quoted result rows: “HANCOCK CLARA H 1984 Pierce County Statewide N / A”; �
 
 **S6 — MyHeritage name-page search-result snippet (derivative, unverified lead only).** Observed through a web-search result for “Violet May Lipscombe 1898 England Hancock Seattle”; target URL: <https://www.myheritage.com/names/violet_lipscombe>.  
 Quoted snippet: “Violet M Hancock (born Lipscombe) was born on monthday 1898, in birth place. Violet married Sidney Archibald Hancock on monthday 1926, at age 27 in marriage place, Washington. Sidney was born on monthday 1899, in birth place. They had 3 children: John Hancock and 2 other children.”  
+**Superseded 25 Dec 2026 (browse_dec25.md):** the 1940 and 1950 census households record only children Jacqueline A. and Robert; no John child exists in either. “Archibald” remains unproved (records give only “A.”).  
 The page itself was not successfully rendered or verified and its underlying records were not seen. Use only as a research lead.
 
 **S7 — FamilySearch Ancestor Search attempt (failed access / rate limit).** <https://ancestors.familysearch.org/en/search>. Query form: given name Sidney, surname Hancock, birth year 1899, birth place Montana. The underlying `service/tree/tree-data/published/persons/search` request returned HTTP 429 and the page displayed “Something Went Wrong.” No results were evaluated. This is not evidence that FamilySearch holds no record.

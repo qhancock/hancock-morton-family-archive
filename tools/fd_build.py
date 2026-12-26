@@ -10,6 +10,7 @@ from fd_followup import *  # 25 Dec 2026 follow-up: sources X39-X88, parents, ce
 from fd_justus import *  # 25 Dec 2026 Justus/Friedenthal/Goitein: sources X89-X131, generation fix, extended family
 from fd_fredi import *  # 25 Dec 2026 Fredi/Alfredo Schönberger: sources X132-X155, Brazil/Europe follow-up
 from fd_browse_dec25 import *  # 25 Dec 2026 browser re-pass ("Pass A"): sources X168-X183, Madeleine entry 931, Krausz, Justus/Friedenthal corrections
+from fd_browse_dec25_passb import *  # 25 Dec 2026 browser re-pass ("Pass B"): sources X184-X208, Hancock 1950 census, Lipscombe, Boyer/Marshall, Morton death certificates
 
 OUT = os.path.join(ROOT, 'site', 'data', 'family.json')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
@@ -194,7 +195,12 @@ era_map={
  # 25 Dec Europe pass-2 correction events
  'e_jeno_death_1945':'war',
  # 25 Dec 2026 browser re-pass ("Pass A")
- 'e_schonberger_klein_death_1916':'interwar'
+ 'e_schonberger_klein_death_1916':'interwar',
+ # 25 Dec 2026 browser re-pass ("Pass B")
+ 'e_hancock_1950_census':'newlife', 'e_jack_lipscombe_birth':'long19', 'e_jack_lipscombe_death':'recent', 'e_winifred_fix_death':'newlife',
+ 'e_nunnold_marshall_marriage':'long19', 'e_harold_nunnold_birth':'long19', 'e_charles_boyer_civil_war':'long19', 'e_charles_boyer_death':'long19',
+ 'e_mary_catherine_nunnold_birth':'interwar', 'e_urbain_tessier_born':'origins', 'e_pierre_you_death':'origins',
+ 'e_goldstein_czestochowa_marriage_1901':'long19', 'e_herman_goldstein_death_1949':'newlife', 'e_dora_jakubowitz_death_1964':'newlife', 'e_rose_mankoff_death_1954':'newlife'
 }
 for e in events:
     e['era']=era_map.get(e['id'],'recent')
@@ -229,6 +235,7 @@ place_meta={
  'rio_de_janeiro':('Brazil','Rio de Janeiro','justus','Rio de Janeiro'),
  'satu_mare':('Romania','Satu Mare County','justus','Satu Mare · Szatmárnémeti · Satmar'),
  'haifa':('Israel','Haifa District','justus','Haifa · חֵיפָה'),
+ 'austin':('United States','Texas','hancock',''),
 }
 for pl in places:
     m=place_meta.get(pl['id'],('','','',''))

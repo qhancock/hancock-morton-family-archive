@@ -1,0 +1,382 @@
+{
+  "meta": {
+    "line": "boyer",
+    "date": "2026-12-25",
+    "method": "real Chrome via browse MCP (session quiet-falcon-255), read-only",
+    "files_written": [
+      "research/boyer/browse_dec25.md",
+      "research/boyer/browse_dec25_findings.json",
+      "research/boyer/evidence_browse/ (captures + extracts_sortedbyname.txt)",
+      "research/deep-ancestry/browse_dec25.md",
+      "research/deep-ancestry/browse_dec25_findings.json",
+      "research/deep-ancestry/evidence_browse/ (captures + fichier_origine_extracts.txt)"
+    ],
+    "existing_files_modified": false
+  },
+  "access": {
+    "familysearch": {
+      "status": "blocked by login",
+      "detail": "Not signed in (SIGN UP / SIGN IN shown). handoff() asking user to sign in at https://ident.familysearch.org/en/identity/login/ timed out after 300000 ms; Imperva/Incapsula resource block reported on that host. Record index pages familysearch.org/ark:/61903/1:1:... render without login; image pages ark:/61903/3:1:... redirect to ident.familysearch.org identity login (tested with 3QSQ-G993-F9SP-J). Unauthenticated search returns only 2 truncated irrelevant results.",
+      "user_action": "Sign in to FamilySearch in this Chrome profile to open census/parish/SS-5 images and full search."
+    },
+    "ancestry": {
+      "status": "blocked by paywall/login for records; public masked search listing works",
+      "detail": "ancestry.com/search/?... listings are viewable unauthenticated but mask most values (xxx). Record pages /search/collections/<db>/records/<id> redirect to /offers/join. Collection-scoped search redirects to /account/create.",
+      "user_action": "Sign in to Ancestry (subscription) in this Chrome profile to open records/images."
+    },
+    "nyshistoricnewspapers": {
+      "status": "blocked",
+      "detail": "Cloudflare non-interactive 'Performing security verification / Just a moment...' did not clear after waiting; home page retried once. Ray IDs a6fb5c4d9f38de0e (search) and a6fb5cdf7bcc42ca (home). Not bypassed; no repeated handoff.",
+      "user_action": "Open nyshistoricnewspapers.org once in Chrome and clear the human check; then search Waterloo/Seneca County papers for 1899, 1900 and 1914 items."
+    },
+    "findagrave": { "status": "usable without login", "detail": "Memorial pages, cemetery search lists and photos viewed and downloaded." },
+    "sortedbyname": { "status": "usable (Cloudflare check auto-cleared)", "detail": "Derivative SSA NUMIDENT/SS-5/death-index extracts." },
+    "fichierorigine": { "status": "usable without login", "detail": "See deep-ancestry findings." },
+    "geneanet": { "status": "usable without login (derivative trees)" },
+    "nara_1950_census": { "status": "usable but household not located", "detail": "OCR/ML name index too noisy; searches for Boyer/Paul Boyer/Sharon Boyer in Lucas Co. OH produced no verifiable Paul J. Boyer household." }
+  },
+  "leads": [
+    {
+      "id": "L1",
+      "name": "Mary Catherine Marshall (1873-1961) - daughter of Christian Marshall & Catherine Mackin",
+      "status": "proved via transcribed/derivative direct records and two images viewed; original record images not viewed",
+      "confidence": "HIGH-MEDIUM",
+      "findings": [
+        {
+          "type": "image viewed",
+          "what": "Headstone of Christian Marshall and Catherine Mackin his wife",
+          "source": "Find a Grave memorial 256898357 (https://www.findagrave.com/memorial/256898357/christian-marshall); photo by T74 Scout, 2023",
+          "image_url": "https://images.findagrave.com/photos/2023/202/256898357_50cc1671-7c63-44de-a131-8ffd9e837168.jpeg",
+          "record_id": "FG 256898357; duplicate wife memorial FG 256898853 (1847-1914, 'Section 4 in cemetery'); older memorial FG 174227420",
+          "quoted": "CHRISTIAN MARSHALL / JUNE 9, 1841 / NOV 16, 1899 / CATHERINE MACKIN HIS WIFE / 1847 - 1914; base MARSHALL",
+          "index_fields": "BIRTH 9 Jun 1841; DEATH Nov 1899; BURIAL Saint Mary's Cemetery, Waterloo, Seneca County, New York",
+          "viewed": "image (headstone photograph)",
+          "evidence": ["research/boyer/evidence_browse/fg_christian_marshall_headstone.jpg", "research/boyer/evidence_browse/fg_catherine_mackin_marshall_photo2023.jpg", "research/boyer/evidence_browse/fg_256898357_christian_marshall.png", "research/boyer/evidence_browse/fg_256898853_catherine_marshall_1847.png", "research/boyer/evidence_browse/fg_174227420_catherine_mackin_marshall.png"],
+          "confidence": "HIGH"
+        },
+        {
+          "type": "image viewed",
+          "what": "Newspaper obituary clipping 'Mrs. Catherine Marshall' (Waterloo, May 23 [1914])",
+          "source": "Find a Grave memorial 174227420, second photo added by 'Donkey Hoty' (2016)",
+          "image_url": "https://images.findagrave.com/photos/2016/354/174227420_1482269597.jpg",
+          "record_id": "FG 174227420",
+          "quoted": "Waterloo, May 23.-Catherine Marshall, widow of Christian Marshall, late of this village, died Saturday morning at her home in Washington street, following a long illness. She was a native of Ireland, but had lived in Waterloo for about fifty years. She leaves two daughters, Mrs. Henry Nunnold, of Detroit, Mrs. Edgar Camp, of New Haven, Conn., and five sons, Fred G., George L., John W., Charles A. and Leo Marshall, all of Waterloo. The funeral will take place from St. Mary's Church, Tuesday morning at 9 o'clock, Rev. Father C. F. O'Loughlin officiating. Interment will be in St. Mary's cemetery.",
+          "viewed": "image (newspaper clipping)",
+          "evidence": ["research/boyer/evidence_browse/fg_catherine_mackin_marshall_photo2016.jpg"],
+          "confidence": "HIGH (relationship Catherine -> Mrs. Henry Nunnold; implies Mary Catherine Marshall = Mrs. Henry Nunnold)"
+        },
+        {
+          "type": "derivative index extract (SSA NUMIDENT/SS-5)",
+          "what": "SS-5/NUMIDENT entry for Mary Catherine Nunnold (Boyer), naming her parents",
+          "source": "https://sortedbyname.com/letter_n/nunnold/index_2.html",
+          "record_id": "SSN 292-05-6800; Form SS-5 65337606802 dated November 1936; Form SS-5 65314164885 (source shows 'dated September 1900' - impossible date, flagged); NUMIDENT Death Record dated 15 August 2001",
+          "quoted": "NUNNOLD, MARY CATHERINE, also known as MARY C BOYER and MARY CATHERINE BOYER, Social Security number 292-05-6800 (indicating Ohio), was born 18 September 1916, in DETROIT WAYN [The place name is truncated in the source file.]; daughter of HENRY B NUNNOLD, (father) and CATHERINE M MARSHALL, MARY C MARSHALL, and died 5 August 2001, Death residence: Zip Code 43623-2108, Zip Code 43623.",
+          "viewed": "web page text (derivative extract; no image)",
+          "evidence": ["research/boyer/evidence_browse/extracts_sortedbyname.txt", "research/boyer/evidence_browse/sbn_nunnold_index1_mary_catherine.png"],
+          "confidence": "MEDIUM-HIGH"
+        },
+        {
+          "type": "derivative index extract (SSA SS-5)",
+          "what": "SS-5 entry for Frederick G. Marshall naming parents Catherine Mackin & Christian Marshall",
+          "source": "https://sortedbyname.com/letter_m/mackin/catherine_mackin_1.html",
+          "record_id": "SSN 115-12-5297; Form SS-5 65224820086 dated May 1937",
+          "quoted": "MACKIN, CATHERINE, (mother); and CHRISTIAN MARSHALL, had a son, FREDERICK G MARSHALL, Social Security number 115-12-5297 (indicating New York), who was born 15 July 1865, in WATERLOO NEW [The place name is truncated in the source file.]; and is marked deceased.",
+          "viewed": "web page text (derivative extract; no image)",
+          "evidence": ["research/boyer/evidence_browse/extracts_sortedbyname.txt", "research/boyer/evidence_browse/sbn_mackin_catherine_frederick_ss5.png"],
+          "confidence": "MEDIUM-HIGH"
+        },
+        {
+          "type": "derivative tree",
+          "what": "Marriage of Henry Nunnold (b. abt 1870) and Mary Marshall, 26 Jun 1900 Rochester NY; Mary's parents Christian Marshall & Catherine Mackin",
+          "source": "https://www.merkelsearch.com/gendata/familygroup.php?familyID=F5814&tree=tree1 ; https://www.merkelsearch.com/gendata/familygroup.php?familyID=F5815&tree=tree1 ; https://www.merkelsearch.com/gendata/getperson.php?personID=I21960&tree=tree1",
+          "record_id": "Merkel F5814, F5815, I21960",
+          "quoted": "Henry Nunnold ... Birth Abt 1870 New York ... Death 9 Sep 1952 Lucas County, Ohio ... Marriage 26 Jun 1900 Rochester, Monroe, New York; Mary Marshall ... Birth 1873 Waterloo, Seneca, New York ... Death 27 Feb 1961 ... Father Christian Marshall (F5815), Mother Catherine Mackin (F5815)",
+          "viewed": "web page (derivative tree, John Merkel)",
+          "evidence": [],
+          "confidence": "MEDIUM"
+        },
+        {
+          "type": "index-only (Ancestry preview listing)",
+          "what": "Census and death-index hits for the Marshall household, Waterloo, Seneca Co., NY",
+          "source": "https://www.ancestry.com/search/?name=Christian_Marshall&birth=1841&death=1899&birth_x=0-0&residence=_waterloo-seneca-new-york-usa ; https://www.ancestry.com/search/?name=Catherine_Marshall&birth=1838&death=1914&residence=_waterloo-seneca-new-york-usa",
+          "record_ids": {
+            "1860_census_Christian": "Ancestry db 7667, record 48967982 (image 4237088_00407)",
+            "1870_census_Christian": "Ancestry db 7163, record 17371802",
+            "1870_census_Catharine": "Ancestry db 7163, record 32280419 (adjacent 32280418 probably same household)",
+            "1880_census_Christain": "Ancestry db 6742, record 4443667",
+            "1880_census_Catherine": "Ancestry db 6742, record 3963970",
+            "NY_death_index_Christian": "Ancestry db 61535, record 2805097 (d. 1899 Waterloo)",
+            "NY_death_index_Catherine": "Ancestry db 61535, record 3310700 (d. 1914)",
+            "NY_marriage_index_Mary_C_Marshall": "Ancestry db 61632, record 5383992 (Rochester)",
+            "NY_marriage_index_Henry_B_Nunnold": "Ancestry db 61632, record 5387967 (Rochester)",
+            "1900_census_Catherine_AlsoListed": "Ancestry db 7602 (FG hint on Catherine memorial listed '1900 United States Federal Census'; record id not captured)",
+            "1910_census_Henry_B_Nunnold": "Ancestry db 7884, record 12673702 (Wayne, Michigan)",
+            "obituary_index_Catherine": "Ancestry db 61843, record 571887717 (Newspapers.com Obituary Index)",
+            "findagrave_index_Catherine": "Ancestry db 60525, record 139447640",
+            "findagrave_index_Mary_Catherine_Nunnold": "Ancestry db 60525, record 220998807",
+            "ohio_death_Mary_C_Boyer": "Ancestry db 5763, record 4436525 (birth Michigan, d. 2001 Lucas)",
+            "ohio_death_Mary_C_Nunnold": "Ancestry db 5763, record 2734129",
+            "blade_obituary_index_Mary_Catherine_Nunnold_Boyer": "Ancestry db 70479, record 29338 (d. 5 Aug 2001)"
+          },
+          "quoted": "1860 US Census: Christian Marshall, Birth [masked] France, Residence [masked] Seneca, New York, USA. 1880 US Census: Christain Marshall, Birth [masked], Residence [masked] Waterloo, Seneca, New York, USA. 1880 US Census: Catherine Marshall, Birth [masked] Ireland, Residence [masked] Waterloo, Seneca, New York, USA. NY Death Index: Christian Marshall, Death [masked] 1899 Waterloo, New York, USA. Ohio Death Records: Mary Catherine Boyer [Mary Catherine Nunnold], Birth [masked] Michigan, USA, Death [masked] 2001 Lucas, Ohio, USA.",
+          "viewed": "index-only (public masked search listing; record pages redirected to /offers/join)",
+          "evidence": ["research/boyer/evidence_browse/anc_christian_marshall_1870_waterloo.png", "research/boyer/evidence_browse/anc_catherine_marshall_1838_1914.png", "research/boyer/evidence_browse/anc_mary_nunnold_1873_1961.png", "research/boyer/evidence_browse/anc_mary_c_boyer_1916_2001.png", "research/boyer/evidence_browse/anc_mary_c_marshall_marriage_rochester.png", "research/boyer/evidence_browse/anc_henry_nunnold_spouse_mary_marshall.png"],
+          "confidence": "index-only"
+        },
+        {
+          "type": "Find a Grave context",
+          "what": "Saint Mary's Cemetery Waterloo surname index and related memorials",
+          "source": "https://www.findagrave.com/cemetery/66097/memorial-search?firstName=&lastName=Marshall&includeMaidenName=true ; ...lastName=Mackin...",
+          "record_ids": ["FG 256902205 Charles L. Marshall 1882-1891", "FG 256902484 Frederick G. Marshall 1890-1893", "FG 256902529 Willie Marshall 1890", "FG 270257587 Fred G. Marshall d. 1945", "FG 270257649 Margaret Jane Donahue Marshall d. 1923", "FG 245253137 Louis Marshall 1855-1934 (NY) + FG 245253148 Mary Dulso Marshall 1857-1930 (relationship to Christian not stated)", "FG 174228036 John Mackin (1850-unknown)", "FG 174227831 Mackin (parent, no given name)", "FG 174213728 Bridget Mackin Maher (1830-1901)"],
+          "viewed": "web pages + screenshot of list",
+          "evidence": ["research/boyer/evidence_browse/fg_mount_calvary_boyer_search.png", "research/boyer/evidence_browse/fg_holy_sepulchre_nunnold_search.png", "research/boyer/evidence_browse/fg_245253137_louis_marshall.png", "research/boyer/evidence_browse/fg_174228036_john_mackin.png", "research/boyer/evidence_browse/fg_174227831_mackin.png", "research/boyer/evidence_browse/fg_174213728_bridget_maher.png"],
+          "confidence": "context"
+        }
+      ],
+      "conflicts": [
+        "Catherine Mackin Marshall birth: FG bio 'Born circa 1838' vs headstone '1847-1914' and FG duplicate 256898853 (1847). Headstone preferred; conflict kept.",
+        "Catherine's 1914 obituary: 'lived in Waterloo for about fifty years' (arrival c.1864).",
+        "Merkel tree: marriage 26 Jun 1900 Rochester (derivative); Ancestry NY marriage index entries exist for both Mary C. Marshall and Henry B. Nunnold in Rochester but years masked."
+      ],
+      "still_open": [
+        "1880 census household page naming Mary as daughter (FamilySearch/Ancestry image login)",
+        "St. Mary's Waterloo baptism (1873) and marriage register (Marshall x Mackin, c.1863-65)",
+        "Original SS-5 images (NUMIDENT) for Mary Catherine Nunnold and Frederick G. Marshall"
+      ]
+    },
+    {
+      "id": "L2",
+      "name": "Henry Nunnold (1841-1896) of Rochester NY; father and Hornbach/Pfalz link; Mary A. Schneider; Henry B. Nunnold; Harold W. Nunnold",
+      "status": "origin and sibling group tied to Neuhornbach/Hornbach, Pfalz; father's name still not in a record; parentage variant conflict preserved",
+      "confidence": "MEDIUM-HIGH (sibling-group membership), MEDIUM (specific parentage)",
+      "findings": [
+        {
+          "type": "derivative transcription of church record on Find a Grave",
+          "what": "St. Joseph RC Church, Rochester, baptism of Louis Nunnold (son of Peter Nunnold): father from Neuhornbach, Pfalz, Bavaria",
+          "source": "https://www.findagrave.com/memorial/172767966/louis-nunnold",
+          "record_id": "FG 172767966",
+          "quoted": "In St Joseph Roman Catholic Church; baptised 15 May 1870: Nunold, Louis father: Peter Nunold mother: Katharina Remmel born: 08 May 1870 father from: Neuhornbach, Pfalz, Bavaria mother from: Schifferstadt, Pfalz, Bavaria witnesses: Ludwig Imo & Susanna May",
+          "viewed": "web page transcription (register image not viewed)",
+          "evidence": ["research/boyer/evidence_browse/fg_holy_sepulchre_nunnold_search.png"],
+          "confidence": "MEDIUM-HIGH (transcription; original register not viewed)"
+        },
+        {
+          "type": "Find a Grave family links and burial lot",
+          "what": "Holy Sepulchre Cemetery Rochester Sec. F Lot 98 family lot: Anna Maria Nunnold (1813-1896) with son Henry Nunnold (1841-1896); Mary A. Schneider Nunnold (1848-1932); four of Henry's children.",
+          "source": "https://www.findagrave.com/memorial/172767952/anna-maria-nunnold ; https://www.findagrave.com/memorial/172767959/henry-nunnold ; https://www.findagrave.com/memorial/172767970/mary-a-nunnold ; https://www.findagrave.com/memorial/172767962/jacob-anthony-nunnold ; 172767963, 153970847, 172767971, 172767956",
+          "record_id": "FG 172767952, 172767959, 172767970, 172767962, 172767963, 153970847, 172767971, 172767956",
+          "quoted": "Anna Maria Nunnold 1813 - 18 Aug 1896, Sec. F Alphabet Lot/Tier 98 Space 7N; Children: Henry Nunnold 1841-1896. Henry Nunnold 1841 - 27 May 1896, Sec. F Lot 98 Space 4N; Parents: Anna Maria Nunnold 1813-1896; Spouse: Mary A. Schneider Nunnold 1848-1932.",
+          "viewed": "web pages",
+          "evidence": ["research/boyer/evidence_browse/fg_172767959_henry_nunnold.png", "research/boyer/evidence_browse/fg_holy_sepulchre_nunnold_search.png"],
+          "confidence": "HIGH for cemetery facts; MEDIUM for the mother link (memorial creator's link, not a record)"
+        },
+        {
+          "type": "Find a Grave sibling-set memorials",
+          "what": "Probable siblings of Henry in Rochester matching WikiTree/Merkel children of Johann Heinrich Nunnold & Anna Maria Bickel",
+          "source": "FG 69270075 (Catherine Nunnold Kolb), 144499413 (Jacob Nunnold), 119184808 (Peter Nunnold), 144847835 (Maria Nunnold Fuchs), 173878387 (Mary Nunnold Bayer), 172767967 (Mary Nunnold, daughter of Henry & Catharina Tanenhauer)",
+          "quoted": "Catherine, wife of Jacob; d 21 Dec 1882 aged 58y 19d (b. 2 Dec 1824). Jacob Nunnold 14 Sep 1834 - 5 May 1888, married Helena Nied 22 Jan 1856 at St. Joseph. Peter Nunnold 1844 - 17 Jan 1875: Enlisted July 26, 1864 Rochester, NY; Unit Co. D, 54th NY Infantry; Civil War; Discharged Nov. 10, 1864 Rochester, NY; Died Jan. 17, 1875 aged 31; Sec. 9 East, lot 127, grave 1 north; child Louis Nunnold 1870-1876. Maria Nunnold Fuchs 6 Mar 1828 - 29 Jul 1882. Holy Redeemer baptism 3 Mar 1872: Nunold, Maria father: Henry Nunold mother: Catharina Tanenhauer born 22 Feb 1872 father from Irondequoit, Monroe, NY mother from Wurttemberg.",
+          "viewed": "web pages",
+          "evidence": ["research/boyer/evidence_browse/fg_holy_sepulchre_nunnold_search.png"],
+          "confidence": "MEDIUM-HIGH (circumstantial)"
+        },
+        {
+          "type": "derivative tree",
+          "what": "Merkel tree: Henry Nunnold (1841-1896) family F5813; conflicting parents; Hornbach family F20950",
+          "source": "https://www.merkelsearch.com/gendata/familygroup.php?familyID=F5813&tree=tree1 ; F5844 ; F20950 ; https://www.merkelsearch.com/gendata/getperson.php?personID=I60888&tree=tree1 ; I17806",
+          "quoted": "F5813: Henry Nunnold Birth 1841 France Death 27 May 1896 Burial Rochester; Father John Nunnold (F5844); Mother Anna Maria Dietrich (F5844); Mary Anna Schneider Birth 15 Feb 1848 Rochester Christening 15 Feb 1848 ... Father Anton Schneider; Mother Catherine Lambert; Marriage 17 Nov 1868 Rochester. F20950: Henry Nunnold / Anna Maria Bickel m. 16 Aug 1824 Hornbach; children Henry b. 18 Oct 1829 Hornbach d. 27 Mar 1901 Rochester; Jacob b. 14 Sep 1834 Hornbach d. 9 May 1888 Rochester; Peter b. 16 Dec 1843 Hornbach.",
+          "viewed": "web pages (derivative tree)",
+          "evidence": [],
+          "confidence": "LOW-MEDIUM (parents John Nunnold & Anna Maria Dietrich look unsourced; other data MEDIUM)"
+        },
+        {
+          "type": "WikiTree public profile",
+          "what": "Heinrich Nunnold (1829-1901) siblings and parents; no son Henry b. 1841 listed",
+          "source": "https://www.wikitree.com/wiki/Nunnold-9 ; https://www.wikitree.com/wiki/Nunnold-8",
+          "quoted": "Son of Johann Heinrich Nunnold and Anna Maria Bickel; Brother of Catharina Nunnold, Charlotta Nunnold, Jacob Nunnold, Nicolaus Nunnold, Dorothea Nunnold, Elisabetha Nunnold, Peter Nunnold and Ludovica Nunnold; Husband of Catherine Danenhauer - married 9 Sep 1855. Sources: First-hand information as remembered by Eric Winchell.",
+          "viewed": "web page",
+          "evidence": [],
+          "confidence": "LOW-MEDIUM"
+        },
+        {
+          "type": "index-only (Ancestry preview listing) + derivative extracts",
+          "what": "Rochester/Toledo records for Henry Nunnold Sr and Jr and family",
+          "source": "https://www.ancestry.com/search/?name=Henry_Nunnold&birth=1841&death=1896&residence=_rochester-monroe-new-york-usa ; https://www.ancestry.com/search/?name=Henry_Nunnold&birth=1870&residence=_rochester-monroe-new-york-usa ; https://sortedbyname.com/letter_n/nunnold/index_1.html",
+          "record_ids": {
+            "1880_us_census_Henry_Nunold": "Ancestry db 6742, record 38762665 (Rochester, Monroe, NY)",
+            "1892_NY_state_census_Henry": "Ancestry db 3212, record 1097624",
+            "NY_wills_probate_Henry_d_1896": "Ancestry db 8800, record 1056165 (also 5089402)",
+            "NY_death_index_Henry_Nannold_1896": "Ancestry db 61535, record 690227",
+            "1892_NY_state_census_Henry_jr": "Ancestry db 3212, record 1097626",
+            "1920_census_Henry_B": "Ancestry db 6061, record 21362523 (Toledo, Lucas, OH)",
+            "1930_census_Henry_B": "Ancestry db 6224, record 70996979",
+            "1910_census_Henry_B": "Ancestry db 7884, record 12673702 (Wayne, Michigan)",
+            "findagrave_index_Henry_B": "Ancestry db 60525, record 220998789",
+            "henry_Nunnold_d_1901_Rochester_cert": "sortedbyname: Nunnold, Henry died 27 March 1901 in Rochester, New York, U.S.A. (certificate number 14749)"
+          },
+          "quoted": "U.S., Wills and Probate Records: Henry Nunnold, Death 1896 New York, USA, Residence [masked Rochester, Monroe]. 1880 US Census: Henry Nunold, Birth [masked], Residence [masked] Rochester, Monroe, New York, USA. 1920 US Census: Henry B Nunnold, Birth [masked], Residence [masked] Toledo, Lucas, Ohio, USA.",
+          "viewed": "index-only + derivative extracts",
+          "evidence": ["research/boyer/evidence_browse/anc_henry_nunnold_1841_1896.png", "research/boyer/evidence_browse/anc_henry_nunnold_1870.png", "research/boyer/evidence_browse/extracts_sortedbyname.txt"],
+          "confidence": "index-only"
+        },
+        {
+          "type": "derivative index extract (SSA NUMIDENT/SS-5 and VA BIRLS) + index-only Michigan birth records",
+          "what": "Harold W. Nunnold: born 4 Nov 1902 Michigan (Michigan birth index, parents masked, 5-letter father and 9-letter mother), d. 28 Jul 1982; Army 22 Sep 1920-21 Sep 1921; 1920 census Toledo Ward 12 immediately adjacent to Henry B. Nunnold's record",
+          "source": "https://sortedbyname.com/letter_n/nunnold/index_1.html ; https://www.ancestry.com/search/?name=Harold_Nunnold&birth=1902&residence=_michigan-usa ; https://www.ancestry.com/search/?name=Harold_Nunnold&birth=1902&residence=_toledo-lucas-ohio-usa",
+          "record_ids": {
+            "michigan_births_christenings": "Ancestry db 2560, record 122446",
+            "michigan_birth_records_1867_1914": "Ancestry db 62374, record 3318309",
+            "1920_census_Harold": "Ancestry db 6061, record 21362526 (Toledo Ward 12)",
+            "1930_census_Harold": "Ancestry db 6224, record 70996992",
+            "1940_census_Harold": "Ancestry db 2442, record 37139904",
+            "1950_census_Harold": "Ancestry db 62308, record 210875948",
+            "wwii_draft_Harold_Willard": "Ancestry db 2238, record 199460936",
+            "ohio_marriage_Harold": "Ancestry db 61378, record 3072263",
+            "VA_BIRLS": "Ancestry db 2441, record 12120650",
+            "SSDI": "Ancestry db 3693, record 45877271",
+            "ohio_death_Harold": "Ancestry db 5763, record 1273686 (birth New York listed)",
+            "blade_index_Harold": "Ancestry db 70479, records 201192 and 460978 (Death 28 Jul 1982)",
+            "findagrave_index_Harold": "Ancestry db 60525, record 6141005"
+          },
+          "quoted": "sortedbyname: NUNNOLD, HAROLD W (Social Security number 299-07-8756) was born 4 November 1902, entered the United States Army 22 September 1920, was released 21 September 1921, and he died 28 July 1982. Ancestry: Michigan, U.S., Births and Christenings Index: Harold Nunnold, Mother xxxxxxxxx Nunnold, Father xxxxx Nunnold, Birth [masked]. Michigan, U.S., Birth Records: Harold Nunnold, Birth [masked] Michigan, USA. 1920 US Census: Harold Nunnold, Birth [masked], Residence 1920 Toledo Ward 12, Lucas, Ohio, USA.",
+          "viewed": "derivative extract + index-only",
+          "evidence": ["research/boyer/evidence_browse/extracts_sortedbyname.txt", "research/boyer/evidence_browse/anc_harold_nunnold_1910_michigan.png", "research/boyer/evidence_browse/anc_harold_nunnold_1920_1930.png", "research/boyer/evidence_browse/anc_harold_nunnold_1902_1982.png"],
+          "confidence": "MEDIUM-HIGH (probable son of Henry B. & Mary C.; exact parents masked)"
+        }
+      ],
+      "conflicts": [
+        "Parents of Henry Nunnold (1841-1896): FG mother Anna Maria Nunnold (1813-1896) only; Merkel F5813 'John Nunnold & Anna Maria Dietrich' (no dates, unsourced); WikiTree/Merkel F20950 'Johann Heinrich Nunnold & Anna Maria Bickel' (m. 16 Aug 1824 Hornbach) with no Henry b. 1841 in child list.",
+        "Harold W. Nunnold birthplace: Ohio death index and WikiTree 'New York' vs Michigan birth index and sister born Detroit 1916.",
+        "Mary Nunnold (1872-1876) Holy Redeemer baptism says father Henry Nunold 'from Irondequoit, Monroe, NY' - that is Heinrich (1829-1901), not Henry (1841-1896).",
+        "Heinrich (1829-1901) death: sortedbyname death index 'Nunnold, Henry died 27 March 1901 in Rochester ... certificate number 14749'."
+      ],
+      "still_open": [
+        "1850/1860/1870 Rochester census household pages (login/paywall)",
+        "St. Joseph / Holy Redeemer / SS. Peter & Paul register images (login)",
+        "Pfalz church books for Hornbach/Neuhornbach/Kleinsteinhausen (marriage 16 Aug 1824 Hornbach; births 1824-1846)",
+        "Henry Nunnold (1841-1896) probate file (NY Wills & Probate, 8800/1056165) - may name widow/heirs, not father",
+        "Harold W. Nunnold's Michigan birth record image and 1982 Blade obituary"
+      ]
+    },
+    {
+      "id": "L3",
+      "name": "Paul J. Boyer (b. 2 May 1910 Greencastle, IN; d. 16 Sep 1971 Toledo)",
+      "status": "identity data strengthened; occupation and obituary text still open",
+      "confidence": "HIGH-MEDIUM for identity/residence; OPEN for occupation",
+      "findings": [
+        {
+          "type": "derivative index extract (SSA NUMIDENT)",
+          "what": "Paul J. Boyer NUMIDENT death claim record (no parents named)",
+          "source": "https://sortedbyname.com/letter_b/boyer/index_553.html",
+          "record_id": "SSN 292-07-5631; NUMIDENT Death claim 65337347951 dated 18 October 1971 Toledo OH District Office; NUMIDENT Death Record 87090100000 dated 30 December 1987",
+          "quoted": "BOYER, PAUL J, also known as PAUL BOYER, Social Security number 292-07-5631 (indicating Ohio), was born 2 May 1910, and died 16 September 1971, in September 1971.",
+          "viewed": "web page text (derivative extract)",
+          "evidence": ["research/boyer/evidence_browse/extracts_sortedbyname.txt", "research/boyer/evidence_browse/sbn_boyer_index553_paul_j.png"],
+          "confidence": "MEDIUM-HIGH"
+        },
+        {
+          "type": "index-only (Ancestry preview listing)",
+          "what": "Blade obituary index card (address at death), WWII draft card (full name Paul Joseph), Ohio death, censuses, SSDI/SSACI, marriage",
+          "source": "https://www.ancestry.com/search/?name=Paul_Boyer&birth=1910&death=1971&residence=_toledo-lucas-ohio-usa",
+          "record_ids": {
+            "blade_obituary_index": "Ancestry db 70479, record 29377 - Paul J Boyer, Birth abt 1910, Death 16 Sep 1971, Residence 2266 Scottwood Ave.",
+            "wwii_draft_young_men": "Ancestry db 2238, record 200172598 - Paul Joseph Boyer, Relative [masked] Boyer, Birth [masked] Greencastle, Putnam, Indiana, Residence Toledo, Lucas, Ohio",
+            "ohio_death_records": "Ancestry db 5763, record 447306",
+            "findagrave_index": "Ancestry db 60525, record 39667328",
+            "ssdi": "Ancestry db 3693, record 6239580",
+            "ssaci": "Ancestry db 60901, record 805402451 (Paul J Boyer [Paul Boyer], birth [masked] 1910, death [masked] 1971)",
+            "ohio_county_marriage": "Ancestry db 61378, record 1469250",
+            "1930_census": "Ancestry db 6224, record 71102413 (Paul J Boyer, birth [masked] Indiana, residence Toledo, Lucas, Ohio)",
+            "1940_census": "Ancestry db 2442, record 37171751 (Paul J Bayer [Paul J Baexer], residence 1940 Toledo, Lucas, Ohio - OCR variant, probably him)",
+            "1950_census_Paul": "Ancestry db 62308, record 210868054 (Paul Boyer Jr, residence 1950 Toledo, Lucas, Ohio)",
+            "1950_census_Mary_C": "Ancestry db 62308, record 210868055 (Mary C Boyer, residence 1950 Toledo, Lucas, Ohio)",
+            "1940_census_Mary_C": "Ancestry db 2442, record 37171754 (Mary C Bayer [Mary C Baexer], residence 1940 Toledo, Lucas, Ohio)"
+          },
+          "quoted": "Web: Lucas County, Ohio, U.S., Blade Obituary Index, 1842-2020: Paul J Boyer, Birth abt 1910, Death 16 Sep 1971, Residence 2266 Scottwood Ave. U.S., WWII Draft Cards Young Men: Paul Joseph Boyer, Relative [masked] Boyer, Birth [masked] Greencastle, Putnam, Indiana, Residence Toledo, Lucas, Ohio. 1930 US Census: Paul J Boyer, Birth [masked] Indiana, Residence [masked] Toledo, Lucas, Ohio, USA.",
+          "viewed": "index-only",
+          "evidence": ["research/boyer/evidence_browse/anc_paul_j_boyer_1910_1971_toledo.png", "research/boyer/evidence_browse/anc_paul_boyer_greencastle.png", "research/boyer/evidence_browse/anc_mary_c_boyer_1916_2001.png"],
+          "confidence": "index-only"
+        },
+        {
+          "type": "Find a Grave re-view",
+          "what": "Paul J. Boyer and Mary Catherine Nunnold Boyer memorials",
+          "source": "https://www.findagrave.com/memorial/90459215/paul-j-boyer ; https://www.findagrave.com/memorial/5695501/mary-catherine-boyer",
+          "quoted": "Paul J Boyer, BIRTH 2 May 1910 Greencastle, Putnam County, Indiana; DEATH 16 Sep 1971 (aged 61) Toledo, Lucas County, Ohio; BURIAL Calvary Cemetery; PLOT Section 47, Lot 217, Grave 1. Mary Catherine Nunnold Boyer, BIRTH 18 Sep 1916; DEATH 5 Aug 2001; BURIAL Calvary Cemetery Sec 47 Lot 217 Grave 2; Inscription Mother; Parents Henry B Nunnold 1870-1952, Mary Catherine Marshall Nunnold 1873-1961; Spouse Paul J Boyer 1910-1971 (m. 1939).",
+          "viewed": "web pages + screenshots",
+          "evidence": ["research/boyer/evidence_browse/fg_90459215_paul_boyer.png", "research/boyer/evidence_browse/fg_5695501_mary_boyer.png"],
+          "confidence": "HIGH"
+        }
+      ],
+      "still_open": [
+        "Occupation (not in any viewed source)",
+        "1971 Toledo Blade obituary text (not retrieved; Blade archive paywalled; library index only)",
+        "1940/1950 census household pages (Ancestry 1940 37171751 and 1950 210868054/210868055 index hits only; NARA 1950 OCR index too noisy)"
+      ]
+    },
+    {
+      "id": "L4",
+      "name": "Charles Boyer (b. 31 Oct 1831 Vincennes; d. 15 Sep 1887): death record, Civil War service, burial; orphanage/ Robineau",
+      "status": "death date/place and Civil War service corroborated (headstone image + index + FG memorial sourced to 1975 Catholic cemeteries book); parentage link still unrecorded",
+      "confidence": "HIGH-MEDIUM for death/burial and military service; PROBABLE that this is the father of Charles Abner Boyer",
+      "findings": [
+        {
+          "type": "image viewed + memorial text",
+          "what": "Civil War headstone of Charles Boyer, Mount Calvary Cemetery, Vincennes; death 15 Sep 1887 Vincennes per cemetery book",
+          "source": "https://www.findagrave.com/memorial/113191874/charles-boyer",
+          "record_id": "FG 113191874",
+          "quoted": "BIRTH unknown; DEATH 15 Sep 1887; Vincennes, Knox County, Indiana, USA; BURIAL Mount Calvary Cemetery, Vincennes, Knox County, Indiana, USA; VETERAN. [DOD and place of d. provided by member #48827606.] Inscription: Co. C 143rd Ind Inf. Gravesite Details: Information taken from 'Indiana Knox County Vincennes City--Catholic Cemeteries, Book Five, 1975'.",
+          "inscription_read_from_photo": "CHARLES BOYER / CO. C. / 143RD IND. INF. (government stone; no dates on stone)",
+          "image_urls": ["https://images.findagrave.com/photos/2018/0/113191874_12e93217-b989-4cf1-99d1-e71a4ab5321a.jpeg", "https://images.findagrave.com/photos/2020/186/113191874_84fd0bc6-9944-4513-beed-1a6590bbcef3.jpeg"],
+          "viewed": "image (headstone photographs) + memorial page",
+          "evidence": ["research/boyer/evidence_browse/fg_charles_boyer_1887_headstone.jpg", "research/boyer/evidence_browse/fg_charles_boyer_1887_photo2.jpg", "research/boyer/evidence_browse/fg_113191874_charles_boyer_1887.png"],
+          "confidence": "HIGH for headstone; HIGH-MEDIUM for death date/place (cemetery book via FG)"
+        },
+        {
+          "type": "index-only (Ancestry preview listing)",
+          "what": "Indiana Civil War Soldier Database Index entry; headstone-provision index; Civil War soldier records index; Find a Grave index; Drouin vitals (St. Francis Xavier registers)",
+          "source": "https://www.ancestry.com/search/?name=Charles_Boyer&birth=1831&death=1887&keyword=Vincennes",
+          "record_ids": {
+            "indiana_civil_war_soldier_database": "Ancestry db 9762, record 141245 - Charles Boyer, Military 28 Jan 1865 Vincennes, Indiana; Discharge Date 17 Oct 1865",
+            "headstones_provided_union_veterans": "Ancestry db 1195, record 169324 - Charles Boyer",
+            "civil_war_soldier_records_profiles": "Ancestry db 1555, record 152961 - Charles Boyer",
+            "findagrave_index": "Ancestry db 60525, record 69468080 - Charles Boyer, Death [masked] 1887 Vincennes, Knox County, Indiana",
+            "drouin_vitals_Charles": "Ancestry db 63583, record 1525900 - Charles Boyer, Birth [masked] Vincennes, Knox County, Indiana; Marriage [masked]",
+            "drouin_vitals_Charles_Abner": "Ancestry db 63583, record 1525898 - Charles-Abner Boyer, Birth 17 Dec 1873 Vincennes, Death 26 Jun 1933 Toledo, Marriage 14 Sep 1898 Vincennes",
+            "not_our_Charles_1880_census": "Ancestry db 6742, record 26890573 (Charles Boyer, Vincennes 1880 - different man; Charles Abner was in the orphanage)",
+            "not_our_Charles_1900_census": "Ancestry db 7602, record 1384548 (Charles Boyer, Vincennes 1900 - different man)"
+          },
+          "quoted": "Web: Indiana, U.S., Civil War Soldier Database Index, 1861-1865: Name Charles Boyer, Military 28 January 1865 Vincennes, Indiana, Discharge Date 17 October 1865. U.S., Headstones Provided for Deceased Union Civil War Veterans, 1861-1904: Name Charles Boyer. Canada, Drouin Vitals, 1647-2012: Charles-Abner Boyer, Birth [masked] Vincennes, Knox County, Indiana, Death [masked] Toledo, Lucas County, Ohio, Marriage [masked] Vincennes, Knox County, Indiana.",
+          "viewed": "index-only",
+          "evidence": ["research/boyer/evidence_browse/anc_charles_boyer_1887_vincennes.png", "research/boyer/evidence_browse/anc_charles_abner_boyer_1873.png"],
+          "confidence": "index-only"
+        },
+        {
+          "type": "Find a Grave cemetery context",
+          "what": "Mount Calvary Cemetery Vincennes Boyer surname index: brother John Boyer (18 Feb 1833 - 5 Apr 1867) and others",
+          "source": "https://www.findagrave.com/cemetery/85990/memorial-search?firstName=&lastName=Boyer&includeMaidenName=true",
+          "record_id": "FG 113191880 John Boyer; FG 113191895 Julia Ann DeLisle Boyer (m. (2) Marcellus Boyer 18 May 1886); FG 113191876 Elizabeth Duprey Boyer 1832-1911; 39 Boyer memorials total",
+          "quoted": "John Boyer, BIRTH 18 Feb 1833, DEATH 5 Apr 1867, BURIAL Mount Calvary Cemetery, Vincennes. Information taken from 'Indiana Knox County Vincennes City--Catholic Cemeteries, Book Five, 1975'.",
+          "viewed": "web pages + screenshot of list",
+          "evidence": ["research/boyer/evidence_browse/fg_mount_calvary_boyer_search.png"],
+          "confidence": "context"
+        }
+      ],
+      "still_open": [
+        "Knox County civil death record / St. Francis Xavier death register entry for 15 Sep 1887",
+        "143rd Indiana Infantry roster / Adjutant General entry (age, birthplace, residence) - may confirm 1831 birth",
+        "St. Vincent's Boys Orphanage admission 12 Oct 1875 (Charles Abner) and Frances Louise Robineau's 1874 death record",
+        "Any record naming Charles Boyer's parents (Gabriel Boyer & Archange Metay)"
+      ]
+    },
+    {
+      "id": "L5",
+      "name": "Other open items (deep-ancestry handled separately; Metay/Lafeuillade; Robineau/Lacoste; Mackin parents)",
+      "status": "no new evidence for Metay/Lafeuillade, Robineau/Lacoste, Mackin parents/Irish origin",
+      "detail": "Geneanet public searches for Mackin (Catherine, New York), Metay, Lafeuillade returned unrelated hits; no Irish records searched. Michael Boyer/Olah not pursued (living-family privacy)."
+    }
+  ],
+  "manually_blocked_or_unverified_notes": [
+    "Ancestry preview data are masked; all record IDs listed are for the user to open after signing in. Identity matches suggested by name/date/place convergence may include namesake errors; each row marked index-only.",
+    "Find a Grave 'index' rows (Ancestry db 60525) are separate from the Find a Grave memorial pages actually viewed; FG memorials were viewed directly on findagrave.com.",
+    "The obituary clipping on FG 174227420 does not show the newspaper name/page; it is a clipped image, provenance beyond 'photo added by Donkey Hoty, 2016' unknown."
+  ]
+}

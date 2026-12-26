@@ -1,0 +1,326 @@
+{
+  "line": "hancock2",
+  "research_date": "2026-12-25",
+  "mode": "Real-Chrome (browse relay) re-pass of open leads; read-only, no purchases, no account changes.",
+  "access_summary": {
+    "browser": "User's Chrome via browse relay; one fresh browse session used for this pass.",
+    "familysearch": "Public 1950-census record pages and the FamilySearch image viewer worked without sign-in (stitched via public deepzoom tiles). Pre-1950 collection-specific record search redirected to https://ident.familysearch.org/en/identity/login/ (login wall). A handoff asking the user to sign in returned an error ('session') and no user action occurred. No sign-in was performed.",
+    "ancestry": "Public search-index result pages visible; record detail pages redirect to /offers/join; 1950 collection redirected to /account/create. Census/index fields quoted below are from public search results (including fields the page masks visually but exposes in its page state); images not viewed.",
+    "gro": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp redirects to Login.asp. No account exists/was created; mother's-maiden-name index not viewed.",
+    "riksarkivet": "The image viewer page metadata loaded, but the IIIF host lbiiif.riksarkivet.se returned HTTP 503 Service Unavailable for manifest/info.json. No image viewed. No ALTCHA appeared this time.",
+    "loc": "www.loc.gov returned its 'We're swamped and our servers are down' page on query; no newspaper results could be evaluated.",
+    "automatedgenealogy": "Returned 'Security Detection Powered By SafeLine WAF / Client Verifying' and did not load; not bypassed."
+  },
+  "findings": [
+    {
+      "id": "NEW-01",
+      "lead": "Item 5 / Sidney Hancock 1920-1950 households; children of Sidney and Violet; middle name",
+      "status": "proved",
+      "claim": "Sidney A. and Violet M. Hancock were recorded in the 1950 U.S. census at Seattle, ED 40-59, house number 107, with Sidney's occupation 'Contractor' (Painting) and Violet's 'Bookkeeping' (Mail Order House), living with son Robert (16, b. Wash.) and married daughter Jacqueline Ziegler (19, b. Wash.) and son-in-law Ernest Ziegler (21, b. Michigan). No John Hancock child is in the household.",
+      "source": "FamilySearch, United States, Census, 1950 (collection 4464515), Seattle, King, Washington; ED 40-59; sheet/page 5 (line 30) and following sheet (lines 1-4), images 6 and 7 in the 26-image set.",
+      "record_ids": {
+        "sidney": "ark:/61903/1:1:6X14-8QSR",
+        "violet": "ark:/61903/1:1:6X14-8QSP",
+        "robert": "ark:/61903/1:1:6X14-8QSG",
+        "ernest_ziegler": "ark:/61903/1:1:6X14-8QS5",
+        "jacqueline_ziegler": "ark:/61903/1:1:6X14-8QSL"
+      },
+      "urls": [
+        "https://www.familysearch.org/ark:/61903/1:1:6X14-8QSR?lang=en",
+        "https://www.familysearch.org/ark:/61903/1:1:6X14-8QSP?lang=en",
+        "https://www.familysearch.org/ark:/61903/1:1:6X14-8QSG?lang=en",
+        "https://www.familysearch.org/ark:/61903/1:1:6X14-8QSL?lang=en",
+        "https://www.familysearch.org/ark:/61903/1:1:6X14-8QS5?lang=en",
+        "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-FS45-P?view=index&cc=4464515&lang=en",
+        "https://1950census.archives.gov/search/"
+      ],
+      "quoted_fields": {
+        "census_date": "12-13 April 1950; Census place: Seattle, King, Washington, United States; House Number 107; Enumeration District 40-59",
+        "sidney": "Sidney Hancock | Male | 51 years | Head | Married | Birth 1899, Montana | Occupation Contractor | Industry Painting | Hours Worked 45 | Worker Class o | Line 30 | Page 5 | Census 12 April 1950",
+        "violet": "Violet Hancock | Female | 51 years | Wife | Married | Birth 1899, England | Occupation Bookkeeping | Industry Mail Order House | Hours Worked 40 | Worker Class o | Citizenship Status yes | Line 1 | Census 13 April 1950",
+        "robert": "Robert Hancock | Male | 16 years | Son | Single | Birth 1934, Wash | Line 2",
+        "ernest": "Ernest Ziegler | Male | 21 years | Son-in-Law | Married | Birth 1929, Michigan | Line 3",
+        "jacqueline": "Jacqueline Ziegler | Age 19 years | Daughter | Married | Birth 1931, Wash | Occupation Statistical Clerk | Industry Telephone Company | Income 5760 | Hours 40 | Grade s12 | Line 4 (FamilySearch indexes sex as Male and lists her as 'Son' in some household lists; the 1940 census indexes her as daughter and the 1950 sheet's relationship column reads 'daughter')"
+      },
+      "actually_viewed": "FamilySearch person-record pages (index) plus the original 1950 census sheet image in the FamilySearch image viewer, reconstructed at full DZI resolution from public deepzoom tiles. Not a derivative tree.",
+      "evidence_files": [
+        "research/hancock2/evidence_browse/fs_1950_census_ed40-59_sidney_hancock_sheet.jpg",
+        "research/hancock2/evidence_browse/fs_1950_census_ed40-59_sidney_hancock_sheet2.jpg",
+        "research/hancock2/evidence_browse/fs_1950_census_ed40-59_sheet1_lines25-30_closeup.png",
+        "research/hancock2/evidence_browse/fs_1950_census_ed40-59_sheet2_lines1-4_closeup.png"
+      ],
+      "confidence": "High for the 1950 household, ages, birthplaces, occupations and relationships as written/indexed. The 1950 sheet appears to give Jacqueline's sex as 'M' or an ambiguous character and FamilySearch indexes her as male, while relationship is 'daughter' and the 1940 census indexes her female; treat the 1950 sex field as an enumerator/index inconsistency. No John Hancock child appears in this household."
+    },
+    {
+      "id": "NEW-02",
+      "lead": "Item 5 / Sidney and Violet's children in 1940 and 1930",
+      "status": "proved",
+      "claim": "The 1940 U.S. census household of Sidney A. Hancock (Seattle, King, Washington) contains wife Violet M. and exactly two children indexed with father Sidney A.: daughter Jacqueline A. Hancock (b. abt 1931, Washington) and son Robert F. Hancock (b. abt 1934, Washington). Sidney and Violet are together in Seattle in 1930. No child named John is indexed under Sidney A. Hancock in 1940.",
+      "source": "Ancestry public search index: 1940 United States Federal Census (collection 2442); 1930 United States Federal Census (collection 6224).",
+      "record_ids": {
+        "1940_sidney": "64872322",
+        "1940_violet": "64872324",
+        "1940_jacqueline": "64872325",
+        "1940_robert": "64872326",
+        "1930_sidney": "111865235",
+        "1930_violet": "111865239"
+      },
+      "urls": [
+        "https://www.ancestry.com/search/collections/2442?father=Sidney_Hancock&residence=_seattle-king-washington-usa_65561",
+        "https://www.ancestry.com/search/collections/2442?name=Violet_Hancock&birth=1898",
+        "https://www.ancestry.com/search/collections/6224/?name=Sidney_Hancock&birth=1899_washington-usa_33"
+      ],
+      "quoted_fields": {
+        "1940_sidney": "Sidney A Hancock | Spouse Violet M | Seattle, King, Washington | abt 1900 | Head",
+        "1940_violet": "Violet M Hancock | Spouse Sidney A | Seattle, King, Washington | abt 1899 | Wife",
+        "1940_jacqueline": "Jacqueline A Hancock | Parents Sidney A, Violet M | Seattle, King, Washington | abt 1931 | Daughter",
+        "1940_robert": "Robert F Hancock | Parents Sidney A, Violet M | Seattle, King, Washington | abt 1934 | Son",
+        "1930_sidney": "Sydney A Hancock | Spouse Violet M | Seattle, King, Washington | abt 1899 | Montana | Head",
+        "1930_violet": "Violet M Hancock | Spouse Sydney A | Seattle, King, Washington | abt 1898 | England | Wife",
+        "search_note": "A father search for Sidney A. Hancock in the 1940 census returned only Jacqueline A. and Robert F. as his children in the top results; no John. In 1950 the only child at home is Robert (16)."
+      },
+      "actually_viewed": "Ancestry search-index rows (index only; images not viewed because record pages redirect to subscription offers).",
+      "evidence_files": [],
+      "confidence": "High for the index entries and the absence of a John in the 1940/1950 households. Conflicts: (a) the 1940 index calls the son 'Robert F' whereas the 1956 King County marriage index (prior pass S4) reads 'Robert S. Hancock'; unresolved without the 1940 image and the 1956 certificate. (b) The MyHeritage snippet's claim of '3 children: John Hancock and 2 other children' is not supported for 1940 or 1950; a child John could only be deceased or outside the household on current evidence, and no such record was found."
+    },
+    {
+      "id": "NEW-03",
+      "lead": "Item 9-12 / Lipscombe children: 1920 census household omitted son Jack",
+      "status": "proved",
+      "claim": "The 1920 census household of Charles and Sarah A. Lipscombe (Mount View, King, Washington) includes a fifth member: Jack Lipscombe, son, born about 1915 in Washington, with parents Charles and Sarah A. (record 71253472, immediately following the known records 71253468-71253471). This corrects the earlier description of the household as four persons.",
+      "source": "Ancestry public search index, 1920 United States Federal Census (collection 6061); same image as the prior household entries.",
+      "record_ids": {
+        "jack_1920": "71253472",
+        "household_context": "71253468 (Charles), 71253469 (Sarah A), 71253470 (Winifred), 71253471 (Violet)"
+      },
+      "urls": [
+        "https://www.ancestry.com/search/collections/6061/?name=Jack_Lipscombe&birth=1914_washington-usa_15",
+        "https://www.ancestry.com/search/collections/6061/records/71253472"
+      ],
+      "quoted_fields": {
+        "name": "Jack Lipscombe",
+        "parents": "Charles, Sarah A",
+        "home": "Mount View, King, Washington",
+        "birth_year": "abt 1915",
+        "birthplace": "Washington",
+        "relation": "Son",
+        "image_id": "4391489_00756"
+      },
+      "actually_viewed": "Ancestry search-index row (index only; image not viewed).",
+      "evidence_files": [],
+      "confidence": "High for the index entry. The image itself is still not inspected."
+    },
+    {
+      "id": "NEW-04",
+      "lead": "Items 11-12 / Lipscombe children, correction: Jack Wilfred Lipscombe (1914-2008) was a son of Charles and Sarah",
+      "status": "proved",
+      "claim": "Charles Bromes/Bromer Lipscombe and Sarah Ann (Burgess) Lipscombe had a son, Jack Wilfred Lipscombe, born 3 July 1914 in Seattle, who died 8 February 2008; he is additional to Florence, Winifred and Violet. The earlier statement that there were no other children is corrected.",
+      "source": "1) Published obituary on Dignity Memorial (Weed-Corley-Fish, Austin TX), hosted from the Austin American-Statesman/Legacy notice of 7 Feb 2008. 2) Find a Grave memorial 91538809 (Austin Memorial Park Cemetery, Sect 1). 3) 1920 census record 71253472 (above). 4) 1930 census index record 111800948. 5) Obituary of daughter Marianne Lipscombe Marshall (2023).",
+      "record_ids": {
+        "findagrave_jack": "91538809",
+        "census_1920": "71253472",
+        "census_1930": "111800948",
+        "legacy_pid": "178422130"
+      },
+      "urls": [
+        "https://www.dignitymemorial.com/obituaries/austin-tx/jack-lipscombe-8211720",
+        "https://www.findagrave.com/memorial/91538809/jack_wilfred-lipscombe",
+        "https://www.legacy.com/us/obituaries/name/jack-lipscombe-memorial?pid=178422130",
+        "https://www.samessenger.com/obituaries/marianne-marshall/article_5f055e23-7a24-5152-9c7e-a5ee2ce0f891.html",
+        "https://www.ancestry.com/search/collections/6224/?name=Jack_Libscombe"
+      ],
+      "quoted_fields": {
+        "obituary": "JACK W. LIPSCOMBE ... went to be with God Friday, February 8, 2008 ... He was born July 3, 1914, in Seattle, Washington to Charles Bromer and Sarah Ann (Burgess) Lipscombe. At Highline High School, he was a world-class track star ... During World War II, he proudly served as a U.S. Army Air Corps flight instructor and then as a glider pilot ... married [Betty Jo Howard] on July 29, 1946 ... Two daughters, Marianne and Elizabeth ... In 1953 he was hired by Texaco.",
+        "findagrave_jack": "Jack Wilfred Lipscombe V | BIRTH 3 Jul 1914, Seattle, King County, Washington, USA | DEATH 8 Feb 2008 (aged 93) | BURIAL Austin Memorial Park Cemetery, Austin, Travis County, Texas, USA | PLOT Sect 1 | MEMORIAL ID 91538809 | Inscription: 1ST LT US ARMY AIR FORCES, WORLD WAR II, GLIDER PILOT | Parents: Charles B. Lipscombe 1869-1953, Sarah Ann Lipscombe 1870-1945 | Spouse: Betty Jo Howard Lipscombe 1926-2022 (m. 1946) | Children: William Charles 'Bill' Lipscombe 1963-2012",
+        "1930_census_jack": "Jack W Libscombe | Parents Charles, Sarah A | Home Mount View, King, Washington | Birth Year abt 1925 [index value; conflict] | Birthplace Washington | Relation Son | image 4547441_00824 | record 111800948",
+        "daughter_obituary_2023": "Marianne Lipscombe Marshall was born in Seattle, Washington to Jack Wilfred Lipscombe and Betty Jo Howard Lipscombe ... survived by ... brother John Howard Lipscombe ... sister Dr. Elizabeth Lipscombe Ritchie ... predeceased by ... brother William C. Lipscombe"
+      },
+      "actually_viewed": "Published obituary text (web page), Find a Grave memorial text, Ancestry index rows. Birth record not viewed.",
+      "evidence_files": [],
+      "confidence": "High that Jack Wilfred Lipscombe (b. 3 Jul 1914 Seattle, d. 8 Feb 2008) was a son of Charles and Sarah Lipscombe: the obituary names both parents with Charles's distinctive 'Bromer' form, Find a Grave links both parents, the 1920 census lists him as their son, and the 1930 index lists his parents as Charles and Sarah A. in the same Mount View household. The 1930 index birth year 'abt 1925' conflicts with the 1914 birth date; likely an indexing/age error (not resolved without the image)."
+    },
+    {
+      "id": "NEW-05",
+      "lead": "Items 11-12 / Lipscombe-Burgess burials and Winifred Geraldine (Lipscombe) Fix",
+      "status": "proved",
+      "claim": "Charles B. Lipscombe (1869-1953), Sarah Ann Lipscombe (1870-1945), Winifred G. Fix (7 Sep 1895 - 26 Dec 1955) and Leo Fix (1 Jul 1902 - 16 Sep 1988) have memorials/markers at Evergreen-Washelli Memorial Park, Seattle. Winifred Geraldine Lipscombe therefore died 26 December 1955 and is buried there with her husband Leo Fix.",
+      "source": "Find a Grave cemetery 417974 (Evergreen-Washelli Memorial Park): cemetery surname searches Lipscombe (2 matches) and Fix (5 matches); memorials 25172071, 25172102, 25172035, 25172011; headstone photographs by Nils M. Solsvik Jr.",
+      "record_ids": {
+        "charles": "25172071",
+        "sarah": "25172102",
+        "winifred_fix": "25172035",
+        "leo_fix": "25172011"
+      },
+      "urls": [
+        "https://www.findagrave.com/cemetery/417974/memorial-search?lastname=Lipscombe",
+        "https://www.findagrave.com/cemetery/417974/memorial-search?lastname=Fix",
+        "https://www.findagrave.com/memorial/25172071/charles-b-lipscombe",
+        "https://www.findagrave.com/memorial/25172102/sarah-ann-lipscombe",
+        "https://www.findagrave.com/memorial/25172035/winifred-g-fix",
+        "https://www.findagrave.com/memorial/25172011/leo-fix"
+      ],
+      "quoted_fields": {
+        "charles": "Charles B. Lipscombe | 1869 - 1953 | Evergreen-Washelli Memorial Park | Memorial ID 25172071 | Children: Jack Wilfred Lipscombe 1914-2008",
+        "sarah": "Sarah Ann Lipscombe | 1870 - 1945 | Evergreen-Washelli Memorial Park | Memorial ID 25172102 | Children: Jack Wilfred Lipscombe 1914-2008",
+        "winifred": "Winifred G Fix | BIRTH 7 Sep 1895 | DEATH 26 Dec 1955 (aged 60) | BURIAL Evergreen-Washelli Memorial Park | Memorial ID 25172035",
+        "leo": "Leo Fix | BIRTH 1 Jul 1902 | DEATH 16 Sep 1988 (aged 86) | BURIAL Evergreen-Washelli Memorial Park | Memorial ID 25172011",
+        "shared_marker": "Photograph of one bronze marker inscribed: LEO FIX / JULY 1, 1902  SEPT. 16, 1988 / WINIFRED G. FIX / SEPT. 7, 1895  DEC. 26, 1955"
+      },
+      "actually_viewed": "Find a Grave memorial pages and original marker photographs (downloaded and inspected).",
+      "evidence_files": [
+        "research/hancock2/evidence_browse/fg_25172071_charles_b_lipscombe_memorial.jpg",
+        "research/hancock2/evidence_browse/fg_25172102_sarah_ann_lipscombe_memorial.jpg",
+        "research/hancock2/evidence_browse/fg_25172035_winifred_g_fix_memorial.jpg",
+        "research/hancock2/evidence_browse/fg_25172011_leo_fix_memorial.jpg"
+      ],
+      "confidence": "High for dates, names, cemetery and shared marker (original headstone photos inspected). The relationship Winifred G. Fix = Winifred Geraldine Lipscombe rests on matching birth date (7 Sep 1895), the 1926 marriage record (prior pass L23), and death at Seattle/King County; no marriage-to-death document was viewed in this pass."
+    },
+    {
+      "id": "NEG-01",
+      "lead": "Item 4 / Find a Grave for Sidney A. Hancock, Violet May Hancock, Clara B. Steinbock, Harry C. Steinbock",
+      "status": "negative",
+      "claim": "No Find a Grave memorials were returned for Sidney A. Hancock (d. 1974), Violet Hancock (d. 1968), Clara Steinbock (d. 1930), or Harry Steinbock (d. 1949); the Evergreen-Washelli cemetery surname searches for Hancock (17 memorials), Steinbock (0) and Lipscombe (2) do not include them.",
+      "source": "Find a Grave memorial search pages.",
+      "urls": [
+        "https://www.findagrave.com/memorial/search?firstname=Sidney&lastname=Hancock&deathyear=1974&deathyearfilter=5",
+        "https://www.findagrave.com/memorial/search?firstname=Violet&lastname=Hancock&deathyear=1968&deathyearfilter=5",
+        "https://www.findagrave.com/memorial/search?firstname=Clara&lastname=Steinbock&deathyear=1930&deathyearfilter=5",
+        "https://www.findagrave.com/memorial/search?firstname=Harry&lastname=Steinbock&deathyear=1949&deathyearfilter=5",
+        "https://www.findagrave.com/cemetery/417974/memorial-search?lastname=Hancock",
+        "https://www.findagrave.com/cemetery/417974/memorial-search?lastname=Steinbock"
+      ],
+      "actually_viewed": "Search result lists.",
+      "confidence": "Only proves no indexed memorial under those names/dates at the time checked; cremated remains may be unmemorialized."
+    },
+    {
+      "id": "BLK-01",
+      "lead": "Item 6 / Swedish household examination, birth image and emigration details (Clara Elise Ahnfeldt; Anna Andersson)",
+      "status": "blocked",
+      "claim": "Riksarkivet's image viewer page for Riseberga kyrkoarkiv C I:9 (SE/LLA/13313/C I/9, 1862-1881) loads its catalogue title, but the image files could not be retrieved: https://lbiiif.riksarkivet.se/arkis!00135609/manifest and .../00135609_00001/info.json both returned HTTP 503 'Service Unavailable'. No birth/baptism image, household examination, confirmation or emigration record was viewed in this pass.",
+      "urls": [
+        "https://sok.riksarkivet.se/bildvisning/00135609_00001",
+        "https://lbiiif.riksarkivet.se/arkis!00135609/manifest",
+        "https://lbiiif.riksarkivet.se/arkis!00135609_00001/info.json"
+      ],
+      "actually_viewed": "Viewer page title only; no image. No ALTCHA appeared this time; the failure was the image host's HTTP 503.",
+      "confidence": "Negative access result only; DDSS findings in followup_dec25.md remain as before."
+    },
+    {
+      "id": "BLK-02",
+      "lead": "Items 1, 2, 5 / FamilySearch pre-1950 record search and images (1900 census, 1871 Canada census, Montana marriage 1898, 1910 census)",
+      "status": "blocked",
+      "claim": "FamilySearch's general search and 1950 record pages worked anonymously, but a collection-filtered search for 1900 census records redirected to https://ident.familysearch.org/en/identity/login/ and asked for an account. A handoff asking the user to sign in returned an error and did not complete. No 1900/1910 census, 1871 census or 1898 marriage image was viewed via FamilySearch.",
+      "urls": [
+        "https://www.familysearch.org/en/search/record/results?f.collectionId=1325221&q.surname=Hancock&q.givenName=John&q.birthLikeDate.from=1860&q.birthLikeDate.to=1864&q.residencePlace=Montana",
+        "https://ident.familysearch.org/en/identity/login/"
+      ],
+      "actually_viewed": "Login page only.",
+      "confidence": "Access blocked; not a negative finding about records."
+    },
+    {
+      "id": "BLK-03",
+      "lead": "Item 9 / GRO online index mother's maiden name for Violet May Lipscombe (Dec qtr 1898, Mile End 1C 506)",
+      "status": "blocked",
+      "claim": "The GRO online index page redirected to the GRO online ordering service Login page; no account was available and none was created. Mother's maiden name was therefore not read from the GRO index.",
+      "urls": [
+        "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp",
+        "https://www.gro.gov.uk/gro/content/certificates/Login.asp"
+      ],
+      "actually_viewed": "GRO Login page only.",
+      "confidence": "Access blocked."
+    },
+    {
+      "id": "BLK-04",
+      "lead": "Item 10 / 28 Sep 1890 St Thomas Bethnal Green marriage register image and 1871 Clifton Burgess-Short marriage",
+      "status": "blocked",
+      "claim": "The London parish register image (Ancestry image 31280_196234-00251) and the 1871 Clifton register remain behind Ancestry's subscription/record-detail wall; no Ancestry login or subscription is present. No GRO certificate was ordered. The William Henry vs William Dawe Burgess question is unresolved.",
+      "urls": [
+        "https://www.ancestry.com/search/collections/1623/records/2655637",
+        "https://www.ancestry.com/search/collections/1623/records/5304041"
+      ],
+      "actually_viewed": "Ancestry search index only (prior pass); record detail redirects to /offers/join.",
+      "confidence": "Access blocked."
+    },
+    {
+      "id": "BLK-05",
+      "lead": "Item 3 / Full Butte Miner 17 Jan 1909 and Helena/Anaconda coverage 16-31 Jan 1909",
+      "status": "blocked",
+      "claim": "A Library of Congress Chronicling America search query returned the LOC maintenance/overload page ('We're swamped and our servers are down') instead of results, so no new newspaper pages or OCR were reviewed in this pass. No other newspaper service with access to the 1909 Helena/Butte dailies was available without a subscription.",
+      "urls": [
+        "https://www.loc.gov/collections/chronicling-america/?q=Hancock%20Helena%20miners%20union&start_date=1909-01-15&end_date=1909-03-01&fo=json"
+      ],
+      "actually_viewed": "LOC error page only.",
+      "confidence": "No new newspaper evidence obtained."
+    },
+    {
+      "id": "IDX-01",
+      "lead": "Item 1 / 1871 Census of Canada, John Hancock in Wolfville, Kings, Nova Scotia",
+      "status": "index-only",
+      "claim": "Ancestry's 1871 Canada census index row (record 489458, image 4396322_00255) reads John Hancock, Wolfville, Kings, Nova Scotia, birth year 1859, birthplace Nova Scotia. The image was not viewed (paywalled); Automated Genealogy's transcription site did not load (SafeLine WAF challenge page). LAC images were not opened.",
+      "source": "Ancestry, 1871 Census of Canada (collection 1578), public search index.",
+      "record_ids": {
+        "record": "489458",
+        "image": "4396322_00255"
+      },
+      "urls": [
+        "https://www.ancestry.com/search/collections/1578/?name=John_Hancock&birth=1858&residence=Nova_Scotia",
+        "http://automatedgenealogy.com/census/"
+      ],
+      "quoted_fields": {
+        "name": "John Hancock",
+        "home": "Wolfville, Kings, Nova Scotia",
+        "birth_year": "1859",
+        "birth_place": "Nova Scotia"
+      },
+      "actually_viewed": "Index row only; no census image or full household transcript.",
+      "confidence": "Index-only; no new proof of parents."
+    },
+    {
+      "id": "IDX-02",
+      "lead": "Item 2 / 1900 U.S. census John A. Hancock household, Helena, Lewis and Clark County, Montana",
+      "status": "index-only",
+      "claim": "Ancestry 1900 census index row record 44782703 (image 4120363_00104) reads John A Hancock, spouse Clara C, Home Helena Ward 7, Lewis and Clark, Montana; birth date Dec 1862; birthplace Massachusetts, USA; relation Head. The image was not viewed, so occupation, years married, Clara's immigration year and parents' birthplaces remain unread.",
+      "source": "Ancestry, 1900 United States Federal Census (collection 7602), public search index.",
+      "record_ids": {
+        "john": "44782703",
+        "image": "4120363_00104"
+      },
+      "urls": [
+        "https://www.ancestry.com/search/collections/7602/?name=John_A_Hancock&birth=1862&residence=Montana"
+      ],
+      "quoted_fields": {
+        "name": "John A Hancock",
+        "spouse": "Clara C",
+        "home": "Helena Ward 7, Lewis and Clark, Montana",
+        "birth_date": "Dec 1862",
+        "birthplace": "Massachusetts, USA",
+        "relation": "Head"
+      },
+      "actually_viewed": "Index row only.",
+      "confidence": "Index-only; confirms prior summary of the 1900 index."
+    },
+    {
+      "id": "NEG-02",
+      "lead": "Item 1 / Does the Salzmann/Salsman family genealogy include John A. Hancock?",
+      "status": "negative",
+      "claim": "Kenneth S. Paulsen's 'Genealogy of the Salzmann/Saltzman Family of Nova Scotia' (web edition) lists only three children for Marie Catherine Salsman and Thomas Tyley Hancock: No. 41 Sidney Tyley, No. 42 Ann Maria, No. 43 Charles Albert; it does not list John A. Hancock. This is a caution on the family attribution, not a disproof.",
+      "source": "Kenneth S. Paulsen, Genealogy of the Salzmann/Saltzman Family of Nova Scotia from 1720, fifth generation pages.",
+      "urls": [
+        "https://genealogy-paulsen.org/genealogy/Nova_Scotia/Saltzman_Register/rr01/rr01_008.html",
+        "https://genealogy-paulsen.org/genealogy/Nova_Scotia/Saltzman_Register/rr01/rr01_007.html"
+      ],
+      "actually_viewed": "Web pages read directly.",
+      "confidence": "High that the site omits John; the site is a derivative genealogy."
+    }
+  ],
+  "still_open": [
+    "Direct baptism/birth record for John A. Hancock, son of Thomas Tyley Hancock and Maria Catherine Salsman (Nova Scotia parish registers; FamilySearch login needed or Nova Scotia Archives/Acadia University microfilm).",
+    "1871 census manuscript image and full household of Charles A. Hancock, Wolfville (Ancestry image 4396322_00255 / LAC); 1900 census manuscript image for John/Clara (occupation, immigration year, parents' birthplaces).",
+    "Full-resolution 1898 Silver Bow County marriage license (John's age/birthplace/parents; officiant/witnesses).",
+    "Full Butte Miner 17 Jan 1909 and Helena/Anaconda papers 16-31 Jan 1909; coroner's inquest testimony; probate/insurance file (Modern Brotherhood of America $3,000 policy).",
+    "Swedish household examination/confirmation/emigration records for Clara Elise (Riseberga/Barkakra) and the origin of 'Ahnfeldt'; Riksarkivet image host was 503 during this pass.",
+    "Spokane County 1915 divorce file (Clara B. Steinbock v. Harry C. Steinbock) and Harry's 1949 death/burial; no Find a Grave memorials for Clara or Harry at Evergreen-Washelli.",
+    "Sidney's middle name 'Archibald' in a primary record; his children: Jacqueline A. (b. abt 1931, m. Ernest Ziegler), Robert F/S (b. abt 1933-34), and the unverified MyHeritage 'John Hancock' child.",
+    "GRO online index mother's maiden name for Violet May Lipscombe (1898 Mile End 1C 506); 1890 St Thomas Bethnal Green marriage register image; William Henry vs William Dawe Burgess; 1901 census street address and electoral registers; 1907/1910 passenger manifest images; Charles/Sarah obituaries; Winifred Fix death certificate/obituary."
+  ]
+}

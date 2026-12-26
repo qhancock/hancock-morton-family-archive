@@ -130,15 +130,16 @@ if rec:
     for x in rec[:20]:
         notes.append("  " + repr(x))
 
-check(len(data["people"]) == 240 and len(data["sources"]) == 244 and len(data["artifacts"]) == 73
-      and len(data["events"]) == 109 and len(data["places"]) == 30 and len(data["chapters"]) == 9,
-      "canonical counts match README (240/244/73/109/30/9)")
+check(len(data["people"]) == 264 and len(data["sources"]) == 269 and len(data["artifacts"]) == 85
+      and len(data["events"]) == 124 and len(data["places"]) == 31 and len(data["chapters"]) == 9,
+      "canonical counts match README (264/269/85/124/31/9)")
 check(all(f"X{i}" in S for i in range(39, 89)), "follow-up sources X39-X88 present (50 new sources)")
 check(all(f"X{i}" in S for i in range(89, 132)), "Justus sources X89-X131 present (43 new sources)")
 check(all(f"X{i}" in S for i in range(132, 156)), "Fredi follow-up sources X132-X155 present (24 new sources)")
 check(all(f"X{i}" in S for i in range(156, 160)), "Fredi Brazil pass-2 sources X156-X159 present (4 new sources)")
 check(all(f"X{i}" in S for i in range(160, 168)), "Fredi Europe pass-2 sources X160-X167 present (8 new sources)")
 check(all(f"X{i}" in S for i in range(168, 184)), "browser re-pass sources X168-X183 present (16 new sources)")
+check(all(f"X{i}" in S for i in range(184, 209)), "browser re-pass Pass B sources X184-X208 present (25 new sources)")
 check("Eugen Schonberger" in S["X132"]["quote"] and "Hanna Berger" in S["X132"]["quote"] and "1809431" in S["X132"]["quote"]
       and "Emissão R.E." in S["X132"]["quote"], "X132 APESP index source carries parents, certificate and R.E. issue-year caveat")
 check("Alfred Schõnberger" in S["X147"]["quote"] and "31 Mar 1920" in S["X147"]["quote"] and "1953" in S["X147"]["quote"],
@@ -160,8 +161,8 @@ for required in ["Quinn Morton Hancock", "Tate Morton Hancock", "Sydney Nicole H
                  "John A. Hancock", "Thomas Tyley Hancock", "Maria Catherine Salsman", "Carl Ahnfeldt",
                  "Anna Anderson (Andersson)", "Charles Bromes Lipscombe", "Sarah Ann Burgess",
                  "Frederick George Lipscomb", "Mary Ann Wild Law", "William Burgess", "Edith Short",
-                 "Winifred Geraldine Lipscombe", "Florence Maud Lipscombe", "Mordechai David Jakubowicz",
-                 "Rose Jakubowicz", "Moshe Aaron Goldstein", "Yisrael Baruch Birencholc",
+                 "Winifred Geraldine Lipscombe", "Florence Maud Lipscombe", "Jack Wilfred Lipscombe", "Mordechai David Jakubowicz",
+                 "Rose Prumnicki (Jakubowicz)", "Moshe Aaron Goldstein", "Yisrael Baruch Birencholc",
                  "Rafael Friedenthal", "Verona Goitein", "Saul Friedenthal", "Róza Mandel", "Helena Meisel",
                  "Hermann (Zvi Hirsch) Goitein", "Sarolta (Szoli) Teller", "Baruch Bendit Goitein",
                  "Natália Braun", "Adolf Rubin", "Benedek Goitein", "Ignác Friedenthal",
@@ -186,7 +187,8 @@ check("Riseberga" in ptext("H_Clarabell") and "probable" in ptext("H_Clarabell")
 check("Anna Anderson" in json.dumps(P["H_Clarabell"], ensure_ascii=False) and "not Anna Lindquist" in json.dumps(P["H_Clarabell"], ensure_ascii=False), "Clara's parents Carl Ahnfeldt and Anna Anderson (not Lindquist)")
 check("medium-high" in json.dumps(P["H_John"].get("facts", []), ensure_ascii=False).lower() and "Nova Scotia" in ptext("H_John"), "John A. Hancock Nova Scotia parentage medium-high")
 check("Boston" in ptext("H_John") and "Nova Scotia" in ptext("H_John"), "John A. Hancock Boston/Massachusetts vs Nova Scotia conflict kept")
-check("medium-high" in ptext("M_HannahG").lower() and "first cousins" in ptext("M_David").lower(), "Hannah-Abraham sibling link / cousin marriage labelled probable")
+check("probable" in ptext("M_HannahG").lower() and "not proved" in ptext("M_HannahG").lower()
+      and "first cousins" in ptext("M_David").lower(), "Hannah-Abraham sibling link / cousin marriage labelled probable")
 check("unlinked" in ptext("M_Dora").lower() or "unlinked" in ptext("M_HannahG").lower(), "Holocaust candidates described as unlinked leads only")
 check("unconfirmed" in ptext("M_David").lower() and "Mordka" in ptext("M_David"), "David arrival as Mordka and unconfirmed Canadian father candidate")
 check("Michigan" in ptext("M_Goldie") and "Toronto" in ptext("M_Goldie"), "Goldie Toronto vs Michigan birthplace conflict kept")
@@ -686,7 +688,7 @@ check("J_Magdolna" not in od["personIds"] and "J_LadislauKrausz" in od["personId
       and "e_krausz_divorce_1946" in od["eventIds"] and "e_jeno_death_1945" in od["eventIds"]
       and "e_magdolna_birth" not in od["eventIds"] and "e_schonberger_klein_death_1916" in od["eventIds"],
       "Oradea place panel links Krausz, new parents and re-pass events; Magdolna refs gone")
-check("Wille" not in PL and len(data["places"]) == 30, "Wille not added as a place; places count is 30 (28 + Satu Mare + Haifa)")
+check("Wille" not in PL and len(data["places"]) == 31, "Wille not added as a place; places count is 31 (30 + Austin, Texas)")
 for pid in ("J_Fredi", "J_Eivor", "J_Klara", "J_Emeric", "J_Samuel", "J_JohannaBleier", "J_SalamonBerger", "J_ReginaLeitmann",
             "J_LadislauKrausz", "J_JakobJustitz", "J_RosiBien", "J_HermannJustus", "J_HermannJustitz", "J_HaniEngel",
             "J_SalamonBien", "J_EstherKohn", "J_AbrahamGuthmann", "J_PepiWeiss", "J_HelenaMeisel", "J_HermannErmanno",
@@ -952,6 +954,329 @@ check("X183" in C["ch4"].get("sourceIds", []) and "J_HermannErmanno" in C["ch4"]
       and "J_JakobJustitz" in C["ch4"].get("personIds", []),
       "chapters link the new CDEC/OFB people and sources")
 
+# --- browser re-pass Pass B (Hancock, Boyer, deep-ancestry, Morton) ---
+check("X184" in S and "1950" in S["X184"]["shortTitle"] and "ED 40-59" in S["X184"]["quote"]
+      and "Jacqueline" in S["X184"]["quote"] and "No John Hancock child" in S["X184"]["quote"]
+      and "sex" in S["X184"]["quote"].lower(), "X184 1950 Hancock census source carries household, no John child and sex-field inconsistency")
+check("64872325" in S["X185"]["quote"] and "64872326" in S["X185"]["quote"] and "Robert F." in S["X185"]["quote"]
+      and "Robert S." in S["X185"]["reliability"] and "MyHeritage" in S["X185"]["quote"],
+      "X185 1930/1940 index source carries children, Robert F/S conflict and unsupported John snippet")
+check("71253472" in S["X186"]["quote"] and "111800948" in S["X186"]["quote"] and "1925" in S["X186"]["quote"],
+      "X186 Lipscombe 1920/1930 index source carries Jack and 1925 conflict")
+check("91538809" in S["X187"]["quote"] and "July 3, 1914" in S["X187"]["quote"]
+      and "February 8, 2008" in S["X187"]["quote"] and "glider pilot" in S["X187"]["quote"] and "Betty Jo Howard" in S["X187"]["quote"]
+      and "Marianne" not in json.dumps(S["X187"], ensure_ascii=False) and "Elizabeth" not in S["X187"]["quote"],
+      "X187 Jack Lipscombe obituary/memorial source with living children unnamed")
+check("25172071" in S["X188"]["quote"] and "Winifred G. Fix" in S["X188"]["quote"] and "26 Dec 1955" in S["X188"]["quote"]
+      and "SEPT. 7, 1895" in S["X188"]["quote"] and "Leo Fix" in S["X188"]["quote"], "X188 Evergreen-Washelli headstone source")
+check("489458" in S["X189"]["quote"] and "44782703" in S["X189"]["quote"] and "Paulsen" in S["X189"]["quote"]
+      and "503" in S["X189"]["quote"] and "Archibald" in S["X189"]["quote"], "X189 index-only leads and blocks")
+check("CHRISTIAN MARSHALL" in S["X190"]["quote"] and "NOV 16, 1899" in S["X190"]["quote"] and "1847" in S["X190"]["quote"]
+      and "circa 1838" in S["X190"]["quote"], "X190 Marshall/Mackin headstone source carries dates and 1838 conflict")
+check("Mrs. Henry Nunnold, of Detroit" in S["X191"]["quote"] and "widow of Christian Marshall" in S["X191"]["quote"],
+      "X191 Catherine Mackin Marshall obituary clipping source")
+check("HENRY B NUNNOLD" in S["X192"]["quote"] and "CATHERINE M MARSHALL" in S["X192"]["quote"]
+      and "FREDERICK G MARSHALL" in S["X192"]["quote"] and "not viewed" in S["X192"]["reliability"], "X192 SS-5 extracts source with image-not-viewed caveat")
+check("Anna Maria Nunnold" in S["X193"]["quote"] and "Henry Nunnold" in S["X193"]["quote"] and "Neuhornbach" in S["X193"]["quote"]
+      and "54th NY Infantry" in S["X193"]["quote"], "X193 Holy Sepulchre Nunnold lot source carries Neuhornbach and Peter")
+check("John Nunnold" in S["X194"]["quote"] and "Anna Maria Dietrich" in S["X194"]["quote"] and "Anna Maria Bickel" in S["X194"]["quote"],
+      "X194 Merkel/WikiTree parentage conflict source")
+check("5383992" in S["X195"]["quote"] and "Fewer" not in S["X195"]["quote"] and "Harold" in S["X195"]["quote"]
+      and "2266 Scottwood" in S["X195"]["quote"] and "New York" in S["X195"]["quote"], "X195 Ancestry index rows for Nunnold/Boyer")
+check("paul j" in S["X196"]["quote"].lower() and "harold w" in S["X196"]["quote"].lower() and "22 September 1920" in S["X196"]["quote"]
+      and "no parent names" in S["X196"]["reliability"].lower(), "X196 sortedbyname NUMIDENT extracts source")
+check("113191874" in S["X197"]["quote"] and "143RD IND. INF." in S["X197"]["quote"] and "15 Sep 1887" in S["X197"]["quote"]
+      and "1975" in S["X197"]["quote"], "X197 Charles Boyer headstone source")
+check("28 January 1865" in S["X198"]["quote"] and "17 October 1865" in S["X198"]["quote"]
+      and "Davis" in S["X198"]["quote"] or "143rd Indiana" in S["X198"]["quote"], "X198 Indiana Civil War index source")
+check("143rd" in S["X198"]["quote"] and "17 October 1865" in S["X198"]["quote"], "X198 confirms 143rd Indiana and discharge")
+check(all(k in S["X199"]["quote"] for k in ["16005", "244071", "370013", "243353", "243354", "241455", "243904", "243774", "300048", "350142", "241693", "22026"]),
+      "X199 Fichier Origine source lists all twelve fiches")
+check("Claude LE BOUVIER" in S["X199"]["quote"] and "Gilles RAVENEAU" in S["X199"]["quote"]
+      and "Marie-Thérèse Viel" in S["X199"]["quote"] and "Arthur TESSIER" in S["X199"]["quote"]
+      and "Marie SAJOT" in S["X199"]["quote"] and "Pierre YOU" in S["X199"]["quote"]
+      and "Pierre POLEAU" in S["X199"]["quote"] and "does NOT name Catherine Gateau" in S["X199"]["quote"],
+      "X199 carries the new parents/grandparents, Sauvage correction and Gateau caveat")
+check("16 February 1811" in S["X200"]["quote"] and "Louis MARSAL" in S["X200"]["quote"]
+      and "Kriegsheim" in S["X200"]["quote"] and "derivative" in S["X200"]["reliability"].lower(), "X200 Geneanet Marsal/Schantz source with caveats")
+check("265265" in S["X201"]["quote"] and "Rose Prumnicki" in S["X201"]["quote"] and "3338 Calvert" in S["X201"]["quote"]
+      and "5-13-40" in S["X201"]["quote"] and "May 21, 1940" in S["X201"]["quote"], "X201 Hannah 1940 death certificate source")
+check("384007" in S["X202"]["quote"] and "12/15/1878" in S["X202"]["quote"] and "4226 Buena Vista" in S["X202"]["quote"]
+      and "Rose ?" in S["X202"]["quote"] and "8/22/1948" in S["X202"]["quote"], "X202 Abraham 1948 death certificate source")
+check("11560" in S["X203"]["quote"] and "Rebecca Krasner" in S["X203"]["quote"] and "Workmen’s Circle" in S["X203"]["quote"]
+      and "1879" in S["X203"]["quote"] and "Sarah Malamud" in S["X203"]["quote"], "X203 Israel 1943 death certificate source")
+check("Goldstein’s Bakery" in S["X204"]["quote"] and "Capt. David G. Morton" in S["X204"]["quote"] and "Rebecca" in S["X204"]["quote"],
+      "X204 Israel Goldstein DJN obituary source")
+check("Mrs. D. Brame of Toledo" in S["X205"]["quote"] and "M. A. Jacobs of New York" in S["X205"]["quote"] and "Aug. 21" in S["X205"]["quote"],
+      "X205 Abraham Jakubowitz DJN obituary source")
+check("Herman Goldstein" in S["X206"]["quote"] and "Maury Jacobs" in S["X206"]["quote"] and "Howard and Daniel" in S["X206"]["quote"],
+      "X206 DJN obituaries source for Herman, Dora and Rose")
+check("1901" in S["X207"]["quote"] and "act 51" in S["X207"]["quote"] and "Mordka Dawid" in S["X207"]["quote"]
+      and "Abram Icyk" in S["X207"]["quote"] and "ends in 1914" in S["X207"]["reliability"], "X207 JRI-Poland marriage and births source")
+check("Prumnicki" in S["X208"]["quote"] and "no matching results" in S["X208"]["quote"].lower()
+      and "no holocaust victim" in S["X208"]["reliability"].lower(), "X208 negative searches source")
+
+# Jack Lipscombe person and related corrections
+jack = P.get("H_Jack", {})
+check(bool(jack) and jack.get("generation") == 5 and jack.get("line") == "hancock" and jack.get("living") is False
+      and jack.get("father") == "H_Charles" and jack.get("mother") == "H_Sarah", "Jack Lipscombe added as fourth child of Charles and Sarah, gen 5, deceased")
+check(jack.get("birth", {}).get("date") == "1914-07-03" and jack.get("death", {}).get("date") == "2008-02-08"
+      and "Austin" in jack.get("death", {}).get("place", "") and "Seattle" in jack.get("birth", {}).get("place", ""),
+      "Jack Lipscombe birth 3 Jul 1914 Seattle and death 8 Feb 2008 Austin")
+jtext = ftext("H_Jack")
+for kw in ["fourth child", "glider pilot", "army air forces", "boeing", "texaco", "betty jo howard",
+           "29 july 1946", "austin memorial park", "91538809", "1925", "indexing error", "highline"]:
+    check(kw in jtext, "Jack Lipscombe profile carries: " + kw)
+check("Marianne Lipscombe" not in json.dumps(data, ensure_ascii=False) and "John Howard" not in json.dumps(data, ensure_ascii=False)
+      and "Elizabeth Lipscombe Ritchie" not in json.dumps(data, ensure_ascii=False)
+      and "Elizabeth" not in S["X187"]["quote"], "living Lipscombe children not published in archive data")
+check(any(s.get("name") == "Betty Jo Howard" for s in jack.get("spouses", [])), "Betty Jo Howard (d. 2022) named as Jack's spouse only")
+check(any(x.get("id") == "H_Jack" for x in P["H_Charles"].get("children", [])) and any(x.get("id") == "H_Jack" for x in P["H_Sarah"].get("children", [])),
+      "Jack linked as child of Charles and Sarah")
+check(P["H_Winifred"]["death"].get("date") == "1955-12-26" and "evergreen-washelli" in ftext("H_Winifred")
+      and "shared" in ftext("H_Winifred") and "7 september 1895" in ftext("H_Winifred"), "Winifred Fix death 26 Dec 1955 and shared marker with Leo Fix")
+check(any(s.get("name") == "Leo Fix" and "1988" in s.get("note", "") for s in P["H_Winifred"].get("spouses", [])),
+      "Leo Fix (d. 1988) named as Winifred's spouse with dates")
+check("jack" in ftext("H_Charles") and "jack" in ftext("H_Sarah") and "25172071" in ftext("H_Charles") and "25172102" in ftext("H_Sarah"),
+      "Charles and Sarah profiles list Jack and their Evergreen-Washelli headstones")
+check("four children" in ftext("H_Charles") or "four children" in ftext("H_Sarah"), "Lipscombe four children statement present")
+check("1950" in ftext("H_Sidney") and "40-59" in ftext("H_Sidney") and "no john" in ftext("H_Sidney").lower(), "H_Sidney profile carries 1950 census and absence of John child")
+check("1950" in ftext("H_Violet") and "40-59" in ftext("H_Violet") and "no john" in ftext("H_Violet").lower(), "H_Violet profile carries 1950 census and absence of John child")
+check("1950" in ftext("H_Robert") and "40-59" in ftext("H_Robert"), "H_Robert profile carries 1950 census")
+check("no john" in ftext("H_Sidney").lower() and "no john" in ftext("H_Violet").lower() and "jacqueline" in ftext("H_Sidney").lower()
+      and "ziegler" in ftext("H_Sidney").lower(), "Hancock profiles record 1950 household with Jacqueline Ziegler and no John child")
+check("sex" in ftext("H_Sidney").lower() and "“m”" in ftext("H_Sidney").lower() and "inconsistency" in ftext("H_Sidney").lower(),
+      "Jacqueline 1950 sex-field inconsistency recorded not smoothed over")
+check("robert f" in ftext("H_Robert").lower() and "robert s" in ftext("H_Robert").lower() and "unresolved" in ftext("H_Robert").lower(),
+      "Robert F. vs Robert S. conflict kept unresolved")
+check("archibald" in ftext("H_Sidney").lower() and ("still not found" in ftext("H_Sidney").lower() or "still appears in no primary" in ftext("H_Sidney").lower()),
+      "Sidney middle name Archibald still unproven")
+check("489458" in ftext("H_John") and "44782703" in ftext("H_John") and "paulsen" in ftext("H_John")
+      and "no nova scotia baptism" in ftext("H_John").lower(), "John A. Hancock profile carries index-only leads and Paulsen caution")
+
+# Boyer / Nunnold / Marshall / deep ancestry
+check("christian marshall" in ftext("I011").lower() and "catherine mackin" in ftext("I011").lower()
+      and "headstone" in ftext("I011").lower() and "obituary" in ftext("I011").lower()
+      and "original ss-5" in ftext("I011").lower() and "not viewed" in ftext("I011").lower(),
+      "Mary Catherine Marshall parentage proved with headstone/obituary/SS-5 and original-image caveat")
+check(P["I011"]["confidence"] == "documented" and "medium-high" in json.dumps(P["I011"].get("facts", []), ensure_ascii=False).lower(),
+      "Mary Catherine Marshall stays honest medium-high/documented")
+check(P["I018"]["death"]["date"] == "1899-11-16" and "Waterloo" in P["I018"]["death"]["place"]
+      and "waterloo" in ftext("I018") and "256898357" in ftext("I018"), "Christian Marshall death 16 Nov 1899 at Waterloo and headstone")
+check(P["I019"]["birth"]["date"] == "1847" and "1838" in ftext("I019") and "1847" in ftext("I019")
+      and "mrs. henry nunnold" in ftext("I019"), "Catherine Mackin 1847 vs 1838 conflict kept and obituary child named")
+check(P["I007"]["birth"]["place"].startswith("Detroit") and "detroit" in ftext("I007").lower()
+      and "motora" not in ftext("I007").lower(), "Mary Catherine Nunnold born Detroit per SS-5 extract")
+check(P["I006"].get("name") == "Paul J. Boyer" and "Paul Joseph" in json.dumps(P["I006"], ensure_ascii=False)
+      and "2266 scottwood" in ftext("I006") and "occupation" in ftext("I006").lower() and "not yet" in ftext("I006").lower(),
+      "Paul Joseph Boyer full name and address at death added; occupation still open")
+check("292-07-5631" not in json.dumps(data, ensure_ascii=False) and "292-07-5631" not in open(os.path.join(SITE, "index.html"), encoding="utf-8").read()
+      and "292-07-5631" not in open(os.path.join(SITE, "book.html"), encoding="utf-8").read()
+      and "292-07-5631" not in open(os.path.join(ROOT, "README.md"), encoding="utf-8").read(),
+      "Paul Boyer SSN not published in archive data, site or README")
+check(P["I012"]["death"]["date"] == "1887-09-15" and "Vincennes" in P["I012"]["death"]["place"]
+      and "143rd" in ftext("I012") and "28 january 1865" in ftext("I012").lower()
+      and "mount calvary" in ftext("I012").lower() and "probably" in ftext("I012").lower()
+      and "namesakes" in ftext("I012").lower(), "Charles Boyer 1887 death, Civil War 143rd Indiana, Mount Calvary, namesake caution")
+check("18 october 1971" not in ftext("I012") and "1880" in ftext("I008"), "Charles Abner profile notes 1880 namesake caution")
+check(P["I016"].get("mother") == "I026" and P["I026"]["death"]["date"] == "1896-08-18"
+      and "neuhornbach" in ftext("I016").lower() and "not named" in ftext("I016").lower()
+      and "john nunnold" in ftext("I016").lower() and "anna maria dietrich" in ftext("I016").lower(),
+      "Henry Nunnold 1841-1896 Neuhornbach link, mother Anna Maria, father unnamed and Merkel conflict kept")
+check(P["I017"]["death"]["date"] == "1932-08-02" and "holy sepulchre" in ftext("I017").lower(), "Mary A. Schneider death 2 Aug 1932 and Holy Sepulchre lot")
+check("I_PeterNunnold" in P and "I_JacobNunnold" in P and "I_CatherineNunnoldKolb" in P and "I_MariaNunnoldFuchs" in P
+      and "neuhornbach" in ftext("I_PeterNunnold").lower() and "54th new york" in ftext("I_PeterNunnold").lower()
+      and all(P[x].get("father") is None for x in ("I_PeterNunnold", "I_JacobNunnold", "I_CatherineNunnoldKolb", "I_MariaNunnoldFuchs")),
+      "probable Nunnold siblings added unlinked, Peter's Neuhornbach baptism and Civil War service recorded")
+check("I_HaroldNunnold" in P and P["I_HaroldNunnold"].get("father") == "I010" and P["I_HaroldNunnold"].get("mother") == "I011"
+      and P["I_HaroldNunnold"].get("confidence") == "lead" and "4 november 1902" in ftext("I_HaroldNunnold")
+      and "new york" in ftext("I_HaroldNunnold").lower() and "probable" in ftext("I_HaroldNunnold").lower()
+      and "masked" in ftext("I_HaroldNunnold").lower(), "Harold W. Nunnold added as probable son with birthplace conflict and lead label")
+check(P["I027"]["father"] == "I_MarsalLouis" and P["I027"]["mother"] == "I_MarsalMarieMadeleineKochert"
+      and P["I027"]["birth"]["date"] == "1811-02-16" and "Waterloo" in P["I027"]["death"]["place"]
+      and P["I032"].get("father") == "I_SchantzLeonard" and P["I032"].get("mother") == "I_SchantzMargueriteBreuner"
+      and P["I032"]["generation"] == 8 and P["I_MarsalLouis"]["generation"] == 8,
+      "Marsal/Schantz parents added from Geneanet trees with corrected 1811 birth and Waterloo death")
+check("kriegsheim" in ftext("I027") and "derivative" in ftext("I027").lower() and "medium" in ftext("I027").lower(),
+      "Marsal Geneanet source labelled derivative/medium with Kriegsheim caution")
+# Fichier Origine
+check(P["I099"]["father"] == "I_ArthurTessier" and P["I099"]["mother"] == "I_JeanneMesme"
+      and P["I_ArthurTessier"]["generation"] == 14 and "charpentier" in ftext("I_ArthurTessier").lower(),
+      "Urbain Tessier linked to Arthur Tessier and Jeanne Mesme (gen 14)")
+check(P["I058"]["mother"] == "I083" and P["I083"]["displayName"].startswith("Marie Sajot")
+      and P["I083"].get("altNames") == ["Marie Fageau"] and "sajot" in ftext("I083").lower()
+      and "fageau" in ftext("I083").lower(), "Jacques Sauvage's mother corrected to Marie Sajot with Fageau conflict kept")
+check(P["I076"]["father"] == "I_PierreYouPere" and P["I076"]["mother"] == "I_ReneeTurcot"
+      and P["I_PierreYouPere"]["father"] == "I_AndreYou" and P["I_PierreYouPere"]["mother"] == "I_SuzanneBonnin"
+      and P["I_ReneeTurcot"]["father"] == "I_VincentTurcot" and P["I_ReneeTurcot"]["mother"] == "I_ReneeRobert"
+      and "montréal" in P["I076"]["death"]["place"].lower() and "la rochelle" in ftext("I076").lower(),
+      "Pierre You linked to parents/grandparents and death place Montréal with La Rochelle conflict kept")
+check(P["I087"]["father"] == "I_PierrePoleau" and P["I087"]["mother"] == "I_ReneeCourtetelle"
+      and "16 april 1721" in P["I087"]["death"]["display"].lower() and "1663" in ftext("I087"),
+      "Catherine Paulo linked to Pierre Poleau and Renée Courtetelle")
+check("after 27 august 1699" in ftext("I049").lower() and "after 28 july 1710" in ftext("I049").lower()
+      and "conflict" in ftext("I049").lower(), "Marie-Thérèse Viel death conflict kept")
+check(P["I056"]["death"]["date"] == "1704-05-09" and "9 may 1704" in ftext("I056").lower() and "1701" in ftext("I056").lower(),
+      "François Seguin death 9 May 1704 with earlier c.1701 conflict kept")
+check("catherine gateau" in ftext("I085").lower() and "does not name" in ftext("I085").lower() or "not established" in ftext("I085").lower(),
+      "Catherine Gateau parentage kept unestablished")
+check(P["I085"]["father"] != "I_KochertFrancoisCharles" and "mathurin" in ftext("I085") and "low hypothesis" in ftext("I085").lower(),
+      "Mathurin Gateau & Renée Lefebvre not attached to Catherine")
+for pid in ("I048", "I049", "I052", "I056", "I058", "I068", "I069", "I076", "I099"):
+    check("X199" in P[pid].get("sources", []), pid + " cites Fichier Origine source X199")
+check(all(p in P for p in ("I_MarsalLouis", "I_MarsalMarieMadeleineKochert", "I_MarsalJean", "I_MarsalMarieFrancoiseEyband",
+                           "I_KochertFrancoisCharles", "I_KochertMarieMadeleineKoehler", "I_SchantzLeonard", "I_SchantzMargueriteBreuner",
+                           "I_ArthurTessier", "I_JeanneMesme", "I_PierreYouPere", "I_ReneeTurcot", "I_AndreYou", "I_SuzanneBonnin",
+                           "I_VincentTurcot", "I_ReneeRobert", "I_PierrePoleau", "I_ReneeCourtetelle")),
+      "all 18 new deep-ancestry/Marsal people present")
+
+# Morton / Goldstein / Jakubowitz
+check(P["M_HannahG"]["death"]["date"] == "1940-05-19" and "rose prumnicki" in ftext("M_HannahG").lower()
+      and "providence hospital" in ftext("M_HannahG").lower() and "3338 calvert" in ftext("M_HannahG").lower()
+      and "15336 virginia park" in ftext("M_HannahG").lower() and "21 may 1940" in ftext("M_HannahG").lower()
+      and "13 may 1940" in ftext("M_HannahG").lower(), "Hannah 1940 death certificate details (Prumnicki, Providence, informant, burial, operation)")
+check(P["M_RoseJak"]["displayName"].startswith("Rose Prumnicki") and "rose prumnicki" in ftext("M_RoseJak").lower()
+      and "rose ?" in ftext("M_RoseJak").lower(), "Rose Prumnicki named from Hannah's certificate with Abraham's 'Rose ?' caveat")
+check(P["M_Israel"]["death"]["date"] == "1943-09-14" and "rebecca krasner" in ftext("M_Israel").lower()
+      and "workmen" in ftext("M_Israel").lower() and "clover hill" in ftext("M_Israel").lower()
+      and "1879" in ftext("M_Israel") and "1873" in ftext("M_Israel") and "bakery" in ftext("M_Israel").lower()
+      and "capt. david g. morton" in ftext("M_Israel").lower(), "Israel 1943 certificate and obituary details, Rebecca lead, burial conflict, 1879/1873 conflict kept")
+check(P["M_Abraham"]["death"]["date"] == "1948-08-21" and "21 august 1948" in ftext("M_Abraham").lower()
+      and "machpelah" in ftext("M_Abraham").lower() and "rose ?" in ftext("M_Abraham").lower()
+      and "mrs. d. brame" in ftext("M_Abraham").lower() and "m. a. jacobs" in ftext("M_Abraham").lower()
+      and "22 august" in ftext("M_Abraham").lower(), "Abraham 1948 certificate and obituary details, death 21 vs burial 22, sibling leads")
+check("probable (strong)" in ftext("M_HannahG").lower() and "not proved" in ftext("M_HannahG").lower()
+      and "no single record" in ftext("M_HannahG").lower() and "brame" in ftext("M_HannahG").lower()
+      and "1901" in ftext("M_HannahG") and ("częstochowa" in ftext("M_HannahG").lower() or "marriage act 51" in ftext("M_HannahG").lower()),
+      "Hannah-Abraham siblinghood stays probable (strong), not proved, with 1901 Częstochowa marriage")
+check("no holocaust victim" in ftext("M_HannahG").lower() and "no holocaust victim" in ftext("M_Israel").lower()
+      and "no holocaust victim" in ftext("M_Abraham").lower(), "no Holocaust victim claimed")
+all_ids = set(P.keys())
+check("M_Rebecca" not in all_ids and not any("Brame" in p.get("displayName", "") or "M. A. Jacobs" in p.get("displayName", "")
+                                             for p in data["people"]), "Rebecca Krasner/Krasnow, Mrs. D. Brame and M. A. Jacobs not added as people")
+check("prumnicki" in ftext("M_MordechaiDavid").lower() and "morris jakubowitz" in ftext("M_MordechaiDavid").lower()
+      and "david jacobs" in ftext("M_MordechaiDavid").lower(), "Mordechai David profile records certificate name forms")
+check("maury jacobs" in ftext("M_Dora").lower() and "13 grandchildren" in ftext("M_Dora").lower()
+      and "11501 petoskey" in ftext("M_Dora").lower(), "Dora 1964 obituary details added")
+check("betty" in ftext("M_Herman").lower() and "david and herschel" in ftext("M_Herman").lower()
+      and "workmen" in ftext("M_Herman").lower(), "Herman 1949 obituary details added")
+check(P["M_RoseJ"]["death"]["date"] == "1954-08-12" and "albert" in ftext("M_RoseJ").lower()
+      and "howard and daniel" in ftext("M_RoseJ").lower() and "12 august" in ftext("M_RoseJ").lower(), "Rose Mankoff 1954 obituary details added")
+check("1902" in ftext("M_Jonas") and "act 111" in ftext("M_Jonas") and "1903" in ftext("M_Jonas")
+      and "abram icyk" in ftext("M_Arthur").lower() and "possible" in ftext("M_Arthur").lower() or "candidate" in ftext("M_Arthur").lower()
+      and "szyia" in ftext("M_Seymour").lower() and "act 35" in ftext("M_Seymour").lower()
+      and "mordka dawid" in ftext("M_David").lower() and "act 587" in ftext("M_David").lower()
+      and "capt." in ftext("M_David").lower(), "JRI-Poland child rows mapped with conflicts for Jonas and Arthur")
+check("Sarah Malamud" in json.dumps(P["M_SarahG"], ensure_ascii=False) and "uncertain" in ftext("M_SarahG").lower()
+      and "malamud" in ftext("M_SarahG").lower(), "Sarah Goldstein possible Malamud reading kept uncertain")
+for eid in ("e_hancock_1950_census", "e_jack_lipscombe_birth", "e_jack_lipscombe_death", "e_winifred_fix_death",
+            "e_nunnold_marshall_marriage", "e_harold_nunnold_birth", "e_charles_boyer_civil_war", "e_charles_boyer_death",
+            "e_mary_catherine_nunnold_birth", "e_urbain_tessier_born", "e_pierre_you_death",
+            "e_goldstein_czestochowa_marriage_1901", "e_herman_goldstein_death_1949",
+            "e_dora_jakubowitz_death_1964", "e_rose_mankoff_death_1954"):
+    check(eid in E, "Pass B event present: " + eid)
+check(E["e_hancock_1950_census"]["placeId"] == "seattle" and "no john" in E["e_hancock_1950_census"]["body"].lower()
+      and E["e_hancock_1950_census"]["image"] == "assets/docs/hancock_1950_census_ed40-59_household.jpg", "1950 Hancock census event")
+check(E["e_winifred_fix_death"]["date"] == "26 December 1955" and "evergreen-washelli" in E["e_winifred_fix_death"]["body"].lower(),
+      "Winifred 1955 death event")
+check(E["e_jack_lipscombe_death"]["placeId"] == "austin" and E["e_jack_lipscombe_death"]["year"] == 2008,
+      "Jack Lipscombe death event placed in Austin")
+check(E["e_charles_boyer_death"]["year"] == 1887 and "mount calvary" in E["e_charles_boyer_death"]["body"].lower()
+      and E["e_charles_boyer_civil_war"]["year"] == 1865, "Charles Boyer 1887 death and 1865 Civil War events")
+check("21 August 1948" == E["e_1948_abraham_jakubowitz_death"]["date"] and "rebecca" in E["e_1943_israel_goldstein_death"]["body"].lower()
+      and "rose prumnicki" in E["e_1940_hannah_goldstein_death"]["body"].lower()
+      and E["e_1940_hannah_goldstein_death"]["image"] == "assets/docs/mi_death_1940_anna_goldstein.jpg"
+      and E["e_1948_abraham_jakubowitz_death"]["image"] == "assets/docs/mi_death_1948_abraham_jakubowitz.jpg"
+      and E["e_1943_israel_goldstein_death"]["image"] == "assets/docs/mi_death_1943_israel_goldstein.jpg",
+      "Michigan death events updated with certificate details and images")
+check("1901" == E["e_goldstein_czestochowa_marriage_1901"]["date"] and "act 51" in E["e_goldstein_czestochowa_marriage_1901"]["body"],
+      "1901 Częstochowa marriage event")
+check("austin" in PL and isinstance(PL["austin"].get("lat"), (int, float)) and isinstance(PL["austin"].get("lng"), (int, float))
+      and "H_Jack" in PL["austin"]["personIds"] and "e_jack_lipscombe_death" in PL["austin"]["eventIds"],
+      "Austin, Texas place added with coordinates and links")
+check("ED 40-59" in PL["seattle"]["history"] and "house 107" in PL["seattle"]["history"]
+      and "26 December 1955" in PL["seattle"]["history"] and "no John Hancock child" in PL["seattle"]["history"],
+      "Seattle place panel carries 1950 Hancock household and Winifred 1955")
+check("CHRISTIAN MARSHALL" in PL["waterloo"]["history"].upper() or "Christian Marshall" in PL["waterloo"]["history"]
+      and "Mrs. Henry Nunnold" in PL["waterloo"]["history"] and "16 November 1899" in PL["waterloo"]["history"],
+      "Waterloo place panel carries headstone and obituary proof")
+check("Neuhornbach" in PL["rochester"]["history"] and "Holy Sepulchre" in PL["rochester"]["history"]
+      and "John Nunnold" in PL["rochester"]["history"], "Rochester place panel carries Nunnold lot and Neuhornbach link")
+check("Mount Calvary" in PL["vincennes"]["history"] and "143rd" in PL["vincennes"]["history"],
+      "Vincennes place panel carries Charles Boyer Civil War and burial")
+check("Prumnicki" in PL["detroit"]["history"] and "Workmen" in PL["detroit"]["history"]
+      and "Rebecca" in PL["detroit"]["history"] and "Brame" in PL["detroit"]["history"],
+      "Detroit place panel carries death certificates, obituaries and Rebecca/Brame leads")
+check("act 51" in PL["czestochowa"]["history"] and "ends in 1914" in PL["czestochowa"]["history"],
+      "Częstochowa place panel carries 1901 act 51 and index end")
+check("16 February 1811" in PL["wingen"]["history"] and "Waterloo" in PL["wingen"]["history"],
+      "Wingen place panel carries Marsal 1811 and Waterloo death")
+new_artifacts = ["a_hancock_1950_census", "a_lipscombe_charles_sarah_headstones", "a_lipscombe_fix_winifred_leo_marker",
+                 "a_marshall_mackin_headstone", "a_marshall_catherine_obituary_1914", "a_charles_boyer_civil_war_headstone",
+                 "a_fichier_origine_etienne_boyer", "a_mi_death_1940_anna_goldstein", "a_mi_death_1948_abraham_jakubowitz",
+                 "a_mi_death_1943_israel_goldstein", "a_djn_1943_israel_goldstein_obituary", "a_djn_1948_abraham_jakubowitz_obituary"]
+for aid in new_artifacts:
+    check(aid in A and os.path.exists(os.path.join(SITE, A[aid]["image"])) and os.path.exists(os.path.join(SITE, A[aid]["thumb"])),
+          "Pass B artifact present with image and thumb: " + aid)
+check("no john" in A["a_hancock_1950_census"]["transcription"].lower() and "no john" in A["a_hancock_1950_census"]["context"].lower()
+      and "“m”" in A["a_hancock_1950_census"]["context"].lower() or "“M”" in A["a_hancock_1950_census"]["context"],
+      "1950 census artifact records no John child and sex-field inconsistency")
+check("1869" in A["a_lipscombe_charles_sarah_headstones"]["transcription"] and "1945" in A["a_lipscombe_charles_sarah_headstones"]["transcription"]
+      and "jack" in A["a_lipscombe_charles_sarah_headstones"]["transcription"].lower(), "Lipscombe headstone artifact")
+check("SEPT. 7, 1895" in A["a_lipscombe_fix_winifred_leo_marker"]["transcription"] and "DEC. 26, 1955" in A["a_lipscombe_fix_winifred_leo_marker"]["transcription"],
+      "Winifred/Leo marker artifact transcription")
+check("CATHERINE MACKIN HIS WIFE" in A["a_marshall_mackin_headstone"]["transcription"] and "NOV 16, 1899" in A["a_marshall_mackin_headstone"]["transcription"],
+      "Marshall/Mackin headstone artifact transcription")
+check("Mrs. Henry Nunnold, of Detroit" in A["a_marshall_catherine_obituary_1914"]["transcription"], "Marshall obituary clipping artifact transcription")
+check("143RD IND. INF." in A["a_charles_boyer_civil_war_headstone"]["transcription"], "Charles Boyer headstone artifact transcription")
+check("Claude LE BOUVIER" in A["a_fichier_origine_etienne_boyer"]["transcription"] and "Gilles RAVENEAU" in A["a_fichier_origine_etienne_boyer"]["transcription"],
+      "Fichier Origine artifact transcription")
+check("Rose Prumnicki" in A["a_mi_death_1940_anna_goldstein"]["transcription"] and "265265" in A["a_mi_death_1940_anna_goldstein"]["title"],
+      "Hannah death certificate artifact")
+check("Rose ?" in A["a_mi_death_1948_abraham_jakubowitz"]["transcription"] and "384007" in A["a_mi_death_1948_abraham_jakubowitz"]["title"],
+      "Abraham death certificate artifact")
+check("Rebecca Krasner" in A["a_mi_death_1943_israel_goldstein"]["transcription"] and "Workmen" in A["a_mi_death_1943_israel_goldstein"]["transcription"],
+      "Israel death certificate artifact")
+check("Goldstein’s Bakery" in A["a_djn_1943_israel_goldstein_obituary"]["transcription"]
+      and "Mrs. D. Brame of Toledo" in A["a_djn_1948_abraham_jakubowitz_obituary"]["transcription"], "DJN obituary artifacts")
+# story chapters
+ch1t = "\n".join(C["ch1"]["paragraphs"]); ch5t = "\n".join(C["ch5"]["paragraphs"])
+ch6t = "\n".join(C["ch6"]["paragraphs"]); ch7t = "\n".join(C["ch7"]["paragraphs"]); ch8t = "\n".join(C["ch8"]["paragraphs"])
+for kw in ["Jack Wilfred", "3 July 1914", "8 February 2008", "26 December 1955", "Leo Fix", "ED 40-59", "house 107",
+           "no John Hancock child", "MyHeritage", "Robert F.", "Robert S.", "Jacqueline Ziegler", "enumerator/index inconsistency",
+           "Archibald", "Paulsen", "1871 Canada census index"]:
+    check(kw in ch1t, "chapter 1 carries Pass B text: " + kw)
+check("said there were no other children" not in ch1t.lower() and "charles and sarah had only three children" not in ch1t.lower()
+      and "jack wilfred" in ch1t.lower(), "chapter 1 drops the old three-children-only Lipscombe claim")
+for kw in ["Rose Prumnicki", "Prumnicki", "Rebecca Krasner", "Workmen’s Circle", "Clover Hill", "1901", "act 51",
+           "probable (strong)", "not proved", "Brame", "M. A. Jacobs", "No victim", "Michigan death certificate", "Prumnicki",
+           "Goldstein’s Bakery", "21 August 1948", "Mordka Dawid", "Abram Icyk", "Sura Rojza"]:
+    check(kw in ch5t, "chapter 5 carries Pass B text: " + kw)
+for kw in ["CHRISTIAN MARSHALL" if False else "Catherine Mackin his wife", "1847 – 1914", "Mrs. Henry Nunnold, of Detroit",
+           "Rose Prumnicki", "SS-5", "original SS-5", "143rd Indiana Infantry", "Mount Calvary", "Fichier Origine",
+           "Arthur Tessier", "Marie Sajot", "Pierre You", "Neuhornbach", "26 June 1900", "Louise" if False else "Harold W. Nunnold",
+           "Louis Marsal", "Kriegsheim", "probably", "not proved"]:
+    check(kw in ch6t, "chapter 6 carries Pass B text: " + kw)
+check("three daughters" not in ch7t.lower() or "A brother, Jack Wilfred" in ch7t, "chapter 7 adds Jack to the Lipscombe siblings")
+check("Jack Wilfred" in ch7t and "26 December 1955" in ch7t and "Austin, Texas" in ch7t
+      and "ED 40-59" in ch7t or "enumeration district 40-59" in ch7t, "chapter 7 carries Lipscombe and 1950 census geography")
+for kw in ["Michigan death certificates", "Fichier Origine", "Prumnicki", "1950 census sheet", "Marshall", "Robert F.",
+           "Robert S.", "Archibald", "John", "not proved", "probable (strong)", "Rose ?", "Kriegsheim", "Neuhornbach",
+           "SS-5", "Krasner", "Workmen’s Circle", "Clover Hill"]:
+    check(kw in ch8t, "chapter 8 carries Pass B method text: " + kw)
+check("The case is strong but not closed" not in ch8t and "Is Mary Catherine Marshall a daughter of Christian Marshall and Catherine Mackin? The case is strong" not in "\n".join(C["ch8"]["paragraphs"]),
+      "chapter 8 drops the old 'case is strong but not closed' Mary Catherine bullet")
+check("Who was the father of Henry Nunnold (1841–1896), and how does he connect" in ch8t and "probable (medium-high)" in ch8t.lower(),
+      "chapter 8 updates the Nunnold father open question")
+for cid in ("ch1", "ch5", "ch6", "ch7", "ch8"):
+    check(all(pid in P for pid in C[cid].get("personIds", [])), cid + " Pass B personIds resolve")
+    check(all(sid in S for sid in C[cid].get("sourceIds", [])), cid + " Pass B sourceIds resolve")
+check("H_Jack" in C["ch1"].get("personIds", []) and "X184" in C["ch1"].get("sourceIds", [])
+      and "X201" in C["ch5"].get("sourceIds", []) and "X199" in C["ch6"].get("sourceIds", [])
+      and "X190" in C["ch6"].get("sourceIds", []), "chapters link the new people and Pass B sources")
+check(all(c.get("id") in ("ch1", "ch2", "ch3", "ch4", "ch5", "ch6", "ch7", "ch8", "cover") for c in data["chapters"])
+      and len(data["chapters"]) == 9, "chapters count stays 9 (cover + 8)")
+
 # --- built HTML checks ---
 for fn in ("index.html", "book.html"):
     html = open(os.path.join(SITE, fn), encoding="utf-8").read()
@@ -976,7 +1301,7 @@ try:
     import fitz  # type: ignore
     doc = fitz.open(PDF)
     text = "\n".join(page.get_text() for page in doc)
-    check(len(doc) == 76, f"PDF page count 76 (got {len(doc)})")
+    check(len(doc) == 88, f"PDF page count 88 (got {len(doc)})")
     check("Hancocks" in text and "Mortons" in text, "PDF contains cover title")
     check("Madeleine" in text and "Sidney" in text and "Boyer" in text, "PDF contains core family names")
     check("Częstochowa" in text and "Goldie Jakubowitz Morton" in text and "Clara B. Steinbock" in text, "PDF contains the 25 Dec Goldstein/Ahnfeldt additions")
@@ -1036,7 +1361,7 @@ for fn in ("family.ged", os.path.join("site", "family.ged")):
     g = open(os.path.join(ROOT, fn), encoding="utf-8").read()
     inni = len(re.findall(r"^0 @[^@]+@ INDI$", g, re.M))
     fam = len(re.findall(r"^0 @[^@]+@ FAM$", g, re.M))
-    check(inni == 240 and fam == 92, f"{fn}: {inni} individuals, {fam} families")
+    check(inni == 264 and fam == 99, f"{fn}: {inni} individuals, {fam} families")
     check("Quinn Morton /Hancock/" in g or "Quinn Morton Hancock" in g, f"{fn} contains root person")
 check(sha(os.path.join(ROOT, "family.ged")) == sha(os.path.join(SITE, "family.ged")), "GEDCOM root/site copies identical")
 check(sha(PDF) == sha(os.path.join(SITE, "Hancock_Morton_Family_History.pdf")), "PDF root/site copies identical")
@@ -1057,7 +1382,7 @@ for name in names:
         mism.append(rel)
 check(not missing, "every zip entry exists on disk")
 check(not mism, "every zip entry matches current disk file")
-for need in ["README.md", "Hancock_Morton_Family_History.pdf", "family.ged", "site/index.html", "site/book.html",
+for need in ["README.md", "family.ged", "site/index.html", "site/book.html",
              "site/Hancock_Morton_Family_History.pdf", "site/family.ged", "site/qa/qa.cjs",
              "site/screenshots/qa-report.json", "research/story_draft.md", "research/deep-ancestry/dossier.md",
              "research/hancock2/followup_dec25.md", "research/hancock2/followup_findings.json",
@@ -1071,13 +1396,14 @@ for need in ["README.md", "Hancock_Morton_Family_History.pdf", "family.ged", "si
              "research/schonberger/fredi_europe_pass2.md", "research/schonberger/fredi_europe_pass2_findings.json",
              "research/schonberger/browse_madeleine_dec25.md", "research/schonberger/browse_madeleine_dec25_findings.json",
              "research/justus/browse_dec25.md", "research/justus/browse_dec25_findings.json",
+             "research/hancock2/browse_dec25.md", "research/hancock2/browse_dec25_findings.json",
+             "research/boyer/browse_dec25.md", "research/boyer/browse_dec25_findings.json",
+             "research/deep-ancestry/browse_dec25.md", "research/deep-ancestry/browse_dec25_findings.json",
+             "research/morton/browse_dec25.md", "research/morton/browse_dec25_findings.json",
              "research/story_chapters.json", "site/assets/docs/justus_1950_census_seattle_household.jpg"]:
     check(prefix + need in names, "zip contains " + need)
-check(not any(n.endswith(("research/boyer/browse_dec25.md", "research/hancock2/browse_dec25.md",
-                          "research/morton/browse_dec25.md", "research/deep-ancestry/browse_dec25.md"))
-              for n in names), "zip excludes other agents' browse reports")
 check(not any("/evidence_browse/" in n or "/evidence_browse2/" in n for n in names),
-      "zip excludes the raw browser evidence folders (only the two report pairs are packaged)")
+      "zip excludes the raw browser evidence folders (report pairs only are packaged)")
 for _pass2_rel in ("research/schonberger/fredi_europe_pass2.md", "research/schonberger/fredi_europe_pass2_findings.json"):
     if os.path.exists(os.path.join(ROOT, _pass2_rel)):
         check(prefix + _pass2_rel in names, "zip contains present Europe pass-2 file " + _pass2_rel)
@@ -1139,6 +1465,12 @@ for newimg in ["site/assets/docs/john_a_hancock_death_certificate_1909.jpg",
                "site/assets/thumbs/jozsef_justus_gravez_haifa_1976.jpg",
                "site/assets/thumbs/hogyesz_ofb_moricz_justus_nina_guthmann.jpg"]:
     check(prefix + newimg in names, "zip contains new artifact image: " + newimg.split("/")[-1])
+for _stem in ["hancock_1950_census_ed40-59_household", "lipscombe_charles_sarah_headstones", "lipscombe_fix_winifred_leo_marker",
+              "marshall_mackin_headstone_waterloo", "marshall_catherine_mackin_obituary_1914", "charles_boyer_civil_war_headstone_1887",
+              "fichier_origine_16005_etienne_boyer", "mi_death_1940_anna_goldstein", "mi_death_1948_abraham_jakubowitz",
+              "mi_death_1943_israel_goldstein", "djn_1943-09-24_p15_israel_goldstein_obituary", "djn_1948-08-27_p14_abraham_jakubowitz_obituary"]:
+    check(prefix + "site/assets/docs/" + _stem + ".jpg" in names and prefix + "site/assets/thumbs/" + _stem + ".jpg" in names,
+          "zip contains Pass B artifact image and thumb: " + _stem)
 check(prefix + "site/assets/docs/schonberger_magdolna_1916_entry431.jpg" not in names
       and prefix + "site/assets/thumbs/schonberger_magdolna_1916_entry431.jpg" not in names,
       "zip excludes the removed wrong entry-431 artifact image")

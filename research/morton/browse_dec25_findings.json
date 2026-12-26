@@ -1,0 +1,426 @@
+{
+  "meta": {
+    "title": "Morton / Goldstein / Jakubowitz — browser-assisted re-pass (real Chrome via opencode browse)",
+    "compiled": "2026-12-25",
+    "companion_report": "research/morton/browse_dec25.md",
+    "evidence_dir": "research/morton/evidence_browse",
+    "browser": "User's Chrome (chrome-qh-desktop) driven read-only via browse; no account settings changed, nothing purchased, no living people contacted, nothing posted.",
+    "confidence_scale": ["Confirmed", "High", "Probable", "Possible", "Unlinked", "Negative", "Blocked"],
+    "notes": "Only new files were written: research/morton/browse_dec25.md, research/morton/browse_dec25_findings.json and files under research/morton/evidence_browse/. Existing research files were not edited. Index rows are labelled as index; derivative trees are not used as proof; conflicts are preserved."
+  },
+  "access_log": [
+    {
+      "site": "Ancestry",
+      "result": "blocked (not signed in / no subscription)",
+      "detail": "Record pages redirect to https://www.ancestry.com/offers/join?... (example: https://www.ancestry.com/offers/join?dbid=61201&gsfn&gsln&h=206234&url=http%3A%2F%2Fwww.ancestry.com%2Fsearch%2Fcollections%2F61201%2Frecords%2F206234). The page header shows 'Sign In'; no images or record detail pages viewable. Public search-result pages still load, but dates are masked ('xx xxx xxxx') and record detail/image is paywalled. No purchase made.",
+      "handoff": "Asked user once (in the familysearch.org tab) to sign in to FamilySearch and, only if already a member, Ancestry; handoff timed out after 600,000 ms with no sign-in. Site was not pursued further beyond public index search pages."
+    },
+    {
+      "site": "FamilySearch",
+      "result": "blocked for images and 1930/1940 census index; anonymous search works for 1950 census and the public person pages",
+      "detail": "Pages show SIGN IN (not signed in). Anonymous /service/search/hr/v2/personas works only for unrestricted collections: f.collectionId=1328642 (1940 census) and 1810739 (1930 census) return HTTP 401 Unauthorized. The 1950 census person page is fully readable anonymously, e.g. https://www.familysearch.org/ark:/61903/1:1:6FSR-K82Y shows Enumeration District 85-2505, House Number 18317, Residence 1949, Citizenship Status 'yes', Occupation 'Physician', Occupation Industry 'Doctor's Office', line 5 (already-known 1950 household; no new facts)."
+    },
+    {
+      "site": "Archives of Michigan Digital Collections (Preservica)",
+      "result": "open — primary record images viewed and downloaded",
+      "detail": "Death Certificates, 1897-1952 collection search at https://michigan.access.preservica.com/death-certificates-1897-1952/ ; collection text: records created 1921-1948 include an image of the death certificate; 1949-1952 are index-only. Downloaded three certificate JPEGs with the browser session."
+    },
+    {
+      "site": "Bentley Historical Library — Detroit Jewish News / Detroit Jewish Chronicle Digital Archives",
+      "result": "open — OCR text and two page JPEGs viewed/downloaded",
+      "detail": "https://digital.bentley.umich.edu/djnews/ ; DJN 1942-2025 and Detroit Jewish Chronicle 1916-1951. Issue pages and OCR used; page JPEGs saved for the Israel Goldstein and Abraham Jakubowitz obituaries."
+    },
+    {
+      "site": "JRI-Poland Legacy Search",
+      "result": "open — index rows retrieved",
+      "detail": "https://legacy.jri-poland.org/jriplweb-legacy.htm ; the newer jri-poland.org search would require a free account and returned an empty document in this browser, so the Legacy search was used. Index rows only; no record images viewed."
+    },
+    {
+      "site": "Yad Vashem Collections — Central Database of Shoah Victims' Names",
+      "result": "open — search results and record detail text viewed; no Page-of-Testimony image saved",
+      "detail": "https://collections.yadvashem.org/en/names ; advanced-search URL parameters and detail pages used read-only."
+    },
+    {
+      "site": "Find a Grave",
+      "result": "open — searches and memorial text viewed",
+      "detail": "https://www.findagrave.com/"
+    },
+    {
+      "site": "Library and Archives Canada Collection Search",
+      "result": "not completed (time-boxed)",
+      "detail": "https://recherche-collection-search.bac-lac.gc.ca/ landed on the Advanced search form; no record viewed."
+    }
+  ],
+  "leads": [
+    {
+      "id": 1,
+      "lead": "David G. Morton immigration & naturalization; passenger manifest; 1920/1930/1940 census images",
+      "status": "blocked (record images/details on Ancestry paywall; FamilySearch login needed for non-1950 census)",
+      "what_actually_viewed": "Ancestry redirects record 61201/206234 (and all record pages) to /offers/join; FamilySearch 1930/1940 index API returns 401; only the 1950 FamilySearch person page is anonymous-readable (no new information beyond what the archive already holds: ED 85-2505, house 18317, citizenship 'yes', physician).",
+      "exact_source": "https://www.ancestry.com/search/collections/61201/records/206234 (redirects to offers/join); https://www.ancestry.com/search/collections/1192/records/554163 (same block); https://www.familysearch.org/ark:/61903/1:1:6FSR-K82Y (1950, viewed)",
+      "quoted_fields": "1950 FamilySearch record: 'Enumeration District 85-2505', 'House Number 18317', 'Residence 1949', 'Birth Poland', 'Citizenship Status yes', 'Occupation Physician', 'Occupation Industry Doctor's Office', 'Line Number 5'.",
+      "evidence_files": [],
+      "confidence": "Blocked; no new claim",
+      "new_related_fact": "The Detroit Jewish News obituary of his father Israel Goldstein (24 Sep 1943, p.15) lists among survivors 'Capt. David G. Morton' as a son — newspaper evidence that David G. Morton was serving as a captain (medical officer) in 1943. This corroborates the 1941 Army Medical Bulletin listing noted in the addendum (previously 'identity not assumed').",
+      "next_action_if_user_signs_in": "With an Ancestry membership that views images: open 61201/206234 image 007792452_01182 (Declaration, 28 Jun 1926) and 1192/554163; with a free FamilySearch login: view 1930 and 1940 census images and SSDI/NUMIDENT."
+    },
+    {
+      "id": 2,
+      "lead": "David & Goldie marriage (Windsor, 16 Aug 1932); Goldie's 1951 naturalization",
+      "status": "blocked for the record image; index entry not re-viewed this pass on Ancestry record pages; negative for a 1932 Detroit Jewish Chronicle announcement",
+      "what_actually_viewed": "Searched the Detroit Jewish Chronicle (Bentley, 1916-1951) for 'Jakubowitz' 1 Aug-31 Oct 1932: No results; for 'Morton Goldie' same range: 5 results, all legal/foreclosure notices, none a wedding announcement. Ancestry record pages for 7921/24389134 and 114389134 remain behind the join/subscription wall; FamilySearch Ontario marriages index is login-gated.",
+      "exact_source": "https://digital.bentley.umich.edu/djnews/search?q=Jakubowitz&date_filter=between&date_issued_begin_mm=8&date_issued_begin_dd=1&date_issued_begin_yyyy=1932&date_issued_end_mm=10&date_issued_end_dd=31&date_issued_end_yyyy=1932 ; https://www.ancestry.com/search/collections/7921/records/24389134 ; https://www.ancestry.com/search/collections/7921/records/114389134",
+      "quoted_fields": "Existing index (from follow-up, not re-viewed as an image): 'David Morton', birth abt 1908, marriage 16 Aug 1932, Windsor, Essex, spouse 'Goldye Jakubowitz' (7921/24389134); 'Goldye Jakubowitz', abt 1910, same date/place, spouse David Morton (7921/114389134).",
+      "evidence_files": [],
+      "confidence": "Marriage date/place remain Confirmed by index (not upgraded to image); newspaper negative for Chronicle.",
+      "new_related_fact": "No 1951 naturalization record for Goldie Morton was located; no free naturalization index was accessible without Ancestry/FamilySearch login."
+    },
+    {
+      "id": 3,
+      "lead": "Goldie's birth (Toronto 9 Mar 1910 vs Michigan in 1940/1950 censuses)",
+      "status": "open / not advanced; no new record found",
+      "what_actually_viewed": "No Ontario birth index search was possible (Ancestry 8838 record pages paywalled; FamilySearch search anonymous returns only 1950 census); the earlier negative search of Ancestry 8838 for Goldie variants in 1910 stands. Nothing in the new Michigan certificates bears on Goldie's own birthplace (her mother Dora's obituary and her own death record 1971 are outside the 1921-1948 certificate range).",
+      "exact_source": "",
+      "quoted_fields": "",
+      "evidence_files": [],
+      "confidence": "Unresolved conflict (Toronto per memorial/gravestone vs Michigan per 1940/1950 census); no new evidence.",
+      "next_action_if_user_signs_in": "FamilySearch 'Ontario Births, 1869-1912' or Archives of Ontario birth registrations for Toronto 1910 (possibly indexed under Jacobowitz/Jakubowicz/Jakobowitz or an anglicised 'Jacobs'); 1921 Canada census for Abraham Jacobowitz household in Toronto."
+    },
+    {
+      "id": 4,
+      "lead": "Hannah Jakubowicz & Abraham Jakubowitz siblinghood; their parents; JRI-Poland images; obituaries",
+      "status": "advanced — new primary record images and newspaper obituaries; siblinghood still Probable (strong), not proved by one record",
+      "what_actually_viewed": [
+        "Michigan death certificate image, Anna Goldstein, 19 May 1940 (Archives of Michigan via Preservica, file 005362053_02118) — viewed original certificate JPEG and zooms.",
+        "Michigan death certificate image, Abraham Jakubowitz, 21 Aug 1948 (file 005362502_02011) — viewed original certificate JPEG and zooms.",
+        "Detroit Jewish News, 27 Aug 1948, p.14 (Bentley) — OCR and page JPEG: obituary 'ABRAHAM JAKUBOWITZ'.",
+        "Detroit Jewish News, 14 Aug 1964, p.46 — OCR: obituary 'DORA JAKUBOWITZ'.",
+        "Detroit Jewish News, 18 Nov 1949, p.22 — OCR: obituary 'HERMAN GOLDSTEIN'.",
+        "Detroit Jewish News, 20 Aug 1954, p.19 — OCR: obituary 'ROSE J. MANKOFF'.",
+        "Detroit Jewish Chronicle, 24 May 1940 and 31 May 1940 — OCR scan for an obituary of Hannah/Anna Goldstein: none found (OCR may be imperfect; no such notice located).",
+        "JRI-Poland Legacy Search index rows (Częstochowa 1901 marriage act 51 GOLDSZTEJN Izrajel + JAKUBOWICZ Chana; PRUMNICKI phonetic search) — index only, no images."
+      ],
+      "exact_source": [
+        "https://michigan.access.preservica.com/uncategorized/IO_f2066d86-aeee-4848-b788-acf8bee94235/",
+        "https://michigan.access.preservica.com/uncategorized/IO_7b0a6531-72b4-4da2-af63-54157e935851/",
+        "https://digital.bentley.umich.edu/djnews/djn.1948.08.27.001/14",
+        "https://digital.bentley.umich.edu/djnews/djn.1964.08.14.001/46",
+        "https://digital.bentley.umich.edu/djnews/djn.1949.11.18.001/22",
+        "https://digital.bentley.umich.edu/djnews/djn.1954.08.20.001/19",
+        "https://legacy.jri-poland.org/jriplweb-legacy.htm"
+      ],
+      "quoted_fields": {
+        "anna_goldstein_certificate": "FULL NAME: Anna Goldstein. PLACE OF DEATH: Wayne, Detroit, Providence hospital; usual residence 3338 Calvert, Detroit; 'In this community 19 years'. Married; NAME OF HUSBAND: Israel Goldstein, age 61. BIRTH DATE: July 10, 1883; age 56 yrs 10 mos 9 days. Birthplace Poland; Housewife. Father's Name: David Jacobs (birthplace Poland). Mother's Maiden Name: Rose Prumnicki (birthplace Poland). Informant: Dr. David S. Morton [handwritten middle initial; evidently the son Dr. David G. Morton], 15336 Virginia Park. Burial: Place 'Hebrew'; Cemetery 'Clover Hill' [handwritten]; Date May 21, 1940. Funeral director: Lewis Bros. Cause: chronic myocarditis, acute peritonitis; operation 5-13-40 for cholelithiasis & cholecystitis. Filed MAY 20 1940. State File No. 265265, Local File No. 5717. Attending physician's signature: 'David S. Morton M.D.' (or G.), 8062 Twelfth.",
+        "abraham_jakubowitz_certificate": "FULL NAME: Abraham Jakubowitz. PLACE OF DEATH: Wayne, Detroit, 4226 Buena Vista; usual residence 4226 Buena Vista, Detroit; 'In this community 42 yrs.' Married; wife Dora, age 69. BIRTH DATE: 12/15/1878; age 69 yrs 8 mos 6 days. Birthplace Poland; Retired. Father's Name: Morris Jakubowitz (birthplace Poland). Mother's Maiden Name: Rose ? (birthplace Poland). Informant: Mrs. Louis Davis, 15769 Turner. Burial: Oakland County, Cemetery Machpelah, Date 8/22/1948. Funeral director: Ira Kaufman, 9419 Dexter. Died 21 August 1948, 10:30 p.m.; cause coronary thrombosis (4 yrs), carcinoma of cecum, diabetes mellitus. Filed AUG 21 1948. State File No. 384007, Local File No. 10163. Signature: 'David S. Morton M.D.' (or G.), address 16901 W. McNichols Rd.",
+        "abraham_jakubowitz_obituary_DJN_1948_08_27_p14": "'ABRAHAM JAKUBOWITZ, 4226 Buena Vista, died Aug. 21. Services were held at Kaufman Chapel with Rabbi Louis Goldman officiating. He is survived by his wife, Dora; three sons, Samuel, Alfred of Los Angeles, Maury Jacobs of New York; four daughters, Mrs. David Morton, Mrs. Louis Davis, Mrs. Albert Mankoff, Mrs. Eddy Gelberg; a sister, Mrs. D. Brame of Toledo; one brother, M. A. Jacobs of New York. Interment, Machpelah Cemetery.'",
+        "dora_jakubowitz_obituary_DJN_1964_08_14_p46": "'DORA JAKUBOWITZ, 11501 Petoskey, died Aug. 12. She leaves three sons, Samuel, Alfred and Maury Jacobs; three daughters, Mrs. David (Goldie) Morton; Mrs. Louis (Sara) Davis; and Mrs. Victor (Mollie) Gelber; 13 grandchildren and 10 great-grandchildren.'",
+        "herman_goldstein_obituary_DJN_1949_11_18_p22": "'HERMAN GOLDSTEIN, 39, of 4211 Richton, died Nov. 13. Funeral services were at Lewis Bros. Burial, Workmen's Circle Cemetery. He is survived by his wife, Betty; sons, David and Herschel; brothers, Joe, Arthur, Seymour, Dave, Carl and Morris, and a sister, Mrs. Harry Jacobs.'",
+        "rose_mankoff_obituary_DJN_1954_08_20_p19": "'ROSE J. MANKOFF, 18491 Lauder, died Aug. 12. Services at Ira Kaufman Chapel. She leaves her husband, Albert; two sons, Howard and Daniel; her mother, Mrs. Dora Jacobs; three brothers and three sisters.'",
+        "jri_index": "GOLDSZTEJN Izrajel, 1901, M, act 51; JAKUBOWICZ Chana, 1901, M, act 51 (Częstochowa PSA Births, Marriages, Deaths 1826-1914). JRI-Poland Legacy Search, run 25 Dec 2026."
+      },
+      "evidence_files": [
+        "research/morton/evidence_browse/mi_death_1940_anna_goldstein_005362053_02118.jpg",
+        "research/morton/evidence_browse/zoom_1940_anna_informant_burial.png",
+        "research/morton/evidence_browse/zoom_1940_anna_cemetery.png",
+        "research/morton/evidence_browse/zoom_1940_anna_file_no.png",
+        "research/morton/evidence_browse/mi_death_1948_abraham_jakubowitz_005362502_02011.jpg",
+        "research/morton/evidence_browse/zoom_1948_abraham_informant_burial.png",
+        "research/morton/evidence_browse/zoom_1948_abraham_file_no.png",
+        "research/morton/evidence_browse/djn_1948-08-27_p14_abraham_jakubowitz_obit_page.jpg",
+        "research/morton/evidence_browse/djn_1948-08-27_p14_abraham_jakubowitz_obit_ocr.txt",
+        "research/morton/evidence_browse/djn_1964-08-14_p46_dora_jakubowitz_obit_ocr.txt",
+        "research/morton/evidence_browse/djn_1949-11-18_p22_herman_goldstein_obit_ocr.txt",
+        "research/morton/evidence_browse/djn_1954-08-20_p19_rose_mankoff_obit_ocr.txt",
+        "research/morton/evidence_browse/jri_czestochowa_goldsztejn_1870-1914_selected.json"
+      ],
+      "confidence": "Siblinghood: Probable (strong). New records: Hannah's parents as recorded on her death certificate = David Jacobs & Rose Prumnicki (Confirmed, primary image). Abraham's = Morris Jakubowitz & Rose (maiden name not known to the informant) (Confirmed, primary image). The mother's name 'Rose' is common to both certificates; the father's Hebrew name 'Mordechai David' is common to both gravestones. No single record calls them siblings. Abraham's obituary names two siblings (Mrs. D. Brame, Toledo; M. A. Jacobs, New York) and does not name Hannah because she had died in 1940.",
+      "assessment": "The new death certificates strengthen the case but do not close it: Hannah's certificate adds the mother's maiden name Prumnicki (not present on Abraham's) and anglicises her father to 'David Jacobs'; Abraham's certificate gives 'Morris Jakubowitz' (Mordechai) with mother 'Rose ?'. The 1901 Częstochowa marriage of Israel Goldsztejn and Chana Jakubowicz places Hannah in Częstochowa at marriage; it does not name her parents (index only)."
+    },
+    {
+      "id": 5,
+      "lead": "Israel (Goldsztaejn) Goldstein & Hannah Jacobs of Częstochowa: parents, arrival, marriage, death/burial, children",
+      "status": "advanced — Israel's death certificate image, his Detroit Jewish News obituary, Częstochowa marriage and children's birth index rows",
+      "what_actually_viewed": [
+        "Michigan death certificate image, Israel Goldstein, 14 Sep 1943 (file 005362076_00535), with zooms of the spouse/parents area.",
+        "Detroit Jewish News, 24 Sep 1943, p.15 OCR and page JPEG: obituary of Israel Goldstein.",
+        "JRI-Poland Legacy Search index rows: Częstochowa 1901 marriage act 51 and children's births 1902-1912 (index only).",
+        "Find a Grave memorial 233695715 text (already archived; re-read: spouse Hannah Jacobs Goldstein (m. 1901), eight children linked, burial Clover Hill Park Section-17 Lot-137 Space-3)."
+      ],
+      "exact_source": [
+        "https://michigan.access.preservica.com/uncategorized/IO_881716bb-7e67-4e2e-b1f2-e6f83fdc210e/",
+        "https://digital.bentley.umich.edu/djnews/djn.1943.09.24.001/15",
+        "https://www.findagrave.com/memorial/233695715/israel-goldstein",
+        "https://legacy.jri-poland.org/jriplweb-legacy.htm"
+      ],
+      "quoted_fields": {
+        "israel_goldstein_certificate": "FULL NAME: ISRAEL GOLDSTEIN. PLACE OF DEATH: Wayne, Detroit, 11354 North Martindale; usual residence 3338 Calvert, Detroit; 'In this community 23 yrs.' Married; NAME OF HUSBAND OR WIFE: Rebecca Krasner [or Krasnow — handwriting uncertain], age 60. BIRTH DATE: Sept. 10, 1879; age 64 yrs 0 mos 4 days. Birthplace Poland; Usual occupation Baker. Father's Name: Moses Aaron Goldstein (birthplace Poland). Mother's Maiden Name: Sarah Malamud [handwriting; surname uncertain — Preservica metadata says 'unknown'] (birthplace Poland). Informant: Mr. Arthur Goldstein, 3309 Calvert. Burial: Place 'Hebrew'; Cemetery Workmen's Circle; Date Sept 16, 1943. Funeral director Lewis Bros, 7739 John R. Died Sept 14, 1943, 11 p.m.; cause coronary thrombosis. Filed SEP 16 1943. Local File No. 11560. State File No. 3120?3 (faint).",
+        "israel_goldstein_obituary_DJN_1943_09_24_p15": "'Israel Goldstein, owner of Goldstein's Bakery on Dexter Blvd., was buried in Workmen's Circle Cemetery, Sept. 16 after services at Lewis Bros. Chapel. Rabbis Moses Fischer and Weiss officiated. He died on Sept. 14. Survivors are his wife, Rebecca; Jonas, Arthur, Seymour, Capt. David G. Morton, Herman, Carl and Morton, sons; Mrs. Harry Jacobs, daughter.'",
+        "jri_marriage_1901": "GOLDSZTEJN Izrajel, 1901, M, act 51; JAKUBOWICZ Chana, 1901, M, act 51 (Częstochowa).",
+        "jri_children_candidates": "1902 B 111 Jonas; 1905 B 245 Abram Icyk; 1906 B 35 Szyia; 1907 B 587 Mordka Dawid; 1910 B 166 Chaim; 1912 B 96 Sura Rojza (Częstochowa)."
+      },
+      "evidence_files": [
+        "research/morton/evidence_browse/mi_death_1943_israel_goldstein_005362076_00535.jpg",
+        "research/morton/evidence_browse/zoom_1943_israel_goldstein_spouse_parents.png",
+        "research/morton/evidence_browse/zoom_1943_israel_wife.png",
+        "research/morton/evidence_browse/zoom_1943_israel_mother.png",
+        "research/morton/evidence_browse/zoom_1943_israel_file_no.png",
+        "research/morton/evidence_browse/djn_1943-09-24_p15_israel_goldstein_obit_page.jpg",
+        "research/morton/evidence_browse/djn_1943-09-24_p15_israel_goldstein_obit_ocr.txt",
+        "research/morton/evidence_browse/jri_czestochowa_goldsztejn_1870-1914_selected.json"
+      ],
+      "confidence": "High for the certificate's core facts (primary image); parents' names as recorded: father 'Moses Aaron Goldstein' (Confirmed), mother's maiden name 'Sarah Malamud' (Possible reading, Preservica metadata gives 'unknown'); occupation baker (Confirmed); arrival implied by 'in this community 23 yrs' (c. 1920; High for a 1920 arrival, matches the Dec 1920 Canadian candidate); children's Częstochowa birth index rows: High/Probable mapping by exact name+year for Szyia/Seymour, Mordka Dawid/David, Chaim/Herman, Sura Rojza/Rose; Probable for Jonas (index year 1902 vs memorial 27 Feb 1903); Possible for Abram Icyk 1905 = Arthur (Abram) Gould b. 1904. Marriage 1901 Częstochowa act 51: High (index) and confirms the 1901 date and Hannah's maiden name JAKUBOWICZ."
+    },
+    {
+      "id": 6,
+      "lead": "Holocaust victims (Yad Vashem, USHMM, JewishGen, Yizkor book, Arolsen)",
+      "status": "open — no victim proved to be a relative; new searches with the newly found names (Prumnicki, Malamud, siblings Brame/Jacobs, submitter checks) produced no linked record",
+      "what_actually_viewed": "Yad Vashem Collections (Central Database of Shoah Victims' Names) advanced searches and detail pages; JRI-Poland index for Prumnicki; Bentley DJN archive (no Yizkor necrology); no USHMM/Arolsen/JewishGen records retrieved this pass.",
+      "exact_source": [
+        "https://collections.yadvashem.org/en/names/search-results?page=1&s_mother_maiden_name_search_en=Prumnicki&t_mother_maiden_name_search_en=yvSynonym (and literal) — No Matching Results; same for Prumnitzki, Prumnitzky, Pruminitzky, Prumnowicz — No Matching Results.",
+        "https://collections.yadvashem.org/en/names/search-results?page=1&s_last_name_search_en=Goldstein&t_last_name_search_en=yvSynonym&s_father_first_name_search_en=Moshe%20Aaron&t_father_first_name_search_en=yvSynonym&s_mother_first_name_search_en=Sarah&t_mother_first_name_search_en=yvSynonym — 1 Results: Maria Goldstein Akhiram, Częstochowa, alive postwar (the same Moshe Aaron household already listed as unlinked candidate U2).",
+        "https://collections.yadvashem.org/en/names/search-results?page=1&s_mother_maiden_name_search_en=Malamud&t_mother_maiden_name_search_en=yvSynonym — 424 Results across many towns; none reviewed as linked (the surname is common and the maiden-name reading is uncertain).",
+        "https://collections.yadvashem.org/en/names/search-results?page=1&s_last_name_search_en=Jakubowicz&t_last_name_search_en=yvSynonym&s_place_birth_search_en=Czestochowa&t_place_birth_search_en=yvSynonym&s_father_first_name_search_en=Mordechai&t_father_first_name_search_en=yvSynonym — 3 Results: Haia Hela Jakubowicz (cluster 13950430; b. Częstochowa, née Wolman, father Mordekhai, mother Feigel), Yisrael Yakubovitz (3611708, 1935), Moshe Yakubovitz (3609270, 1937) — none matches Mordechai David + Rose.",
+        "https://collections.yadvashem.org/en/names/search-results?page=1&s_last_name_search_en=Jakubowicz&t_last_name_search_en=yvSynonym&s_place_birth_search_en=Czestochowa&t_place_birth_search_en=yvSynonym&s_mother_first_name_search_en=Rose&t_mother_first_name_search_en=yvSynonym — 4 Results: Moniek Jakubowicz (757460; parents Chaim Wolf and Roza), Lea Yakubowicz (3614877; parents Iyeshaia and Reizl), Anszel Yakobowicz (867915; parents Yaakov and Reizel), Cwija Jakobowicz (350856) — none a child of Mordechai David and Rose.",
+        "https://collections.yadvashem.org/en/names/search-results?page=1&s_last_name_search_en=Jakubowicz&t_last_name_search_en=yvSynonym&s_place_birth_search_en=Czestochowa&t_place_birth_search_en=yvSynonym&s_father_first_name_search_en=David&t_father_first_name_search_en=yvSynonym — 10 Results: Khana (1939), Rachel (1306577), Masha (1306576), Riva Freida (1306575), Luba (1306574), plus others (Grina Yekubowicz, Nakhman Yakubovich, Avraham Yakubovich, Jechiel Jakobowicz, Zisman Yakubovitz) — existing unlinked clusters, no match.",
+        "Submitter check: s_submitter_ln_search_en=Morton (50 fuzzy results; none shown as our family; 'Morton' + submitter first name David gives 3 results, all Mroczkowski of Trzcianne — a different submitter), Seymour: No Results, Morris: No Results."
+      ],
+      "quoted_fields": "Maria Goldstein Akhiram — 'alive postwar', Częstochowa, Page of Testimony; Haia Hela Jakubowicz 'nee Wolman ... Father's First Name Mordekhai, Mother's First Name Feigel'; Moniek Jakubowicz 'born in Czestochow, Poland, 1940 to Chaim Wolf and Roza'; Lea Yakubowicz 'born in Kszepice, Poland, 1892 to Iyeshaia and Reizl'; Anszel Yakobowicz 'born in Czestochow, Poland, 1906 to Yaakov and Reizel'.",
+      "evidence_files": [],
+      "confidence": "No Holocaust victim is proved to be a relative. The unlinked candidates in followup_findings.json (U1-U6) remain unlinked; no new candidate is added by this pass.",
+      "note": "Yad Vashem 'synonym' searches are fuzzy (e.g., 'Mordechai David' alone gave 798 results across many towns), so counts alone prove nothing; only the small, name-and-place-specific result sets were read at detail level."
+    },
+    {
+      "id": 7,
+      "lead": "Marian and Hannah Morton's exact birth dates; Marian's 1978 death; Hannah Martin",
+      "status": "open / blocked — no memorial, no index row found; SSDI and Michigan birth/death indexes 1971-1996 require Ancestry or FamilySearch login",
+      "what_actually_viewed": "Find a Grave searches: Marian Morton died 1978 exact — No matches; Marian Morton died 1978 +/-5 years — 8 results, none her; Marion Morton died 1978 — 2 unrelated; surname Morton born 1939 +/-3 died 1978 — 19 results, none her; Hannah Martin born 1947 +/-3 — 10 results, none matching a Detroit Hannah (no death/burial located). Ancestry public search of Michigan death records 60872 'Marian Morton' b. 1939 d. 1978 returned only 2 unrelated Martins.",
+      "exact_source": [
+        "https://www.findagrave.com/memorial/search?firstname=Marian&lastname=Morton&deathyear=1978&deathyearfilter=0",
+        "https://www.findagrave.com/memorial/search?lastname=Morton&deathyear=1978&deathyearfilter=0&birthyear=1939&birthyearfilter=3",
+        "https://www.ancestry.com/search/collections/60872/?name=Marian_Morton&birth=1939&death=1978"
+      ],
+      "quoted_fields": "",
+      "evidence_files": [],
+      "confidence": "No new fact. Birth dates remain bounded only by the 1950 census (Marian age 10 in Apr 1950 -> abt 1939-40; Hannah age 2 -> abt 1947-48; earlier 1940 census index gives Marion abt 1940, conflicting with Carl's Apr 1938 birth).",
+      "next_action_if_user_signs_in": "Ancestry/FamilySearch: Michigan death index 1971-1996 for Marian Morton (1978) — her death certificate would give exact birth date and parents; SSDI for Hannah Martin; Michigan birth index 1930s is not publicly searchable free."
+    },
+    {
+      "id": 8,
+      "lead": "Remaining open items in the Morton reports (1930/1940 census images, Israel's Canadian arrival image, SSACI, OAP etc.)",
+      "status": "blocked or not advanced; see access_log",
+      "what_actually_viewed": "See access_log. No 1930/1940 census image or 1192/554163 image could be viewed. Israel's 1920 Canada arrival image CANIMM1913PLIST_2000908420-00336 was not viewed (Ancestry paywall); its likelihood is however strengthened by the 1943 death certificate ('In this community 23 yrs', i.e. since c. 1920) and Hannah's 1940 certificate ('In this community 19 years', i.e. since c. 1921).",
+      "exact_source": "",
+      "quoted_fields": "",
+      "evidence_files": [],
+      "confidence": "Candidate arrival remains Possible/Probable.",
+      "note": "The 1941 Army Medical Bulletin 'David G. Morton, Medical Corps' is now corroborated by the 1943 obituary calling him 'Capt. David G. Morton'."
+    }
+  ],
+  "new_facts": [
+    {
+      "id": "B1",
+      "claim": "Hannah (Anna) Goldstein's Michigan death certificate records her parents as David Jacobs and Rose Prumnicki; she died 19 May 1940 at Providence Hospital, Detroit, aged 56y 10m 9d, born 10 Jul 1883 in Poland, wife of Israel Goldstein, resident of 3338 Calvert, Detroit ('in this community 19 years').",
+      "confidence": "Confirmed (primary record image)",
+      "source": "Archives of Michigan, Death Certificates 1897-1952, file 005362053_02118, State File No. 265265, Local File No. 5717; https://michigan.access.preservica.com/uncategorized/IO_f2066d86-aeee-4848-b788-acf8bee94235/",
+      "evidence": "research/morton/evidence_browse/mi_death_1940_anna_goldstein_005362053_02118.jpg"
+    },
+    {
+      "id": "B2",
+      "claim": "Hannah's mother's maiden name was Rose Prumnicki (as written on the 1940 certificate; spelling as read).",
+      "confidence": "High (handwritten; clear reading 'Rose Prumnicki')",
+      "source": "same certificate; Preservica metadata: Mothers Given Name Rose, Mothers Family Name Prumnicki",
+      "evidence": "research/morton/evidence_browse/mi_death_1940_anna_goldstein_005362053_02118.jpg"
+    },
+    {
+      "id": "B3",
+      "claim": "Dr. David G. Morton (written 'Dr. David S. Morton' on the informant line and signed as attending physician, 8062 Twelfth) was the informant and attending physician for Hannah Goldstein's death certificate, and lived/worked at 15336 Virginia Park, Detroit.",
+      "confidence": "High (handwriting reads 'S.' in the middle initial, but the person is evidently her son David G. Morton; the signature on the 1948 certificate reads the same and gives the known office address 16901 W. McNichols)",
+      "source": "1940 and 1948 death certificates",
+      "evidence": "zoom_1940_anna_informant_burial.png; zoom_1948_abraham_informant_burial.png"
+    },
+    {
+      "id": "B4",
+      "claim": "Abraham Jakubowitz's Michigan death certificate records his parents as Morris Jakubowitz and 'Rose' (maiden name not known), born 15 Dec 1878 in Poland, retired; died 21 Aug 1948 at 4226 Buena Vista, Detroit, aged 69y 8m 6d, wife Dora, 'in this community 42 yrs'; buried Machpelah, Oakland County, on 22 Aug 1948; informant Mrs. Louis Davis, 15769 Turner; attending physician Dr. David [G./S.] Morton.",
+      "confidence": "Confirmed (primary record image)",
+      "source": "Archives of Michigan, Death Certificates 1897-1952, file 005362502_02011, State File No. 384007, Local File No. 10163; https://michigan.access.preservica.com/uncategorized/IO_7b0a6531-72b4-4da2-af63-54157e935851/",
+      "evidence": "research/morton/evidence_browse/mi_death_1948_abraham_jakubowitz_005362502_02011.jpg"
+    },
+    {
+      "id": "B5",
+      "claim": "Abraham Jakubowitz's obituary (Detroit Jewish News, 27 Aug 1948, p.14) names his survivors: wife Dora; sons Samuel, Alfred (Los Angeles) and Maury Jacobs (New York); daughters Mrs. David Morton, Mrs. Louis Davis, Mrs. Albert Mankoff, Mrs. Eddy Gelberg; and his siblings — 'a sister, Mrs. D. Brame of Toledo' and 'one brother, M. A. Jacobs of New York'.",
+      "confidence": "Confirmed (digitised newspaper, OCR + page image)",
+      "source": "https://digital.bentley.umich.edu/djnews/djn.1948.08.27.001/14",
+      "evidence": ["djn_1948-08-27_p14_abraham_jakubowitz_obit_page.jpg", "djn_1948-08-27_p14_abraham_jakubowitz_obit_ocr.txt"]
+    },
+    {
+      "id": "B6",
+      "claim": "Abraham's siblings named in his 1948 obituary were Mrs. D. Brame of Toledo and M. A. Jacobs of New York. Hannah (d. 1940) is not named; these two are new leads to the family of Mordechai David and Rose Jakubowicz.",
+      "confidence": "High (the obituary states these relationships; no further record of Brame/Jacobs found this pass)",
+      "source": "DJN 27 Aug 1948 p.14",
+      "evidence": "djn_1948-08-27_p14_abraham_jakubowitz_obit_ocr.txt"
+    },
+    {
+      "id": "B7",
+      "claim": "Israel Goldstein's Michigan death certificate records his parents as Moses Aaron Goldstein and 'Sarah Malamud' (handwritten maiden name; Preservica metadata says 'unknown'), birth 10 Sep 1879 in Poland, occupation baker, died 14 Sep 1943 at 11354 North Martindale, Detroit, aged 64y 0m 4d; usual residence 3338 Calvert, Detroit, 'in this community 23 yrs.'; wife at death 'Rebecca Krasner' [or Krasnow], age 60; informant Arthur Goldstein, 3309 Calvert; burial Workmen's Circle Cemetery, 16 Sep 1943; funeral director Lewis Bros.",
+      "confidence": "Confirmed for the certificate data (primary record image); mother's maiden name reading is uncertain ('Malamud'/'Melamud'); the 1879 birth date conflicts with the gravestone/JRI 1873; 'Rebecca' as wife conflicts with the family record of Hannah as wife (Hannah died 1940).",
+      "source": "Archives of Michigan, Death Certificates 1897-1952, file 005362076_00535, Local File No. 11560, State File No. 3120?3 (faint); https://michigan.access.preservica.com/uncategorized/IO_881716bb-7e67-4e2e-b1f2-e6f83fdc210e/",
+      "evidence": ["research/morton/evidence_browse/mi_death_1943_israel_goldstein_005362076_00535.jpg", "zoom_1943_israel_wife.png", "zoom_1943_israel_mother.png"]
+    },
+    {
+      "id": "B8",
+      "claim": "Israel Goldstein's obituary (Detroit Jewish News, 24 Sep 1943, p.15) identifies him as 'owner of Goldstein's Bakery on Dexter Blvd.', buried in Workmen's Circle Cemetery on Sept. 16 after services at Lewis Bros. Chapel, died Sept. 14; survivors: wife Rebecca; sons Jonas, Arthur, Seymour, Capt. David G. Morton, Herman, Carl and Morton; daughter Mrs. Harry Jacobs.",
+      "confidence": "Confirmed (digitised newspaper OCR + page image); note cemetery named 'Workmen's Circle Cemetery' vs Find a Grave's 'Clover Hill Park Cemetery' (conflict to note; likely the Workmen's Circle section/ownership, not resolved from these records).",
+      "source": "https://digital.bentley.umich.edu/djnews/djn.1943.09.24.001/15",
+      "evidence": ["djn_1943-09-24_p15_israel_goldstein_obit_page.jpg", "djn_1943-09-24_p15_israel_goldstein_obit_ocr.txt"]
+    },
+    {
+      "id": "B9",
+      "claim": "Capt. David G. Morton (son of Israel and Hannah) was serving as a captain in 1943; newspaper obituary of his father names him 'Capt. David G. Morton'.",
+      "confidence": "High (newspaper; supports 1941 Army Medical Bulletin 'David G. Morton, Medical Corps')",
+      "source": "DJN 24 Sep 1943 p.15",
+      "evidence": "djn_1943-09-24_p15_israel_goldstein_obit_ocr.txt"
+    },
+    {
+      "id": "B10",
+      "claim": "Israel Goldstein (Izrajel Goldsztejn) and Chana Jakubowicz married in Częstochowa in 1901, marriage act 51.",
+      "confidence": "High (JRI-Poland index rows for both spouses, same act; image not viewed)",
+      "source": "JRI-Poland Legacy Search: Częstochowa PSA Births, Marriages, Deaths 1826-1914; https://legacy.jri-poland.org/jriplweb-legacy.htm",
+      "evidence": "research/morton/evidence_browse/jri_czestochowa_goldsztejn_1870-1914_selected.json"
+    },
+    {
+      "id": "B11",
+      "claim": "JRI-Poland's Częstochowa index contains Goldsztejn births matching the children of Israel and Chana: Jonas (1902, B act 111), Szyia (1906, B act 35 = Seymour J. Morton), Mordka Dawid (1907, B act 587 = David G. Morton), Chaim (1910, B act 166 = Herman Goldstein), Sura Rojza (1912, B act 96 = Rose Sarah Goldstein Jacobs); and a candidate Abram Icyk (1905, B act 245) for Arthur A. (Abram) Gould (memorial says b. 1904).",
+      "confidence": "High (index) for Szyia, Mordka Dawid, Chaim, Sura Rojza (exact names + years); Probable for Jonas (1902 index vs 27 Feb 1903 memorial); Possible for Abram Icyk = Arthur (year 1905 vs 1904; manifest 'Abram' is the given-name match). No images viewed; index rows do not include parents' names.",
+      "source": "JRI-Poland Legacy Search, query GOLDSZTEJN (starts with) + CZESTOCHOWA (starts with): 234 matches (226 Piotrków Gubernia, 8 Radom Gubernia); Częstochowa PSA Births, Marriages, Deaths 1826-1914",
+      "evidence": "research/morton/evidence_browse/jri_czestochowa_goldsztejn_1870-1914_selected.json"
+    },
+    {
+      "id": "B12",
+      "claim": "Herman Goldstein (d. 13 Nov 1949) obituary (Detroit Jewish News, 18 Nov 1949, p.22) names his brothers 'Joe, Arthur, Seymour, Dave, Carl and Morris' and sister Mrs. Harry Jacobs — corroborating the eight siblings and David's byname 'Dave'.",
+      "confidence": "Confirmed (newspaper OCR)",
+      "source": "https://digital.bentley.umich.edu/djnews/djn.1949.11.18.001/22",
+      "evidence": "research/morton/evidence_browse/djn_1949-11-18_p22_herman_goldstein_obit_ocr.txt"
+    },
+    {
+      "id": "B13",
+      "claim": "Dora Jakubowitz (d. 12 Aug 1964) obituary (Detroit Jewish News, 14 Aug 1964, p.46) names her children: sons Samuel, Alfred and Maury Jacobs; daughters Mrs. David (Goldie) Morton, Mrs. Louis (Sara) Davis, Mrs. Victor (Mollie) Gelber; 13 grandchildren, 10 great-grandchildren.",
+      "confidence": "Confirmed (newspaper OCR)",
+      "source": "https://digital.bentley.umich.edu/djnews/djn.1964.08.14.001/46",
+      "evidence": "research/morton/evidence_browse/djn_1964-08-14_p46_dora_jakubowitz_obit_ocr.txt"
+    },
+    {
+      "id": "B14",
+      "claim": "Rose J. Mankoff (d. 12 Aug 1954; Goldie's sister) obituary (Detroit Jewish News, 20 Aug 1954, p.19) leaves husband Albert, sons Howard and Daniel, her mother Mrs. Dora Jacobs, three brothers and three sisters.",
+      "confidence": "Confirmed (newspaper OCR; siblings not named in this notice)",
+      "source": "https://digital.bentley.umich.edu/djnews/djn.1954.08.20.001/19",
+      "evidence": "research/morton/evidence_browse/djn_1954-08-20_p19_rose_mankoff_obit_ocr.txt"
+    }
+  ],
+  "conflicts": [
+    {
+      "item": "Israel Goldstein's birth year",
+      "values": "Death certificate: 'Sept. 10, 1879', age 64y 0m 4d. Gravestone: 'Sept. 14, 1943 – Age 70' (b. 1872/73). JRI-Poland birth index: 1873, act 97, Piotrków Trybunalski.",
+      "assessment": "The 1879 certificate date is what the informant Arthur Goldstein supplied (and matches the existing Michigan death index). Keep 1873 per gravestone + JRI index; note the certificate repeats the family's reported 1879."
+    },
+    {
+      "item": "Israel Goldstein's wife at death",
+      "values": "Family records and gravestone: wife Hannah (Chana) Goldstein, d. 19 May 1940. 1943 death certificate: 'Rebecca Krasner' [or Krasnow], age 60; DJN obituary 24 Sep 1943: 'his wife, Rebecca'.",
+      "assessment": "Two independent 1943 sources name Rebecca as his wife at death. Likely a second marriage/companion after Hannah's death in 1940. Not investigated further (not an ancestor); no marriage record found. The Find a Grave memorial still lists only Hannah as spouse."
+    },
+    {
+      "item": "Israel Goldstein's burial place",
+      "values": "1943 death certificate and DJN obituary: Workmen's Circle Cemetery. Find a Grave 233695715 (with headstone photo): Clover Hill Park Cemetery, Section 17, Lot 137, Space 3.",
+      "assessment": "Unresolved. Possibly the Workmen's Circle cemetery is a section/former name associated with Clover Hill Park, or the family plot is in Clover Hill Park and the newspaper used the society name. Recorded as a conflict; the headstone photo from Find a Grave places the stone at Clover Hill."
+    },
+    {
+      "item": "Hannah's given name and parents' names",
+      "values": "Gravestone: 'Hannah Goldstein ... Chana bat Mordechai David'. Death certificate: 'Anna Goldstein', father 'David Jacobs', mother 'Rose Prumnicki'. Existing memorial/marriage index: 'Hannah Jacobs Goldstein' / 'Chana Goldstein' (manifest) / 'Anna Goldstein' (1940 census and Michigan death index).",
+      "assessment": "Anna/Hannah = Chana; 'David Jacobs' is the anglicised Mordechai David Jakubowicz. The certificate's father field drops 'Mordechai' and uses the American surname Jacobs; the Hebrew stone preserves the Hebrew name."
+    },
+    {
+      "item": "Abraham Jakubowitz's father's name",
+      "values": "Death certificate: 'Morris Jakubowitz'. Gravestone Hebrew: 'Avraham ben R' Mordechai David'. Michigan death index: 'Morris, Rose'.",
+      "assessment": "Morris = Mordechai; the certificate omits 'David', which is on the Hebrew stone. Same person."
+    },
+    {
+      "item": "Hannah vs Abraham mother's details",
+      "values": "Hannah's certificate: mother 'Rose Prumnicki'. Abraham's certificate: mother 'Rose ?' (maiden name not known to informant).",
+      "assessment": "Both give the mother's given name Rose; the maiden name Prumnicki comes only from Hannah's certificate. The sibling inference still rests on the shared father's Hebrew name (Mordechai David) plus the shared mother's given name (Rose)."
+    },
+    {
+      "item": "Abraham's death date",
+      "values": "Death certificate: 21 August 1948, 10:30 p.m.; DJN obituary: 'died Aug. 21'; Michigan death index: 21 Aug 1948; Find a Grave: 22 Aug 1948; burial 22 Aug 1948.",
+      "assessment": "Death 21 Aug 1948; the 22 Aug memorial date is probably the burial date (certificate gives burial 8/22/1948)."
+    },
+    {
+      "item": "Dora Jakubowitz's children count/list",
+      "values": "1964 obituary: three sons Samuel, Alfred, Maury Jacobs; three daughters Goldie (Mrs. David Morton), Sara (Mrs. Louis Davis), Mollie (Mrs. Victor Gelber). Existing Goldstein addendum children list includes Rose (Mankoff, d. 1954) as a daughter, not named in the 1964 obituary because she predeceased her mother.",
+      "assessment": "Consistent: Rose Mankoff died 1954, ten years before Dora. The 1964 obituary adds son Maury Jacobs of New York, also named in Abraham's 1948 obituary."
+    }
+  ],
+  "negative_searches": [
+    {"search": "Detroit Jewish Chronicle, 'Jakubowitz', 1 Aug-31 Oct 1932", "where": "Bentley DJN/DJC archive", "result": "No results (no 1932 wedding announcement found)."},
+    {"search": "Detroit Jewish Chronicle, 'Morton Goldie', 1 Aug-31 Oct 1932", "where": "Bentley DJN/DJC archive", "result": "5 results, all mortgage/legal notices; no wedding announcement."},
+    {"search": "Detroit Jewish Chronicle, issues 24 May 1940 and 31 May 1940, scan for 'Goldstein' / 'Clover Hill' obituaries", "where": "Bentley archive (OCR)", "result": "No obituary for Hannah/Anna Goldstein located (only unrelated hits); OCR of these issues is imperfect. May 24, 1940 issue is 22 pages; no 'Goldstein' hit in the obituary page (p.20)."},
+    {"search": "Detroit Jewish News, 'Goldie Morton'/'Mrs. David Morton', 11 and 18 Jun 1971", "where": "Bentley DJN archive (OCR)", "result": "No obituary found in the two issues after her 8 Jun 1971 death (OCR scan of all pages). Not found elsewhere this pass."},
+    {"search": "Detroit Jewish News, 'Morton' (David), 11, 18, 25 Dec 1987 and 1 Jan 1988", "where": "Bentley DJN archive (OCR)", "result": "No obituary for Dr. David G. Morton located in the scanned issues."},
+    {"search": "Find a Grave: Marian Morton d. 1978 (exact and +/-5 yrs), Marion Morton d. 1978, Morton b. 1939 +/-3 d. 1978", "where": "findagrave.com", "result": "None matching the family (8, 2 and 19 unrelated results respectively)."},
+    {"search": "Find a Grave: Hannah Martin b. 1947 +/-3", "where": "findagrave.com", "result": "10 results (mostly H. surnames); none identifiable as Hannah Morton Martin of Detroit."},
+    {"search": "Ancestry 60872 public search: Marian Morton, b. 1939, d. 1978", "where": "ancestry.com search page", "result": "Only 2 unrelated Martin results; no Marian Morton row."},
+    {"search": "JRI-Poland PRUMNICKI (phonetic), Piotrków Gubernia list", "where": "JRI-Poland Legacy Search", "result": "66 rows, mostly Łódź, Piotrków, Radomsko, Rozprza, Końskie, Włoszczowa; no Częstochowa row and no Rose/Roza; no link established."},
+    {"search": "Yad Vashem: mother's maiden name Prumnicki (synonyms and literal) and variants Prumnitzki/Prumnitzky/Pruminitzky/Prumnowicz", "where": "collections.yadvashem.org", "result": "No matching results."},
+    {"search": "Yad Vashem: Jakubowicz born Częstochowa with father Mordechai / father David / mother Rose", "where": "collections.yadvashem.org", "result": "3 / 10 / 4 results; details read for the promising ones (Haia Hela = née Wolman, parents Mordekhai & Feigel; Moniek = Chaim Wolf & Roza; Lea = Iyeshaia & Reizl; Anszel = Yaakov & Reizel); none matches Mordechai David + Rose."},
+    {"search": "Yad Vashem: Goldstein with father Moshe Aaron and mother Sarah", "where": "collections.yadvashem.org", "result": "1 result: Maria Goldstein Akhiram, Częstochowa, alive postwar — the existing unlinked Moshe Aaron household (U2); no new link."},
+    {"search": "Yad Vashem: submitter last name Morton (fuzzy 50), Morton+David (3, all Mroczkowski), Morton+Seymour (0), Morton+Morris (0)", "where": "collections.yadvashem.org", "result": "No Page of Testimony found submitted by a member of the Detroit Morton family."},
+    {"search": "FamilySearch anonymous search API: collection 1328642 (1940 census) and 1810739 (1930 census)", "where": "familysearch.org", "result": "HTTP 401 Unauthorized — sign-in required; not bypassed."},
+    {"search": "Ancestry record detail pages (61201/206234, 1192/554163, 7921/24389134, 1263/1725922)", "where": "ancestry.com", "result": "Redirect to https://www.ancestry.com/offers/join... — not signed in/no subscription; recorded as blocked."}
+  ],
+  "open_leads": [
+    {"priority": 1, "lead": "Mrs. D. Brame of Toledo, Ohio — sister of Abraham Jakubowitz and (probably) of Hannah", "why": "Named as a surviving sister in Abraham's 1948 obituary; another sibling of Hannah, likely with an obituary/death record naming the same parents (Mordechai David & Rose) and siblings.", "how": "Toledo (Lucas Co., Ohio) death records/obituaries (Toledo Blade, Toledo Jewish News), Find a Grave, SSDI; look for Brame/Bram/Brahm with given name beginning D. and daughter/sister named Hannah Goldstein of Detroit."},
+    {"priority": 1, "lead": "M. A. Jacobs of New York — brother of Abraham Jakubowitz and (probably) of Hannah", "why": "Named as the surviving brother in Abraham's 1948 obituary (M. A. = possibly Mordechai Abraham/Morris A.); could connect the American Jakubowicz family and list sisters.", "how": "New York death records/obituaries (NYC death index 1949+, Find a Grave, newspapers), naturalization; look for Jacobs families from Częstochowa/Radomsko."},
+    {"priority": 1, "lead": "Częstochowa record images (JRI-Poland/Polish state archive/FamilySearch): 1901 marriage act 51 (GOLDSZTEJN Izrajel + JAKUBOWICZ Chana), 1902 B 111, 1905 B 245, 1906 B 35, 1907 B 587, 1910 B 166, 1912 B 96", "why": "The 1901 Częstochowa marriage act should name Hannah's parents directly (possibly Mordechai David Jakubowicz and Rose née Prumnicki) — which would prove the Hannah–Abraham sibling link; the children's birth acts should name both parents (Israel & Chana) and Chana's maiden name.", "how": "Order/obtain scans from Archiwum Państwowe w Częstochowie or via JRI-Poland's new image links (free JRI account) / FamilySearch catalog film; not viewed this pass (index only)."},
+    {"priority": 1, "lead": "Ancestry/FamilySearch sign-in for record images", "why": "David's Declaration of Intention (61201/206234, image 007792452_01182) and possible final papers (1192/554163), Ontario marriage registration (7921/24389134/114389134), Israel's Canadian arrival image CANIMM1913PLIST_2000908420-00336, 1930/1940 census images, Goldie's 1951 naturalization, Marian Morton's 1978 Michigan death record, Hannah/Hannah Martin records.", "how": "User signs in to FamilySearch (free) and/or an Ancestry membership that views images in this Chrome; handoff attempted once and timed out."},
+    {"priority": 2, "lead": "Israel Goldstein's second wife 'Rebecca Krasner/Krasnow' (age 60 in 1943)", "why": "Names a post-1940 spouse; the Find a Grave hint 'Michigan, U.S., Marriage Records, 1867-2025' for Israel may include this marriage; could also explain the 'Rebecca' vs 'Hannah' conflict.", "how": "Michigan marriage index (FamilySearch/Ancestry) for Israel Goldstein to Rebecca Krasner/Krasnow, c. 1940-1943, Wayne County; Find a Grave search for Rebecca Krasner Goldstein."},
+    {"priority": 2, "lead": "Goldie's Toronto birth record and 1921 Canada census", "why": "Resolves Toronto vs Michigan conflict; 1921 Canada census would show the Abraham Jakubowitz/Jacobs household in Toronto.", "how": "FamilySearch Ontario births 1869-1912, Archives of Ontario, Ancestry 8838/8947, with spellings Jakubowitz/Jacobowitz/Jakobs/Jacobs."},
+    {"priority": 2, "lead": "Marian Morton (d. 1978) and Hannah Morton Martin birth dates", "why": "Exact dates requested; Marian's 1978 death record would name her birthplace/date and age.", "how": "Michigan death index 1971-1996 (Ancestry/FamilySearch), SSDI; note she may have died outside Michigan (Ancestry's Michigan death records 60872 public search returned no Marian Morton b. 1939)."},
+    {"priority": 3, "lead": "Holocaust relatives — unresolved", "why": "Family memory says Goldstein relatives were killed; none proved.", "how": "Only after the 1901 Częstochowa marriage act and the Brame/Jacobs sibling lines are documented; search YV for children of siblings of Hannah/Abraham/Israel; Pages of Testimony images (arch1_yadvashem image URLs) can be ordered/viewed; try USHMM survivor registry and Arolsen."},
+    {"priority": 3, "lead": "Workmen's Circle Cemetery vs Clover Hill Park Cemetery for Israel (and Herman) Goldstein", "why": "Resolves a place-of-burial conflict.", "how": "Clover Hill Park Cemetery burial records / Workmen's Circle section map; or the cemetery office."}
+  ],
+  "sources": [
+    {"id": "BROWSE-MI-DC-1940-ANNA", "type": "primary record image (JPEG)", "title": "Michigan Certificate of Death: Anna Goldstein, 19 May 1940, Detroit; State File 265265, Local 5717; Archives of Michigan digital file 005362053_02118", "url": "https://michigan.access.preservica.com/uncategorized/IO_f2066d86-aeee-4848-b788-acf8bee94235/"},
+    {"id": "BROWSE-MI-DC-1948-ABRAHAM", "type": "primary record image (JPEG)", "title": "Michigan Certificate of Death: Abraham Jakubowitz, 21 Aug 1948, Detroit; State File 384007, Local 10163; Archives of Michigan digital file 005362502_02011", "url": "https://michigan.access.preservica.com/uncategorized/IO_7b0a6531-72b4-4da2-af63-54157e935851/"},
+    {"id": "BROWSE-MI-DC-1943-ISRAEL", "type": "primary record image (JPEG)", "title": "Michigan Certificate of Death: Israel Goldstein, 14 Sep 1943, Detroit; Local 11560; Archives of Michigan digital file 005362076_00535", "url": "https://michigan.access.preservica.com/uncategorized/IO_881716bb-7e67-4e2e-b1f2-e6f83fdc210e/"},
+    {"id": "BROWSE-DJN-1943-ISRAEL", "type": "digitised newspaper page (OCR + page JPEG)", "title": "Detroit Jewish News, 24 Sep 1943, p.15 — obituary of Israel Goldstein", "url": "https://digital.bentley.umich.edu/djnews/djn.1943.09.24.001/15"},
+    {"id": "BROWSE-DJN-1948-ABRAHAM", "type": "digitised newspaper page (OCR + page JPEG)", "title": "Detroit Jewish News, 27 Aug 1948, p.14 — obituary of Abraham Jakubowitz", "url": "https://digital.bentley.umich.edu/djnews/djn.1948.08.27.001/14"},
+    {"id": "BROWSE-DJN-1949-HERMAN", "type": "digitised newspaper page (OCR)", "title": "Detroit Jewish News, 18 Nov 1949, p.22 — obituary of Herman Goldstein", "url": "https://digital.bentley.umich.edu/djnews/djn.1949.11.18.001/22"},
+    {"id": "BROWSE-DJN-1964-DORA", "type": "digitised newspaper page (OCR)", "title": "Detroit Jewish News, 14 Aug 1964, p.46 — obituary of Dora Jakubowitz", "url": "https://digital.bentley.umich.edu/djnews/djn.1964.08.14.001/46"},
+    {"id": "BROWSE-DJN-1954-MANKOFF", "type": "digitised newspaper page (OCR)", "title": "Detroit Jewish News, 20 Aug 1954, p.19 — obituary of Rose J. Mankoff", "url": "https://digital.bentley.umich.edu/djnews/djn.1954.08.20.001/19"},
+    {"id": "BROWSE-JRI-CZESTOCHOWA", "type": "index (JRI-Poland Legacy Search)", "title": "JRI-Poland, Częstochowa PSA Births, Marriages, Deaths 1826-1914: GOLDSZTEJN + JAKUBOWICZ 1901 M act 51; GOLDSZTEJN births 1902-1912; PRUMNICKI Piotrków Gubernia list", "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm"},
+    {"id": "BROWSE-YV", "type": "Shoah victims database search (index + detail pages)", "title": "Yad Vashem Central Database of Shoah Victims' Names: searches on Prumnicki (0), Jakubowicz/Czestochowa + Mordechai/David/Rose, Goldstein/Moshe Aaron/Sarah, submitter Morton", "url": "https://collections.yadvashem.org/en/names"},
+    {"id": "BROWSE-FS-1950", "type": "census index (person page, viewed)", "title": "FamilySearch, United States Census 1950: David Morton, ED 85-2505, house 18317, Detroit (ark 1:1:6FSR-K82Y) — confirms 1950 index fields only", "url": "https://www.familysearch.org/ark:/61903/1:1:6FSR-K82Y"},
+    {"id": "BROWSE-FG-ISRAEL", "type": "memorial page text (viewed)", "title": "Find a Grave 233695715 Israel Goldstein — Clover Hill Park Cemetery, Section-17 Lot-137 Space-3; spouse Hannah Jacobs Goldstein (m. 1901); eight children linked", "url": "https://www.findagrave.com/memorial/233695715/israel-goldstein"},
+    {"id": "BROWSE-ANC-BLOCKED", "type": "blocked (paywall redirect)", "title": "Ancestry record pages 61201/206234, 1192/554163, 7921/24389134, 1263/1725922 redirect to https://www.ancestry.com/offers/join — not viewed", "url": "https://www.ancestry.com/offers/join?dbid=61201&gsfn&gsln&h=206234"}
+  ],
+  "artifacts": [
+    {"path": "research/morton/evidence_browse/mi_death_1940_anna_goldstein_005362053_02118.jpg", "type": "image/jpeg", "description": "Michigan Certificate of Death, Anna Goldstein, 19 May 1940 (original 2852x2772 scan downloaded from Preservica)", "bytes": 686997},
+    {"path": "research/morton/evidence_browse/mi_death_1948_abraham_jakubowitz_005362502_02011.jpg", "type": "image/jpeg", "description": "Michigan Certificate of Death, Abraham Jakubowitz, 21 Aug 1948 (original 2800x3934 scan)", "bytes": 846183},
+    {"path": "research/morton/evidence_browse/mi_death_1943_israel_goldstein_005362076_00535.jpg", "type": "image/jpeg", "description": "Michigan Certificate of Death, Israel Goldstein, 14 Sep 1943 (1009x1475 scan)", "bytes": 200700},
+    {"path": "research/morton/evidence_browse/zoom_1943_israel_goldstein_spouse_parents.png", "type": "image/png", "description": "2x crop of Israel Goldstein 1943 certificate: place of death, wife, birth, occupation, parents, informant, burial"},
+    {"path": "research/morton/evidence_browse/zoom_1943_israel_wife.png", "type": "image/png", "description": "4x crop: 'Name: Rebecca Krasner [or Krasnow], Age if alive 60'"},
+    {"path": "research/morton/evidence_browse/zoom_1943_israel_mother.png", "type": "image/png", "description": "4x crop: mother's maiden name 'Sarah Malamud' (handwriting uncertain)"},
+    {"path": "research/morton/evidence_browse/zoom_1943_israel_file_no.png", "type": "image/png", "description": "3x crop: State File No. (faint) on Israel Goldstein certificate"},
+    {"path": "research/morton/evidence_browse/zoom_1940_anna_file_no.png", "type": "image/png", "description": "3x crop: State File No. 265265, Local File No. 5717"},
+    {"path": "research/morton/evidence_browse/zoom_1940_anna_informant_burial.png", "type": "image/png", "description": "Crop: informant 'Dr. David S. Morton', 15336 Virginia Park; burial 'Hebrew', 'Clover Hill', 21 May 1940; Lewis Bros."},
+    {"path": "research/morton/evidence_browse/zoom_1940_anna_cemetery.png", "type": "image/png", "description": "Closer crop of the handwritten cemetery line ('Clover Hill')"},
+    {"path": "research/morton/evidence_browse/zoom_1948_abraham_informant_burial.png", "type": "image/png", "description": "Crop: informant Mrs. Louis Davis 15769 Turner; burial Machpelah, Oakland County, 8/22/1948; Ira Kaufman; physician signature"},
+    {"path": "research/morton/evidence_browse/zoom_1948_abraham_file_no.png", "type": "image/png", "description": "3x crop: State File No. 384007, Local File No. 10163"},
+    {"path": "research/morton/evidence_browse/djn_1943-09-24_p15_israel_goldstein_obit_page.jpg", "type": "image/jpeg", "description": "Detroit Jewish News, 24 Sep 1943, page 15 (Bentley page image)", "bytes": 4181756},
+    {"path": "research/morton/evidence_browse/djn_1943-09-24_p15_israel_goldstein_obit_ocr.txt", "type": "text/plain", "description": "OCR text of the page containing Israel Goldstein's obituary"},
+    {"path": "research/morton/evidence_browse/djn_1948-08-27_p14_abraham_jakubowitz_obit_page.jpg", "type": "image/jpeg", "description": "Detroit Jewish News, 27 Aug 1948, page 14 (Bentley page image)", "bytes": 3963818},
+    {"path": "research/morton/evidence_browse/djn_1948-08-27_p14_abraham_jakubowitz_obit_ocr.txt", "type": "text/plain", "description": "OCR text of the page containing Abraham Jakubowitz's obituary"},
+    {"path": "research/morton/evidence_browse/djn_1949-11-18_p22_herman_goldstein_obit_ocr.txt", "type": "text/plain", "description": "OCR text of Detroit Jewish News 18 Nov 1949 p.22 (Herman Goldstein obituary)"},
+    {"path": "research/morton/evidence_browse/djn_1964-08-14_p46_dora_jakubowitz_obit_ocr.txt", "type": "text/plain", "description": "OCR text of Detroit Jewish News 14 Aug 1964 p.46 (Dora Jakubowitz obituary)"},
+    {"path": "research/morton/evidence_browse/djn_1954-08-20_p19_rose_mankoff_obit_ocr.txt", "type": "text/plain", "description": "OCR text of Detroit Jewish News 20 Aug 1954 p.19 (Rose J. Mankoff obituary)"},
+    {"path": "research/morton/evidence_browse/jri_czestochowa_goldsztejn_1870-1914_selected.json", "type": "application/json", "description": "JRI-Poland Legacy Search selected index rows and query details (Częstochowa Goldsztejn/Jakubowicz/Prumnicki)"}
+  ]
+}

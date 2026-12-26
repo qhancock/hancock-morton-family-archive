@@ -15,9 +15,9 @@ const { chromium } = require('playwright');
 
   // stats on tree page (25 Dec Fredi / Alfredo integration)
   const treeText = await page.locator('body').innerText();
-  check(/PEOPLE\s+240/i.test(treeText), 'tree stats show 240 people');
-  check(/SOURCES\s+244/i.test(treeText), 'tree stats show 244 sources');
-  check(/PLACES\s+30/i.test(treeText), 'tree stats show 30 places');
+  check(/PEOPLE\s+264/i.test(treeText), 'tree stats show 264 people');
+  check(/SOURCES\s+269/i.test(treeText), 'tree stats show 269 sources');
+  check(/PLACES\s+31/i.test(treeText), 'tree stats show 31 places');
   check(/GENERATIONS\s+14/i.test(treeText), 'tree stats show 14 generations');
   await page.screenshot({ path: root + '/site/screenshots/final-tree.png' });
 
@@ -348,6 +348,39 @@ const { chromium } = require('playwright');
   t = await page.locator('body').innerText();
   check(/Sámuel Schönberger/.test(t) && /30 October 1916/.test(t) && /lead/i.test(t) && /not merged/i.test(t), 'Sámuel drawer keeps 30 Oct 1916 death index as unmerged lead');
 
+  // ---- Pass B (browser re-pass: Hancock, Boyer, deep ancestry, Morton) drawers ----
+  const passBCases = [
+    ['H_Jack', [/Jack Wilfred Lipscombe/, /3 July 1914/, /8 February 2008/, /Austin Memorial Park/, /glider pilot/i, /Betty Jo Howard/, /fourth child/i], 'Jack Lipscombe drawer (fourth child, obituary, Austin burial)'],
+    ['H_Winifred', [/26 December 1955/, /Leo Fix/, /Evergreen-Washelli/, /shared bronze marker/i, /7 September 1895/], 'Winifred Fix drawer (1955 death, shared marker)'],
+    ['H_Sidney', [/ED 40-59/, /house 107/, /Contractor/, /no John Hancock child/i, /Jacqueline Ziegler/, /enumerator\/index inconsistency/i, /Archibald/], 'Sidney Hancock drawer (1950 census, no John, sex-field inconsistency, Archibald)'],
+    ['H_Violet', [/ED 40-59/, /Bookkeeping/, /citizen/i, /no John/i, /Jack Wilfred/], 'Violet Hancock drawer (1950 census, citizen, brother Jack)'],
+    ['H_Robert', [/Robert F\./, /Robert S\./, /unresolved/i, /1940 census/], 'Robert Hancock drawer (F/S conflict unresolved)'],
+    ['H_Charles', [/Jack Wilfred Lipscombe/, /25172071/, /1869 1953/, /four children/i], 'Charles Lipscombe drawer (fourth child, headstone)'],
+    ['H_Sarah', [/Jack Wilfred Lipscombe/, /25172102/, /four children/i], 'Sarah Lipscombe drawer (fourth child, headstone)'],
+    ['I011', [/Christian Marshall/, /Catherine Mackin/, /headstone/, /Mrs\. Henry Nunnold/i, /SS-5/, /original SS-5.*not viewed|not viewed.*original SS-5/i, /26 June 1900/], 'Mary Catherine Marshall drawer (proof + caveat)'],
+    ['I018', [/16 November 1899/, /Waterloo/, /256898357/, /1847/, /François Charles Marsal/, /Marie Madeleine Kochert/], 'Christian Marshall drawer (death at Waterloo, headstone, Marsal parents)'],
+    ['I019', [/1847/, /1838/, /Mrs\. Henry Nunnold/, /Saint Mary/], 'Catherine Mackin drawer (1847/1838 conflict, obituary)'],
+    ['I016', [/Neuhornbach/, /Anna Maria Nunnold/, /not named/i, /John Nunnold/, /Anna Maria Dietrich/, /Holy Sepulchre/], 'Henry Nunnold 1841 drawer (Neuhornbach link, unnamed father, conflict)'],
+    ['I_PeterNunnold', [/Peter Nunnold/, /Neuhornbach/, /54th New York/i, /Louis Nunnold/], 'Peter Nunnold drawer (Neuhornbach baptism, Civil War)'],
+    ['I_HaroldNunnold', [/Harold W\. Nunnold/, /4 November 1902/, /28 July 1982/, /probable/i, /masked/i, /New York/], 'Harold Nunnold drawer (probable son, masked parents, conflict)'],
+    ['I006', [/Paul Joseph Boyer/, /2266 Scottwood/, /18 October 1971/, /not yet documented|not yet found/i], 'Paul Boyer drawer (full name, address, occupation open)'],
+    ['I012', [/15 September 1887/, /Mount Calvary/, /143rd Indiana/i, /28 January 1865/, /17 October 1865/, /namesakes/i, /probable/i], 'Charles Boyer drawer (1887 death, Civil War, namesakes, probable parentage)'],
+    ['I099', [/Arthur Tessier/, /Jeanne Mesme/, /Breil/, /Fichier Origine 243904/], 'Urbain Tessier drawer (Fichier Origine parents)'],
+    ['I083', [/Marie Sajot/, /Marie Fageau/, /Allot Sajot/, /Jeanne Dubourg/], 'Marie Sajot drawer (correction from Fageau)'],
+    ['I076', [/Pierre You/, /Renée Turcot/, /André You/, /Montréal/, /La Rochelle/], 'Pierre You drawer (parents, grandparents, Montréal death conflict)'],
+    ['M_HannahG', [/Rose Prumnicki/, /Providence Hospital/, /3338 Calvert/, /15,336|15336/, /21 May 1940/, /probable \(strong\)/i, /not proved/i, /1901/, /Częstochowa/], 'Hannah Goldstein drawer (1940 certificate, Prumnicki, probable-strong sibling)'],
+    ['M_RoseJak', [/Rose Prumnicki/, /Rose \?/, /Prumnicki/], 'Rose Prumnicki drawer (maiden name with caveat)'],
+    ['M_MordechaiDavid', [/David Jacobs/, /Morris Jakubowitz/, /Mordechai David/, /Brame/, /M\. A\. Jacobs/], 'Mordechai David drawer (certificate forms, sibling leads)'],
+    ['M_Israel', [/Rebecca Krasner/, /Workmen.s Circle/, /Clover Hill/, /Goldstein.s Bakery/i, /1879/, /1873/, /Sarah Malamud/], 'Israel Goldstein drawer (certificate, obituary, Rebecca, burial conflict)'],
+    ['M_Abraham', [/21 August 1948/, /Machpelah/, /Rose \?/, /Mrs\. D\. Brame/, /M\. A\. Jacobs/, /22 August/], 'Abraham Jakubowitz drawer (1948 certificate, obituary, sibling leads)'],
+  ];
+  for (const [pid, res, label] of passBCases) {
+    await page.goto('file:///' + root + '/site/index.html#person=' + pid, { waitUntil: 'load' });
+    await page.waitForTimeout(1500);
+    t = await page.locator('body').innerText();
+    check(res.every(rx => rx.test(t)), label);
+  }
+
   // ---- New artifact viewers ----
   const artifactCases = [
     ['a_justus_1950_census', [/Justus, George R\./, /2827 30th Ave W/, /frozen foods/i, /Rengei, Hedwig/], '1950 Justus census household crop'],
@@ -376,6 +409,18 @@ const { chromium } = require('playwright');
     ['a_madeleine_birth_1916_entry931', [/entry \(Folyó szám\) 931/, /printed page 236/i, /1916\. okt\. 3/, /1916\. szept\. 2/, /Magdolna/, /Schönberger Jenő/, /Berger Jani \[Hani\]/, /Templomtér 13/, /Madeleine’s own birth entry/, /entry 2025/], 'Oradea Madeleine own birth entry 931 (1916)'],
     ['a_madeleine_birth_1916_entry931_annotations', [/Ladislau Krausz/, /7 Maiu 1935/, /254-1935/, /1445/, /9 Ianuarie 1946/, /George Justus/, /Satu-Mare/, /28 Februarie 1946/, /68-1946/, /4 Martie 1946/], 'Oradea entry 931 marginal annotations (Krausz 1935/1946; Justus 1946 Satu Mare)'],
     ['a_death_1916_entry2025_unrelated', [/entry \(Folyó szám\) 2025/, /26 November 1916/, /73/, /Klein Magdolna/, /Mihály/, /tüdőgyulladás/, /unrelated/], 'Oradea 1916 death entry 2025 (unrelated 73-year-old)'],
+    ['a_hancock_1950_census', [/ED 40-59/, /house 107/i, /Sidney Hancock/, /Contractor/, /Violet Hancock/, /Bookkeeping/, /Robert Hancock/, /Ernest Ziegler/, /Jacqueline Ziegler/, /No John Hancock child/i, /“M”/], '1950 Hancock census household crop'],
+    ['a_lipscombe_charles_sarah_headstones', [/CHARLES B\. LIPSCOMBE/, /1869 1953/, /SARAH ANN LIPSCOMBE/, /1870 1945/, /Jack Wilfred Lipscombe/], 'Lipscombe Charles and Sarah headstones'],
+    ['a_lipscombe_fix_winifred_leo_marker', [/LEO FIX/, /JULY 1, 1902/, /SEPT\. 16, 1988/, /WINIFRED G\. FIX/, /SEPT\. 7, 1895/, /DEC\. 26, 1955/], 'Winifred and Leo Fix shared marker'],
+    ['a_marshall_mackin_headstone', [/CHRISTIAN MARSHALL/, /JUNE 9, 1841/, /NOV 16, 1899/, /CATHERINE MACKIN HIS WIFE/, /1847 – 1914/, /circa 1838/], 'Christian Marshall and Catherine Mackin headstone'],
+    ['a_marshall_catherine_obituary_1914', [/Mrs\. Catherine Marshall/, /widow of Christian Marshall/, /Mrs\. Henry Nunnold, of Detroit/, /five sons/, /St\. Mary’s cemetery|St\. Mary's cemetery/i], 'Catherine Mackin Marshall 1914 obituary clipping'],
+    ['a_charles_boyer_civil_war_headstone', [/CHARLES BOYER/, /CO\. C\./, /143RD IND\. INF\./, /15 Sep 1887/, /1975/i, /no dates on the stone/i], 'Charles Boyer Civil War headstone'],
+    ['a_fichier_origine_etienne_boyer', [/BOYER \/ LAFONTAINE \/ LE BOUVIER/, /Étienne/, /Claude LE BOUVIER/, /Sébastienne RAVENEAU/, /Gilles RAVENEAU/, /Marguerite FRANÇOYS/, /16005/], 'Fichier Origine fiche 16005 for Étienne Boyer'],
+    ['a_mi_death_1940_anna_goldstein', [/Anna Goldstein/, /Providence Hospital/, /3338 Calvert/, /Rose Prumnicki/, /265265/, /5717/, /David S\. Morton/, /21 May 1940/, /13 May 1940/], 'Michigan death certificate Anna Goldstein 1940'],
+    ['a_mi_death_1948_abraham_jakubowitz', [/Abraham Jakubowitz/, /4226 Buena Vista/, /15 December 1878/, /Morris Jakubowitz/, /Rose \?/, /Machpelah/, /384007/, /10163/, /22 August 1948/], 'Michigan death certificate Abraham Jakubowitz 1948'],
+    ['a_mi_death_1943_israel_goldstein', [/Israel Goldstein/, /11354 North Martindale/, /Rebecca Krasner/, /Workmen.s Circle/i, /1879/, /Sarah Malamud/, /11560/, /16 September 1943/], 'Michigan death certificate Israel Goldstein 1943'],
+    ['a_djn_1943_israel_goldstein_obituary', [/Goldstein.s Bakery/i, /Dexter Blvd/, /Capt\. David G\. Morton/, /Workmen.s Circle/i, /wife, Rebecca/i], 'Detroit Jewish News Israel Goldstein obituary 1943'],
+    ['a_djn_1948_abraham_jakubowitz_obituary', [/Abraham Jakubowitz/, /4226 Buena Vista/, /Maury Jacobs/, /Mrs\. D\. Brame of Toledo/, /M\. A\. Jacobs of New York/, /Machpelah/], 'Detroit Jewish News Abraham Jakubowitz obituary 1948'],
   ];
   for (const [aid, res, label] of artifactCases) {
     await page.goto('file:///' + root + '/site/index.html#artifact=' + aid, { waitUntil: 'load' });
@@ -523,7 +568,7 @@ const { chromium } = require('playwright');
   check(/Goldie Jakubowitz Morton/.test(t) && /Częstochowa/.test(t), 'story chapter 5 carries the Goldstein/Jakubowitz narrative');
   check(/S\.S\. Finland/.test(t) && /Mordka/.test(t) && /Morton David Goldstein/.test(t), 'story chapter 5 carries 1921 arrival, Mordka and 1926 declaration');
   check(/16 August 1932/.test(t) && /Windsor/.test(t), 'story chapter 5 carries 1932 Windsor marriage');
-  check(/first cousins/.test(t) && /medium-high/.test(t), 'story chapter 5 labels David-Goldie as probably first cousins');
+  check(/first cousins/.test(t) && /probable \(strong\)/.test(t), 'story chapter 5 labels David-Goldie as probably first cousins');
   check(/unlinked leads only/.test(t) && /not as family members/.test(t), 'story chapter 5 keeps Holocaust candidates unlinked');
 
   await page.goto('file:///' + root + '/site/index.html#story/ch7', { waitUntil: 'load' });
@@ -618,16 +663,131 @@ const { chromium } = require('playwright');
   check(/Alfred Schonberger/.test(t) && /Sociedade Numismática/.test(t) && /Chevra Kadisha/.test(t) && /2062279|Eivor/.test(t), 'São Paulo place panel carries APESP indices, SNB and cemetery caveats');
   await page.keyboard.press('Escape'); await page.waitForTimeout(300);
 
+  // ---- Pass B story chapters, Austin place panel and timeline ----
+  await page.goto('file:///' + root + '/site/index.html#story/ch1', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  for (const [rx, label] of [
+    [/Jack Wilfred Lipscombe/, 'chapter 1 names Jack Wilfred Lipscombe'],
+    [/3 July 1914/, 'chapter 1 gives Jack 3 July 1914'],
+    [/8 February 2008/, 'chapter 1 gives Jack 8 February 2008'],
+    [/26 December 1955/, 'chapter 1 gives Winifred 26 December 1955'],
+    [/ED 40-59/, 'chapter 1 gives 1950 ED 40-59'],
+    [/house 107/i, 'chapter 1 gives house 107'],
+    [/no John Hancock child/i, 'chapter 1 says no John Hancock child in 1940/1950'],
+    [/MyHeritage/, 'chapter 1 notes unsupported MyHeritage John snippet'],
+    [/Robert F\./, 'chapter 1 keeps Robert F. vs S. conflict'],
+    [/Jacqueline Ziegler/, 'chapter 1 names Jacqueline Ziegler'],
+    [/enumerator\/index inconsistency/i, 'chapter 1 records sex-field inconsistency'],
+    [/Archibald/, 'chapter 1 keeps Archibald unproven'],
+    [/Paulsen/, 'chapter 1 carries Paulsen omission caution'],
+  ]) check(rx.test(t), label);
+  check(!/said there were no other children/i.test(t) && !/Charles and Sarah had only three children/i.test(t) && /Jack Wilfred/.test(t), 'chapter 1 drops the old three-children-only Lipscombe claim');
+
+  await page.goto('file:///' + root + '/site/index.html#story/ch5', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  for (const [rx, label] of [
+    [/Rose Prumnicki/, 'chapter 5 names Rose Prumnicki'],
+    [/Rebecca Krasner/, 'chapter 5 records Israel wife Rebecca Krasner/Krasnow'],
+    [/Workmen.s Circle/i, 'chapter 5 gives Workmen Circle burial'],
+    [/Clover Hill/, 'chapter 5 keeps Clover Hill conflict'],
+    [/1901/, 'chapter 5 gives 1901 Częstochowa marriage act 51'],
+    [/act 51/, 'chapter 5 gives act 51'],
+    [/probable \(strong\)/, 'chapter 5 labels sibling link probable (strong)'],
+    [/not proved/, 'chapter 5 keeps not proved caveat'],
+    [/Brame/, 'chapter 5 names Brame lead'],
+    [/M\. A\. Jacobs/, 'chapter 5 names M. A. Jacobs lead'],
+    [/no victim/i, 'chapter 5 says no Holocaust victim proved'],
+    [/Michigan death certificate/i, 'chapter 5 cites Michigan death certificates'],
+    [/Goldstein.s Bakery/i, 'chapter 5 records Goldstein bakery'],
+    [/21 August 1948/, 'chapter 5 gives Abraham death 21 August 1948'],
+    [/Mordka Dawid/, 'chapter 5 maps Mordka Dawid'],
+    [/Abram Icyk/, 'chapter 5 maps Abram Icyk candidate'],
+    [/Sura Rojza/, 'chapter 5 maps Sura Rojza'],
+  ]) check(rx.test(t), label);
+
+  await page.goto('file:///' + root + '/site/index.html#story/ch6', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  for (const [rx, label] of [
+    [/Catherine Mackin his wife/i, 'chapter 6 quotes the Marshall/Mackin headstone'],
+    [/1847 – 1914/, 'chapter 6 gives Catherine Mackin 1847–1914'],
+    [/Mrs\. Henry Nunnold, of Detroit/i, 'chapter 6 quotes the 1914 obituary naming Mrs Henry Nunnold'],
+    [/original SS-5/i, 'chapter 6 keeps original SS-5 caveat'],
+    [/143rd Indiana Infantry/i, 'chapter 6 records Charles Boyer 143rd Indiana'],
+    [/Mount Calvary/, 'chapter 6 records Charles Boyer Mount Calvary burial'],
+    [/Fichier Origine/, 'chapter 6 cites Fichier Origine'],
+    [/Arthur Tessier/, 'chapter 6 gives Arthur Tessier'],
+    [/Marie Sajot/, 'chapter 6 corrects Marie Sajot'],
+    [/Pierre You/, 'chapter 6 records Pierre You'],
+    [/Neuhornbach/, 'chapter 6 records Neuhornbach Nunnold link'],
+    [/26 June 1900/, 'chapter 6 gives Nunnold-Marshall marriage 26 June 1900'],
+    [/Harold W\. Nunnold/, 'chapter 6 records Harold W. Nunnold probable son'],
+    [/Louis Marsal/, 'chapter 6 gives Louis Marsal'],
+    [/Kriegsheim/, 'chapter 6 carries Kriegsheim caution'],
+    [/not proved/i, 'chapter 6 keeps probable/not proved caveats'],
+  ]) check(rx.test(t), label);
+
+  await page.goto('file:///' + root + '/site/index.html#story/ch7', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/Jack Wilfred/.test(t) && /26 December 1955/.test(t) && /Austin, Texas/.test(t), 'chapter 7 carries Jack, Winifred 1955 and Austin');
+  check(/1950 census/i.test(t) && /40-59/.test(t) && /house 107/i.test(t), 'chapter 7 carries the 1950 Hancock household geography');
+
+  await page.goto('file:///' + root + '/site/index.html#story/ch8', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  for (const [rx, label] of [
+    [/Michigan death certificates/i, 'chapter 8 cites the Michigan death certificates'],
+    [/Fichier Origine/, 'chapter 8 cites Fichier Origine transcriptions'],
+    [/Prumnicki/, 'chapter 8 carries Prumnicki'],
+    [/1950 census sheet/i, 'chapter 8 cites the 1950 census sheet'],
+    [/Robert F\./, 'chapter 8 carries Robert F./S. conflict'],
+    [/Archibald/, 'chapter 8 notes Archibald unproven'],
+    [/not proved/i, 'chapter 8 keeps not-proved caveats'],
+    [/probable \(strong\)/, 'chapter 8 labels Hannah-Abraham probable (strong)'],
+    [/Neuhornbach/, 'chapter 8 carries Neuhornbach'],
+    [/SS-5/, 'chapter 8 carries SS-5 caveat'],
+    [/Krasner/, 'chapter 8 carries Rebecca Krasner lead'],
+    [/Clover Hill/, 'chapter 8 keeps Clover Hill/Workmen Circle conflict'],
+  ]) check(rx.test(t), label);
+  check(!/The case is strong but not closed/.test(t), 'chapter 8 drops the old Mary Catherine not-closed question');
+  check(/Mary Catherine Marshall.s parentage is now proved/i.test(t), 'chapter 8 states Mary Catherine parentage proved at derivative level');
+
+  await page.goto('file:///' + root + '/site/index.html#places/place=austin', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/Austin/.test(t) && /Jack Wilfred Lipscombe/.test(t) && /Austin Memorial Park/.test(t) && /8 February 2008/.test(t), 'Austin place panel carries Jack Lipscombe burial');
+  await page.screenshot({ path: root + '/site/screenshots/final-place-austin.png' });
+  await page.keyboard.press('Escape'); await page.waitForTimeout(300);
+
+  await page.goto('file:///' + root + '/site/index.html#timeline', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/The Hancocks in the 1950 census/.test(t) && /Jack Wilfred Lipscombe is born/.test(t), 'timeline contains 1950 Hancock census and Jack Lipscombe birth events');
+  check(/Winifred Geraldine Lipscombe Fix dies/.test(t) && /Jack Wilfred Lipscombe dies/.test(t), 'timeline contains Winifred 1955 and Jack 2008 death events');
+  check(/143rd Indiana Infantry/.test(t) && /Goldsztejn and Chana Jakubowicz marry/.test(t), 'timeline contains Charles Boyer Civil War and 1901 Częstochowa marriage events');
+  check(/Urbain Tessier dit Lavigne is baptized/.test(t) && /Pierre You de La Découverte dies/.test(t), 'timeline contains deep-ancestry events');
+
+  // ---- Pass B book.html text ----
+  await page.goto('file:///' + root + '/site/index.html', { waitUntil: 'load' });
+  await page.waitForTimeout(1400);
+
   // Evidence panel counts
   await page.goto('file:///' + root + '/site/index.html', { waitUntil: 'load' });
   await page.waitForTimeout(1500);
   await page.locator('#evidenceOpen').click(); await page.waitForTimeout(900);
   t = await page.locator('body').innerText();
-  check(/Sources/.test(t) && /\b244\b/.test(t), 'Sources panel shows 244 sources');
+  check(/Sources/.test(t) && /\b269\b/.test(t), 'Sources panel shows 269 sources');
   check(/APESP Delegacia index/.test(t) && /Segerstedt genealogy/.test(t) && /Oradea civil marriage register 1914, entry 141/.test(t), 'Sources panel lists Fredi/APESP/Segerstedt and the 1914 marriage source');
   check(/X167/.test(t) || /Same-name public traces in Brazil/.test(t) || /pre-Brazil transit check/.test(t), 'Sources panel includes the latest Fredi sources');
   check(/marginal annotations \(Romanian\)/i.test(t) || /Ladislau Krausz/.test(t), 'Sources panel includes the entry 931 annotations source X168');
   check(/Online-OFB Hőgyész|Gravez|DE_1995025934/.test(t), 'Sources panel includes the browser re-pass sources (OFB, Gravez, WA death certificate)');
+  check(/1950 U\.S\. Census, Seattle, ED 40-59|Sidney and Violet Hancock household/.test(t), 'Sources panel includes the 1950 Hancock census source X184');
+  check(/Jack Wilfred Lipscombe/.test(t) && /Marshall.*Catherine Mackin|Christian Marshall \(9 Jun/.test(t), 'Sources panel includes Jack Lipscombe and Marshall headstone sources');
+  check(/Michigan Certificate of Death|Certificate of Death — Anna|Anna \(Hannah\) Goldstein/.test(t) || /Morton.*re-pass/.test(t) || /Michigan death/.test(t), 'Sources panel includes the new Michigan death certificate sources');
+  check(/Fichier Origine/.test(t) && /Geneanet/.test(t), 'Sources panel includes Fichier Origine and Geneanet sources');
   await page.keyboard.press('Escape'); await page.waitForTimeout(400);
 
   // book.html
@@ -649,6 +809,12 @@ const { chromium } = require('playwright');
   check(/entry 931/.test(bt) && /Berger Jani\/Hani/.test(bt) && /Magdolna/.test(bt) && /Templomtér 13/.test(bt) && /Wille/.test(bt) && /Ladislau Krausz/.test(bt) && /Satu Mare/.test(bt), 'book.html includes the browser re-pass register readings (entry 931, Krausz, Satu Mare)');
   check(/BH-F-00032-01509-00062/.test(bt) && /17492892/.test(bt) && /one woman/.test(bt) && /Saul Friedenthal/.test(bt) && /DE_1995025934/.test(bt) && /Sde Yehoshua/.test(bt), 'book.html includes 1920 register negative, YV 17492892, one woman, Saul Friedenthal, WA death certificate and Haifa burial');
   check(!/their records are not this family/.test(bt) && !/must not be confused with a different Jenő/.test(bt) && !/another Jenő Schönberger in Oradea/.test(bt) && !/entry 431/.test(bt) && !/Lajos Friedenthal/.test(bt) && !/Hani = Janka is not directly proved/.test(bt), 'book.html drops old other-Jenő/entry-431/Lajos/Hani-unproved statements');
+  check(/Jack Wilfred Lipscombe/.test(bt) && /3 July 1914/.test(bt) && /26 December 1955/.test(bt) && /ED 40-59/.test(bt) && /no John Hancock child/i.test(bt), 'book.html includes Pass B Hancock/Lipscombe findings');
+  check(/Rose Prumnicki/.test(bt) && /Rebecca Krasner/.test(bt) && /Workmen.s Circle/i.test(bt) && /Clover Hill/.test(bt) && /act 51/.test(bt) && /probable \(strong\)/.test(bt), 'book.html includes Pass B Morton findings');
+  check(/Catherine Mackin his wife/.test(bt) && /Mrs\. Henry Nunnold, of Detroit/.test(bt) && /143rd Indiana/.test(bt) && /Fichier Origine/.test(bt) && /Arthur Tessier/.test(bt) && /Marie Sajot/.test(bt) && /Neuhornbach/.test(bt), 'book.html includes Pass B Boyer/Nunnold/deep-ancestry findings');
+  check(!/said there were no other children/i.test(bt) && !/Charles and Sarah had only three children/i.test(bt) && !/The case is strong but not closed/.test(bt), 'book.html drops superseded Pass B statements');
+  check(!/John Howard Lipscombe|Elizabeth Lipscombe Ritchie|Marianne Lipscombe/.test(bt), 'book.html withholds Jack Lipscombe living children');
+  check(!/292-07-5631/.test(bt), 'book.html does not publish Paul Boyer SSN');
   check(berr.length === 0, 'book.html has zero console/page errors');
   await bp.close();
 
