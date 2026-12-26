@@ -1,0 +1,301 @@
+{
+  "line": "hancock2",
+  "research_date": "2026-12-26",
+  "mode": "Strategy pass using genealogy-agent-skills CLIs, open government APIs, Internet Archive, and the real Chrome (browse relay) for JS-heavy sites; read-only, no purchases, no logins/accounts, no CAPTCHA/WAF bypass.",
+  "report": "research/hancock2/strat_dec26_hancock.md",
+  "evidence_dir": "research/hancock2/strat_dec26_hancock_evidence",
+  "findings": [
+    {
+      "id": "NEW-01",
+      "title": "Sidney A. Hancock's middle name is in a primary record: 'Sidney Archobold Hancock', WWI draft card, 9 Sep 1918",
+      "status": "proved-record",
+      "evidence_class": "image",
+      "confidence": "A for the record and the recorded spelling 'Archobold'; standard form Archibald. Resolves the derivative-only 'Archibald' lead.",
+      "claim": "Sidney Archobold Hancock registered for the WWI draft on 9 Sep 1918 at Local Board Division No. 5, Seattle: age 19, born May 19 1899, permanent address 2624 Western, Seattle; native born; occupation 'Instructor, Quarter Master', employer 'Capt. Paine' (as written); nearest relative Mrs Clarabell Steinbock, 2624 Western, Seattle.",
+      "source": "Ancestry, U.S., World War I Draft Registration Cards, 1917-1918 (collection 6482), record 27103052, image 005245800_04060; public preview image inspected.",
+      "urls": [
+        "https://www.ancestry.com/search/collections/6482/records/27103052",
+        "https://www.ancestry.com/api/media/retrieval/v2/thumbnail/namespaces/6482/media/005245800_04060.jpg?MaxHeight=4000"
+      ],
+      "quoted_fields": {
+        "index_name": "Sidney Archobold Hancock",
+        "index_birth_date": "19 May 1899",
+        "index_residence": "Seattle, King, Washington",
+        "card_name": "Sidney Archobold Hancock (written)",
+        "address": "2624 Western, Seattle, Wash.",
+        "age": "19",
+        "dob": "May 19 1899",
+        "occupation": "Instructor, Quarter Master",
+        "employer": "Capt. Paine (reading uncertain)",
+        "place_of_employment": "West Seattle, Seattle, Wash. (as written)",
+        "nearest_relative": "Mrs Clarabell Steinbock, 2624 Western, Seattle, Wash.",
+        "registrar_date": "Freddie O'Connor, Sept 9, 1918"
+      },
+      "evidence_files": [
+        "strat_dec26_hancock_evidence/ancestry_wwi_draft_sidney_archobold_hancock_6482_27103052.jpg",
+        "strat_dec26_hancock_evidence/crop_wwi_draft_sidney_left_upper.png",
+        "strat_dec26_hancock_evidence/crop_wwi_draft_sidney_left_lower.png",
+        "strat_dec26_hancock_evidence/crop_wwi_draft_sidney_occupation.png",
+        "strat_dec26_hancock_evidence/crop_wwi_draft_sidney_right.png"
+      ],
+      "archive_action": "Record middle name as Archobold (standard Archibald), source WWI draft card; no longer mark 'Archibald' as derivative-only."
+    },
+    {
+      "id": "NEW-02",
+      "title": "1871 census manuscript: John Hancock (12) in the widow Maria Hancock's household with Jane, Charles A. and Thomas T.",
+      "status": "proved-record",
+      "evidence_class": "image",
+      "confidence": "B+ / probable for parentage (Thomas Tyley Hancock and Maria Catherine Salsman); grades to near-direct by convergence but the census does not state relationships.",
+      "claim": "LAC 1871 Census, Kings County NS, Wolfville sub-district (d), p.15 line 18 (microfilm C-10541, image 4396322_00255, LAC record 39371177): John Hancock, age 12, est. birth 1859, born Nova Scotia, Church of England. Manuscript household 53: Maria Hancock F 52 widow; Jane F 24; Charles A. M 20; Thomas T. M 17; John M 12 (attending school) - all born NS, Church of England. Ages match Sarah Jane (b.1847), Charles Albert (b.1850), Thomas Tyley (b.1854) and John; married daughters Anna Maria and Martha are absent.",
+      "source": "Library and Archives Canada, Census of Canada 1871, item 39371177; original microfilm image downloaded from central.bac-lac.gc.ca and read.",
+      "urls": [
+        "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=39371177&ST=SCTB",
+        "https://central.bac-lac.gc.ca/.item?id=4396322_00255&app=census1871&lang=eng&op=img"
+      ],
+      "quoted_fields": {
+        "index": "John Hancock; Male; Age 12 years; Estimate year of birth 1859; Place of birth Nova Scotia; Religion Church of England; District Kings (189); Sub-district Wolfville (d); Page 15; Line 18; Microfilm C-10541; Image 4396322_00255",
+        "household_53": "Hancock Maria F 52 widow NS C of E; Jane F 24 NS C of E; Charles A. M 20 NS C of E; Thomas T. M 17 NS C of E; John M 12 NS C of E (school)"
+      },
+      "evidence_files": [
+        "strat_dec26_hancock_evidence/lac_1871_census_kings_wolfville_p15_john_hancock_4396322_00255.jpg",
+        "strat_dec26_hancock_evidence/crop_lac_1871_page15_hancock_household.png",
+        "strat_dec26_hancock_evidence/crop_lac_1871_page15_hancock_names.png"
+      ],
+      "archive_action": "Upgrade John A. Hancock parentage from derivative-only to probable (B+); cite 1871 census manuscript p.15 lines 14-18 in addition to 1909 newspaper."
+    },
+    {
+      "id": "NEW-03",
+      "title": "1900 census Soundex card (H522, John A. Hancock): 514 Eighth Ave., Helena; ED 25 sheet 1 line 25; Clara b. Feb 1876 Sweden; Sydney A. b. May 1899 Montana",
+      "status": "proved-record",
+      "evidence_class": "image",
+      "confidence": "A for the Soundex card image; the 1900 census manuscript page itself remains unviewed.",
+      "claim": "Original 1900 Montana Soundex card for Hancock, John A. (head of family), H522, Vol. 6 (as read), E.D. 25, Sheet 1, Line 25: white, Dec 1862, age 37, born Massachusetts; county Lewis + Clarke; city Helena; street Eight Ave.; house no. 514. Other members: Hancock, Clara E. (initial ambiguous; indexed Clara C.), wife, Feb. 1876, age 24, Sweden, citizenship 'NR'; Hancock, Sydney A., son, May 1899, age 1, Montana.",
+      "source": "Internet Archive, NARA 1900 census Soundex for Montana, item soundex1900mt016 (volume: MONTANA - TI056 - H-450 Isaac-H-624), page n1231 (found by binary page probing n1100/n1200/n1220-1250).",
+      "urls": [
+        "https://archive.org/details/soundex1900mt016",
+        "https://archive.org/download/soundex1900mt016/page/n1231_w2000.jpg"
+      ],
+      "quoted_fields": {
+        "soundex_code": "H522",
+        "vol_ed_sheet_line": "Vol. 6; ED 25; Sheet 1; Line 25",
+        "john_a": "Hancock John A. (HEAD OF FAMILY) | W | Dec 1862 | 37 | Massachusetts | Lewis + Clarke | Helena | Eight Ave. | 514",
+        "clara": "Hancock, Clara E. (or C.) | W (wife) | Feb. 1876 | 24 | Sweden | NR",
+        "sidney": "Hancock, Sydney A. | S (son) | May 1899 | 1 | Montana"
+      },
+      "other_H522_cards_scanned": "Pages n1225-n1250 include other H522 Hancocks (John b. England 1845; John b. Kansas 1865; John b. Nevada 1873; Josephine b. Missouri 1843; Laura A.; Maggie R. b. Illinois 1874; Mary J. b. Montana 1855; Richard b. England 1855; Richard b. England 1857; Sarah; Stonewall J. b. 1868 Washington). None from Massachusetts or matching John/Clara/Sidney; no additional relative identified.",
+      "evidence_files": [
+        "strat_dec26_hancock_evidence/soundex_1900_montana_h522_hancock_john_a_page_n1231.jpg",
+        "strat_dec26_hancock_evidence/crop_soundex_1900_hancock_john_a_top.png",
+        "strat_dec26_hancock_evidence/crop_soundex_1900_hancock_family.png"
+      ],
+      "archive_action": "Add 1900 address 514 Eighth Ave., Helena, ED 25 sheet 1 line 25; Clara birth Feb 1876 Sweden; note surname/spelling 'Sydney A.'; record Soundex card as image evidence while 1900 page remains open."
+    },
+    {
+      "id": "NEW-04",
+      "title": "Clara Elise Ahnfeldt departed Barkåkra (Kristianstad) 25 June 1887 for America",
+      "status": "proved-index",
+      "evidence_class": "index",
+      "confidence": "A for the emigration entry (index fields); B for linking to the Riseberga Clara Elise (exact name, parish of mother's residence, county, fit) - 'Ahnfeldt' acquisition still unexplained.",
+      "claim": "Ancestry Sweden, Emigrants Registered in Church Books, 1783-1991 (collection 61085), record 600034: Clara Elise Ahnfeldt, departure 25 June 1887 from Kristianstad (Skåne), Barkåkra, arrival country Amerika (USA). Barkåkra is the parish given for her mother Anna Andersson in the DDSS birth record of Clara Elise (b. 17 Feb 1876, Riseberga). No Ahnfeldt birth/marriage/death found in Barkåkra/Riseberga in DDSS; no marriage of an Anna Andersson of the right generation there 1876-1892. Departure 1887 supersedes the c. 1883 arrival inference.",
+      "source": "Ancestry collection 61085 record 600034 (public search index); Riksarkivet DDSS CC0 CSV exports (Kristianstad fodelse/vigsel/doda).",
+      "urls": [
+        "https://www.ancestry.com/search/collections/61085/?name=Clara_Ahnfeldt",
+        "https://filer.riksarkivet.se/registerdata/DDS/"
+      ],
+      "quoted_fields": {
+        "emigration": "Clara Elise Ahnfeldt | Departure Date 25 juni 1887 (25 Jun 1887) | Departure Place Kristianstad (Skåne), Barkåkra | Arrival Country Amerika (USA)",
+        "ddss_birth": "Postid 1576461 Riseberga 1876-02-17 Clara Elise; father blank; mother Anna Andersson age 40 jungfru, Barkåkra S-n; SE/LLA/13313 C I:9 image 00135609_00001"
+      },
+      "evidence_files": [],
+      "archive_action": "Update Clara's emigration from 'c. 1883 / departure county Kristianstad' to departure Barkåkra 25 June 1887; keep the birth-identity grade at medium-high/B."
+    },
+    {
+      "id": "NEW-05",
+      "title": "Mount View School District 120 census records (1921-1926) for Jack W. Lipscombe, child of Charles and Sarah Lipscombe; R.F.D. 4",
+      "status": "proved-record",
+      "evidence_class": "image",
+      "confidence": "A for the records and for Jack W. Lipscombe as child of Charles/Sarah (1921-1926). DOB as written: July 4 1914 (1921), July 3 1913 (1922), July 3 1914 (1923, 1925, 1926); obituary/Find a Grave July 3 1914.",
+      "claim": "WA State Archives Digital Archives, King County Historical School Districts, Registers and Censuses, 1890-1936: five records for the Lipscombe household, Mount View School District No. 120: Jack W. Lipscombe 1921, 1922, 1925, 1926 (parents/guardian Charles or Sarah Lipscombe; address R.F.D. 4), and a 1923 record indexed 'Charles' with child written 'Charles' but DOB July 3 1914 - the same child entered under the father's name.",
+      "source": "Washington State Archives, Digital Archives; original census blank PDFs downloaded and read.",
+      "urls": [
+        "https://digitalarchives.wa.gov/Record/View/138E8217C360DE956E148A6C6DB1CA31",
+        "https://digitalarchives.wa.gov/Record/View/3DA805AC6968EBD31182E06035721673",
+        "https://digitalarchives.wa.gov/Record/View/84ECD06149CBAA387E1CF6189327B729",
+        "https://digitalarchives.wa.gov/Record/View/68A2EC5D78D0CC43FAF5D4E6C13AADA6",
+        "https://digitalarchives.wa.gov/Record/View/0AD99EA569001A7897DCC895E2259E42"
+      ],
+      "quoted_fields": {
+        "1921": "Ref ps821-11a-0-309_schlcns_box08_0964-17; Parents/guardians Charles Lipscombe; child Jack W. Lipscombe; DOB July 4 1914; Boy; address R.F.D. 4 Box (overwritten)",
+        "1922": "Ref ps821-11a-0-309_schlcns_box09_0450-5; Parents Lipscombe Sarah A.; child Jack W.; DOB July 3 1913 (as written); male; R.F.D. 4; signature Charles Lipscombe",
+        "1923": "Ref ps821-11a-0-309_schlcns_box09_1554-10; Parents Lipscombe Chas/Sarah; child written 'Charles'; DOB July 3 1914; male; signature Chas. Lipscombe (indexed as Charles - same child as Jack W.)",
+        "1925": "Ref ps821-11a-0-309_schlcns_box11_0345-21; Parent Lipscombe Sarah; child Jack W.; DOB July 3 1914; male; signature Mrs Sarah Lipscombe",
+        "1926": "Ref ps821-11a-0-309_schlcns_box11_1382-4; Parents Lipscombe Chas/Sarah; child Jack; DOB July 3 1914; 38 weeks; address R.F.D. No 4; signature Mrs C./S. Lipscombe"
+      },
+      "evidence_files": [
+        "strat_dec26_hancock_evidence/wa_schoolcensus_1921_jack_lipscombe_mountview.pdf",
+        "strat_dec26_hancock_evidence/wa_schoolcensus_1922_jack_lipscombe_mountview.pdf",
+        "strat_dec26_hancock_evidence/wa_schoolcensus_1923_charles_lipscombe_mountview.pdf",
+        "strat_dec26_hancock_evidence/wa_schoolcensus_1925_jack_lipscombe_mountview.pdf",
+        "strat_dec26_hancock_evidence/wa_schoolcensus_1926_jack_lipscombe_mountview.pdf",
+        "strat_dec26_hancock_evidence/crop_schoolcensus_1921_lipscombe_row.png",
+        "strat_dec26_hancock_evidence/crop_schoolcensus_1922_lipscombe_row.png",
+        "strat_dec26_hancock_evidence/crop_schoolcensus_1923_lipscombe_row.png",
+        "strat_dec26_hancock_evidence/crop_schoolcensus_1925_lipscombe_row.png",
+        "strat_dec26_hancock_evidence/crop_schoolcensus_1926_lipscombe_row.png"
+      ],
+      "archive_action": "Add school census records to Jack W. Lipscombe and note the 1923 index anomaly (indexed Charles) and the R.F.D. 4 Mount View address."
+    },
+    {
+      "id": "NEW-06A",
+      "title": "Marriage certificate Leo Fix - Winifred Geraldine Lipscombe, 25 July 1926, Highland Park M.E. Church, witnessed by Charles and Sarah Anne Lipscombe",
+      "status": "proved-record",
+      "evidence_class": "image",
+      "confidence": "A",
+      "claim": "King County Marriage Certificate No. 97094, licence 23 July 1926, married 25 July 1926 at Highland Park M.E. Church: Leo Fix and Winifred Geraldine Lipscombe, both of King County; witnesses Charles Lipscombe and Sarah Anne Lipscombe; officiant William C. Bowman, 9046-9 Ave SW, Seattle (M.E. Church); filed 30 July 1926.",
+      "source": "Washington State Archives Digital Archives, King County Marriage Records, ref kingcoarchmcvol12_622, record 4AFAA7364AF2D9C5E55796C9FB10CCFB; original certificate image downloaded and read.",
+      "urls": ["https://digitalarchives.wa.gov/Record/View/4AFAA7364AF2D9C5E55796C9FB10CCFB"],
+      "evidence_files": [
+        "strat_dec26_hancock_evidence/wa_marriage_1926_leo_fix_winifred_lipscombe_king.pdf",
+        "strat_dec26_hancock_evidence/wa_marriage_1926_leo_fix_winifred_lipscombe_king_p1.png"
+      ]
+    },
+    {
+      "id": "NEW-06B",
+      "title": "Marriage certificate S. E. Bacon - Florence Lipscombe, 17 February 1917, Orchard, Kitsap County",
+      "status": "proved-record",
+      "evidence_class": "image",
+      "confidence": "A for the marriage; witness reading uncertain",
+      "claim": "Kitsap County Certificate of Marriage No. 1308: S. E. Bacon of King County and Florence Lipscombe of King County married 17 February 1917 at Orchard, Kitsap County, Washington, by J. H. Byrne, Justice of the Peace; filed 23 March 1917.",
+      "source": "Washington State Archives Digital Archives, Kitsap County Auditor Marriage Records, ref psktsmc1308, record 979ADA0AFDD814907D8072C217DBE36A; original certificate image downloaded and read.",
+      "urls": ["https://digitalarchives.wa.gov/Record/View/979ADA0AFDD814907D8072C217DBE36A"],
+      "evidence_files": [
+        "strat_dec26_hancock_evidence/wa_marriage_1917_se_bacon_florence_lipscombe_kitsap.pdf",
+        "strat_dec26_hancock_evidence/wa_marriage_1917_se_bacon_florence_lipscombe_kitsap_p1.png"
+      ]
+    },
+    {
+      "id": "NEW-06C",
+      "title": "LEAD: John W. Lipscombe of Seattle married Catherine E. Potter of Auburn, 13 May 1940, Pierce County (identity with Jack Wilfred Lipscombe NOT proved)",
+      "status": "lead",
+      "evidence_class": "image",
+      "confidence": "C - possible lead; do not merge into Jack Wilfred Lipscombe without divorce/directory/census proof.",
+      "claim": "Pierce County Marriage Certificate No. 67390: licence 11 May 1940; John W. Lipscombe of Seattle, State of Wash., and Catherine E. Potter of Auburn, State of Wash., married 13 May 1940 at 8 pm in Pierce County by an Episcopal minister (signature read E. W. Sidders, Puyallup); witnesses Andrew K. Holen (reading uncertain) and Patricia F. Potter. No age, birthplace or parent fields on the form.",
+      "discussion": "Plausible for Jack Wilfred Lipscombe (b. 3 Jul 1914; age 25 and single in the April 1940 census at his parents' Mount View home; spelling Lipscombe with e) but contradicted/uncertain because his obituary says he married Betty Jo Howard on 29 July 1946 and no divorce or later record of Catherine E. (Potter) Lipscombe was found. A separate older Seattle family spelled Lipscomb (John W. Lipscomb, wife F. Adelia/Della F., directories 1908-1929, 1948-1953). Catherine Potter b. abt 1919 WA, daughter of Herbert and Isabelle Potter of Christopher, King County (1940 census index record 63741573).",
+      "source": "Washington State Archives Digital Archives, Pierce County Auditor Marriage Records, ref PRCMC-v43_20566, record 08129E3AD507477F0260EA9BF1C3052A; Ancestry 1940 census index.",
+      "urls": [
+        "https://digitalarchives.wa.gov/Record/View/08129E3AD507477F0260EA9BF1C3052A",
+        "https://www.ancestry.com/search/collections/2442/?name=Catherine_E_Potter&residence=_auburn-king-washington-usa_65562"
+      ],
+      "evidence_files": [
+        "strat_dec26_hancock_evidence/wa_marriage_1940_john_w_lipscombe_catherine_potter_pierce.pdf",
+        "strat_dec26_hancock_evidence/crop_marriage_1940_lipscombe_potter_names.png",
+        "strat_dec26_hancock_evidence/crop_marriage_1940_lipscombe_potter_witnesses.png"
+      ],
+      "archive_action": "Record as open lead (C) under Jack Wilfred Lipscombe; do not assert he married Catherine Potter."
+    },
+    {
+      "id": "NEW-07",
+      "title": "Harry Clark Steinbock: WWI and WWII draft cards; 1949 death certificate naming wife Frances B. Steinbock and mother Martha Rantz",
+      "status": "proved-record",
+      "evidence_class": "image",
+      "confidence": "A for the three records; B that Frances B. Steinbock was a later wife (married status + informant 'Mrs Frances B. Steinbock'). Mother's maiden name conflict Kutz vs Rantz unresolved (D).",
+      "claim": "1) WWI draft card (12 Sept 1917): Harry Clark Steinbock, 2624 Western Ave., Seattle, truck driver, employer 'Roxy Wet Wash Laundry' (reading uncertain), 221 North Broadway, Seattle; nearest relative Mrs Clarabelle Steinbock, 2624 Western Ave. 2) WWII draft card (1942): Harry Clark Steinbock, 1612-30th Ave, Seattle, age 61, born Woodbury, New Jersey, 30 Mar 1881; person who will always know address S. A. Hancock, 107-NW 83rd, Seattle; employer Goodwill Industries, Seattle. 3) Death certificate: died 10 Mar 1949, Snohomish, Snohomish County, RR3, State File 5400; married; age 67; born 30 Mar 1881 Woodbury NJ; labourer; father Fredrick Steinbock; mother Martha Rantz; informant Mrs Frances B. Steinbock; removal 14 Mar 1949 to Acacia, Seattle.",
+      "source": "Ancestry WWI draft collection 6482 record 27711806 (image 005245801_03111); WWII draft collection 1002 record 10670746 (image 32195_1421012669_0065-01953); WA DA death certificate record 05BEE39EEB0F11620585B8A1EC9E3203.",
+      "urls": [
+        "https://www.ancestry.com/search/collections/6482/records/27711806",
+        "https://www.ancestry.com/search/collections/1002/records/10670746",
+        "https://digitalarchives.wa.gov/Record/View/05BEE39EEB0F11620585B8A1EC9E3203"
+      ],
+      "evidence_files": [
+        "strat_dec26_hancock_evidence/ancestry_wwi_draft_harry_clark_steinbock_6482_27711806.jpg",
+        "strat_dec26_hancock_evidence/crop_wwi_draft_steinbock_left.png",
+        "strat_dec26_hancock_evidence/ancestry_wwii_draft_harry_clark_steinbock_1002_10670746.jpg",
+        "strat_dec26_hancock_evidence/wa_death_1949_harry_clark_steinbock.pdf",
+        "strat_dec26_hancock_evidence/wa_death_1949_harry_clark_steinbock_p1.png",
+        "strat_dec26_hancock_evidence/crop_harry_steinbock_1949_dc_mid.png",
+        "strat_dec26_hancock_evidence/crop_harry_steinbock_1949_dc_burial.png"
+      ],
+      "archive_action": "Add Harry's 1949 death details (Snohomish; Acacia), later wife Frances B. Steinbock, drafts and 2624 Western Ave / 1612-30th Ave addresses; record mother-name conflict."
+    },
+    {
+      "id": "NEW-08",
+      "title": "1910 and 1920 census index details: Sidney 'Stepson' of Harry C. Steinbock in 1920; 1910 'Sydney Hancock' age 10 as Head in Spokane School District, Lewis and Clark Co., Montana",
+      "status": "index-only",
+      "evidence_class": "index",
+      "confidence": "A for index text; census images not viewed.",
+      "claim": "1910 (collection 7884 record 15270380 image 31111_4330821-00436): Sydney Hancock, Spokane School District, Lewis and Clark, Montana, birth 1900 Montana, relation Head, no parent/spouse. 1920 (collection 6061 record 13593317 image 4390968_00620): Sidney Hancock, parent/spouse Clara B, Seattle, Washington, abt 1900 Montana, relation Stepson (Step Son); same image as Harry C Steinbock record 13593315 (spouse Clara B).",
+      "source": "Ancestry public search index (page-state fields).",
+      "urls": [
+        "https://www.ancestry.com/search/collections/7884/?name=Sidney_Hancock&birth=1900",
+        "https://www.ancestry.com/search/collections/6061/?name=Sidney_Hancock&birth=1899&residence=_seattle-king-washington-usa_65561"
+      ],
+      "evidence_files": [
+        "strat_dec26_hancock_evidence/ancestry_1910_census_sidney_hancock_7884_15270380_preview.jpg",
+        "strat_dec26_hancock_evidence/crop_1910_census_names_top.png",
+        "strat_dec26_hancock_evidence/crop_1910_census_names_bottom.png",
+        "strat_dec26_hancock_evidence/crop_1910_header_zoom.png",
+        "strat_dec26_hancock_evidence/crop_1910_top_rows_zoom.png"
+      ],
+      "archive_action": "State 1920 relationship as 'Stepson' (index); record 1910 'Head' anomaly and the unidentified household as open."
+    },
+    {
+      "id": "NEW-09",
+      "title": "City-directory index runs: Sidney A. Hancock (Seattle 1918-1960), Charles Lipscombe (Seattle 1911-1918), Jack W. Lipscombe (WA 1932-1953, TX 1962); separate older John W. Lipscomb family",
+      "status": "index-only",
+      "evidence_class": "index",
+      "confidence": "B for residence years/spouses as indexed; directory images (addresses/occupations) not viewed (paywalled).",
+      "claim": "Ancestry U.S. City Directories (collection 2469) index rows: Sidney A. Hancock Seattle 1918, 1927 (Violet Hancock), 1931-1938 (Violet M.), 1951-1960 (Violet M.); Charles Lipscombe Seattle 1911-1918 (Sarah A. in 1912-1914, 1917); Jack W. Lipscombe WA 1932, 1934, 1935, 1951 (Betty J.), 1953 (Jo), TX 1962 (Jo H.); separate older John W. Lipscomb (no e) Seattle 1908-1929 and 1948-1953 with F. Adelia/Della F.",
+      "source": "Ancestry collection 2469 public search index.",
+      "urls": [
+        "https://www.ancestry.com/search/collections/2469/?name=Sidney_A_Hancock&residence=_seattle-king-washington-usa_65561&death=1974",
+        "https://www.ancestry.com/search/collections/2469/?name=Charles_B_Lipscombe&residence=_seattle-king-washington-usa_65561",
+        "https://www.ancestry.com/search/collections/2469/?name=Jack_Lipscombe&residence=_seattle-king-washington-usa_65561",
+        "https://www.ancestry.com/search/collections/2469/?name=John_W_Lipscombe&residence=_seattle-king-washington-usa_65561"
+      ],
+      "evidence_files": []
+    }
+  ],
+  "corrections_to_archive": [
+    "Sidney A. Hancock: middle name documented in a primary record as Archobold (WWI draft card, 9 Sep 1918) - replace 'derivative only/unproved' status for Archibald; keep the exact spelling Archobold.",
+    "John A. Hancock parentage: upgrade to probable (B+) with the 1871 census manuscript (Wolfville p.15 lines 14-18: Maria Hancock widow 52 with Jane 24, Charles A. 20, Thomas T. 17, John 12), plus 1909 newspaper naming brothers Thomas and Charles.",
+    "John A. Hancock: add 1900 address 514 Eighth Ave., Helena; ED 25, sheet 1, line 25; Soundex card records birthplace Massachusetts and wife Clara E./C. b. Feb 1876 Sweden, son Sydney A. b. May 1899 Montana.",
+    "Clara B. Ahnfeldt: emigration now dated 25 June 1887 from Barkåkra to America (not c. 1883); 'Carl Ahnfeldt' still unfound in Swedish registers; note DDSS negatives.",
+    "Jack W. Lipscombe: add Mount View School District 120 school censuses 1921, 1922, 1923 (indexed Charles, actually Jack, same DOB), 1925, 1926; address R.F.D. 4; DOB slightly variant (July 4 1914 in 1921; July 3 1913 in 1922; July 3 1914 elsewhere).",
+    "Winifred Geraldine (Lipscombe) Fix: add 1926 marriage certificate details (Highland Park M.E. Church; witnesses Charles and Sarah Anne Lipscombe; officiant William C. Bowman).",
+    "Florence (Lipscombe) Bacon: add 17 Feb 1917 Kitsap County marriage certificate (Orchard, Kitsap; No. 1308).",
+    "Open lead (C): 13 May 1940 Pierce County marriage of John W. Lipscombe of Seattle and Catherine E. Potter of Auburn (cert. 67390) - do not merge into Jack Wilfred Lipscombe without proof.",
+    "Harry Clark Steinbock: add WWI draft (12 Sep 1917, 2624 Western Ave, truck driver), WWII draft (1942, 1612-30th Ave, contact S. A. Hancock at 107 NW 83rd, Goodwill Industries), 1949 death certificate (10 Mar 1949 Snohomish, State File 5400, wife/informant Mrs Frances B. Steinbock, mother Martha Rantz vs Kutz conflict, removal to Acacia, Seattle).",
+    "1910/1920 census: record 1920 relationship 'Stepson' (index); note 1910 'Sydney Hancock' recorded as Head in Spokane School District, Lewis and Clark County, Montana, household/image unresolved."
+  ],
+  "negative_and_blocked": [
+    {"item": "LOC Chronicling America / loc.gov (1909 Montana newspapers)", "status": "blocked", "detail": "loc.gov collection JSON HTTP 520; chroniclingamerica.loc.gov search HTTP 525; loc.gov resource page HTTP 403 (site outage, 26 Dec 2026)."},
+    {"item": "Riksarkivet IIIF (Riseberga C I:9, image 00135609)", "status": "blocked", "detail": "https://lbiiif.riksarkivet.se/arkis!00135609/manifest HTTP 503 Service Unavailable."},
+    {"item": "Nova Scotia Archives births/delayed births, Hancock, Kings County 1850-1877", "status": "negative", "detail": "No births or delayed registrations; only 3 known marriages. Online death registrations cover 1864-1877 and 1908-1974 only; births 1864-1877, delayed 1830-1924, 1908-1924."},
+    {"item": "DDSS Kristianstad county: Ahnfeldt births 1876-1905; marriages 1860-1910; deaths 1876-1910; Anna Andersson marriage Barkåkra/Riseberga 1876-1892", "status": "negative", "detail": "No Ahnfeldt in Barkåkra/Riseberga; only unrelated Svanfeldt/Danfeldt/Wanfeldt/Manfeldt; only Anna Sofia Andersson (b. 1857) m. 1879, not Clara's mother."},
+    {"item": "FreeCEN / FreeREG (London 1901, 1890 marriage)", "status": "negative", "detail": "FreeCEN LIPSCOMBE Charles 1868-1872 = 0; LIPSCOMB 1869-1871 = 18 unrelated, none Charles London. FreeREG LIPSCOMB Charles marriage 1890 = 0."},
+    {"item": "Internet Archive full-text inside-book search", "status": "negative", "detail": "No relevant hits for John A. Hancock Helena, Thomas Tyley Hancock, Charles Lipscombe Seattle, Sidney A. Hancock, Ahnfeldt Riseberga."},
+    {"item": "Spokane Postal Directories 1910-1915 on Internet Archive", "status": "blocked", "detail": "Image-only PDF/JP2 with no OCR text (inside.php: 'No hOCR or Abbyy file present'); not downloaded (75-174 MB each)."},
+    {"item": "NARA 1950 census: Lipscombe in King County WA / Catherine or John W Lipscombe", "status": "negative", "detail": "0 King County; 18 statewide WA fuzzy matches, none Catherine/John W. Lipscombe."},
+    {"item": "WA Digital Archives index checks (Lipscombe naturalization/divorce/cemetery/military; school census Hancock)", "status": "negative", "detail": "No relevant rows; school census has no Sidney/Seattle Hancock children."},
+    {"item": "Bing web queries for Lipscombe 1953 / Fix 1955 / Sidney A. Hancock 1974 obituaries", "status": "negative", "detail": "No items returned."},
+    {"item": "1898 Silver Bow marriage license details of John's age/birthplace", "status": "unresolved", "detail": "Preview 790x600 unreadable when upscaled; full image paywalled."},
+    {"item": "1910 census household for Sidney (Spokane School District, Lewis and Clark, MT)", "status": "blocked", "detail": "Ancestry image paywalled; public preview too blurred; FamilySearch pre-1950 images require login."}
+  ],
+  "still_open": [
+    "1900 census manuscript page (ED 25, sheet 1, line 25, Helena, 514 Eighth Ave.) for occupation, years married, Clara's arrival year and parents' birthplaces; 1910 census household of 'Sydney Hancock' (Head, age 10) in Spokane School District, Lewis and Clark Co., MT; 1900/1910 images require login/paywall.",
+    "Nova Scotia baptism of John Hancock (St John's Anglican Wolfville / other parish registers; FamilySearch microfilm/Acadia University archives); NS civil births online do not cover him.",
+    "Full Butte Miner 17 Jan 1909 and Helena/Anaconda 16-31 Jan 1909 (LOC down).",
+    "Clara's 'Ahnfeldt' name: Barkåkra moving-out record 25 Jun 1887, household examination for Anna Andersson/Ahnfeldt, and possible Ahnfeldt emigrants (Riksarkivet IIIF 503; Emibas/ArkivDigital).",
+    "Identity of 1940 John W. Lipscombe-Catherine E. Potter marriage (C lead): divorce record c. 1941-1946, directory entry with Catherine, or later record of Catherine E. Lipscombe.",
+    "1915 Spokane divorce Clara B. Steinbock v. Harry C. Steinbock (still probable, not documented).",
+    "Harry Steinbock's later wife Frances B., mother-name conflict (Kutz vs Rantz), Acacia burial/obituary.",
+    "Washelli cremation records for Sidney (1974), Violet (1968), Clara (1930) and Seattle obituaries for Charles (1953), Sarah (1945), Winifred Fix (1955) - NewsBank subscription.",
+    "UK side: GRO mother's maiden name (login), St Thomas Bethnal Green 1890 register image (Ancestry paywall), 1901 census street address (FreeCEN lacks coverage; paywall), 1871 Clifton Burgess-Short marriage and William Henry vs William Dawe Burgess question, 1881 Sarah Ann household.",
+    "John A. Hancock's 1909 estate / Modern Brotherhood of America insurance file and Lewis and Clark probate records (not searched this pass)."
+  ],
+  "files_written": [
+    "research/hancock2/strat_dec26_hancock.md",
+    "research/hancock2/strat_dec26_hancock_findings.json",
+    "research/hancock2/strat_dec26_hancock_evidence/ (50 files, c. 35 MB: Soundex card + crops; LAC 1871 census page + crops; WWI/WWII draft previews + crops; WA school census PDFs + row crops; WA marriage/death certificate PDFs/images + crops; 1910 census preview + crops; variants_*.json; new_record_extracts.json)"
+  ]
+}

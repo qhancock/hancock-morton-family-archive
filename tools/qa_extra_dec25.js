@@ -15,8 +15,8 @@ const { chromium } = require('playwright');
 
   // stats on tree page (25 Dec Fredi / Alfredo integration)
   const treeText = await page.locator('body').innerText();
-  check(/PEOPLE\s+264/i.test(treeText), 'tree stats show 264 people');
-  check(/SOURCES\s+297/i.test(treeText), 'tree stats show 297 sources');
+  check(/PEOPLE\s+286/i.test(treeText), 'tree stats show 286 people');
+  check(/SOURCES\s+327/i.test(treeText), 'tree stats show 327 sources');
   check(/PLACES\s+35/i.test(treeText), 'tree stats show 35 places');
   check(/GENERATIONS\s+14/i.test(treeText), 'tree stats show 14 generations');
   await page.screenshot({ path: root + '/site/screenshots/final-tree.png' });
@@ -424,13 +424,13 @@ const { chromium } = require('playwright');
     ['H_Charles', [/Jack Wilfred Lipscombe/, /25172071/, /1869 1953/, /four children/i], 'Charles Lipscombe drawer (fourth child, headstone)'],
     ['H_Sarah', [/Jack Wilfred Lipscombe/, /25172102/, /four children/i], 'Sarah Lipscombe drawer (fourth child, headstone)'],
     ['I011', [/Christian Marshall/, /Catherine Mackin/, /headstone/, /Mrs\. Henry Nunnold/i, /SS-5/, /original SS-5.*not viewed|not viewed.*original SS-5/i, /26 June 1900/], 'Mary Catherine Marshall drawer (proof + caveat)'],
-    ['I018', [/16 November 1899/, /Waterloo/, /256898357/, /1847/, /François Charles Marsal/, /Marie Madeleine Kochert/], 'Christian Marshall drawer (death at Waterloo, headstone, Marsal parents)'],
+    ['I018', [/16 November 1899/, /Waterloo/, /256898357/, /1847/, /François Charles Marsal/, /Marie Madeleine Kochert/, /Marsal Chrétien/, /1894/], 'Christian Marshall drawer (death at Waterloo, headstone, Marsal parents, 1841 table, 1894 directory)'],
     ['I019', [/1847/, /1838/, /Mrs\. Henry Nunnold/, /Saint Mary/], 'Catherine Mackin drawer (1847/1838 conflict, obituary)'],
-    ['I016', [/Neuhornbach/, /Anna Maria Nunnold/, /not named/i, /John Nunnold/, /Anna Maria Dietrich/, /Holy Sepulchre/], 'Henry Nunnold 1841 drawer (Neuhornbach link, unnamed father, conflict)'],
+    ['I016', [/Neuhornbach/, /Anna Maria Nunnold/, /Johannes Nunold/, /Anna Maria Dietrich/, /probable \(B\+\)|B\+/, /Holy Sepulchre/, /original Hornbach.*not viewed/i], 'Henry Nunnold drawer (Hornbach parents, first cousins, Neuhornbach, Holy Sepulchre)'],
     ['I_PeterNunnold', [/Peter Nunnold/, /Neuhornbach/, /54th New York/i, /Louis Nunnold/], 'Peter Nunnold drawer (Neuhornbach baptism, Civil War)'],
     ['I_HaroldNunnold', [/Harold W\. Nunnold/, /4 November 1902/, /28 July 1982/, /probable/i, /masked/i, /New York/], 'Harold Nunnold drawer (probable son, masked parents, conflict)'],
-    ['I006', [/Paul Joseph Boyer/, /2266 Scottwood/, /18 October 1971/, /not yet documented|not yet found/i], 'Paul Boyer drawer (full name, address, occupation open)'],
-    ['I012', [/15 September 1887/, /Mount Calvary/, /143rd Indiana/i, /28 January 1865/, /17 October 1865/, /namesakes/i, /probable/i], 'Charles Boyer drawer (1887 death, Civil War, namesakes, probable parentage)'],
+    ['I006', [/Paul Joseph Boyer/, /2266 Scottwood/, /3927 Drexel/, /18 October 1971/, /not yet documented|not yet found/i], 'Paul Boyer drawer (full name, 1950/1971 addresses, occupation open)'],
+    ['I012', [/15 September 1887/, /Mount Calvary/, /143rd Indiana/i, /143rd Ind Inf/, /28 January 1865/, /17 October 1865/, /namesakes/i, /probable/i], 'Charles Boyer drawer (1887 death, Civil War, Book Five, namesakes, probable parentage)'],
     ['I099', [/Arthur Tessier/, /Jeanne Mesme/, /Breil/, /Fichier Origine 243904/], 'Urbain Tessier drawer (Fichier Origine parents)'],
     ['I083', [/Marie Sajot/, /Marie Fageau/, /Allot Sajot/, /Jeanne Dubourg/], 'Marie Sajot drawer (correction from Fageau)'],
     ['I076', [/Pierre You/, /Renée Turcot/, /André You/, /Montréal/, /La Rochelle/], 'Pierre You drawer (parents, grandparents, Montréal death conflict)'],
@@ -445,6 +445,50 @@ const { chromium } = require('playwright');
     await page.waitForTimeout(1500);
     t = await page.locator('body').innerText();
     check(res.every(rx => rx.test(t)), label);
+  }
+
+  // ---- C2 strategy pass (Hancock/Lipscombe, Boyer/Nunnold/Marsal, Morton/Goldstein) drawers ----
+  const c2Cases = [
+    ['H_Sidney', [/Sidney Archobold Hancock/, /Archobold/, /Archibald/, /9 September 1918/, /2624 Western/, /Clarabell Steinbock/, /514 Eighth Ave/, /Stepson/], 'Sidney Hancock drawer (Archobold draft card, 1900 Soundex, 1920 stepson)'],
+    ['H_John', [/household 53/, /1871 census manuscript/i, /514 Eighth Ave/, /E\.?D\.?\s*25/, /probable \(B\+\)/i, /1859/, /1862/, /Paulsen/, /baptism/], 'John A. Hancock drawer (1871 manuscript parents, 1900 Soundex, caveats)'],
+    ['H_Clarabell', [/25 June 1887/, /Barkåkra/, /Amerika/, /514 Eighth Ave/, /February 1876/, /Frances B\. Steinbock/, /Martha Rantz/, /Kutz/], 'Clara Ahnfeldt drawer (1887 departure, 1900 Soundex, Harry Steinbock conflict)'],
+    ['H_HarrySteinbock', [/Harry Clark Steinbock/, /Woodbury, New Jersey/, /30 March 1881/, /10 March 1949/, /12 September 1917/, /1942/, /S\. A\. Hancock/, /107 NW 83rd/, /Frances B\. Steinbock/, /Martha Rantz/, /Kutz/, /Acacia/], 'Harry Clark Steinbock drawer (drafts, death certificate, later wife, mother-name conflict)'],
+    ['H_Jack', [/Mount View School District 120/, /R\.F\.D\. 4/, /1921/, /1923/, /1926/, /July 3 1914/, /state index reads “Charles”|indexed “Charles”|written “Charles”/i], 'Jack Lipscombe drawer (Mount View school censuses 1921–1926, R.F.D. 4)'],
+    ['H_FlorenceMaud', [/S\. E\. Bacon/, /17 February 1917/, /Orchard, Kitsap/, /1308/], 'Florence Lipscombe Bacon drawer (1917 marriage certificate, spouse)'],
+    ['H_Winifred', [/Leo Fix/, /25 July 1926/, /Charles Lipscombe/, /Sarah Anne Lipscombe/, /William C\. Bowman/, /97094/], 'Winifred Fix drawer (1926 certificate, witnesses, officiant)'],
+    ['I016', [/8 August 1840/, /Hornbach/, /Johannes Nunold/, /Anna Maria Dietrich/, /Heinrich Nunold/, /Barbara Koch/, /Johannes Balthasar Nunold/, /Johann Dietrich/, /Magdalena Meyer/, /first cousins/i], 'Henry Nunnold drawer (Hornbach parents, ancestors, first cousins)'],
+    ['I026', [/Anna Maria Dietrich/, /30 March 1813/, /Hanviller/, /Johannes Nunold/, /10 March 1840/, /not the mother/i, /Anna Maria Bickel/], 'Anna Maria Dietrich drawer (identity, parents, marriage, not the 1799 children’s mother)'],
+    ['I_NunoldJohannes', [/Johannes Nunold/, /Schreiner/, /1812/, /Heinrich Nunold/, /Barbara Koch/, /10 March 1840/, /Anna Maria Dietrich/], 'Johannes Nunold drawer'],
+    ['I_NunoldHeinrich1771', [/Heinrich Nunold/, /10 June 1771/, /23 March 1846/, /Zimmermann/, /Kalkbrenner/, /Anna Maria Strempel/, /Barbara Koch/], 'Heinrich Nunold 1771 drawer'],
+    ['I_NunoldJohannHeinrich1799', [/Johann Heinrich Nunold/, /23 October 1799/, /Leinenweber/, /Anna Maria Bickel/, /16 August 1824/, /Catherine Nunnold Kolb/, /first cousins/i], 'Johann Heinrich Nunold 1799 drawer'],
+    ['I_NunoldAnnaMariaBickel', [/Anna Maria Bickel/, /30 May 1802/, /Hornbach/, /Kleinsteinhausen/, /Johann Georg Bickel/, /Anna Barbara Homberg/], 'Anna Maria Bickel drawer'],
+    ['I_NunnoldHeinrich1829', [/Heinrich Nunold/, /18 October 1829/, /first cousin/i, /WikiTree Nunnold-9/, /Rochester/], 'Heinrich Nunold 1829 drawer'],
+    ['I027', [/acte no\. 4/, /2126594/, /acte no\. 9/, /2126816/, /Louis Marsal/, /Madeleine/, /Françoise Schantz/, /Jean George Schantz/, /Marguerithe Dentzel/, /2 September 1887/], 'François Charles Marsal drawer (original Wingen acts documented, 1887 derivative)'],
+    ['I028', [/28 January 1810/, /Jean George Schantz/, /Marguerithe Dentzel/, /22 September 1834/, /2126816/, /Geneanet/], 'Françoise Schantz drawer'],
+    ['I_MarsalLouis', [/cultivateur/, /aubergiste/, /42/, /63/, /Louis Marsal/, /1769/, /derivative/i], 'Louis Marsal drawer'],
+    ['I_MarsalMarieMadeleineKochert', [/Madelaine/, /Kochert/, /1811/, /1834/, /1773/, /derivative/i], 'Madeleine Kochert drawer'],
+    ['I032', [/Jean-Georges Frédéric Schantz/, /Jean George Schantz/, /laboureur/, /1834/, /Geneanet/], 'Jean-Georges Frédéric Schantz drawer (act form Jean George Schantz)'],
+    ['I033', [/Marguerite Dentzel/, /Marguerithe Dentzel/, /1834/, /not quoted/i, /Geneanet/], 'Marguerite Dentzel drawer'],
+    ['I018', [/Marsal Chrétien/, /9 June 1841/, /Wingen/, /François Charles Marsal/, /Françoise Schantz/, /1894/, /Nunnold Bros|NUNNOLD BROTHERS/i, /Edwin P\. Mackin/], 'Christian Marshall drawer (1841 table, 1894 Seneca directory)'],
+    ['I006', [/3927 Drexel/, /1950/, /2266 Scottwood/, /Paul Joseph Boyer/], 'Paul J. Boyer drawer (1950 Drexel address)'],
+    ['I012', [/15 September 1887/, /Mount Calvary/, /143rd Indiana/i, /143rd Ind Inf/, /28 January 1865/, /17 October 1865/, /namesakes/i, /probable/i], 'Charles Boyer drawer (1887 death, Civil War, Book Five, namesakes, probable parentage)'],
+    ['I034', [/native of Montreal in Canada aged about 59y/i, /8 Aug 1786/, /Tere Haute|Terre Haute/i, /Old Cathedral/], 'Louis-Hector Boyer drawer (Old Cathedral burial transcription)'],
+    ['I031', [/Laderounte/, /17 Dec 1808/, /Old Cathedral/, /Seguin/], 'Barbe Catherine Seguin drawer (Laderounte burial transcription)'],
+    ['M_Goldie', [/11 June 1971/, /16215 Oxley/, /Fort Ord/, /Marian\) Shapiro of Cleveland/i, /Hannah/, /three brothers, two sisters and two grandchildren/], 'Goldie Morton drawer (1971 obituary found, Fort Ord, Marian Shapiro)'],
+    ['M_David', [/Fort Ord/, /June 1971/, /11 June 1971/, /Marian\) Shapiro of Cleveland/i], 'David Morton drawer (Carl at Fort Ord June 1971)'],
+    ['M_Marian', [/Marian Morton Shapiro/, /Shapiro/, /Cleveland, Ohio/, /Zion Memorial Park/, /274319863/, /Beloved Wife & Mother/, /1939/, /1978/, /compiled/i], 'Marian Morton Shapiro drawer (Cleveland, Zion Memorial Park, compiled dates)'],
+    ['M_Rose', [/364607642/, /Rose Sarah Goldstein/, /Hannah Jakubowicz/, /23 January 1912/, /23 February 1912/, /Czenetochowa|Częstochowa/i, /Israel Goldstein/], 'Rose S. Jacobs drawer (NUMIDENT SS-5, date conflict)'],
+    ['M_HannahG', [/Hannah Jakubowicz/i, /364607642/, /Rose Sarah Goldstein/, /probable \(strong\)/i, /not proved/i, /10230 Dexter/, /Townsend 8-4929/i], 'Hannah Goldstein drawer (SS-5 corroboration, bakery, sibling still probable strong)'],
+    ['M_Israel', [/10230 Dexter/, /Townsend 8-4929/i, /first anniversary/i, /December 1936/, /364607642/, /Hannah Jakubowicz/], 'Israel Goldstein drawer (Goldstein’s Bakery 10230 Dexter, first anniversary 1936)'],
+    ['M_Abraham', [/9404 Oakland/, /Co-operative Bakery/i, /19 December 1936/, /30 years/i, /unveiling/i, /10 April 1949/, /Mendel Jakubowicz/], 'Abraham Jakubowitz drawer (Co-operative Bakery 1936, unveiling 1949, Mendel not linked)'],
+    ['M_CarlG', [/24 April 1987/, /14 April 1987/, /Stephen/, /Gretchen Berk/, /Seymour Morton/, /Dr\. David Morton/, /Morris Morton/, /Rose\) Jacobs/], 'Carl Goldstein drawer (1987 obituary)'],
+    ['M_Mollie', [/29 December 2002/, /3 January 2003/, /Eddy Gelberg/, /Maury Jacobs/, /Goldie Morton/, /Rose Mankoff/], 'Mollie Gelberg drawer (2003 obituary)'],
+  ];
+  for (const [pid, res, label] of c2Cases) {
+    await page.goto('file:///' + root + '/site/index.html#person=' + pid, { waitUntil: 'load' });
+    await page.waitForTimeout(2600);
+    t = await page.locator('body').innerText();
+    check(res.every(rx => rx.test(t)), label + (res.every(rx => rx.test(t)) ? '' : ' MISSING=' + res.filter(rx => !rx.test(t)).map(String).join(',')));
   }
 
   // ---- New artifact viewers ----
@@ -766,6 +810,100 @@ const { chromium } = require('playwright');
   check(/Largo do Paissandu/.test(t) && /Artesanato Merk/.test(t) && /12 July 2013/.test(t) && /Atibaia/.test(t) && /Nalle Nil/.test(t), 'São Paulo place panel carries Fredi life, 2013 death, Atibaia and Nalle Nil');
   await page.keyboard.press('Escape'); await page.waitForTimeout(300);
 
+  // ---- C2 artifact viewers ----
+  const c2ArtifactCases = [
+    ['a_sidney_wwi_draft_1918', [/Sidney Archobold Hancock/, /2624 Western/, /May 19 1899/, /Mrs Clarabell Steinbock/, /Instructor, Quarter Master/, /Freddie O/], 'Sidney Archobold Hancock WWI draft card 1918'],
+    ['a_hancock_1871_census', [/Household 53/, /Maria/, /52/, /Jane/, /Charles A\./, /Thomas T\./, /John/, /12/, /Church of England/], '1871 census manuscript Wolfville page 15'],
+    ['a_hancock_1900_soundex', [/H522/, /John A\./, /514/, /Dec\. 1862/, /Feb\. 1876/, /Sweden/, /Sydney A\./, /May 1899/, /Montana/], '1900 Soundex card H522 page n1231'],
+    ['a_school_census_jack_lipscombe_1921_1926', [/1921/, /1922/, /1923/, /1925/, /1926/, /Jack W\. Lipscombe/, /R\.F\.D\. 4/, /July 3 1914/, /indexed as Charles|indexed.*Charles/i], 'Mount View school censuses 1921–1926 for Jack Lipscombe'],
+    ['a_florence_bacon_marriage_1917', [/S\. E\. Bacon/, /Florence Lipscombe/, /17 February 1917/, /Orchard, Kitsap/, /1308/, /J\. H\. Byrne/], 'Florence Lipscombe–S. E. Bacon 1917 marriage certificate'],
+    ['a_harry_steinbock_drafts', [/Harry Clark Steinbock/, /2624 Western/, /Roxy Wet Wash|truck driver/i, /1942/, /1612–30th/, /S\. A\. Hancock/, /107–NW 83rd/, /Goodwill Industries/], 'Harry Clark Steinbock WWI and WWII draft cards'],
+    ['a_harry_steinbock_death_cert', [/Harry Clark Steinbock/, /10 March 1949/, /Snohomish/, /Woodbury, New Jersey/, /Martha Rantz/, /Frances B\. Steinbock/, /Acacia/, /State File 5400/], 'Harry Clark Steinbock 1949 death certificate'],
+    ['a_ad67_wingen_1811_birth_marsal', [/François Charles/, /16 février|16 February/i, /Louis Marsal/, /quarante-deux|cultivateur/i, /Madelaine/, /Kochert/, /Léonard Walther/, /Sébastien Kochert/], 'Wingen 1811 birth acte no. 4'],
+    ['a_ad67_wingen_1834_marriage_marsal_schantz', [/François Charles Marsal/, /Françoise Schantz/, /22 Septembre|22 September/i, /Jean George Schantz/, /Marguerithe Dentzel/, /aubergiste/, /George Frey/, /Jean Marsal/], 'Wingen 1834 marriage acte no. 9'],
+    ['a_ad67_wingen_1841_naissance_table_marsal', [/Marsal \| Chrétien \| 9 \| Juin \| 9 \| 10/, /Chrétien Marsal|Marsal Chrétien/i, /9 June 1841/, /not found/], 'Wingen 1841 births table row for Chrétien Marsal'],
+    ['a_hornbach_blum_nunold_ocr_plate', [/Einwohner von Hornbach/, /NUNOLD Johannes/, /1812 in Hornbach/, /10 Mär 1840/, /8 Aug 1840/, /Johann Heinrich Nunold/, /16 Aug 1824/, /NOT A SCREENSHOT OR SCAN/i], 'Hornbach Blum OCR transcript plate'],
+    ['a_seneca_directory_1894_plate', [/Marshall Christian/, /1841 in France/, /Washington cor Lincoln/, /NUNNOLD BROTHERS/, /113 and 115 Fall/, /Edwin P\. Mackin/, /NOT A SCREENSHOT OR SCAN/i], 'Seneca County 1894 directory OCR transcript plate'],
+    ['a_toledo_phone_1950_plate', [/Boyer Paul J 3927 Drexel/, /Nunnold Harold W 2424 Lawton/, /Nunnold H 446 Crittenden/, /NOT A SCREENSHOT OR SCAN/i], 'Toledo 1950 telephone directory OCR transcript plate'],
+    ['a_goldie_morton_obit_1971', [/GOLDIE MORTON, 16215 Oxley/, /died June 8/, /Dr\. David/, /Dr\. Carl of Fort Ord/, /Marian\) Shapiro of Cleveland/, /Hannah/], 'Goldie Morton obituary 11 June 1971'],
+    ['a_marian_shapiro_headstone', [/BELOVED/, /WIFE & MOTHER/, /MARIAN SHAPIRO/, /1939/, /1978/, /Zion Memorial Park/], 'Marian Shapiro headstone, Zion Memorial Park'],
+    ['a_goldsteins_bakery_1936', [/Goldstein.s Bakery/i, /10230 Dexter/, /TOWNSEND 8-4929|Townsend 8-4929/i, /first anniversary/i, /GOLDSTEIN.S BAKERY/], 'Goldstein’s Bakery 1936 anniversary article and ad'],
+    ['a_jakubowitz_cooperative_bakery_1936', [/A\. JAKUBOWITZ/, /Co-operative Bakery/i, /9404 Oakland/, /19 December|December 19/i, /30 Years|30 years/], 'A. Jakubowitz Co-operative Bakery 1936 ad and article'],
+    ['a_rose_jacobs_ss5_numident_plate', [/ROSE SARAH GOLDSTEIN/, /HANNAH/, /JAKUBOWICZ/, /ISRAEL/, /GOLDSTEIN/, /CZENETOCHOWA/, /01\/23\/1912|23 January 1912/i, /364-60-7642|364607642/, /NOT A SCREENSHOT OR SCAN/i], 'Rose S. Jacobs NUMIDENT SS-5 abstract plate'],
+  ];
+  for (const [aid, res, label] of c2ArtifactCases) {
+    await page.goto('file:///' + root + '/site/index.html#artifact=' + aid, { waitUntil: 'load' });
+    await page.waitForTimeout(1400);
+    t = await page.locator('body').innerText();
+    check(res.every(rx => rx.test(t)), label);
+  }
+
+  // ---- C2 story chapters ----
+  await page.goto('file:///' + root + '/site/index.html#story/ch1', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/Sidney Archobold Hancock/.test(t) && /Archobold/.test(t) && /9 September 1918/.test(t) && /2624 Western/.test(t), 'C2 chapter 1 carries the WWI draft card and Archobold spelling');
+  check(/household 53/.test(t) && /514 Eighth Ave/.test(t) && /probable \(strongly supported, B\+\)/i.test(t), 'C2 chapter 1 carries 1871 manuscript and 1900 Soundex');
+  check(/25 June 1887/.test(t) && /Barkåkra/.test(t) && /Amerika/.test(t), 'C2 chapter 1 carries Clara’s 25 June 1887 Barkåkra departure');
+  check(/Mount View School District 120/.test(t) && /R\.F\.D\. 4/.test(t) && /1923/.test(t), 'C2 chapter 1 carries Jack’s Mount View school censuses');
+  check(/Martha Rantz/.test(t) && /Frances B\. Steinbock/.test(t) && /Acacia, Seattle/.test(t), 'C2 chapter 1 carries Harry Steinbock drafts/death and conflict');
+  check(!/still appears in no primary record/i.test(t), 'C2 chapter 1 drops stale “Archibald unproven” statement');
+
+  await page.goto('file:///' + root + '/site/index.html#story/ch5', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/11 June 1971/.test(t) && /16215 Oxley/.test(t) && /Fort Ord/.test(t) && /Marian\) Shapiro of Cleveland/.test(t), 'C2 chapter 5 carries Goldie’s 1971 obituary');
+  check(/Marian Morton Shapiro|Marian Shapiro/.test(t) && /Zion Memorial Park/.test(t) && /compiled/i.test(t), 'C2 chapter 5 carries Marian Shapiro and compiled-date caveat');
+  check(/364607642/.test(t) && /Hannah Jakubowicz/.test(t) && /23 January 1912/.test(t) && /23 February 1912/.test(t), 'C2 chapter 5 carries SS-5 corroboration and date conflict');
+  check(/10230 Dexter/.test(t) && /9404 Oakland/.test(t) && /Co-operative Bakery/i.test(t) && /30 years/i.test(t), 'C2 chapter 5 carries the two 1936 bakeries');
+  check(/Mollie Gelberg/.test(t) && /Carl Goldstein/.test(t) && /Mendel Jakubowicz/.test(t) && /not linked/i.test(t), 'C2 chapter 5 carries family notices and unlinked Mendel family');
+
+  await page.goto('file:///' + root + '/site/index.html#story/ch6', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/Einwohner von Hornbach/.test(t) && /Johannes Nunold/.test(t) && /Anna Maria Dietrich/.test(t) && /8 August 1840/.test(t), 'C2 chapter 6 carries Nunnold Hornbach parents');
+  check(/first cousins, not his siblings/i.test(t) && /Johann Heinrich Nunold/.test(t) && /Anna Maria Bickel/.test(t) && /Heinrich Nunold/.test(t) && /Barbara Koch/.test(t), 'C2 chapter 6 carries first cousins and earlier Nunnold/Bickel generations');
+  check(/2126594/.test(t) && /2126816/.test(t) && /Marsal Chrétien/.test(t) && /Jean George Schantz/.test(t) && /Marguerithe Dentzel/.test(t), 'C2 chapter 6 carries Wingen 1811/1834/1841 registers');
+  check(/1894 Reference business directory/.test(t) && /NUNNOLD BROTHERS/.test(t) && /Edwin P\. Mackin/.test(t) && /3927 Drexel/.test(t), 'C2 chapter 6 carries Seneca directory, Nunnold–Mackin clue and 1950 Toledo phone');
+  check(/Book Five/.test(t) && /native of Montreal/.test(t) && /Laderounte/.test(t) && /no dates/i.test(t), 'C2 chapter 6 carries Book Five/Old Cathedral transcriptions');
+
+  await page.goto('file:///' + root + '/site/index.html#story/ch7', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/Wingen, Hornbach and Hanviller/.test(t) && /25 June 1887/.test(t) && /household 53/.test(t) && /514 Eighth Ave/.test(t), 'C2 chapter 7 place text carries Wingen/Hornbach, 1887 and census findings');
+  check(/Goldie.s obituary/i.test(t) && /Zion Memorial Park/.test(t) && /10230 Dexter/.test(t) && /9404 Oakland/.test(t), 'C2 chapter 7 carries Detroit/Cleveland geography');
+
+  await page.goto('file:///' + root + '/site/index.html#story/ch8', { waitUntil: 'load' });
+  await page.waitForTimeout(1700);
+  t = await page.locator('body').innerText();
+  check(/strategy pass C2/i.test(t) && /Archobold/.test(t) && /household 53/.test(t) && /Einwohner von Hornbach/.test(t), 'C2 chapter 8 explains the strategy pass C2');
+  check(/364607642/.test(t) && /11 June 1971/.test(t) && /compiled-only/i.test(t), 'C2 chapter 8 carries SS-5, obituary and compiled-only caveat');
+  check(/1901 Częstochowa marriage act 51/.test(t) && /Brame/.test(t) && /Workmen.s Circle vs Clover Hill/i.test(t) && /no Holocaust victim/i.test(t), 'C2 chapter 8 keeps negatives and open items');
+  check(/John W\. Lipscombe/.test(t) && /Catherine E\. Potter/.test(t) && /unassigned lead/i.test(t), 'C2 chapter 8 records the 1940 Lipscombe–Potter lead as unassigned');
+  check(!/Wingen acts were not viewed/i.test(t) && !/no record names Henry.s father/i.test(t), 'C2 chapter 8 drops superseded Wingen/Nunnold statements');
+
+  // ---- C2 place panels ----
+  const c2PlaceCases = [
+    ['wolfville', [/household 53/, /1871 census manuscript/, /514 Eighth Ave/, /Soundex/], 'Wolfville place panel'],
+    ['wingen', [/2126594/, /2126816/, /2126625/, /Marsal Chrétien/, /Jean George Schantz/, /Kriegsheim/], 'Wingen place panel'],
+    ['rochester', [/Johannes Nunold/, /Anna Maria Dietrich/, /first cousins/, /Johann Heinrich Nunold/, /Anna Maria Bickel/, /Heinrich Nunold/, /Barbara Koch/], 'Rochester place panel'],
+    ['waterloo', [/1894 Reference business directory/, /Marshall Christian/, /NUNNOLD BROTHERS/, /Edwin P\. Mackin/, /grade C/i], 'Waterloo place panel'],
+    ['seattle', [/2624 Western/, /1612–30th/, /Mount View School District 120/, /R\.F\.D\. 4/, /Acacia, Seattle/, /5 November 1953/, /15 February 1954/, /Washington Memorial Park/, /SeaTac/], 'Seattle place panel'],
+    ['montana', [/Soundex/, /514 Eighth Ave/, /E\.D\. 25|ED 25/i, /Feb(ruary)? 1876/, /20 December 1862|Dec 1862/i], 'Montana place panel'],
+    ['toledo', [/3927 Drexel/, /2424 Lawton/, /1950/, /2266 Scottwood/], 'Toledo place panel'],
+    ['detroit', [/Goldie Morton/, /11 June 1971/, /10230 Dexter/, /9404 Oakland/, /Marian Shapiro/, /NUMIDENT SS-5|Hannah Jakubowicz/, /Zion Memorial Park/], 'Detroit place panel'],
+    ['vincennes', [/Book Five/, /Charles Co\. C 143rd Ind Inf/i, /no dates/i, /native of Montreal/, /Laderounte/], 'Vincennes place panel'],
+    ['riseberga', [/25 June 1887/, /Barkåkra/, /Amerika/, /DDSS/], 'Riseberga/Barkåkra place panel'],
+    ['czestochowa', [/364607642/, /23 January 1912/, /23 February 1912/, /Hannah Jakubowicz/, /Imperva/], 'Częstochowa place panel'],
+  ];
+  for (const [plid, res, label] of c2PlaceCases) {
+    await page.goto('file:///' + root + '/site/index.html#places/place=' + plid, { waitUntil: 'load' });
+    await page.waitForTimeout(2200);
+    t = await page.locator('body').innerText();
+    check(res.every(rx => rx.test(t)), label + ' carries C2 history');
+    await page.keyboard.press('Escape'); await page.waitForTimeout(250);
+  }
+
   // ---- Pass B story chapters, Austin place panel and timeline ----
   await page.goto('file:///' + root + '/site/index.html#story/ch1', { waitUntil: 'load' });
   await page.waitForTimeout(1700);
@@ -882,7 +1020,7 @@ const { chromium } = require('playwright');
   await page.waitForTimeout(1500);
   await page.locator('#evidenceOpen').click(); await page.waitForTimeout(900);
   t = await page.locator('body').innerText();
-  check(/Sources/.test(t) && /\b297\b/.test(t), 'Sources panel shows 297 sources');
+  check(/Sources/.test(t) && /\b327\b/.test(t), 'Sources panel shows 327 sources');
   check(/APESP Delegacia index/.test(t) && /Segerstedt genealogy/.test(t) && /Oradea civil marriage register 1914, entry 141/.test(t), 'Sources panel lists Fredi/APESP/Segerstedt and the 1914 marriage source');
   check(/X167/.test(t) || /Same-name public traces in Brazil/.test(t) || /pre-Brazil transit check/.test(t), 'Sources panel includes the latest Fredi sources');
   check(/marginal annotations \(Romanian\)/i.test(t) || /Ladislau Krausz/.test(t), 'Sources panel includes the entry 931 annotations source X168');
@@ -893,6 +1031,7 @@ const { chromium } = require('playwright');
   check(/Fichier Origine/.test(t) && /Geneanet/.test(t), 'Sources panel includes Fichier Origine and Geneanet sources');
   check(/ICEM nominal roll/.test(t) && /TJSP Foro de Itu/.test(t) && /TJPA 8ª Vara Cível/.test(t) && /Buchenwald/.test(t), 'Sources panel includes strategy-pass ICEM, TJSP, TJPA and Buchenwald sources');
   check(/1948 New York arrivals/.test(t) && /Bonney-Watson obituary/.test(t) && /Vulcania/.test(t), 'Sources panel includes 1948 arrivals, Marta obituary and Krausz homonym sources');
+  check(/Sidney Archobold Hancock|WWI Draft Registration Card/.test(t) && /Einwohner von Hornbach/.test(t) && /Goldie Morton obituary/.test(t) && /NUMIDENT SS-5/.test(t) && /Zion Memorial Park/.test(t), 'Sources panel includes C2 draft card, Hornbach, Goldie obituary, SS-5 and Marian Shapiro sources');
   await page.keyboard.press('Escape'); await page.waitForTimeout(400);
 
   // book.html
@@ -925,6 +1064,10 @@ const { chromium } = require('playwright');
   check(!/said there were no other children/i.test(bt) && !/Charles and Sarah had only three children/i.test(bt) && !/The case is strong but not closed/.test(bt), 'book.html drops superseded Pass B statements');
   check(!/John Howard Lipscombe|Elizabeth Lipscombe Ritchie|Marianne Lipscombe/.test(bt), 'book.html withholds Jack Lipscombe living children');
   check(!/292-07-5631/.test(bt), 'book.html does not publish Paul Boyer SSN');
+  check(/Sidney Archobold Hancock/.test(bt) && /household 53/.test(bt) && /514 Eighth Ave/.test(bt) && /25 June 1887/.test(bt) && /Martha Rantz/.test(bt), 'book.html includes C2 Hancock/Lipscombe/Steinbock findings');
+  check(/Johannes Nunold/.test(bt) && /Anna Maria Dietrich/.test(bt) && /first cousins/.test(bt) && /2126594/.test(bt) && /2126816/.test(bt) && /Marsal Chrétien/.test(bt) && /3927 Drexel/.test(bt), 'book.html includes C2 Boyer/Nunnold/Wingen findings');
+  check(/16215 Oxley/.test(bt) && /Fort Ord/.test(bt) && /Marian Morton Shapiro/.test(bt) && /Zion Memorial Park/.test(bt) && /364607642/.test(bt) && /10230 Dexter/.test(bt) && /9404 Oakland/.test(bt), 'book.html includes C2 Morton/Goldstein findings');
+  check(!/still appears in no primary record/.test(bt) && !/Wingen acts were not viewed/.test(bt) && !/no record names Henry.s father/.test(bt), 'book.html drops superseded C2 statements');
   check(berr.length === 0, 'book.html has zero console/page errors');
   await bp.close();
 

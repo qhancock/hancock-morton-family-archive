@@ -29,7 +29,10 @@ with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED,compresslevel=8) as z:
                 'research/deep-ancestry/browse_dec25.md','research/deep-ancestry/browse_dec25_findings.json','research/morton/browse_dec25.md','research/morton/browse_dec25_findings.json',
                 'research/schonberger/strat_dec26_fredi_brazil.md','research/schonberger/strat_dec26_fredi_brazil_findings.json',
                 'research/schonberger/strat_dec26_fredi_europe.md','research/schonberger/strat_dec26_fredi_europe_findings.json',
-                'research/justus/strat_dec26_justus.md','research/justus/strat_dec26_justus_findings.json']:
+                'research/justus/strat_dec26_justus.md','research/justus/strat_dec26_justus_findings.json',
+                'research/hancock2/strat_dec26_hancock.md','research/hancock2/strat_dec26_hancock_findings.json',
+                'research/boyer/strat_dec26_boyer.md','research/boyer/strat_dec26_boyer_findings.json',
+                'research/morton/strat_dec26_morton.md','research/morton/strat_dec26_morton_findings.json']:
         p=os.path.join(ROOT,rel)
         if os.path.exists(p): z.write(p,'Hancock_Morton_Christmas_Archive/'+rel.replace(os.sep,'/')); count+=1; total+=os.path.getsize(p)
 print('WROTE',out,'files',count,'uncompressed MB',round(total/1048576,1),'zip MB',round(os.path.getsize(out)/1048576,1))

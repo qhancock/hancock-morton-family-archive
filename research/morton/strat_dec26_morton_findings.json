@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "title": "Morton / Goldstein / Jakubowitz (Detroit) — strategic-records pass (genealogy-agent-skills / @ItsCuthulhu thread strategies)",
+    "compiled": "2026-12-26",
+    "companion_report": "research/morton/strat_dec26_morton.md",
+    "evidence_dir": "research/morton/strat_dec26_morton_evidence",
+    "method": "Direct HTTP/JSON queries plus the real Chrome via opencode browse for JS-heavy sites; skill surname_variants.py; NARA AAD NUMIDENT SS-5 files; Library and Archives Canada Collection Search (basic HTML); Bentley Historical Library DJN/DJC archive (OCR, download_text, original page JPEGs); Find a Grave; Internet Archive text (1950 Toledo telephone directory); DuckDuckGo HTML.",
+    "confidence_scale": ["A = documented (direct record, corroborated)", "B = probable (multi-point convergence)", "C = possible lead", "D = unresolved conflict"],
+    "evidence_classes": ["image", "index", "compiled", "snippet", "negative", "blocked"],
+    "constraints": "No purchases, no account creation/login, no CAPTCHA/WAF bypass, no contact with living people, no living-person private details. Only new files written under research/morton/; no existing files edited; nothing committed."
+  },
+  "corrections_to_current_archive": [
+    {
+      "id": "C1",
+      "item": "Goldie Morton obituary (d. 8 Jun 1971)",
+      "current": "browse_dec25: no obituary found in DJN OCR for 11/18 June 1971.",
+      "correction": "Obituary IS present: Detroit Jewish News, 11 June 1971, p.51. Text: 'GOLDIE MORTON, 16215 Oxley, Southfield, died June 8. She leaves her husband, Dr. David; a son, Dr. Carl of Fort Ord, Calif.; two daughters, Mrs. Alan (Marian) Shapiro of Cleveland and Hannah; three brothers, two sisters and two grandchildren.'",
+      "source": "https://digital.bentley.umich.edu/djnews/djn.1971.06.11.001/51",
+      "evidence": "djn_1971-06-11_p51_goldie_morton_obit_crop.jpg; djn_1971-06-11_p51.jpg"
+    },
+    {
+      "id": "C2",
+      "item": "Marian Morton (d. 1978)",
+      "current": "No Find a Grave memorial or Michigan record; possibly died outside Michigan; exact dates open.",
+      "correction": "Marian Morton married Alan Shapiro and lived in Cleveland, Ohio. Find a Grave 274319863, Zion Memorial Park Cemetery, Bedford Heights, Cuyahoga Co., Ohio, 1939–1978, headstone 'Beloved Wife & Mother Marian Shapiro 1939 1978' (photo by Beth Martin, 2024). SSDI-derived AncientFaces entry: born 18 Nov 1939, died July 1978 (age 38). Identity probable (strong); exact dates probable but compiled-only.",
+      "source": "https://www.findagrave.com/memorial/274319863 ; https://www.ancientfaces.com/directory/name/marian-shapiro",
+      "evidence": "fg_274319863_marian_shapiro.html; fg_274319863_marian_shapiro_photo.jpg"
+    },
+    {
+      "id": "C3",
+      "item": "Israel Goldstein's bakery",
+      "current": "Owner of Goldstein's Bakery on Dexter Blvd. (1943 obit); no address.",
+      "correction": "Goldstein's Bakery, 10230 Dexter Blvd., TOWNSEND 8-4929. First anniversary in Dec 1936 (opened c. Dec 1935). Original article and ad, Detroit Jewish Chronicle, 18 Dec 1936, p.11; ads continue in DJN 1944–1955.",
+      "source": "https://digital.bentley.umich.edu/djnews/djc.1936.12.18.001/11",
+      "evidence": "djc_1936-12-18_p11_goldsteins_bakery_anniversary_crop.jpg; djc_1936-12-18_p11_goldsteins_bakery_ad_crop.jpg; djc_1936-12-18_p11.jpg"
+    },
+    {
+      "id": "C4",
+      "item": "Abraham Jakubowitz's bakery / immigration year",
+      "current": "Baker at death (1948 certificate); 'in this community 42 yrs.' (c. 1906).",
+      "correction": "A. Jakubowitz opened the Co-operative Bakery, 9404 Oakland Ave. near Westminster, grand opening 19 Dec 1936; 'veteran in local baking circles, having spent the last 30 years in the baking business' (c. 1906 onward), matching 'in this community 42 yrs.' Original ad (p.5) and article (p.11), Detroit Jewish Chronicle, 18 Dec 1936.",
+      "source": "https://digital.bentley.umich.edu/djnews/djc.1936.12.18.001/5 ; https://digital.bentley.umich.edu/djnews/djc.1936.12.18.001/11",
+      "evidence": "djc_1936-12-18_p5_jakubowitz_cooperative_bakery_ad_crop.jpg; djc_1936-12-18_p11_jakubowitz_opens_new_bakery_crop.jpg; djc_1936-12-18_p5.jpg"
+    },
+    {
+      "id": "C5",
+      "item": "Hannah Goldstein's maiden name",
+      "current": "Jakubowicz/Jacobs (marriage index; gravestone; death certificates anglicise to Jacobs).",
+      "correction": "Add federal corroboration: NUMIDENT SS-5 (SSN 364607642) for daughter Rose S. Jacobs (other name Rose Sarah Goldstein) names mother HANNAH JAKUBOWICZ and father ISRAEL GOLDSTEIN, birthplace CZENETOCHOWA, Poland, DOB 23 Jan 1912.",
+      "source": "NARA AAD NUMIDENT series s=5057, file dt=3429, SSN 364607642",
+      "evidence": "aad_numident_rose_jacobs_364607642.html"
+    }
+  ],
+  "new_facts": [
+    {
+      "id": "N1",
+      "claim": "NUMIDENT SS-5 record for Rose S. Jacobs (SSN 364607642): other name Rose Sarah Goldstein; DOB 23 Jan 1912; birthplace Czenetochowa, Poland; father Israel Goldstein; mother Hannah Jakubowicz; female; record cycle 6 Dec 1983.",
+      "grade": "A",
+      "confidence": "Confirmed (NARA AAD federal index abstract; digital abstract, not SS-5 image)",
+      "evidence_class": "index",
+      "source": "https://aad.archives.gov/aad/record-detail.jsp?dt=3429&mtch=4&cat=all&tf=F&sc=31504,31432,31460,31508,31445,31446,31447,31491,31466&bc=sl,fd&txt_31432=ROSE&op_31432=0&nfo_31432=V,15,1900&txt_31508=JACOBS&op_31508=0&nfo_31508=V,20,1900&txt_31447=1912&op_31447=3&nfo_31447=N,4,1900&rpp=10&pg=1&rid=5854019&rlst=5835094,5843042,5851195,5854019",
+      "evidence": ["aad_numident_rose_jacobs_364607642.html"],
+      "significance": "First U.S. federal record naming Hannah's maiden name in the Polish form JAKUBOWICZ, matching the 1901 Częstochowa marriage index (GOLDSZTEJN Izrajel x JAKUBOWICZ Chana) and the gravestones. Does not name a sibling; Hannah–Abraham siblinghood remains probable (strong), not proved.",
+      "discrepancy": "SS-5 DOB 23 Jan 1912 vs family/JRI 23 Feb 1912 (Sura Rojza, 1912 act 96). Day 23 agrees; month differs."
+    },
+    {
+      "id": "N2",
+      "claim": "Goldie Morton obituary, Detroit Jewish News, 11 June 1971, p.51: died June 8 at 16215 Oxley, Southfield; leaves husband Dr. David; son Dr. Carl of Fort Ord, Calif.; daughters Mrs. Alan (Marian) Shapiro of Cleveland and Hannah; three brothers, two sisters, two grandchildren.",
+      "grade": "A",
+      "confidence": "Confirmed (original page image + OCR text)",
+      "evidence_class": "image",
+      "source": "https://digital.bentley.umich.edu/djnews/djn.1971.06.11.001/51",
+      "evidence": ["djn_1971-06-11_p51_goldie_morton_obit_crop.jpg", "djn_1971-06-11_p51.jpg"],
+      "significance": "Corrects 25 Dec negative; identifies Marian as Mrs. Alan Shapiro of Cleveland; locates Dr. Carl Morton at Fort Ord, Calif. in June 1971 (corroborates 1971 Army service/discharge)."
+    },
+    {
+      "id": "N3",
+      "claim": "Marian (Morton) Shapiro, wife of Alan Shapiro of Cleveland, died 1978 and is buried at Zion Memorial Park Cemetery, Bedford Heights, Cuyahoga County, Ohio; headstone 'Beloved Wife & Mother Marian Shapiro 1939 1978' (Find a Grave 274319863, photo by Beth Martin 2024).",
+      "grade": "B",
+      "confidence": "Probable (strong) for identity; exact dates compiled-only",
+      "evidence_class": "image",
+      "source": "https://www.findagrave.com/memorial/274319863",
+      "evidence": ["fg_274319863_marian_shapiro_photo.jpg", "fg_274319863_marian_shapiro.html"],
+      "compiled_dates": "AncientFaces (SSDI-derived): b. 18 Nov 1939, d. July 1978, age 38 — https://www.ancientfaces.com/directory/name/marian-shapiro (compiled, not primary)."
+    },
+    {
+      "id": "N4",
+      "claim": "Goldstein's Bakery located at 10230 Dexter Blvd., phone Townsend 8-4929; celebrated first anniversary Dec 1936 (opened c. Dec 1935). Ads for Goldstein's Bakery 10230 Dexter continue in Detroit Jewish News 1944–1955.",
+      "grade": "A",
+      "confidence": "Confirmed (original page image)",
+      "evidence_class": "image",
+      "source": "https://digital.bentley.umich.edu/djnews/djc.1936.12.18.001/11",
+      "evidence": ["djc_1936-12-18_p11_goldsteins_bakery_anniversary_crop.jpg", "djc_1936-12-18_p11_goldsteins_bakery_ad_crop.jpg", "djc_1936-12-18_p11.jpg"],
+      "note": "The 1936 article names the bakery, not the proprietor; attribution to Israel Goldstein rests on the 1943 DJN obituary. Continuing-ad hits are OCR/snippet-level (DJN 7 Sep 1945 p.66; 20 Sep 1946 p.50; 12 Sep 1947 p.50; 1 Oct 1948 p.62; 1951–1955 snippets)."
+    },
+    {
+      "id": "N5",
+      "claim": "A. Jakubowitz (Abraham) opened the Co-operative Bakery at 9404 Oakland Ave. near Westminster, grand opening Saturday 19 Dec 1936; 'veteran in local baking circles, having spent the last 30 years in the baking business'.",
+      "grade": "A",
+      "confidence": "Confirmed (original page image, ad + article)",
+      "evidence_class": "image",
+      "source": "https://digital.bentley.umich.edu/djnews/djc.1936.12.18.001/5 ; https://digital.bentley.umich.edu/djnews/djc.1936.12.18.001/11",
+      "evidence": ["djc_1936-12-18_p5_jakubowitz_cooperative_bakery_ad_crop.jpg", "djc_1936-12-18_p11_jakubowitz_opens_new_bakery_crop.jpg", "djc_1936-12-18_p5.jpg"],
+      "significance": "Confirms Abraham Jakubowitz as a Detroit baker and gives his business address; '30 years' in baking in Dec 1936 (c. 1906) matches the 1948 certificate's 'in this community 42 yrs.' Both Israel Goldstein and Abraham Jakubowitz were Detroit bakers in Dec 1936."
+    },
+    {
+      "id": "N6",
+      "claim": "Carl Goldstein obituary, DJN 24 Apr 1987 p.102: died 14 Apr 1987, former Detroiter of Ft. Lauderdale; son Stephen, daughter Gretchen Berk; brothers Seymour Morton, Dr. David Morton (Boca Raton) and Morris Morton (Cocoanut Creek); sister Mrs. Harry (Rose) Jacobs; two grandchildren.",
+      "grade": "A",
+      "confidence": "Confirmed (OCR text)",
+      "evidence_class": "snippet",
+      "source": "https://digital.bentley.umich.edu/djnews/djn.1987.04.24.001/102",
+      "evidence": []
+    },
+    {
+      "id": "N7",
+      "claim": "Mollie Gelberg obituary, DJN 3 Jan 2003 p.112: died 29 Dec 2002; husband Eddy Gelberg; daughters Marie Berlin, Annette Topor; sister Sarah Davis; 'dear sister of the late Al Jacobs, the late Samuel Jacobs, the late Maury Jacobs, the late Rose Mankoff and the late Goldie Morton.'",
+      "grade": "A",
+      "confidence": "Confirmed (OCR text)",
+      "evidence_class": "snippet",
+      "source": "https://digital.bentley.umich.edu/djnews/djn.2003.01.03.001/112",
+      "evidence": [],
+      "significance": "Confirms Abraham and Dora's children, including Maury Jacobs, and that Goldie Morton was one of the Jakubowitz siblings."
+    },
+    {
+      "id": "N8",
+      "claim": "Abraham Jakubowitz unveiling notices (as 'Abraham Jacobs (Jakubowitz)'): monument unveiled Sunday 10 Apr 1949 at Machpelah Cemetery (DJN 1 Apr 1949 p.24; DJC 1 Apr 1949 p.15; DJC 8 Apr 1949 p.15).",
+      "grade": "A",
+      "confidence": "Confirmed (OCR text)",
+      "evidence_class": "snippet",
+      "source": "https://digital.bentley.umich.edu/djnews/djn.1949.04.01.001/24 ; https://digital.bentley.umich.edu/djnews/djc.1949.04.01.001/15 ; https://digital.bentley.umich.edu/djnews/djc.1949.04.08.001/15",
+      "evidence": []
+    },
+    {
+      "id": "N9",
+      "claim": "Workmens Circle Cemetery (Find a Grave cemetery 2011) is a distinct cemetery in Clinton Township, Macomb County, Michigan (administered by Hebrew Memorial Chapel); no Israel Goldstein listed there. Clover Hill Park Cemetery (FG 288) lists Israel, Hannah, Herman, Jonas, Carl Goldstein and Arthur A. Gould; no Rebecca Goldstein (Krasner/Krasnow) there.",
+      "grade": "A",
+      "confidence": "Confirmed for FG listings; burial conflict remains D",
+      "evidence_class": "index",
+      "source": "https://www.findagrave.com/cemetery/2011/workmens-circle-cemetery ; https://www.findagrave.com/cemetery/288/clover-hill-park-cemetery",
+      "evidence": []
+    }
+  ],
+  "rejected_or_unlinked": [
+    {
+      "id": "R1",
+      "item": "Israel Goldstein, SSN 157241360, b. 15 Sep 1873, USSR; father Oscar Goldstein, mother Rebecka Pogadia (AAD NUMIDENT dt=3428).",
+      "status": "REJECTED homonym",
+      "reason": "Parents conflict with Israel Goldstein son of Moses Aaron and (per 1943 certificate, uncertain) Sarah. Not attached.",
+      "evidence": ["aad_numident_israel_goldstein_157241360_homonym.html"]
+    },
+    {
+      "id": "R2",
+      "item": "Mendel Jakubowicz (15855 Northlawn Ave., Detroit; d. 29 Sep 1947; wife Gitla; son David Jay; sister Mrs. Harry L. Zale; arrived 1938 from Danzig; JNF land gift 1946).",
+      "status": "not linked (possible distant kin only, C)",
+      "reason": "No shared parents, siblings or town named; only named sibling is Mrs. Harry L. Zale. Separate Detroit Jakubowicz family (DJN 10 Oct 1947 p.18; DJN 7 Jun 1946 p.6)."
+    },
+    {
+      "id": "R3",
+      "item": "Detroit Brame family (Samuel S. Brame memorial donations 1937; Howard Brame student 1938–39; Irving Brame author 1950).",
+      "status": "not linked",
+      "reason": "No record connects them to 'Mrs. D. Brame of Toledo' or to the Jakubowicz family."
+    }
+  ],
+  "negative_searches": [
+    {"search": "Szukaj w Archiwach (AP Częstochowa Jewish vital records, 1901 marriage act 51 / births)", "where": "https://www.szukajwarchiwach.gov.pl/", "result": "blocked — Imperva interactive challenge; not solved/retried.", "evidence_class": "blocked"},
+    {"search": "JRI-Poland new search (Częstochowa 1901 marriage, births)", "where": "https://jri-poland.org/search/", "result": "blocked — search free but full results require a JRI-Poland researcher account (login).", "evidence_class": "blocked"},
+    {"search": "JewishGen Poland collection (Częstochowa/CRARG records)", "where": "https://www.jewishgen.org/databases/searchjson.php", "result": "blocked — HTTP 401 NOT_LOGGED_IN (login required).", "evidence_class": "blocked"},
+    {"search": "Geneteka for Częstochowa Jewish (mojż.) records", "where": "geneteka.genealodzy.pl", "result": "negative — no Częstochowa Jewish parish in any province for B/M/D.", "evidence_class": "negative"},
+    {"search": "Toledo Jewish cemeteries for Brame", "where": "Find a Grave cemeteries 444322, 40628, 2402917", "result": "negative — no Brame burial (variants checked).", "evidence_class": "negative"},
+    {"search": "Toledo city Find a Grave for Brame", "where": "Find a Grave locationId city_110319", "result": "negative — 3 fuzzy results (Bramel), no Brame.", "evidence_class": "negative"},
+    {"search": "Toledo 1950 telephone directory for Brame", "where": "Internet Archive toledovicinityte00ohio", "result": "negative — 88 OCR hits all refer to Brame Place (street); no Brame surname subscriber.", "evidence_class": "negative"},
+    {"search": "1950 census Lucas Co., Ohio for Brame/Brahm/Bram/Braham/Brom", "where": "NARA 1950 census API", "result": "negative (weak; OCR index noisy) — no OCR name match.", "evidence_class": "negative"},
+    {"search": "Bentley archive for Brame", "where": "Bentley DJN/DJC full text", "result": "Only Abraham's 1948 obituary (Mrs. D. Brame of Toledo); no obituary or notice linking Detroit Brames or giving her given name.", "evidence_class": "negative"},
+    {"search": "LAC passenger lists 1865–1935 for 'Goldestein' and 'Israel Goldstein'", "where": "recherche-collection-search.bac-lac.gc.ca", "result": "Goldestein: 0; Israel Goldstein: 7 hits (1898–1907 arrivals age 7/20/22/28/40 + Canadian naturalization lists 1922–23 and 1945); none 1920.", "evidence_class": "negative"},
+    {"search": "AAD NUMIDENT SS-5 for David G. Morton (1907/1908, middle G), Seymour Morton, Carl Morton, Carl Goldstein 1917, Morris Morton 1920, Herman Goldstein 1910, Jonas Goldstein 1903, Arthur Gould 1904/1905, Goldie Morton/Jakubowitz", "where": "NARA AAD dt=3429/3432/3428/3434/3447", "result": "negative in AAD partial SS-5 files (which do not contain all applications).", "evidence_class": "negative"},
+    {"search": "Rebecca Krasner/Krasnow (Israel's 1943 wife) marriage/obituary/burial", "where": "Bentley archive 1940–55; Find a Grave Clover Hill", "result": "negative — no relevant hit.", "evidence_class": "negative"}
+  ],
+  "open_items": [
+    {"priority": 1, "item": "1901 Częstochowa marriage act 51 + children's birth acts (images/transcriptions with parents)", "why": "Would name Hannah's parents directly and could prove Hannah–Abraham siblinghood.", "how": "JRI-Poland researcher account; FamilySearch login; SzWA without bot challenge; AP Częstochowa."},
+    {"priority": 1, "item": "Hannah–Abraham siblinghood", "status": "Probable (strong), not proved; unchanged."},
+    {"priority": 2, "item": "Marian Shapiro exact birth/death dates and Ohio death record", "why": "Compiled SSDI entry gives 18 Nov 1939 – July 1978; 1978 Ohio death certificate not freely online.", "how": "Ohio death certificate / Cleveland Jewish News / Plain Dealer obituary archives."},
+    {"priority": 2, "item": "Mrs. D. Brame of Toledo and M. A. Jacobs of New York", "status": "not found", "how": "Toledo 1940s city directories and Blade obituaries; Ohio death index; NYC death index/obituaries."},
+    {"priority": 2, "item": "Israel Goldstein 1920 arrival ('Israel Goldestein', 19 Dec 1920, Montreal)", "status": "unconfirmed; not in LAC indexed passenger lists", "how": "Ancestry image CANIMM1913PLIST_2000908420-00336 (paywalled); Ocean Arrivals/Form 30A."},
+    {"priority": 3, "item": "Israel Goldstein's 1943 wife Rebecca (Krasner/Krasnow)", "status": "open — no marriage/obituary/burial found."},
+    {"priority": 3, "item": "Burial conflict Workmen's Circle vs Clover Hill", "status": "D unresolved; burial-lot cards needed."},
+    {"priority": 3, "item": "Carried-over blocked: David G. Morton Declaration 61201/206234 & final 1192/554163, Goldie 1951 naturalization, Ontario marriage 1932, 1930/1940 censuses, SS-5 images, 1942 Old Man's Draft", "status": "blocked (Ancestry subscription / FamilySearch login)."},
+    {"priority": 3, "item": "Holocaust victims", "status": "No named record found this pass; no victim proved to be a relative."}
+  ],
+  "files_written": {
+    "report": "research/morton/strat_dec26_morton.md",
+    "findings": "research/morton/strat_dec26_morton_findings.json",
+    "evidence_dir": "research/morton/strat_dec26_morton_evidence",
+    "evidence_files": [
+      "aad_numident_rose_jacobs_364607642.html",
+      "aad_numident_israel_goldstein_157241360_homonym.html",
+      "djn_1971-06-11_p51.jpg",
+      "djn_1971-06-11_p51_goldie_morton_obit_crop.jpg",
+      "djc_1936-12-18_p11.jpg",
+      "djc_1936-12-18_p11_jakubowitz_opens_new_bakery_crop.jpg",
+      "djc_1936-12-18_p11_goldsteins_bakery_anniversary_crop.jpg",
+      "djc_1936-12-18_p11_goldsteins_bakery_ad_crop.jpg",
+      "djc_1936-12-18_p5.jpg",
+      "djc_1936-12-18_p5_jakubowitz_cooperative_bakery_ad_crop.jpg",
+      "djn_1948-08-27_p14_abraham_obit_crop.jpg",
+      "fg_274319863_marian_shapiro.html",
+      "fg_274319863_marian_shapiro_photo.jpg",
+      "variants_Goldstein.json",
+      "variants_Jakubowicz.json",
+      "variants_Prumnicki.json",
+      "variants_Morton.json",
+      "variants_Brame.json",
+      "variants_Krasner.json"
+    ]
+  },
+  "sources": [
+    {"id": "AAD-NUMIDENT", "title": "NARA Access to Archival Databases, Numerical Identification Files (NUMIDENT), SS-5 Application Files", "url": "https://aad.archives.gov/aad/series-description.jsp?s=5057&cat=all&bc=sl"},
+    {"id": "AAD-ROSE", "title": "NUMIDENT SS-5 full record, Rose S. Jacobs, SSN 364607642", "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=3429&mtch=4&cat=all&tf=F&sc=31504,31460,31432,31508,31445,31446,31447,31491,31466&bc=sl,fd&txt_31432=ROSE&txt_31508=JACOBS&txt_31447=1912&rid=5854019"},
+    {"id": "DJN-1971-GOLDIE", "title": "Detroit Jewish News, 11 Jun 1971, p.51 — Goldie Morton obituary", "url": "https://digital.bentley.umich.edu/djnews/djn.1971.06.11.001/51"},
+    {"id": "DJC-1936-P5", "title": "Detroit Jewish Chronicle, 18 Dec 1936, p.5 — A. Jakubowitz / Co-operative Bakery grand opening ad", "url": "https://digital.bentley.umich.edu/djnews/djc.1936.12.18.001/5"},
+    {"id": "DJC-1936-P11", "title": "Detroit Jewish Chronicle, 18 Dec 1936, p.11 — 'A. Jakubowitz Opens New Bakery'; 'Goldstein's Bakery on Dexter Celebrates First Anniversary'; Goldstein's Bakery ad", "url": "https://digital.bentley.umich.edu/djnews/djc.1936.12.18.001/11"},
+    {"id": "DJN-1987-CARL", "title": "Detroit Jewish News, 24 Apr 1987, p.102 — Carl Goldstein obituary", "url": "https://digital.bentley.umich.edu/djnews/djn.1987.04.24.001/102"},
+    {"id": "DJN-2003-GELBERG", "title": "Detroit Jewish News, 3 Jan 2003, p.112 — Mollie Gelberg obituary", "url": "https://digital.bentley.umich.edu/djnews/djn.2003.01.03.001/112"},
+    {"id": "DJN-1947-MENDEL", "title": "Detroit Jewish News, 10 Oct 1947, p.18 — Mendel Jakubowicz obituary (separate family)", "url": "https://digital.bentley.umich.edu/djnews/djn.1947.10.10.001/18"},
+    {"id": "FG-MARIAN", "title": "Find a Grave 274319863 — Marian Shapiro (1939–1978), Zion Memorial Park Cemetery, Bedford Heights, Ohio", "url": "https://www.findagrave.com/memorial/274319863"},
+    {"id": "ANCIENTFACES", "title": "AncientFaces directory — Marian Shapiro (1939–1978), SSDI-derived: Nov 18, 1939 – Jul 1978", "url": "https://www.ancientfaces.com/directory/name/marian-shapiro"},
+    {"id": "FG-CLOVERHILL", "title": "Find a Grave cemetery 288 — Clover Hill Park Cemetery", "url": "https://www.findagrave.com/cemetery/288/clover-hill-park-cemetery"},
+    {"id": "FG-WORKMENS", "title": "Find a Grave cemetery 2011 — Workmens Circle Cemetery, Clinton Township, Macomb Co., MI", "url": "https://www.findagrave.com/cemetery/2011/workmens-circle-cemetery"},
+    {"id": "LAC", "title": "Library and Archives Canada Collection Search — Passenger lists 1865–1935, Israel Goldstein", "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Result?ST=STAD&DataSource=Genealogy&dataset=Genealogy%7CImmCit%7CPasLisAndBorEnt&q_1=Goldstein%20Israel&q_type_1=q&Operator_q_1=AND&wbdisable=true"},
+    {"id": "IA-TOLEDO-TEL", "title": "Toledo and vicinity telephone directory, August 1950 (Internet Archive)", "url": "https://archive.org/details/toledovicinityte00ohio"},
+    {"id": "JRI-NEW", "title": "JRI-Poland new search (login-gated full results)", "url": "https://jri-poland.org/search/"},
+    {"id": "SZWA", "title": "Szukaj w Archiwach (blocked by Imperva challenge)", "url": "https://www.szukajwarchiwach.gov.pl/"}
+  ]
+}

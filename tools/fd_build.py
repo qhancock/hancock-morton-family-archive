@@ -12,6 +12,7 @@ from fd_fredi import *  # 25 Dec 2026 Fredi/Alfredo Schönberger: sources X132-X
 from fd_browse_dec25 import *  # 25 Dec 2026 browser re-pass ("Pass A"): sources X168-X183, Madeleine entry 931, Krausz, Justus/Friedenthal corrections
 from fd_browse_dec25_passb import *  # 25 Dec 2026 browser re-pass ("Pass B"): sources X184-X208, Hancock 1950 census, Lipscombe, Boyer/Marshall, Morton death certificates
 from fd_strat_dec26_c1 import *  # 26 Dec 2026 strategy pass C1: sources X209-X236, Fredi/Alfred Schönberger (1953 voyage, 2013 death), Justus arrivals/naturalisation, Braun Katalin correction
+from fd_strat_dec26_c2 import *  # 26 Dec 2026 strategy pass C2: sources X237-X266, Hancock/Lipscombe/Steinbock, Nunnold/Wingen, Morton/Goldstein/Jakubowitz
 
 OUT = os.path.join(ROOT, 'site', 'data', 'family.json')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
@@ -208,7 +209,14 @@ era_map={
  'e_justus_arrival_1948':'newlife', 'e_george_arrival_1948':'newlife', 'e_peter_birth_1948':'newlife',
  'e_justus_naturalization_1954':'newlife', 'e_justus_ny_arrivals_1958_1961':'newlife',
  'e_gabor_bano_draft_1942':'interwar', 'e_samuel_friedenthal_census_1905':'long19', 'e_sidney_friedenthal_marriage_1922':'interwar',
- 'e_alfred_stockholm_passport_1952':'newlife'
+ 'e_alfred_stockholm_passport_1952':'newlife',
+ # 26 Dec 2026 strategy pass C2 (Hancock/Lipscombe, Boyer/Nunnold/Marsal, Morton/Goldstein)
+ 'e_sidney_wwi_draft_1918':'interwar', 'e_hancock_1871_census':'long19', 'e_hancock_1900_soundex':'long19',
+ 'e_clara_emigration_1887':'long19', 'e_school_census_jack_1921_1926':'interwar',
+ 'e_harry_steinbock_draft_1917':'interwar', 'e_harry_steinbock_draft_1942':'interwar', 'e_harry_steinbock_death_1949':'newlife',
+ 'e_marsal_birth_1811':'long19', 'e_marsal_schantz_marriage_1834':'long19', 'e_chretien_marsal_1841_table':'long19',
+ 'e_nunnold_parents_marriage_1840':'long19', 'e_nunnold_cousins_1824':'long19', 'e_seneca_directory_1894':'long19',
+ 'e_toledo_phone_1950':'newlife', 'e_goldsteins_bakery_1936':'interwar', 'e_jakubowitz_bakery_1936':'interwar'
 }
 for e in events:
     e['era']=era_map.get(e['id'],'recent')

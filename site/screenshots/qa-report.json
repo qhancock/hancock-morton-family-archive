@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-26T06:33:39.099Z",
+  "startedAt": "2026-12-26T17:16:34.129Z",
   "browsers": {
     "desktop": {
       "version": "161.0.8219.4",
@@ -134,7 +134,7 @@
     {
       "name": "desktop: tree shows known ancestor arcs",
       "ok": true,
-      "detail": "known=73, unknown=362, labels=51"
+      "detail": "known=78, unknown=352, labels=51"
     },
     {
       "name": "desktop: tree renders root hub and fan",
@@ -154,12 +154,12 @@
     {
       "name": "desktop: \"All\" generations renders",
       "ok": true,
-      "detail": "known 73 → 171, active=All"
+      "detail": "known 78 → 182, active=All"
     },
     {
       "name": "desktop: pedigree layout toggle shows cards",
       "ok": true,
-      "detail": "{\"cards\":74,\"pedVisible\":true,\"fanHidden\":true}"
+      "detail": "{\"cards\":79,\"pedVisible\":true,\"fanHidden\":true}"
     },
     {
       "name": "desktop: clicking a fan tile opens the person drawer",
@@ -174,12 +174,12 @@
     {
       "name": "desktop: artifacts gallery renders cards",
       "ok": true,
-      "detail": "count=96, imgs=96"
+      "detail": "count=114, imgs=114"
     },
     {
       "name": "desktop: artifact kind filters exist",
       "ok": true,
-      "detail": "All 96 | Photographs 29 | Documents 67"
+      "detail": "All 114 | Photographs 30 | Documents 84"
     },
     {
       "name": "desktop: artifacts view has no page-level horizontal overflow",
@@ -189,17 +189,17 @@
     {
       "name": "desktop: artifact kind filter narrows the grid",
       "ok": true,
-      "detail": "photographs=29 of 96"
+      "detail": "photographs=30 of 114"
     },
     {
       "name": "desktop: artifact viewer opens as a modal",
       "ok": true,
-      "detail": "{\"open\":true,\"counter\":\"01/96\",\"title\":\"Madeleine Justus, “Nano”\",\"img\":true,\"hash\":\"#artifact=a_madeleine_portrait\"}"
+      "detail": "{\"open\":true,\"counter\":\"01/114\",\"title\":\"Madeleine Justus, “Nano”\",\"img\":true,\"hash\":\"#artifact=a_madeleine_portrait\"}"
     },
     {
       "name": "desktop: viewer ArrowRight advances to the next artifact",
       "ok": true,
-      "detail": "01/96 → 02/96"
+      "detail": "01/114 → 02/114"
     },
     {
       "name": "desktop: Escape closes the viewer and returns to #artifacts",
@@ -209,12 +209,12 @@
     {
       "name": "desktop: timeline renders event cards",
       "ok": true,
-      "detail": "events=139, eras=6"
+      "detail": "events=156, eras=6"
     },
     {
       "name": "desktop: timeline line filters exist",
       "ok": true,
-      "detail": "All 139 | Hancock 29 | Justus 75 | Morton 25 | Boyer & Nunnold 19"
+      "detail": "All 156 | Hancock 37 | Justus 75 | Morton 27 | Boyer & Nunnold 26"
     },
     {
       "name": "desktop: timeline has no page-level horizontal overflow",
@@ -224,7 +224,7 @@
     {
       "name": "desktop: timeline line filter narrows the events",
       "ok": true,
-      "detail": "filtered=29 of 139"
+      "detail": "filtered=37 of 156"
     },
     {
       "name": "desktop: places map renders world paths and markers",
@@ -309,7 +309,7 @@
     {
       "name": "desktop: Sources panel explains the confidence labels and lists sources",
       "ok": true,
-      "detail": "sources≈297, groups=11"
+      "detail": "sources≈327, groups=11"
     },
     {
       "name": "desktop: Escape closes the Evidence modal",
@@ -344,17 +344,17 @@
     {
       "name": "desktop: deep link #person=H_Sidney opens Sidney A. Hancock",
       "ok": true,
-      "detail": "{\"open\":true,\"name\":\"Sidney A. Hancock\"}"
+      "detail": "{\"open\":true,\"name\":\"Sidney Archobold Hancock\"}"
     },
     {
       "name": "desktop: deep link #artifact= opens the statute artifact",
       "ok": true,
-      "detail": "{\"open\":true,\"counter\":\"24/96\"}"
+      "detail": "{\"open\":true,\"counter\":\"24/114\"}"
     },
     {
       "name": "desktop: book.html renders",
       "ok": true,
-      "detail": "{\"title\":\"The Hancocks & Mortons — Printable Edition\",\"h\":12,\"textLen\":538465,\"imgs\":9,\"broken\":0,\"overflowX\":1101}"
+      "detail": "{\"title\":\"The Hancocks & Mortons — Printable Edition\",\"h\":12,\"textLen\":625606,\"imgs\":9,\"broken\":0,\"overflowX\":1294}"
     },
     {
       "name": "desktop: zero console errors",
@@ -374,7 +374,7 @@
     {
       "name": "mobile: tree shows known ancestor arcs",
       "ok": true,
-      "detail": "known=73, unknown=362, labels=51"
+      "detail": "known=78, unknown=352, labels=51"
     },
     {
       "name": "mobile: tree renders root hub and fan",
@@ -394,12 +394,12 @@
     {
       "name": "mobile: \"All\" generations renders",
       "ok": true,
-      "detail": "known 73 → 171, active=All"
+      "detail": "known 78 → 182, active=All"
     },
     {
       "name": "mobile: pedigree layout toggle shows cards",
       "ok": true,
-      "detail": "{\"cards\":74,\"pedVisible\":true,\"fanHidden\":true}"
+      "detail": "{\"cards\":79,\"pedVisible\":true,\"fanHidden\":true}"
     },
     {
       "name": "mobile: clicking a fan tile opens the person drawer",
@@ -414,12 +414,12 @@
     {
       "name": "mobile: artifacts gallery renders cards",
       "ok": true,
-      "detail": "count=96, imgs=96"
+      "detail": "count=114, imgs=114"
     },
     {
       "name": "mobile: artifact kind filters exist",
       "ok": true,
-      "detail": "All 96 | Photographs 29 | Documents 67"
+      "detail": "All 114 | Photographs 30 | Documents 84"
     },
     {
       "name": "mobile: artifacts view has no page-level horizontal overflow",
@@ -429,17 +429,17 @@
     {
       "name": "mobile: artifact kind filter narrows the grid",
       "ok": true,
-      "detail": "photographs=29 of 96"
+      "detail": "photographs=30 of 114"
     },
     {
       "name": "mobile: artifact viewer opens as a modal",
       "ok": true,
-      "detail": "{\"open\":true,\"counter\":\"01/96\",\"title\":\"Madeleine Justus, “Nano”\",\"img\":true,\"hash\":\"#artifact=a_madeleine_portrait\"}"
+      "detail": "{\"open\":true,\"counter\":\"01/114\",\"title\":\"Madeleine Justus, “Nano”\",\"img\":true,\"hash\":\"#artifact=a_madeleine_portrait\"}"
     },
     {
       "name": "mobile: viewer ArrowRight advances to the next artifact",
       "ok": true,
-      "detail": "01/96 → 02/96"
+      "detail": "01/114 → 02/114"
     },
     {
       "name": "mobile: Escape closes the viewer and returns to #artifacts",
@@ -449,12 +449,12 @@
     {
       "name": "mobile: timeline renders event cards",
       "ok": true,
-      "detail": "events=139, eras=6"
+      "detail": "events=156, eras=6"
     },
     {
       "name": "mobile: timeline line filters exist",
       "ok": true,
-      "detail": "All 139 | Hancock 29 | Justus 75 | Morton 25 | Boyer & Nunnold 19"
+      "detail": "All 156 | Hancock 37 | Justus 75 | Morton 27 | Boyer & Nunnold 26"
     },
     {
       "name": "mobile: timeline has no page-level horizontal overflow",
@@ -464,7 +464,7 @@
     {
       "name": "mobile: timeline line filter narrows the events",
       "ok": true,
-      "detail": "filtered=29 of 139"
+      "detail": "filtered=37 of 156"
     },
     {
       "name": "mobile: places map renders world paths and markers",
@@ -544,7 +544,7 @@
     {
       "name": "mobile: Sources panel explains the confidence labels and lists sources",
       "ok": true,
-      "detail": "sources≈297, groups=11"
+      "detail": "sources≈327, groups=11"
     },
     {
       "name": "mobile: Escape closes the Evidence modal",
@@ -579,17 +579,17 @@
     {
       "name": "mobile: deep link #person=H_Sidney opens Sidney A. Hancock",
       "ok": true,
-      "detail": "{\"open\":true,\"name\":\"Sidney A. Hancock\"}"
+      "detail": "{\"open\":true,\"name\":\"Sidney Archobold Hancock\"}"
     },
     {
       "name": "mobile: deep link #artifact= opens the statute artifact",
       "ok": true,
-      "detail": "{\"open\":true,\"counter\":\"24/96\"}"
+      "detail": "{\"open\":true,\"counter\":\"24/114\"}"
     },
     {
       "name": "mobile: book.html renders",
       "ok": true,
-      "detail": "{\"title\":\"The Hancocks & Mortons — Printable Edition\",\"h\":12,\"textLen\":538442,\"imgs\":9,\"broken\":0,\"overflowX\":641}"
+      "detail": "{\"title\":\"The Hancocks & Mortons — Printable Edition\",\"h\":12,\"textLen\":625583,\"imgs\":9,\"broken\":0,\"overflowX\":834}"
     },
     {
       "name": "mobile: zero console errors",
@@ -626,8 +626,8 @@
   ],
   "pages": {
     "desktop-tree": {
-      "known": 73,
-      "unknown": 362,
+      "known": 78,
+      "unknown": 352,
       "hub": true,
       "title": "Family tree",
       "gens": [
@@ -643,19 +643,19 @@
       "navActive": "Tree"
     },
     "desktop-artifacts": {
-      "count": 96,
-      "imgs": 96,
+      "count": 114,
+      "imgs": 114,
       "active": "view-artifacts",
       "kinds": [
-        "All 96",
-        "Photographs 29",
-        "Documents 67"
+        "All 114",
+        "Photographs 30",
+        "Documents 84"
       ],
       "overflowX": 0
     },
     "mobile-tree": {
-      "known": 73,
-      "unknown": 362,
+      "known": 78,
+      "unknown": 352,
       "hub": true,
       "title": "Family tree",
       "gens": [
@@ -671,17 +671,17 @@
       "navActive": "Tree"
     },
     "mobile-artifacts": {
-      "count": 96,
-      "imgs": 96,
+      "count": 114,
+      "imgs": 114,
       "active": "view-artifacts",
       "kinds": [
-        "All 96",
-        "Photographs 29",
-        "Documents 67"
+        "All 114",
+        "Photographs 30",
+        "Documents 84"
       ],
       "overflowX": 0
     }
   },
-  "finishedAt": "2026-12-26T06:34:45.724Z",
+  "finishedAt": "2026-12-26T17:17:40.685Z",
   "ok": true
 }
