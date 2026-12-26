@@ -3,7 +3,7 @@
 import json, os
 ROOT = r'C:\Users\Quinn\HancockFamilyHistory'
 data = json.load(open(os.path.join(ROOT, 'research', 'story_chapters.json'), encoding='utf-8'))
-out = ['# The Hancocks & Mortons — Story Draft (updated 25 December 2026)', '']
+out = ['# The Hancocks & Mortons — Story Draft (updated 26 December 2026)', '']
 for c in data['chapters']:
     out.append('## %s. %s' % (c.get('number'), c.get('title')))
     if c.get('subtitle'):

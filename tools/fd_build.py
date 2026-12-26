@@ -11,6 +11,7 @@ from fd_justus import *  # 25 Dec 2026 Justus/Friedenthal/Goitein: sources X89-X
 from fd_fredi import *  # 25 Dec 2026 Fredi/Alfredo Schönberger: sources X132-X155, Brazil/Europe follow-up
 from fd_browse_dec25 import *  # 25 Dec 2026 browser re-pass ("Pass A"): sources X168-X183, Madeleine entry 931, Krausz, Justus/Friedenthal corrections
 from fd_browse_dec25_passb import *  # 25 Dec 2026 browser re-pass ("Pass B"): sources X184-X208, Hancock 1950 census, Lipscombe, Boyer/Marshall, Morton death certificates
+from fd_strat_dec26_c1 import *  # 26 Dec 2026 strategy pass C1: sources X209-X236, Fredi/Alfred Schönberger (1953 voyage, 2013 death), Justus arrivals/naturalisation, Braun Katalin correction
 
 OUT = os.path.join(ROOT, 'site', 'data', 'family.json')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
@@ -125,7 +126,7 @@ meta = {
  'edition':'Family Edition',
  'rootId':'I001',
  'rootPersonId':'I001',
- 'asOf':'25 December 2026',
+ 'asOf':'26 December 2026',
  'statsNote':'A living archive. Dates and links carry confidence labels; open questions are named, not hidden.',
  'dedication':'For the Hancocks and Mortons — and for everyone whose name was nearly lost.'
 }
@@ -200,7 +201,14 @@ era_map={
  'e_hancock_1950_census':'newlife', 'e_jack_lipscombe_birth':'long19', 'e_jack_lipscombe_death':'recent', 'e_winifred_fix_death':'newlife',
  'e_nunnold_marshall_marriage':'long19', 'e_harold_nunnold_birth':'long19', 'e_charles_boyer_civil_war':'long19', 'e_charles_boyer_death':'long19',
  'e_mary_catherine_nunnold_birth':'interwar', 'e_urbain_tessier_born':'origins', 'e_pierre_you_death':'origins',
- 'e_goldstein_czestochowa_marriage_1901':'long19', 'e_herman_goldstein_death_1949':'newlife', 'e_dora_jakubowitz_death_1964':'newlife', 'e_rose_mankoff_death_1954':'newlife'
+ 'e_goldstein_czestochowa_marriage_1901':'long19', 'e_herman_goldstein_death_1949':'newlife', 'e_dora_jakubowitz_death_1964':'newlife', 'e_rose_mankoff_death_1954':'newlife',
+ # 26 Dec 2026 strategy pass C1 (Fredi/Schönberger + Justus)
+ 'e_fredi_voyage_1953':'newlife', 'e_fredi_death_2013':'recent', 'e_eivor_inventory_2012':'recent',
+ 'e_fredi_sao_paulo_1969_1972':'newlife', 'e_jeno_buchenwald_1944':'war', 'e_janos_florida_1949':'newlife',
+ 'e_justus_arrival_1948':'newlife', 'e_george_arrival_1948':'newlife', 'e_peter_birth_1948':'newlife',
+ 'e_justus_naturalization_1954':'newlife', 'e_justus_ny_arrivals_1958_1961':'newlife',
+ 'e_gabor_bano_draft_1942':'interwar', 'e_samuel_friedenthal_census_1905':'long19', 'e_sidney_friedenthal_marriage_1922':'interwar',
+ 'e_alfred_stockholm_passport_1952':'newlife'
 }
 for e in events:
     e['era']=era_map.get(e['id'],'recent')
@@ -236,6 +244,10 @@ place_meta={
  'satu_mare':('Romania','Satu Mare County','justus','Satu Mare · Szatmárnémeti · Satmar'),
  'haifa':('Israel','Haifa District','justus','Haifa · חֵיפָה'),
  'austin':('United States','Texas','hancock',''),
+ 'stockholm':('Sweden','Stockholm County','justus','Stockholm'),
+ 'hamburg':('Germany','Hamburg','justus','Hamburg'),
+ 'buchenwald':('Germany','Thuringia','justus','KL Buchenwald · Buchenwald-Wille (near Weimar)'),
+ 'marseille':('France','Bouches-du-Rhône','justus','Marseille'),
 }
 for pl in places:
     m=place_meta.get(pl['id'],('','','',''))

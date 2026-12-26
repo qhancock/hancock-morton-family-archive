@@ -15,6 +15,7 @@ with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED,compresslevel=8) as z:
             relp=os.path.relpath(dp,ROOT)
             parts=relp.split(os.sep)
             if any(x in parts for x in exclude_parts): continue
+            if any(p.startswith('evidence_') or p.endswith('_evidence') for p in parts): continue
             if root=='research' and relp!='research' and not any(os.path.exists(os.path.join(dp,f)) and f in keep_research_files for f in fn) and not any(f in ('dossier.md','facts.json') for f in fn):
                 continue
             for f in fn:
@@ -25,7 +26,10 @@ with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED,compresslevel=8) as z:
                 z.write(p,arc); count+=1; total+=os.path.getsize(p)
     for rel in ['research/schonberger/browse_madeleine_dec25.md','research/schonberger/browse_madeleine_dec25_findings.json','research/justus/browse_dec25.md','research/justus/browse_dec25_findings.json',
                 'research/hancock2/browse_dec25.md','research/hancock2/browse_dec25_findings.json','research/boyer/browse_dec25.md','research/boyer/browse_dec25_findings.json',
-                'research/deep-ancestry/browse_dec25.md','research/deep-ancestry/browse_dec25_findings.json','research/morton/browse_dec25.md','research/morton/browse_dec25_findings.json']:
+                'research/deep-ancestry/browse_dec25.md','research/deep-ancestry/browse_dec25_findings.json','research/morton/browse_dec25.md','research/morton/browse_dec25_findings.json',
+                'research/schonberger/strat_dec26_fredi_brazil.md','research/schonberger/strat_dec26_fredi_brazil_findings.json',
+                'research/schonberger/strat_dec26_fredi_europe.md','research/schonberger/strat_dec26_fredi_europe_findings.json',
+                'research/justus/strat_dec26_justus.md','research/justus/strat_dec26_justus_findings.json']:
         p=os.path.join(ROOT,rel)
         if os.path.exists(p): z.write(p,'Hancock_Morton_Christmas_Archive/'+rel.replace(os.sep,'/')); count+=1; total+=os.path.getsize(p)
 print('WROTE',out,'files',count,'uncompressed MB',round(total/1048576,1),'zip MB',round(os.path.getsize(out)/1048576,1))

@@ -1,0 +1,281 @@
+{
+  "project": "Fredi (Alfredo) Schonberger in Brazil — strategy pass (court gazettes, CNPJ, reverse-address, FAN, burial, open APIs)",
+  "date": "2026-12-26",
+  "follows_from": [
+    "research/schonberger/fredi_brazil_followup.md",
+    "research/schonberger/fredi_brazil_pass2.md",
+    "research/schonberger/dossier.md",
+    "research/schonberger/browse_madeleine_dec25.md"
+  ],
+  "scope": "Public sources only; no purchases, logins, CAPTCHA solving or contact with living people. New files only: strat_dec26_fredi_brazil.md, strat_dec26_fredi_brazil_findings.json, strat_dec26_fredi_brazil_evidence/. Existing files untouched.",
+  "bottom_line": "Alfred Schonberger died on 12 July 2013. TJSP Itu alvará sentence 1004177-15.2017.8.26.0286 (11 Sep 2017, published DJSP 15/09/2017 p. 601) states that Suzanne Margareta Schonberger requested the judicial release of INSS pension residues of her father 'Alfred Schonberger, falecido em 12 de julho de 2013', citing the death certificate, and names his three adult children Krister Eugenio Schonberger, Curt Olov Schonberger and Suzanne Margareta Schonberger. Eivor Teresia Margareta Schonberger's Belém inventory (TJPA 0017693-56.2001.8.14.0301, DJPA 2011-2014) names Alfred and the same three children as heirs; the children renounced and the estate went to Alfred except apartment 91 at Ed. Dina Claire, Rua Haddock Lobo 1310, São Paulo. MyHeritage/Geni World Family Tree has 'Alfredo Schönberger, 1920-2013' (spouse Eivor, 3 children, 4 siblings, died 2013 aged 93). DOSP 1969/1972 shows Alfred and Eivor at Largo do Paissandu 72, 24º andar, São Paulo, partners in Artesanato Merk S/A with Nikolaus and Magda Schiller, with Alfred described as 'brasileiro' (probable naturalisation). The death place and burial place are not stated in the public sentence and were not found (not in the four São Paulo Chevra Kadisha cemeteries 2006-2026, not in Sweden's grave index, no Find a Grave memorial). The São Paulo 'Alfredo Schonberger' who died c. 2012 (inventory 0077274-20.2012.8.26.0002, widow Rosina, children Adriana and Alfredo Schonberger Junior) is a different man and must not be merged.",
+  "new_findings": [
+    {
+      "id": "N1",
+      "type": "official court sentence, full text (transcript)",
+      "evidence_class": "official court record transcript (JusBrasil Inteiro Teor of TJSP sentence; death certificate recited, not viewed)",
+      "grade": "A- / documented",
+      "statement": "Alfred Schonberger died on 12 July 2013 and left three adult children: Krister Eugenio Schonberger, Curt Olov Schonberger and Suzanne Margareta Schonberger.",
+      "court": "TJSP, Foro de Itu/SP, Alvará Judicial - Lei 6858/80 - Levantamento de Valor",
+      "process": "1004177-15.2017.8.26.0286 (masked XXXXX-15.2017.8.26.0286 on the jurisprudence page; full number from the JusBrasil DJSP document link)",
+      "judge": "Andrea Leme Luchini",
+      "sentence_date": "2017-09-11",
+      "published": "DJSP 15/09/2017, Judicial - 1ª Instância - Interior - Parte II, p. 601",
+      "quote": "SUZANNE MARGARETA SCHONBERGER requer a expedição de ALVARÁ JUDICIAL para levantamento de valores residuais de benefícios previdenciários existentes em nome de seu genitor Alfred Schonberger, falecido em 12 de julho de 2013. ... Em razão de seu falecimento (certidão de óbito pgs. 17), o de cujus deixou três filhos maiores de idade, a saber, Krister Eugenio Schonberger, Curt Olov Schonberger e Suzanne Margareta Schonberger.",
+      "also": [
+        "INSS old-age pension NB 41-079599608-0 and survivor pension NB 21-120224861-3 in his name; residues released to Suzanne with the other children's renunciation.",
+        "Does NOT state place of death or burial place; the death certificate (case p. 17) is not public online.",
+        "Sentence date in the body: Itu, 11 de setembro de 2017."
+      ],
+      "urls": [
+        "https://www.jusbrasil.com.br/jurisprudencia/tj-sp/5468079435",
+        "https://www.jusbrasil.com.br/diarios/160777700/djsp-judicial-1a-instancia-interior-parte-ii-15-09-2017-pg-601"
+      ],
+      "evidence": "KEY_tjsp_itu_alvara_2017_sentence.txt"
+    },
+    {
+      "id": "N2",
+      "type": "official court gazette transcripts (DJPA)",
+      "evidence_class": "official court gazette transcript",
+      "grade": "A- / documented (for the inventory and heirs); date of Eivor's death not printed",
+      "statement": "Eivor Teresia Margareta Schonberger's Belém inventory (TJPA 8ª Vara Cível, process 0017693-56.2001.8.14.0301, opened 2001) names her heirs Alfred Schonberger, Curt Olov Schonberger, Krister Eugênio Schonberger and Suzanne Margareta Schonberger; the children renounced their shares; the estate was awarded to Alfred, excluding apartment 91 at Edifício Dina Claire, Rua Haddock Lobo 1310, São Paulo. Sentence dated 8 May 2012 (published 14 May 2012; date corrected and republished 25 Sep 2012); formal de partilha homologated 22 April 2014.",
+      "publications": [
+        {"date": "2011-06-10", "page": "132", "url": "https://www.jusbrasil.com.br/diarios/27590759/pg-132-diario-de-justica-do-estado-do-para-djpa-de-10-06-2011", "quote": "Exclua-se do rol dos bens partilháveis o imóvel localizado na rua Haddock Lobo n.º 1.310, apartamento 91 do Ed. ¿Dina Claire¿ (São Paulo). A renúncia à herança só é admitida por escritura pública ou termo nos autos (Código Civil, art. 1.806)"},
+        {"date": "2011-11-25", "page": "131", "url": "https://www.jusbrasil.com.br/diarios/32581721/djpa-25-11-2011-pg-131", "quote": "designo o dia 06/12/2011 às 09:30 horas, para que a Inventariante compareça na 8ª Vara Cível da Capital, para assinar o Termo de Renuncia à Herança."},
+        {"date": "2012-05-14", "page": "155", "url": "https://www.jusbrasil.com.br/diarios/36919269/djpa-14-05-2012-pg-155", "quote": "Trata-se de Ação de Inventário movida pelos herdeiros Alfred Schonberger, Curt Olov Schonberger, Krister Eugênio Schonberger e Suzanne Margareta Schonberger dos bens deixados por Eivor Teresia Margareta Schonberger. Os filhos da falecida renunciaram seus quinhões ... atribuindo ao herdeiro Alfred Schonberger, a totalidade dos bens do espólio enumerados às fls. 112/113, excluindo-se o apartamento nº 91, localizado no Edifício ¿Dina Claire¿, na Rua Haddock Lobo, na cidade de São Paulo"},
+        {"date": "2012-09-25", "page": "278", "url": "https://www.jusbrasil.com.br/diarios/40819685/djpa-25-09-2012-pg-278", "quote": "Diante do evidente erro material, defiro o pedido de fl. 230, para retificar data em que foi prolatada a sentença de fls. 217, para o dia 08/05/2012, devendo ser republicada nos termos abaixo ... Belém, 08 de maio de 2012."},
+        {"date": "2012-12-04", "page": "202", "url": "https://www.jusbrasil.com.br/diarios/43826041/djpa-04-12-2012-pg-202", "quote": "Expeça-se o formal de partilha observando-se o requerido à fl. 244. Após, archive-se."},
+        {"date": "2014-04-28", "page": "235", "url": "https://www.jusbrasil.com.br/diarios/69488040/djpa-28-04-2014-pg-235", "quote": "homologo o formal de partilha retificado ... Belém, 22 de abril de 2014"}
+      ],
+      "evidence": "KEY_djpa_eivor_inventory_2011-2014.txt"
+    },
+    {
+      "id": "N3",
+      "type": "official court gazette transcript (DJSP) + court-index page",
+      "evidence_class": "official gazette transcript + compiled index",
+      "grade": "A- / documented",
+      "statement": "In the 2022 Atibaia municipal tax execution the defendant is 'Alfred Schonberger - Espolio' (estate of Alfred Schonberger).",
+      "process": "1504224-88.2022.8.26.0048 (TJSP, Execução Fiscal, Prefeitura Municipal de Atibaia)",
+      "quote": "PROCESSO : 150XXXX-88.2022.8.26.0048 CLASSE : EXECUÇÃO FISCAL EXEQTE : PREFEITURA MUNICIPAL DE ATIBAIA EXECTDO : Alfred Schonberger - Espolio",
+      "urls": [
+        "https://www.jusbrasil.com.br/diarios/1209421207/djsp-judicial-1a-instancia-interior-parte-i-21-10-2022-pg-840"
+      ],
+      "evidence": "KEY_djsp_atibaia_espolio_2022_and_related.txt"
+    },
+    {
+      "id": "N4",
+      "type": "official gazette OCR (DOSP) + CNPJ open data",
+      "evidence_class": "official gazette OCR + Receita Federal open data",
+      "grade": "B+ / A-",
+      "statement": "In 1969-1972 Alfred and Eivor Schonberger lived at Largo do Paissandu, 72, 24º andar, São Paulo. Alfred was a partner/director of Artesanato Merk S/A Indústria e Comércio (Rua Conselheiro João Alfredo 500, São Paulo; CNPJ 63.060.669/0001-99, opened 03/03/1971, baixada 31/12/2008) with Nikolaus Schiller and Magda Schiller (Rua Frei Caneca 1332, apto 42) and Francisco José de Albuquerque Cabral. Eivor is described as Swedish with 'Carteira Modelo 19 N.O RG. 1.816.159' (her APESP R.E. certificate 1816159); Alfred is described as 'BRASILEIRO', implying naturalisation between 1953 and 1972.",
+      "urls": [
+        "https://www.jusbrasil.com.br/diarios/5694693/pg-15-ineditoriais-diario-oficial-do-estado-de-sao-paulo-dosp-de-06-04-1972",
+        "https://www.jusbrasil.com.br/diarios/4864891/pg-30-ineditoriais-diario-oficial-do-estado-de-sao-paulo-dosp-de-23-08-1969"
+      ],
+      "evidence": "KEY_dosp_1969_1972_company_and_address.txt; cnpj/minhareceita_63060669000199_redacted.json"
+    },
+    {
+      "id": "N5",
+      "type": "compiled/user-contributed database snippet",
+      "evidence_class": "search-engine snippet (MyHeritage Geni World Family Tree page; direct page blocked by Incapsula)",
+      "grade": "C (corroborated by N1 for the year 2013)",
+      "statement": "MyHeritage/Geni World Family Tree entry 'Alfredo Schönberger, 1920 - 2013', married to Eivor Schönberger, 3 children, 4 siblings; died in 2013 aged 93.",
+      "urls": [
+        "https://www.myheritage.no/names/alfredo_sch%C3%B6nberger",
+        "https://www.myheritage.com/names/alfred_schoenberger"
+      ],
+      "evidence": "KEY_myheritage_geni_2013_snippets.txt"
+    },
+    {
+      "id": "N6",
+      "type": "court-index + gazette facts (addresses/properties)",
+      "evidence_class": "official gazette transcripts + compiled court indexes",
+      "grade": "B / B+",
+      "statement": "Family properties and litigation: apartment 91 at Edifício Dina Claire, Rua Haddock Lobo 1310, São Paulo (excluded from Eivor's estate; condominium case 1992/93); house at Rua Arco Íris 14, Jardim Imperial, Atibaia/SP (Atibaia IPTU debtor lists 2011/2012/2013; tax executions 1591/96 and 001xxxx-47.1999.8.26.0048; 'Espólio' defendant 2022; usucapião 1005705-41.2025.8.26.0048 and 100xxxx-09.2025.8.26.0048 listing Alfred among defendants); lots at Loteamento Lagoinha, Juquitiba/SP (usucapião 001xxxx-13.2013.8.26.0268, captions 2015/2019); Belém IPTU execution over property seq. 191911 (TJPA 000xxxx-41.2009.8.14.0301; 2024 sentence on CDA nullity); toy factory Nalle Nil Manufatura de Brinquedos Ltda (CNPJ 45.233.483/0001-02, opened 28/12/1980, Rua Itanhaém 108, Jardim Montezano, Itapecerica da Serra/SP, baixada 31/12/2008) with ICMS execution 0000063-81.1992.8.26.0268 naming Alfred, Suzanne, Krister and Curt among the parties (running 1992-2025).",
+      "urls": [
+        "https://www.jusbrasil.com.br/jurisprudencia/tj-pa/2694889512",
+        "https://www.jusbrasil.com.br/jurisprudencia/tj-sp/7001699093",
+        "https://www.jusbrasil.com.br/diarios/129941705/djsp-judicial-1a-instancia-interior-parte-i-07-11-2016-pg-659",
+        "https://www.jusbrasil.com.br/diarios/103885680/djsp-judicial-1a-instancia-interior-parte-ii-10-11-2015-pg-239",
+        "https://www.jusbrasil.com.br/diarios/223257996/djsp-judicial-1a-instancia-interior-parte-ii-07-01-2019-pg-405",
+        "https://www.jusbrasil.com.br/diarios/146301745/djsp-editais-e-leiloes-12-05-2017-pg-395"
+      ],
+      "evidence": "KEY_djsp_atibaia_espolio_2022_and_related.txt; KEY_court_profile_escavador_jusbrasil.txt"
+    },
+    {
+      "id": "N7",
+      "type": "company registration (Receita Federal open data via mirrors)",
+      "evidence_class": "official open data (mirrors)",
+      "grade": "A",
+      "statement": "Camexim Captura Exportação e Importação Ltda (CNPJ 63.883.748/0001-08): matriz, opened 20/11/1991, EPP, capital R$ 0,00, CNAE 0311602 + 0312402, LOC ESTRADA DO TAPANA 339, ICOARACI, BELÉM/PA, CEP 66825-010; INAPTA 06/11/2018 (omissão de declarações); QSA: Alfred Schonberger (sócio-administrador, 20/11/1991, 80+), Eivor Teresia Margareta Schonberger (26/01/1996, 80+), Pedro Ferreira da Cunha (25/02/1999, 71-80). Casa dos Dados 'schonberger' search (92 companies) shows no other company of the couple.",
+      "urls": [
+        "https://minhareceita.org/63883748000108",
+        "https://publica.cnpj.ws/cnpj/63883748000108",
+        "https://api.opencnpj.org/63883748000108",
+        "https://casadosdados.com.br/solucao/cnpj?q=schonberger"
+      ],
+      "evidence": "camexim_minhareceita.json; camexim_cnpjws.json; camexim_opencnpj.json; cnpj/casadosdados_schonberger_all.txt"
+    },
+    {
+      "id": "N8",
+      "type": "court records (labour and tax)",
+      "evidence_class": "court decisions/gazette transcripts + compiled index",
+      "grade": "B+",
+      "statement": "Belém labour case ATOrd 0001713-84.2015.5.08.0018 (18ª Vara do Trabalho de Belém): Pedro Ferreira da Cunha v. Camexim and Alfred and Eivor Schonberger ('Reconhecimento de Relação de Emprego'), 3rd Registro de Imóveis de Belém as third party; asset searches negative; case suspended/overstayed (2025 decision). In 1991 the fishing union 'SIND COND MOT PESCA' sued CIAPESC and boat owners including Alfred Schonberger (TRT-8 ATOrd 0000026-26.1991.5.08.0007).",
+      "urls": [
+        "https://www.escavador.com/diarios/6010242/TRT-8/diario-de-justica-eletronico-nacional-(djen)/2025-01-08?page=799",
+        "https://www.jusbrasil.com.br/jurisprudencia/trt-8/4449764822",
+        "https://www.jusbrasil.com.br/jurisprudencia/trt-8/2583422931"
+      ],
+      "evidence": "KEY_court_profile_escavador_jusbrasil.txt; KEY_djsp_atibaia_espolio_2022_and_related.txt"
+    },
+    {
+      "id": "N9",
+      "type": "namesake exclusion (court indexes)",
+      "evidence_class": "compiled court-index pages",
+      "grade": "B (index)",
+      "statement": "A different São Paulo Alfredo Schonberger died c. 2012: inventory TJSP 0077274-20.2012.8.26.0002 (Santo Amaro; inventariante Adriana Schonberger; inventariado Alfredo Schonberger); widow Rosina Schonberger died c. 2016 (arrolamento 1022564-91.2016.8.26.0002 filed by Alfredo Schonberger Junior and Adriana Schonberger). Not to be merged with Fredi/Alfred (wife Eivor, children Krister/Curt/Suzanne, d. 12 July 2013).",
+      "urls": [
+        "https://www.escavador.com/nomes/alfredo-schonberger-0f6fc3ce43",
+        "https://www.escavador.com/processos-judiciais/102xxxx-9120168260002-cf19ddb17a"
+      ],
+      "evidence": "KEY_namesake_exclusion_sao_paulo_alfredo.txt"
+    }
+  ],
+  "archive_corrections": [
+    {
+      "person": "J_Fredi",
+      "field": "death",
+      "before": "blank / open ('alive in the 2000s')",
+      "after": "2013-07-12 (Alfred Schonberger); place not stated in the public sentence (case filed in Itu/SP); death documented by TJSP sentence 1004177-15.2017.8.26.0286 of 11 Sep 2017 reciting the death certificate",
+      "confidence": "high (documented) for the date; identity Fredi = Alfred = Alfredo probable-high (lead -> probable)"
+    },
+    {
+      "person": "J_Fredi",
+      "field": "notes/facts",
+      "before": "No death or probate record; Belém/SP life known from CNPJ and Segerstedt",
+      "after": "Add: Eivor's Belém inventory 0017693-56.2001.8.14.0301 (heirs Alfred + three children; children renounced; estate to Alfred except apt 91 Ed. Dina Claire, Rua Haddock Lobo 1310, SP); Alfred's death 12 Jul 2013 and INSS pensions (NB 41-079599608-0, NB 21-120224861-3); 'Espólio de Alfred Schonberger' in Atibaia tax execution 1504224-88.2022.8.26.0048; 1969-72 address Largo do Paissandu 72, 24º andar, SP; partner of Artesanato Merk S/A with Nikolaus & Magda Schiller; described 'brasileiro' in 1972 (naturalisation lead); house Rua Arco Íris 14, Jardim Imperial, Atibaia; Nalle Nil toy factory (Itapecerica da Serra) and Juquitiba lot interests.",
+      "confidence": "high for court/gazette facts; medium for naturalisation inference"
+    },
+    {
+      "person": "J_Eivor",
+      "field": "death/inventory",
+      "before": "Death 20 Mar 2001 Belém from Segerstedt only; CNPJ 1996/2001",
+      "after": "Add Belém inventory process 0017693-56.2001.8.14.0301 (8ª Vara Cível, TJPA; opened 2001; sentence 8 May 2012; formal de partilha 2014) naming heirs Alfred, Curt Olov, Krister Eugênio and Suzanne Margareta; exact death date 20 Mar 2001 still Segerstedt-only.",
+      "confidence": "high for inventory; medium for exact date"
+    },
+    {
+      "person": "J_Fredi",
+      "field": "namesake caution",
+      "before": "Living São Paulo 'Alfredo Schonberger'/'Alfredo Schonberger Junior' listed as excluded namesakes",
+      "after": "The elder São Paulo Alfredo Schonberger died c. 2012 (inventory TJSP 0077274-20.2012.8.26.0002; widow Rosina Schonberger d. c. 2016; children Adriana Schonberger and Alfredo Schonberger Junior). Do not attach that 2012 inventory to J_Fredi. A third homonym: Alfredo Schoenberger 1918-1993, Irati, Paraná.",
+      "confidence": "medium-high (index only)"
+    }
+  ],
+  "identification_chain": {
+    "fredi_equals_alfredo": "family statement + Geni/MyHeritage sibling list + SNB numismatic author + MyHeritage 'Alfredo Schönberger 1920-2013' — grade B (compiled/family)",
+    "alfredo_equals_alfred_schonberger": "APESP Delegacia id 3273460 (parents Eugen Schonberger/Hanna Berger; R.E. 1953 cert. 1809431); Rio immigration card index rec. 4949749 (b. 31 Mar 1920 'Orada Romania', arrival 1953); court records; Segerstedt — grade A-",
+    "alfred_equals_husband_of_eivor_and_father_of_three": "TJSP Itu alvará sentence 11/09/2017 (three children named; death 12/07/2013); TJPA Eivor inventory (heirs Alfred + the three children); CNPJ QSA; DOSP 1969/72 — grade A-",
+    "alfred_son_of_jeno_and_janka": "APESP index gives Eugen/Hanna Berger; Oradea 1914/1916/1918 registers show Jenő & Hani; no original record yet naming Alfred's parents (1920 Oradea birth entry book 00062 not digitised; death certificate not viewed) — grade B+ (probable)"
+  },
+  "namesakes_excluded": [
+    {"name": "Alfredo Schonberger (São Paulo elder; d. c. 2012)", "why": "Inventory TJSP 0077274-20.2012.8.26.0002; widow Rosina Schonberger (d. c. 2016); children Adriana Schonberger and Alfredo Schonberger Junior; different family from Fredi/Alfred.", "source": "Escavador/JusBrasil court indexes"},
+    {"name": "Alfred Schoenberger (1918-1993), Irati, Paraná", "why": "Different birth year/place; spouse Maria Angela Heer (FamilySearch Tree)", "source": "ancestors.familysearch.org quick search snippet"},
+    {"name": "Alfred Schonberger (Manhattan/Stockbridge; d. 2 Aug 2015)", "why": "NY insurance man; Find a Grave Stockbridge 1931-2015; NYT obituary", "source": "prior pass; Find a Grave"},
+    {"name": "Albert Schönberger (b. c. 1881, Catholic, Plata 1920)", "why": "Prior pass non-match", "source": "prior pass"},
+    {"name": "Alfred Schonberger (Israeli, R.E. 1955, parents Sigmund/Irene)", "why": "Prior pass non-match", "source": "prior pass"},
+    {"name": "Living São Paulo professionals Alfredo Schonberger / Alfredo Schonberger Junior", "why": "Private living persons; the Junior is the son of the 2012-deceased São Paulo namesake; not researched", "source": "prior pass + N9"}
+  ],
+  "negatives": [
+    {"source": "Chevra Kadisha de São Paulo monthly 'Histórico de óbitos' (2006-01 to 2026-11; 251 pages)", "result": "0 rows matching SCHONBERGER / SCHÖNBERGER / SCHOENBERGER / SCHONBERG / EIVOR / NILSSON; no burial of Alfred or Eivor in the four SP Jewish cemeteries"},
+    {"source": "SvenskaGravar.se", "result": "Schönberger 4 unrelated (Astrid E.E., Ilse, Lars Pritam, Sten Viktor); Schonberger 0; Eivor Schönberger 0"},
+    {"source": "Find a Grave", "result": "Alfredo Schonberger: 2 German hits; Alfred Schonberger: 15, none Brazil; Eivor Schonberger: none"},
+    {"source": "DOU (in.gov.br, all dates)", "result": "Schonberger 8 unrelated; Schönberger 6 unrelated; Camexim 6 ANATEL telecom notices; no probate/naturalisation/death notice"},
+    {"source": "FamilySearch Family Tree public ancestor search", "result": "No profile for our Alfred/Alfredo/Fredi/Eivor; fuzzy US/German/other-Brazil namesakes only"},
+    {"source": "Internet Archive full text (skill CLI ia-fulltext)", "result": "Noise hits only ('Schonberger Belem' 1,775); several FTS queries HTTP 400; no new Brazilian directory/almanac hits"},
+    {"source": "IOEPA / Diário Oficial do Pará", "result": "Camexim state tax notices 2010/2015/2016 and fishing-vessel lists 2008/2016; site:ioepa.com.br Schonberger = 0; no probate/death notice"},
+    {"source": "Itu local newspapers (Periscópio, Tribuna de Itu) via DDG site: search", "result": "no obituary/death notice indexed"},
+    {"source": "JusBrasil Diários / Escavador full-text queries", "result": "No inventory of Alfred Schonberger found in indexed gazettes; no obituary"}
+  ],
+  "access_failures": [
+    {"source": "FamilySearch record collections (e.g., 'Brasil, Pará, Registro Civil, 1815-1995', collection 4473609)", "failure": "record search requires FamilySearch sign-in; no login attempted. Collection ends 1995 (cannot hold 2001/2013 deaths; may hold 1953 Belém marriage)"},
+    {"source": "MyHeritage name pages", "failure": "Incapsula iframe/JS block (849-byte shell via HTTP; empty body in Chrome; r.jina.ai empty). Only search snippets used."},
+    {"source": "Google web search", "failure": "after ~30 queries served 'tráfego incomum' verification page; not bypassed; switched to Lycos and DuckDuckGo HTML"},
+    {"source": "falecidosnobrasil.org.br (CNF Brasil)", "failure": "search form protected by reCAPTCHA/Turnstile; not attempted"},
+    {"source": "Arquivo Nacional SIAN (sian.an.gov.br)", "failure": "login required; no account created; novosian beta not searched"},
+    {"source": "Hemeroteca Digital Brasileira (memoria.bn.gov.br)", "failure": "JS/POST search interface not navigated in this pass"},
+    {"source": "APESP card image / FamilySearch catalog 2140223", "failure": "login/purchase required (prior pass; not retried)"}
+  ],
+  "open_questions": [
+    {"id": "Q1", "question": "Where did Alfred Schonberger die and where is he buried?", "status": "open", "notes": "Death date 12 Jul 2013 documented; place/burial not stated in the public sentence. Excluded: SP Chevra Kadisha cemeteries (all monthly burials 2006-2026), Sweden, Find a Grave. Death certificate (TJSP case 1004177-15.2017.8.26.0286 p. 17) would give place and burial."},
+    {"id": "Q2", "question": "Did Alfred become a Brazilian citizen (1972 DOSP calls him 'brasileiro')? Does a naturalisation process name his parents and birthplace?", "status": "open / promising", "notes": "Arquivo Nacional holds naturalisation letters/processes 1822-1959; later decrees in DOU (Hemeroteca). Not searched in this pass (SIAN login; Hemeroteca JS)."},
+    {"id": "Q3", "question": "Does the death certificate of 12 Jul 2013 name his parents as Jenő/Eugen Schonberger and Janka/Hani Berger and his birthplace Oradea?", "status": "requires family/authorised request", "notes": "Certificate recited in TJSP Itu alvará 1004177-15.2017.8.26.0286 (p. 17). This is the single record that would turn Fredi=Alfred and son-of-Jeno into documented facts."},
+    {"id": "Q4", "question": "Can the 1953 Belém civil marriage be read (FamilySearch collection 4473609 or Belém cartório)?", "status": "blocked by login / not online", "notes": "Would name parents and birthplace."},
+    {"id": "Q5", "question": "Confirm Eivor's exact death date (20 March 2001) from the TJPA inventory autos or death certificate", "status": "open", "notes": "Inventory process 0017693-56.2001.8.14.0301 (opened 2001)."},
+    {"id": "Q6", "question": "Do the APESP/FamilySearch card images (Alfred id 3273460; Eivor rows) show birth 31.03.1920 Oradea and parents?", "status": "blocked by login/purchase (prior pass)", "notes": ""},
+    {"id": "Q7", "question": "Is the USHMM oral history interviewee 'Alfred Schonberger' (1989, irn509863) our Alfred?", "status": "unlinked", "notes": "Audio/transcript not obtained (prior pass)." },
+    {"id": "Q8", "question": "Who were Nikolaus and Magda Schiller (Alfred & Eivor's co-partners in Artesanato Merk S/A, 1969-72)?", "status": "FAN-club lead", "notes": "Possible link to the couple's entry into São Paulo industry and the Itu/Atibaia circle; not researched."}
+  ],
+  "next_steps": [
+    {"priority": 1, "action": "Obtain Alfred Schonberger's death certificate for 12 July 2013 (registry office probably Itu or São Paulo; certificate on p. 17 of TJSP process 1004177-15.2017.8.26.0286).", "why": "Expected to name parents (Eugen/Jenő and Hanna/Janka Berger), birthplace Oradea, place of death and burial; turns probable into documented."},
+    {"priority": 2, "action": "Obtain the 1920 Oradea birth entry for Alfred Schönberger (book BH-F-00032-01509-00062) from the Bihor archives / Descoperă.", "why": "Direct civil record naming Jenő Schönberger and Hani/Janka Berger as parents."},
+    {"priority": 3, "action": "Read the 1953 Belém civil marriage (Alfred Schonberger x Eivor Nilsson) in FamilySearch 'Brasil, Pará, Registro Civil, 1815-1995' (collection 4473609) or at the Belém cartório.", "why": "Names parents and birthplace; collection is indexed but requires a free FamilySearch login."},
+    {"priority": 4, "action": "Search Arquivo Nacional naturalisation records (1822-1959) and DOU/Hemeroteca Digital (c. 1953-1972) for Alfred Schonberger's naturalisation.", "why": "1972 DOSP calls him 'brasileiro'; naturalisation processes normally state birthplace and parents."},
+    {"priority": 5, "action": "Request APESP card images / FamilySearch catalog 2140223 (Alfred id 3273460, cert. 1809431, reg. 406252, p. 163).", "why": "Prior next step; parents, arrival details and photo."},
+    {"priority": 6, "action": "Check Itu/São Paulo municipal cemetery or funeral records for a July 2013 burial (once place is known from the death certificate).", "why": "SP Chevra Kadisha, Swedish and Find a Grave sources are negative."},
+    {"priority": 7, "action": "Confirm Eivor's death date 20 Mar 2001 from TJPA inventory autos 0017693-56.2001.8.14.0301 or her death certificate.", "why": "Current date is Segerstedt-only."},
+    {"priority": 8, "action": "Listen to/transcribe the first minutes of USHMM oral history irn509863 (Alfred Schonberger, 1989).", "why": "Could state birthplace and parents; still unlinked."}
+  ],
+  "sources": [
+    {"id": "T1", "title": "TJSP, Foro de Itu, Alvará Judicial 1004177-15.2017.8.26.0286 — sentence 11/09/2017, Judge Andrea Leme Luchini", "url": "https://www.jusbrasil.com.br/jurisprudencia/tj-sp/5468079435", "type": "official court sentence, Inteiro Teor transcript (JusBrasil Jurisprudência)", "quotes": ["Alfred Schonberger, falecido em 12 de julho de 2013", "certidão de óbito pgs. 17", "Krister Eugenio Schonberger, Curt Olov Schonberger e Suzanne Margareta Schonberger", "Itu, 11 de setembro de 2017"]},
+    {"id": "T2", "title": "DJSP 15/09/2017, p. 601 (publication of the Itu alvará sentence)", "url": "https://www.jusbrasil.com.br/diarios/160777700/djsp-judicial-1a-instancia-interior-parte-ii-15-09-2017-pg-601", "type": "official gazette transcript"},
+    {"id": "T3", "title": "TJPA, 8ª Vara Cível de Belém, inventory 0017693-56.2001.8.14.0301 — DJPA 2011-2014", "urls": ["https://www.jusbrasil.com.br/diarios/27590759/pg-132-diario-de-justica-do-estado-do-para-djpa-de-10-06-2011", "https://www.jusbrasil.com.br/diarios/32581721/djpa-25-11-2011-pg-131", "https://www.jusbrasil.com.br/diarios/36919269/djpa-14-05-2012-pg-155", "https://www.jusbrasil.com.br/diarios/40819685/djpa-25-09-2012-pg-278", "https://www.jusbrasil.com.br/diarios/43826041/djpa-04-12-2012-pg-202", "https://www.jusbrasil.com.br/diarios/69488040/djpa-28-04-2014-pg-235"], "type": "official gazette transcript", "quotes": ["Trata-se de Ação de Inventário movida pelos herdeiros Alfred Schonberger, Curt Olov Schonberger, Krister Eugênio Schonberger e Suzanne Margareta Schonberger dos bens deixados por Eivor Teresia Margareta Schonberger", "atribuindo ao herdeiro Alfred Schonberger, a totalidade dos bens do espólio ... excluindo-se o apartamento nº 91, localizado no Edifício ¿Dina Claire¿, na Rua Haddock Lobo, na cidade de São Paulo", "Exclua-se do rol dos bens partilháveis o imóvel localizado na rua Haddock Lobo n.º 1.310, apartamento 91 do Ed. ¿Dina Claire¿ (São Paulo)"]},
+    {"id": "T4", "title": "DJSP 21/10/2022, p. 840 — 'Alfred Schonberger - Espolio' (Atibaia tax execution 1504224-88.2022.8.26.0048)", "url": "https://www.jusbrasil.com.br/diarios/1209421207/djsp-judicial-1a-instancia-interior-parte-i-21-10-2022-pg-840", "type": "official gazette transcript"},
+    {"id": "T5", "title": "DOSP 06/04/1972, p. 15 (Artesanato Merk S/A) and DOSP 23/08/1969, p. 30", "urls": ["https://www.jusbrasil.com.br/diarios/5694693/pg-15-ineditoriais-diario-oficial-do-estado-de-sao-paulo-dosp-de-06-04-1972", "https://www.jusbrasil.com.br/diarios/4864891/pg-30-ineditoriais-diario-oficial-do-estado-de-sao-paulo-dosp-de-23-08-1969"], "type": "official gazette OCR", "quotes": ["ALFRED [SC]HONBERGER BRASILEIRO ... INDUSTRIAL, RESIDENTE NESTA CAPITAL NO [LARGO PAISSANDU] 72 - 24.0 ANDAR", "[EI]VOR TEREZIA MARGARETTA SCHONBERGER SUECA, COM [PE]RMANENCIA LEGAL NO PAIS PELA CARTEIRA MODELO 19 N.O RG. 1.816.159 ... LARGO PAISSANDU, 72 - 24.0 ANDAR"]},
+    {"id": "T6", "title": "DJSP 07/11/2016 p. 659 (Atibaia tax execution 001xxxx-47.1999.8.26.0048, curador), DJSP 12/05/2017 p. 395 (list '1591/96 FM ATIBAIA ALFRED SCHONBERGER'), DJSP 10/11/2015 p. 239 and DJSP 07/01/2019 p. 405 (Juquitiba usucapião 001xxxx-13.2013.8.26.0268)", "urls": ["https://www.jusbrasil.com.br/diarios/129941705/djsp-judicial-1a-instancia-interior-parte-i-07-11-2016-pg-659", "https://www.jusbrasil.com.br/diarios/146301745/djsp-editais-e-leiloes-12-05-2017-pg-395", "https://www.jusbrasil.com.br/diarios/103885680/djsp-judicial-1a-instancia-interior-parte-ii-10-11-2015-pg-239", "https://www.jusbrasil.com.br/diarios/223257996/djsp-judicial-1a-instancia-interior-parte-ii-07-01-2019-pg-405"], "type": "official gazette transcript"},
+    {"id": "T7", "title": "TJPA 2ª Vara de Execução Fiscal, process 000xxxx-41.2009.8.14.0301 — sentence 2024 (IPTU, imóvel seq. 191911)", "url": "https://www.jusbrasil.com.br/jurisprudencia/tj-pa/2694889512", "type": "court sentence transcript"},
+    {"id": "T8", "title": "TJSP Atibaia, process 1591/96 (XXXXX-89.1996.8.26.0048) — sentence 12/02/2014 (F M Atibaia x Alfred Schonberger, extinguished)", "url": "https://www.jusbrasil.com.br/jurisprudencia/tj-sp/7001699093", "type": "court sentence transcript"},
+    {"id": "T9", "title": "TRT-8 ATOrd 0001713-84.2015.5.08.0018 (Pedro Ferreira da Cunha x Camexim, Alfred and Eivor Schonberger) — DJEN 08/01/2025; TRT-8 ATOrd 0000026-26.1991.5.08.0007 (SIND COND MOT PESCA)", "urls": ["https://www.escavador.com/diarios/6010242/TRT-8/diario-de-justica-eletronico-nacional-(djen)/2025-01-08?page=799", "https://www.jusbrasil.com.br/jurisprudencia/trt-8/4449764822", "https://www.jusbrasil.com.br/jurisprudencia/trt-8/2583422931"], "type": "court decisions / gazette transcripts"},
+    {"id": "T10", "title": "MyHeritage / Geni World Family Tree name page 'Alfredo Schönberger, 1920 - 2013' (snippet only)", "url": "https://www.myheritage.no/names/alfredo_sch%C3%B6nberger", "type": "compiled user-contributed database (search snippet)", "quotes": ["Alfredo Schönberger, 1920 - 2013", "giftet seg med Eivor Schönberger. De hadde 3 barn", "i en alder av 93", "Geni Verdenstre"]},
+    {"id": "T11", "title": "Receita Federal CNPJ open data via Minha Receita / CNPJ.ws / OpenCNPJ — Camexim 63.883.748/0001-08; Artesanato Merk 63.060.669/0001-99; Nalle Nil 45.233.483/0001-02", "urls": ["https://minhareceita.org/63883748000108", "https://publica.cnpj.ws/cnpj/63883748000108", "https://api.opencnpj.org/63883748000108", "https://minhareceita.org/63060669000199", "https://minhareceita.org/45233483000102"], "type": "official open data"},
+    {"id": "T12", "title": "Escavador / JusBrasil court-index name pages (Alfred Schonberger 32 processes; Eivor 10 processes; Camexim 21 processes) and São Paulo namesake cluster (Alfredo Schonberger, Adriana, Rosina)", "urls": ["https://www.escavador.com/nomes/alfred-schonberger-cf3b5fe767", "https://www.escavador.com/nomes/eivor-teresia-margareta-schonberger-9dc55082bd", "https://www.jusbrasil.com.br/nome/alfred-schonberger/cpf-6_Sa26ZyQc9", "https://www.escavador.com/nomes/alfredo-schonberger-0f6fc3ce43", "https://www.escavador.com/processos-judiciais/102xxxx-9120168260002-cf19ddb17a"], "type": "compiled court indexes"}
+  ],
+  "evidence_files": [
+    "README.md",
+    "KEY_tjsp_itu_alvara_2017_sentence.txt",
+    "KEY_djpa_eivor_inventory_2011-2014.txt",
+    "KEY_djsp_atibaia_espolio_2022_and_related.txt",
+    "KEY_dosp_1969_1972_company_and_address.txt",
+    "KEY_myheritage_geni_2013_snippets.txt",
+    "KEY_namesake_exclusion_sao_paulo_alfredo.txt",
+    "KEY_court_profile_escavador_jusbrasil.txt",
+    "KEY_negatives_and_access_notes.txt",
+    "camexim_minhareceita.json",
+    "camexim_cnpjws.json",
+    "camexim_opencnpj.json",
+    "cnpj/casadosdados_schonberger_all.txt",
+    "cnpj/minhareceita_63060669000199_redacted.json",
+    "cnpj/minhareceita_45233483000102_redacted.json",
+    "chevra_historico/chevra_historico_scan_summary.json",
+    "fs_chevra/fs_elias_azulay.txt",
+    "fs_chevra/chevra_historico.txt",
+    "fag_alfredo.txt",
+    "fag_alfred.txt",
+    "fag_eivor.txt",
+    "fag_schonberger_birth1920.txt",
+    "ia/ia_summary.json",
+    "lycos/ (search-engine captures for all new queries)",
+    "lycos_strat.py",
+    "queries_*.txt",
+    "surname_variants_auto.json",
+    "surname_variants_german.json",
+    "surname_variants_jewish.json",
+    "surname_route_jewish.json",
+    "crawl_chevra_historico.py",
+    "cnpj_search_all.py",
+    "cnpj_details.py",
+    "run_ia_queries.py",
+    "probe_ia_fts.py",
+    "http_probe.py"
+  ]
+}

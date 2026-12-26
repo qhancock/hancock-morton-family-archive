@@ -130,9 +130,9 @@ if rec:
     for x in rec[:20]:
         notes.append("  " + repr(x))
 
-check(len(data["people"]) == 264 and len(data["sources"]) == 269 and len(data["artifacts"]) == 85
-      and len(data["events"]) == 124 and len(data["places"]) == 31 and len(data["chapters"]) == 9,
-      "canonical counts match README (264/269/85/124/31/9)")
+check(len(data["people"]) == 264 and len(data["sources"]) == 297 and len(data["artifacts"]) == 96
+      and len(data["events"]) == 139 and len(data["places"]) == 35 and len(data["chapters"]) == 9,
+      "canonical counts match README (264/297/96/139/35/9)")
 check(all(f"X{i}" in S for i in range(39, 89)), "follow-up sources X39-X88 present (50 new sources)")
 check(all(f"X{i}" in S for i in range(89, 132)), "Justus sources X89-X131 present (43 new sources)")
 check(all(f"X{i}" in S for i in range(132, 156)), "Fredi follow-up sources X132-X155 present (24 new sources)")
@@ -140,6 +140,7 @@ check(all(f"X{i}" in S for i in range(156, 160)), "Fredi Brazil pass-2 sources X
 check(all(f"X{i}" in S for i in range(160, 168)), "Fredi Europe pass-2 sources X160-X167 present (8 new sources)")
 check(all(f"X{i}" in S for i in range(168, 184)), "browser re-pass sources X168-X183 present (16 new sources)")
 check(all(f"X{i}" in S for i in range(184, 209)), "browser re-pass Pass B sources X184-X208 present (25 new sources)")
+check(all(f"X{i}" in S for i in range(209, 237)), "strategy pass C1 sources X209-X236 present (28 new sources)")
 check("Eugen Schonberger" in S["X132"]["quote"] and "Hanna Berger" in S["X132"]["quote"] and "1809431" in S["X132"]["quote"]
       and "Emissão R.E." in S["X132"]["quote"], "X132 APESP index source carries parents, certificate and R.E. issue-year caveat")
 check("Alfred Schõnberger" in S["X147"]["quote"] and "31 Mar 1920" in S["X147"]["quote"] and "1953" in S["X147"]["quote"],
@@ -165,7 +166,7 @@ for required in ["Quinn Morton Hancock", "Tate Morton Hancock", "Sydney Nicole H
                  "Rose Prumnicki (Jakubowicz)", "Moshe Aaron Goldstein", "Yisrael Baruch Birencholc",
                  "Rafael Friedenthal", "Verona Goitein", "Saul Friedenthal", "Róza Mandel", "Helena Meisel",
                  "Hermann (Zvi Hirsch) Goitein", "Sarolta (Szoli) Teller", "Baruch Bendit Goitein",
-                 "Natália Braun", "Adolf Rubin", "Benedek Goitein", "Ignác Friedenthal",
+                 "Katalin Braun", "Adolf Rubin", "Benedek Goitein", "Ignác Friedenthal",
                  "Adolfine Rubin Taubmann", "Ferenc Justus", "József Justus", "János “Jano” Justus",
                  "Lídia Weiß", "Etelka Billitzer", "Roberto Luiz Justus", "Blanka (Berta) Justus Fürst",
                  "Charlotte (Sarolta) Justus Deutsch", "Paula Justus Fürst", "Miksa Justusz",
@@ -302,7 +303,7 @@ check(len(P["J_Moricz"]["children"]) == 11 and len(P["J_Lajos"]["siblings"]) == 
 check(all(P[x]["father"] == "J_Lajos" and P[x]["mother"] == "J_Friderica" for x in ("J_Ferenc", "J_Jozsef", "J_Janos")), "Ferenc, József and János linked as sons of Lajos and Friderica")
 check(P["J_Janos"]["children"][0]["id"] == "J_Roberto" and P["J_Roberto"]["father"] == "J_Janos" and P["J_Roberto"]["mother"] == "J_Lidia", "Roberto linked to János and Lídia")
 check(P["J_Roberto"].get("living") is True and P["J_Roberto"]["confidence"] == "lead", "Roberto flagged living and lead confidence")
-check(P["J_Ignac"]["father"] == "J_Rafael" and P["J_Ignac"]["mother"] == "J_Natalia", "Ignác linked to Rafael and Natália")
+check(P["J_Ignac"]["father"] == "J_Rafael" and P["J_Ignac"]["mother"] == "J_Natalia", "Ignác linked to Rafael and Katalin Braun")
 check(P["J_Adolfine"]["father"] == "J_AdolfRubin" and P["J_Adolfine"]["mother"] == "J_Verona", "Adolfine linked to Adolf Rubin and Verona")
 check(P["J_Benedek"]["father"] == "J_HermannGoitein" and P["J_Benedek"]["mother"] == "J_SaroltaTeller", "Benedek linked to Hermann Goitein and Sarolta Teller")
 
@@ -397,12 +398,14 @@ check(E["e_jozsef_haifa_1976"]["placeId"] == "haifa" and "Sde Yehoshua" in E["e_
 fredi_pids = ("J_Fredi", "J_Eivor", "J_Klara", "J_Emeric")
 check(all(pid in P for pid in fredi_pids), "new people present: J_Fredi, J_Eivor, J_Klara, J_Emeric")
 check(P["J_Fredi"]["name"] == "Fredi (Alfredo) Schönberger" and P["J_Fredi"]["displayName"] == "Fredi (Alfredo) Schönberger"
-      and P["J_Fredi"].get("confidence") == "lead" and P["J_Fredi"].get("confidenceLevel") == "lead",
-      "Fredi renamed Fredi (Alfredo) Schönberger with lead/probable confidence")
+      and P["J_Fredi"].get("confidence") == "documented" and P["J_Fredi"].get("confidenceLevel") == "medium-high",
+      "Fredi renamed Fredi (Alfredo) Schönberger with documented/medium-high confidence (identity probable-high, not proved)")
 check(P["J_Fredi"]["birth"].get("date") == "1920-03-31" and P["J_Fredi"]["birth"].get("display") == "31 March 1920"
-      and "Oradea" in P["J_Fredi"]["birth"].get("place", "") and not P["J_Fredi"]["death"].get("date")
+      and "Oradea" in P["J_Fredi"]["birth"].get("place", "")
+      and P["J_Fredi"]["death"].get("date") == "2013-07-12" and P["J_Fredi"]["death"].get("display") == "12 July 2013"
+      and not P["J_Fredi"]["death"].get("place")
       and P["J_Fredi"].get("father") == "J_Jeno" and P["J_Fredi"].get("mother") == "J_Janka",
-      "Fredi birth 31 March 1920 Oradea, parents J_Jeno/J_Janka, no death date")
+      "Fredi birth 31 March 1920 Oradea, parents J_Jeno/J_Janka, death 12 July 2013 with place unstated")
 check(P["J_Fredi"]["generation"] == 5 and P["J_Fredi"].get("sex") == "M", "Fredi generation 5, male")
 check(any(a.lower() == "alfredo" for a in P["J_Fredi"].get("altNames", []))
       and any("Alfredo Schönberger" == a for a in P["J_Fredi"].get("altNames", []))
@@ -419,21 +422,25 @@ def ftext(pid):
 ft_fredi = ftext("J_Fredi")
 for needle in ["also known as", "31 march 1920", "oradea", "eugen schonberger", "hanna berger", "eivor",
                "1953", "belém", "three children, born 1956–1959, living; details withheld",
-               "chevra kadisha", "not found", "probable", "not proved",
-               "numism", "sociedade numismática", "alive in the 2000s"]:
+               "chevra kadisha", "probable-high", "not proved",
+               "numism", "sociedade numismática", "12 july 2013", "charles tellier", "stockholm",
+               "largo do paissandu", "artesanato merk", "0077274-20.2012.8.26.0002", "irati",
+               "icem", "tjsp", "cnpj"]:
     check(needle in ft_fredi, "Fredi profile carries: " + needle)
 check("eugene, johanna" in ft_fredi and "1961" in ft_fredi and "2062279" in ft_fredi and "3273460" in ft_fredi,
       "Fredi profile carries Madeleine 1961 Rio/APESP records and Alfred APESP id")
-for forbidden in ["krister", "curt olof", "suzanne margareta", "1957-10-29", "29 october 1957"]:
+for forbidden in ["krister", "curt olof", "curt olov", "suzanne margareta", "1957-10-29", "29 october 1957"]:
     check(forbidden not in ft_fredi, "Fredi profile withholds living child detail: " + forbidden)
 for look in ["3272994", "novi sad", "irn509863", "albert schönberger", "546.875", "imre", "ella", "unlinked",
              "camexim", "63.883.748/0001-08", "20/11/1991", "26/01/1996", "inapta", "not a death record",
-             "no belém marriage record"]:
-    check(look in ft_fredi, "Fredi notes/profile keep caveat or pass-2 fact: " + look)
+             "marriage record", "not viewed", "rosina"]:
+    check(look in ft_fredi, "Fredi notes/profile keep caveat or new fact: " + look)
+for gone in ["alive in the 2000s", "death and burial not found", "no death or burial", "natália"]:
+    check(gone not in ft_fredi, "Fredi profile drops stale phrase: " + gone)
 
 ev = P["J_Eivor"]
-check(ev["sex"] == "F" and ev["living"] is False and ev["generation"] == 5 and ev["line"] == "justus" and ev["confidence"] == "lead",
-      "Eivor female, not living, generation 5, justus, lead")
+check(ev["sex"] == "F" and ev["living"] is False and ev["generation"] == 5 and ev["line"] == "justus" and ev["confidence"] == "documented",
+      "Eivor female, not living, generation 5, justus, documented/medium-high")
 check(ev["birth"]["date"] == "1929-10-29" and ev["birth"]["display"] == "29 October 1929" and "Stockholm" in ev["birth"]["place"]
       and ev["death"]["date"] == "2001-03-20" and ev["death"]["display"] == "20 March 2001" and "Belém" in ev["death"]["place"],
       "Eivor birth 29 Oct 1929 Stockholm, death 20 Mar 2001 Belém")
@@ -448,6 +455,13 @@ check("X134" in ev["sources"] and "X137" in ev["sources"] and "X156" in ev["sour
       "Eivor cites APESP rows X134, Segerstedt X137 and Camexim CNPJ X156/X157")
 check("camexim" in ftext("J_Eivor") and "26/01/1996" in ftext("J_Eivor") and "not a death record" in ftext("J_Eivor"),
       "Eivor profile records Belém CNPJ partnership and inapta caveat")
+evt = ftext("J_Eivor")
+for nd in ["icem", "charles tellier", "0017693-56.2001.8.14.0301", "children renounced", "dina claire",
+           "haddock lobo 1310", "8 may 2012", "28 april 2014", "20 march 2001", "segerstedt only",
+           "largo do paissandu", "artesanato merk", "1.816.159"]:
+    check(nd in evt, "Eivor profile carries new finding: " + nd)
+for gone in ["alive in the 2000s", "no death or burial"]:
+    check(gone not in evt, "Eivor profile drops stale phrase: " + gone)
 
 for pid, label in (("J_Klara", "Klara"), ("J_Emeric", "Emeric")):
     p = P[pid]
@@ -484,8 +498,12 @@ def ctext(pid):
 jen = P["J_Jeno"]
 check(jen["birth"].get("date") == "1891-05-18" and jen["birth"].get("display") == "18 May 1891" and "Nagyvárad" in jen["birth"].get("place", ""),
       "Jenő birth 18 May 1891 Nagyvárad")
-check(jen["death"].get("date") == "1945-02-09" and jen["death"].get("display") == "9 February 1945" and jen["death"].get("place") == "Wille",
-      "Jenő death 9 February 1945 at Wille (YV testimony)")
+check(jen["death"].get("date") == "1945-02-09" and jen["death"].get("display") == "9 February 1945" and jen["death"].get("place") == "Buchenwald-Wille",
+      "Jenő death 9 February 1945 at Buchenwald-Wille (Buchenwald originals + YV testimony)")
+jfacts = json.dumps(jen.get("facts", []), ensure_ascii=False).lower()
+check("buchenwald" in jfacts and "52484" in jfacts and "17 june 1944" in jfacts and "air raid" in jfacts
+      and "X210" in jen["sources"] and "X211" in jen["sources"] and "X212" in jen["sources"],
+      "Jenő Buchenwald arrival 17 June 1944, prisoner 52484, air-raid death and sources X210-X212")
 check(jen.get("father") == "J_Samuel" and jen.get("mother") == "J_JohannaBleier", "Jenő linked to parents Sámuel Schönberger and Johanna Bleier")
 check(jen.get("confidence") == "documented" and jen.get("confidenceLevel") == "high", "Jenő confidence documented/high with Hani=Janka caveat kept in facts/notes")
 jt = ctext("J_Jeno")
@@ -576,10 +594,11 @@ check(gab["father"] == "J_Jeno" and gab["mother"] == "J_Janka" and gab["birth"][
 check(any(a.lower() == "ella" for a in gab.get("altNames", [])), "Gabriella altNames include Ella")
 
 frt = ftext("J_Fredi")
-for nd in ["00062", "not digitised", "no index entry", "probably", "hani/jani/janka", "18 may 1891", "sámuel schönberger", "johanna bleier", "1940–1952"]:
+for nd in ["00062", "not digitised", "no index entry", "probably", "hani/jani/janka", "18 may 1891", "sámuel schönberger", "johanna bleier", "probable-high", "icem"]:
     check(nd in frt, "Fredi corrected profile carries: " + nd)
-check(P["J_Fredi"]["confidence"] == "lead" and "X165" in P["J_Fredi"]["sources"] and "X167" in P["J_Fredi"]["sources"],
-      "Fredi confidence stays lead and cites 1920-register/transit sources")
+check(P["J_Fredi"]["confidence"] == "documented" and "X165" in P["J_Fredi"]["sources"] and "X167" in P["J_Fredi"]["sources"]
+      and "X209" in P["J_Fredi"]["sources"] and "X213" in P["J_Fredi"]["sources"],
+      "Fredi confidence documented/medium-high and cites 1920-register/transit/ICEM/court sources")
 check("1915" in ftext("J_Klara") and "6 january 1915" in ftext("J_Klara") and "not merged" in ftext("J_Klara") and not P["J_Klara"]["birth"].get("date"),
       "Klara 1915 index row noted as possible/unmerged, still no dates")
 check("no emeric/imre entry" in ftext("J_Emeric"), "Emeric notes no Emeric/Imre entry in digitised indexes")
@@ -599,13 +618,13 @@ fredi_event_ids = ["e_fredi_birth", "e_jeno_marriage_1914", "e_fredi_marriage_19
 for eid in fredi_event_ids:
     check(eid in E, "Fredi follow-up event present: " + eid)
 event_needles = {
-    "e_fredi_birth": ["31 March 1920", "Oradea", "BH-F-00032-01509-00062", "not digitised", "Hani Berger", "probable, not proved"],
+    "e_fredi_birth": ["31 March 1920", "Oradea", "BH-F-00032-01509-00062", "not digitised", "Hani Berger", "probable, not proved", "ICEM"],
     "e_jeno_marriage_1914": ["29 March 1914", "entry 141", "Berger Hani", "Schönberger Sámuel", "Bleier Johanna", "Leitmann Regina", "kereskedősegéd", "varrónő", "4 April 1890", "one couple"],
-    "e_fredi_marriage_1953": ["Vigda 1953", "Belém", "details withheld", "Segerstedt"],
-    "e_alfred_rio_arrival_1953": ["Alfred Schõnberger", "31 March 1920", "Orada Romania", "1953", "does not by itself prove"],
-    "e_alfred_resp_1953": ["Emissão R.E.", "not an arrival year", "Eugen Schonberger", "Hanna Berger", "1809431"],
+    "e_fredi_marriage_1953": ["Vigda 1953", "Belém", "details withheld", "Segerstedt", "ICEM"],
+    "e_alfred_rio_arrival_1953": ["Alfred Schõnberger", "31 March 1920", "Orada Romania", "1953", "ICEM nominal roll", "25 July 1953"],
+    "e_alfred_resp_1953": ["Emissão R.E.", "not an arrival year", "Eugen Schonberger", "Hanna Berger", "1809431", "Largo do Paissandu", "brasileiro"],
     "e_madeleine_brazil_1961": ["2062279", "5349839", "Eugene, Johanna", "visit", "interpretation remains open"],
-    "e_eivor_death_2001": ["20 March 2001", "Belém", "Segerstedt", "No Belém civil death"],
+    "e_eivor_death_2001": ["20 March 2001", "Belém", "Segerstedt", "inventory", "8 May 2012", "Segerstedt-only"],
     "e_snb_article_2002": ["Alfabeto Glagolítico", "2002", "not proved"],
     "e_snb_articles_2004": ["Boletim 53", "Boletim 54", "four contributions", "not proved"],
 }
@@ -640,7 +659,7 @@ pass2_event_needles = {
     "e_krausz_divorce_1946": ["9 January 1946", "1445", "Tribunal", "not been viewed"],
     "e_george_madeleine_marriage_1946": ["28 February 1946", "Satu Mare", "68-1946", "4 March 1946", "ten years early"],
     "e_moricz_nina_marriage_1882": ["12 December 1882", "Hőgyész", "compiled"],
-    "e_jeno_death_1945": ["9 February 1945", "Wille", "17492892", "Szamuel and Johanna", "Hanni", "deported in 1944", "air attack on the transport", "not a civil death record", "entry 931"],
+    "e_jeno_death_1945": ["9 February 1945", "KL Buchenwald-Wille", "17492892", "Szamuel and Johanna", "Hanni", "deported in 1944", "air attack on the transport", "air raid", "not a civil death record", "entry 931", "52484", "17 June 1944"],
 }
 for eid, needles in pass2_event_needles.items():
     body = E[eid].get("body", "") + " " + E[eid].get("title", "") + " " + str(E[eid].get("date", ""))
@@ -654,7 +673,7 @@ check(E["e_jeno_marriage_1914"]["confidence"] == "documented" and E["e_jeno_marr
 check("Wille" in E["e_deportation"]["body"] and "17492892" in E["e_deportation"]["body"] + " " + " ".join(E["e_deportation"]["sourceIds"]),
       "e_deportation notes Jenő's Yad Vashem death at Wille")
 check("BH-F-00032-01509-00062" in E["e_fredi_birth"]["body"] and "X165" in E["e_fredi_birth"]["sourceIds"]
-      and E["e_fredi_birth"]["confidenceLevel"] == "medium", "e_fredi_birth notes non-digitised 1920 register and stays probable")
+      and E["e_fredi_birth"]["confidenceLevel"] == "medium-high", "e_fredi_birth notes non-digitised 1920 register and motivates probable-high identity")
 check(E["e_oradea_birth"]["image"] == "assets/docs/schonberger_madeleine_1916_entry931.jpg"
       and "X168" in E["e_oradea_birth"]["sourceIds"], "e_oradea_birth uses entry 931 artifact image and annotations source")
 
@@ -688,7 +707,29 @@ check("J_Magdolna" not in od["personIds"] and "J_LadislauKrausz" in od["personId
       and "e_krausz_divorce_1946" in od["eventIds"] and "e_jeno_death_1945" in od["eventIds"]
       and "e_magdolna_birth" not in od["eventIds"] and "e_schonberger_klein_death_1916" in od["eventIds"],
       "Oradea place panel links Krausz, new parents and re-pass events; Magdolna refs gone")
-check("Wille" not in PL and len(data["places"]) == 31, "Wille not added as a place; places count is 31 (30 + Austin, Texas)")
+check("Wille" not in PL and len(data["places"]) == 35, "Wille not added as a separate place; places count is 35 (31 + Stockholm, Hamburg, Buchenwald, Marseille)")
+for npid in ("stockholm", "hamburg", "buchenwald", "marseille"):
+    check(npid in PL and isinstance(PL[npid].get("lat"), (int, float)) and isinstance(PL[npid].get("lng"), (int, float)),
+          "new strategy-pass place with coordinates: " + npid)
+for nd in ["52484", "17 june 1944", "9 february 1945", "buchenwald-wille", "air raid", "luftangriff"]:
+    check(nd in (PL["buchenwald"]["history"] + " " + PL["buchenwald"]["summary"]).lower(), "Buchenwald place panel carries: " + nd)
+for nd in ["29 october 1929", "stockholm", "12 may 1952", "15711", "eivor"]:
+    check(nd in (PL["stockholm"]["history"] + " " + PL["stockholm"]["summary"]).lower(), "Stockholm place panel carries: " + nd)
+check("25 july 1953" in (PL["hamburg"]["history"] + " " + PL["hamburg"]["summary"]).lower()
+      and "charles tellier" in PL["hamburg"]["history"].lower()
+      and "e_fredi_voyage_1953" in PL["hamburg"]["eventIds"], "Hamburg place panel carries the 1953 voyage")
+check("3 april 1949" in PL["marseille"]["history"].lower() and "florida" in PL["marseille"]["history"].lower()
+      and "e_janos_florida_1949" in PL["marseille"]["eventIds"], "Marseille place panel carries the 1949 S/S Florida departure")
+for nd in ["0017693-56.2001.8.14.0301", "8 may 2012", "28 april 2014", "dina claire", "haddock lobo 1310", "children renounced"]:
+    check(nd in belem_text.lower(), "Belém place panel carries inventory: " + nd)
+for nd in ["largo do paissandu", "artesanato merk", "12 july 2013", "espolio", "atibaia", "nalle nil"]:
+    check(nd in (PL["sao_paulo"]["history"] + " " + PL["sao_paulo"]["summary"]).lower(), "São Paulo place panel carries Fredi life/death: " + nd)
+for nd in ["31 january 1948", "18 june 1948", "6 march 1948", "8621", "aircraft"]:
+    check(nd in (PL["new_york"]["history"] + " " + PL["new_york"]["summary"]).lower(), "New York place panel carries 1948 arrivals/Peter birth: " + nd)
+for nd in ["5 november 1953", "15 february 1954", "washington memorial park", "seatac", "1960"]:
+    check(nd in PL["seattle"]["history"].lower(), "Seattle place panel carries naturalisation/Marta: " + nd)
+for nd in ["icem", "buchenwald", "12611449", "charles tellier"]:
+    check(nd in (PL["oradea"]["history"] + " " + PL["oradea"]["summary"]).lower(), "Oradea place panel carries strategy-pass finding: " + nd)
 for pid in ("J_Fredi", "J_Eivor", "J_Klara", "J_Emeric", "J_Samuel", "J_JohannaBleier", "J_SalamonBerger", "J_ReginaLeitmann",
             "J_LadislauKrausz", "J_JakobJustitz", "J_RosiBien", "J_HermannJustus", "J_HermannJustitz", "J_HaniEngel",
             "J_SalamonBien", "J_EstherKohn", "J_AbrahamGuthmann", "J_PepiWeiss", "J_HelenaMeisel", "J_HermannErmanno",
@@ -852,6 +893,8 @@ check("1984" in S["X13"]["reliability"] and "1981" in S["X13"]["quote"], "X13 Yi
 # narrative must not carry the superseded statements
 chap_text = "\n".join(p for c in data["chapters"] for p in c.get("paragraphs", []))
 for stale in ["daughter of Carl Ahnfeldt and Anna Lindquist", "the marriage details remain a lead",
+              "death and burial not found", "alive in the 2000s", "no death or burial record has been found",
+              "Natália", "Natolin", "krister", "curt olov", "suzanne margareta",
               "No parents for Charles or Sarah are known", "origins of John Hancock and Clarabell Ahnsefeldt",
               "when David arrived and naturalized", "exact date and place of David Morton’s marriage",
               "Who were John Hancock’s parents, where was he born, and when did he die",
@@ -924,9 +967,9 @@ check("Who was Mr. Krausz" not in ch8t and "Where is Madeleine's own birth recor
       and "Is Hani/Hanni Berger of the Oradea civil registers" not in ch8t
       and "Who was Marta Justus’s biological father" in ch8t
       and "Is the “Schönberger Imre”" in ch8t
-      and "Which ship brought George, Madeleine and Marta" in ch8t
+      and "How did George, Madeleine and Marta reach New York in 1948" in ch8t
       and "1920 Oradea birth register BH-F-00032-01509-00062 (catalogued, not digitised)" in ch8t,
-      "chapter 8 open questions: old Krausz/1936/Hani/Madeleine-birth items removed; Marta father, 1948 manifest, 1920 register and Imre added")
+      "chapter 8 open questions: old Krausz/1936/Hani/Madeleine-birth items removed; Marta father, 1948 arrival, 1920 register and Imre added")
 check("one woman under forms of the same name" in "\n".join(C["ch2"].get("paragraphs", []))
       and "naming variants of one woman" in "\n".join(C["ch4"].get("paragraphs", []))
       and "one woman under naming variants" in "\n".join(C["ch7"].get("paragraphs", [])),
@@ -953,6 +996,13 @@ check("J_LadislauKrausz" in C["ch2"].get("personIds", []) and "J_LadislauKrausz"
 check("X183" in C["ch4"].get("sourceIds", []) and "J_HermannErmanno" in C["ch4"].get("personIds", [])
       and "J_JakobJustitz" in C["ch4"].get("personIds", []),
       "chapters link the new CDEC/OFB people and sources")
+for chid in ("ch2", "ch4", "ch7", "ch8"):
+    check("X209" in C[chid].get("sourceIds", []) and "X213" in C[chid].get("sourceIds", [])
+          and "J_Fredi" in C[chid].get("personIds", []),
+          f"{chid} links the strategy-pass ICEM/court sources and J_Fredi")
+check("X225" in C["ch4"].get("sourceIds", []) and "X227" in C["ch4"].get("sourceIds", [])
+      and "X210" in C["ch8"].get("sourceIds", []) and "X236" in C["ch8"].get("sourceIds", []),
+      "chapters 4 and 8 link the Justus arrival/naturalisation and Buchenwald/Homonym sources")
 
 # --- browser re-pass Pass B (Hancock, Boyer, deep-ancestry, Morton) ---
 check("X184" in S and "1950" in S["X184"]["shortTitle"] and "ED 40-59" in S["X184"]["quote"]
@@ -1277,6 +1327,198 @@ check("H_Jack" in C["ch1"].get("personIds", []) and "X184" in C["ch1"].get("sour
 check(all(c.get("id") in ("ch1", "ch2", "ch3", "ch4", "ch5", "ch6", "ch7", "ch8", "cover") for c in data["chapters"])
       and len(data["chapters"]) == 9, "chapters count stays 9 (cover + 8)")
 
+# --- Strategy pass C1 (26 December 2026): Fredi/Schönberger + Justus ---
+check(S["X209"]["shortTitle"].startswith("Arolsen Archives ICEM nominal roll") and "8310760" in S["X209"]["title"]
+      and "CHARLES TELLIER" in S["X209"]["quote"] and "31.3.20" in S["X209"]["quote"] and "25TH JULY 1953" in S["X209"]["quote"]
+      and "Nikolaus SCHILLER" in S["X209"]["quote"] and "Stockholm" in S["X209"]["quote"] and "Santos" in S["X209"]["quote"],
+      "X209 ICEM nominal roll carries ship, date, Stockholm, Santos, Schiller and birth dates")
+check("52484" in S["X210"]["quote"] and "SCHÖNBERGER, Jenő" in S["X210"]["quote"], "X210 Buchenwald prisoner card source")
+check("52484" in S["X211"]["quote"] and "17.6.44" in S["X211"]["quote"] and "9.2.45" in S["X211"]["quote"]
+      and "18.5.91" in S["X211"]["quote"], "X211 Buchenwald deceased list source with arrival/death/birth dates")
+check("Buchenwald-Wille" in S["X212"]["quote"] and "9.2.45" in S["X212"]["quote"] and "Luftangriff" in S["X212"]["quote"]
+      and "52484" in S["X212"]["quote"], "X212 ITS certified extract source with Buchenwald-Wille and air raid")
+check("1004177-15.2017.8.26.0286" in S["X213"]["title"] and "12 de julho de 2013" in S["X213"]["quote"]
+      and "11 September 2017" in S["X213"]["title"] and "certidão de óbito pgs. 17" in S["X213"]["quote"]
+      and "names withheld" in S["X213"]["quote"], "X213 TJSP Itu alvará sentence source with death date and redacted children")
+check("0017693-56.2001.8.14.0301" in S["X214"]["title"] and "Haddock Lobo" in S["X214"]["quote"]
+      and "Dina Claire" in S["X214"]["quote"] and "renunciaram" in S["X214"]["quote"]
+      and "8 May 2012" in S["X214"]["reliability"], "X214 TJPA Belém inventory source with heirs, renunciation and apartment 91")
+check("23 August 1969" in S["X215"]["title"] and "Largo do Paissandu 72" in S["X215"]["quote"]
+      and "1.816.159" in S["X215"]["quote"], "X215 DOSP 1969 source with Largo do Paissandu and R.E.")
+check("6 April 1972" in S["X216"]["title"] and "ARTESANATO MERK S/A" in S["X216"]["quote"]
+      and "BRASILEIRO" in S["X216"]["quote"] and "Nikolaus Schiller" in S["X216"]["quote"],
+      "X216 DOSP 1972 source with Artesanato Merk, Schillers and 'brasileiro'")
+check("Alfred Schonberger - Espolio" in S["X217"]["quote"] and "1504224-88.2022.8.26.0048" in S["X217"]["quote"]
+      and "21 October 2022" in S["X217"]["title"], "X217 DJSP 2022 Atibaia tax execution source")
+check("63.060.669/0001-99" in S["X218"]["quote"] and "03/03/1971" in S["X218"]["quote"]
+      and "31/12/2008" in S["X218"]["quote"], "X218 Artesanato Merk CNPJ source")
+check("45.233.483/0001-02" in S["X219"]["quote"] and "nalle nil" in S["X219"]["title"].lower()
+      and "0000063-81.1992.8.26.0268" in S["X219"]["quote"], "X219 Nalle Nil CNPJ/execution source")
+check("ESTRADA DO TAPANA" in S["X220"]["quote"] and "Pedro Ferreira da Cunha" in S["X220"]["quote"]
+      and "0001713-84.2015.5.08.0018" in S["X220"]["quote"], "X220 Camexim full record and labour execution source")
+check("Rua Arco Íris 14" in S["X221"]["quote"] and "191911" in S["X221"]["quote"]
+      and "Juquitiba" in S["X221"]["quote"], "X221 Atibaia/Juquitiba/Belém property records source")
+check("12611449" in S["X222"]["title"] and "deported" in S["X222"]["quote"]
+      and "not a death list" in S["X222"]["reliability"].lower(), "X222 Yad Vashem 12611449 evidence-note source")
+check("Alfredo Schönberger, 1920 – 2013" in S["X223"]["quote"] and "snippet" in S["X223"]["title"].lower(),
+      "X223 MyHeritage/Geni 2013 snippet source")
+check("0077274-20.2012.8.26.0002" in S["X224"]["quote"] and "Rosina" in S["X224"]["quote"]
+      and "Irati" in S["X224"]["quote"], "X224 namesake exclusions source")
+check("31 Jan 1948" in S["X225"]["quote"] and "Rome, Italy" in S["X225"]["quote"]
+      and "18 Jun 1948" in S["X225"]["quote"] and "Geneva, Switzerland" in S["X225"]["quote"]
+      and "NYT715_7540-0729" in S["X225"]["quote"] and "NYT715_7616-0433" in S["X225"]["quote"]
+      and "aircraft manifests" in S["X225"]["reliability"], "X225 1948 New York arrivals source with images and air-arrival caveat")
+check("6 Mar 1948" in S["X226"]["quote"] and "Manhattan" in S["X226"]["quote"]
+      and "8621" in S["X226"]["quote"],
+      "X226 Peter Manhattan birth index source with certificate 8621")
+check("5 Nov 1953" in S["X227"]["quote"] and "15 Feb 1954" in S["X227"]["quote"]
+      and "301667" in S["X227"]["quote"] and "301670" in S["X227"]["quote"]
+      and "Martha Eva Justus Krauss" in S["X227"]["quote"] and "7165452" in S["X227"]["quote"]
+      and "probably a namesake" in S["X227"]["reliability"], "X227 Washington naturalisation petitions source with children and 1960 caveat")
+check("1 December 2009" in S["X228"]["quote"] and "Washington Memorial Park" in S["X228"]["quote"]
+      and "Wayside" in S["X228"]["quote"] and "ovarian cancer" in S["X228"]["quote"], "X228 Marta obituary full-text source")
+check("23 Dec 1958" in S["X229"]["quote"] and "3 Jan 1961" in S["X229"]["quote"]
+      and "2 Sep 1961" in S["X229"]["quote"] and "30 Apr 1955" in S["X229"]["quote"],
+      "X229 New York State passenger lists 1958-1961 source")
+check("FLORIDA" in S["X230"]["quote"] and "3 AVRIL 1949" in S["X230"]["quote"]
+      and "Marseille" in S["X230"]["title"] and "Julianna" in S["X230"]["quote"], "X230 Arolsen S/S Florida 1949 source")
+check("Gabor Bano" in S["X231"]["quote"] and "540 Park Ave" in S["X231"]["quote"]
+      and "Alice Bano" in S["X231"]["quote"] and "1887" in S["X231"]["quote"], "X231 Gábor Bánó 1942 draft card source")
+check("Freidenthal, Samuel" in S["X232"]["quote"] and "22 years in US" in S["X232"]["quote"]
+      and "bookbinder" in S["X232"]["quote"], "X232 Samuel Friedenthal 1905 census source")
+check("Sidney Friedenthal" in S["X233"]["quote"] and "Samuel Friedenthal" in S["X233"]["quote"]
+      and "Sophia Katz" in S["X233"]["quote"] and "14980" in S["X233"]["quote"], "X233 Sidney Friedenthal 1922 marriage source")
+check("Braun Katalin" in S["X234"]["quote"] and "344" in S["X234"]["quote"]
+      and "Natália" not in S["X234"]["quote"] and "Natália" not in S["X234"]["title"], "X234 1902 entry 344 re-read source with Braun Katalin")
+check("Goitein Jónás" in S["X235"]["quote"] and "Austerlitz Teréz" in S["X235"]["quote"]
+      and "1852" in S["X235"]["title"], "X235 Eperjes 1852 Goitein lead source")
+check("Vulcania" in S["X236"]["quote"] and "11 Feb 1948" in S["X236"]["quote"]
+      and "not merged" in S["X236"]["reliability"].lower(), "X236 Ladislau Krausz 1948 homonym source")
+
+# Peter, George, Madeleine, Marta Justus updates
+check(P["J_Peter"]["birth"]["date"] == "1948-03-06" and "Manhattan" in P["J_Peter"]["birth"]["place"]
+      and "8621" in ftext("J_Peter") and "5493929" in ftext("J_Peter")
+      and "X226" in P["J_Peter"]["sources"] and "X225" in P["J_Peter"]["sources"],
+      "Peter Justus born Manhattan 6 March 1948, NYC birth index certificate 8621, sources X225/X226")
+check("6 march 1948" in ftext("J_Peter") and "18 june 1948" in ftext("J_Peter") and "tension" in ftext("J_Peter"),
+      "Peter profile keeps birth-before-George-arrival chronology tension")
+check("5 november 1953" in ftext("J_Madeleine") and "15 february 1954" in ftext("J_Madeleine")
+      and "naturalisation" in ftext("J_Madeleine") and "X227" in P["J_Madeleine"]["sources"]
+      and "31 january 1948" in ftext("J_Madeleine") and "12611449" in ftext("J_Madeleine")
+      and "X222" in P["J_Madeleine"]["sources"] and "X225" in P["J_Madeleine"]["sources"],
+      "Madeleine profile adds 1948 arrival dates, 1953/54 naturalisation, and YV 12611449 evidence note")
+check("31 january 1948" in ftext("J_Marta") and "washington memorial park" in ftext("J_Marta")
+      and "wayside" in ftext("J_Marta") and "martha eva justus krauss" in ftext("J_Marta")
+      and "X225" in P["J_Marta"]["sources"] and "X227" in P["J_Marta"]["sources"] and "X228" in P["J_Marta"]["sources"],
+      "Marta profile adds 31 Jan 1948 arrival, full obituary/burial and 1953 name variants")
+check("marta justus hancock" not in ftext("J_Marta") and "1960" not in ftext("J_Marta"),
+      "1960 Marta Justus Hancock petition not merged into J_Marta (story open question only)")
+check("18 june 1948" in ftext("J_George") and "geneva" in ftext("J_George")
+      and "5 november 1953" in ftext("J_George") and "7165452" in ftext("J_George")
+      and "X225" in P["J_George"]["sources"] and "X227" in P["J_George"]["sources"],
+      "George profile adds 18 June 1948 Geneva arrival and 5 Nov 1953 petition / 15 Feb 1954 oath")
+check("3 april 1949" in ftext("J_Janos") and "florida" in ftext("J_Janos") and "marseille" in ftext("J_Janos")
+      and "23 december 1958" in ftext("J_Janos") and "23 december 1958" in ftext("J_Roberto")
+      and "X229" in P["J_Janos"]["sources"] and "X230" in P["J_Janos"]["sources"] and "X229" in P["J_Roberto"]["sources"],
+      "János and Roberto profiles add 1949 S/S Florida and 1958-1961 New York visits; Roberto stays lead")
+check(P["J_Roberto"]["confidence"] == "lead" and "probable-strong" in ftext("J_Roberto"),
+      "Roberto confidence stays lead with probable-strong wording")
+# Braun Katalin correction
+check(P["J_Natalia"]["displayName"] == "Katalin Braun" and P["J_Natalia"]["given"] == "Katalin"
+      and "braun katalin" in ftext("J_Natalia").lower() and "X234" in P["J_Natalia"]["sources"]
+      and "natália" not in json.dumps(P["J_Natalia"], ensure_ascii=False).lower()
+      and "natália" not in ftext("J_Ignac").lower() and "natália" not in ftext("J_Rafael").lower()
+      and "natália" not in ftext("J_Friderica").lower() and "X234" in P["J_Ignac"]["sources"]
+      and "X234" in P["J_Rafael"]["sources"] and "X234" in P["J_Friderica"]["sources"],
+      "Natália Braun corrected to Katalin Braun (Braun Katalin) across Natalia/Ignác/Rafael/Friderica with source X234")
+check("natália" not in json.dumps(data, ensure_ascii=False).lower()
+      and "natolin" not in json.dumps(data, ensure_ascii=False).lower(),
+      "no stale 'Natália'/'Natolin' strings anywhere in archive data")
+# Bánó, Samuel, Krausz
+check("1942" in ftext("J_GaborBano") and "540 park" in ftext("J_GaborBano").lower()
+      and "alice bano" in ftext("J_GaborBano").lower() and "1887" in ftext("J_GaborBano")
+      and "X231" in P["J_GaborBano"]["sources"], "Gábor Bánó profile adds 1942 Old Man's Draft card and 1887/1888 conflict")
+check("samuel friedenthal" in ftext("J_Rafael").lower() and "1905" in ftext("J_Rafael")
+      and "sophia katz" in ftext("J_Rafael").lower() and "X232" in P["J_Rafael"]["sources"] and "X233" in P["J_Rafael"]["sources"],
+      "Rafael profile carries Samuel Friedenthal 1905 census / 1922 Sidney marriage as tree-only context")
+check("samuel friedenthal" not in " ".join(p.get("displayName", "") for p in data["people"]).lower()
+      and "sidney friedenthal" not in " ".join(p.get("displayName", "") for p in data["people"]).lower(),
+      "Samuel and Sidney Friedenthal not added as people (tree-only link)")
+check("vulcania" in ftext("J_LadislauKrausz").lower() and "not merged" in ftext("J_LadislauKrausz").lower()
+      and "X236" in P["J_LadislauKrausz"]["sources"] and not P["J_LadislauKrausz"]["birth"].get("date"),
+      "Ladislau Krausz profile records 1948 Vulcania homonym as unresolved/not merged")
+check(not any("Goitein Jónás" in p.get("displayName", "") or "Austerlitz" in p.get("displayName", "") for p in data["people"]),
+      "Eperjes 1852 Goitein lead adds no person; source X235 present")
+
+new_event_ids = ["e_fredi_voyage_1953", "e_fredi_death_2013", "e_eivor_inventory_2012", "e_fredi_sao_paulo_1969_1972",
+                 "e_jeno_buchenwald_1944", "e_janos_florida_1949", "e_justus_arrival_1948", "e_george_arrival_1948",
+                 "e_peter_birth_1948", "e_justus_naturalization_1954", "e_justus_ny_arrivals_1958_1961",
+                 "e_gabor_bano_draft_1942", "e_samuel_friedenthal_census_1905", "e_sidney_friedenthal_marriage_1922",
+                 "e_alfred_stockholm_passport_1952"]
+for eid in new_event_ids:
+    check(eid in E and E[eid].get("era") in {e["id"] for e in data["eras"]}
+          and all(sid in S for sid in E[eid].get("sourceIds", []))
+          and all(pid in P for pid in E[eid].get("personIds", [])),
+          "strategy-pass event present, era valid, refs resolve: " + eid)
+check(E["e_fredi_voyage_1953"]["date"] == "25 July 1953" and E["e_fredi_voyage_1953"]["placeId"] == "hamburg"
+      and "CHARLES TELLIER" in E["e_fredi_voyage_1953"]["body"].upper(), "e_fredi_voyage_1953 dated 25 July 1953 at Hamburg")
+check(E["e_fredi_death_2013"]["date"] == "12 July 2013" and not E["e_fredi_death_2013"]["placeId"]
+      and "1004177-15.2017.8.26.0286" in E["e_fredi_death_2013"]["body"]
+      and "place of death" in E["e_fredi_death_2013"]["body"].lower(), "e_fredi_death_2013 dated 12 July 2013, place unstated")
+check(E["e_jeno_buchenwald_1944"]["date"] == "17 June 1944" and E["e_jeno_buchenwald_1944"]["placeId"] == "buchenwald"
+      and "52484" in E["e_jeno_buchenwald_1944"]["body"], "e_jeno_buchenwald_1944 arrival 17 June 1944, prisoner 52484")
+check(E["e_janos_florida_1949"]["date"] == "3 April 1949" and E["e_janos_florida_1949"]["placeId"] == "marseille",
+      "e_janos_florida_1949 dated 3 April 1949 at Marseille")
+check(E["e_justus_arrival_1948"]["date"] == "31 January 1948" and E["e_george_arrival_1948"]["date"] == "18 June 1948"
+      and E["e_peter_birth_1948"]["date"] == "6 March 1948" and E["e_justus_naturalization_1954"]["date"] == "15 February 1954",
+      "Justus 1948 arrivals, Peter birth 1948, naturalisation 1954 events dated")
+
+new_artifact_ids = ["a_icem_charles_tellier_1953", "a_buchenwald_jeno_prisoner_card", "a_buchenwald_jeno_deceased_list_its",
+                    "a_tjsp_itu_alvara_2017", "a_tjpa_eivor_inventory_2011_2014", "a_dosp_1969_1972_paissandu_merck",
+                    "a_gabor_bano_draft_1942", "a_gabor_bano_queen_elizabeth_1956", "a_samuel_friedenthal_census_1905",
+                    "a_sidney_friedenthal_marriage_1922", "a_braun_katalin_1902_marriage_entry344"]
+for aid in new_artifact_ids:
+    check(aid in A and os.path.exists(os.path.join(SITE, A[aid]["image"])) and os.path.exists(os.path.join(SITE, A[aid]["thumb"]))
+          and bool(A[aid].get("transcription")) and bool(A[aid].get("context")) and bool(A[aid].get("credit"))
+          and A[aid]["sourceId"] in S and all(p in P for p in A[aid]["personIds"]),
+          "strategy-pass artifact present, images exist, metadata complete: " + aid)
+check("31.3.20" in A["a_icem_charles_tellier_1953"]["transcription"] and "15711" in A["a_icem_charles_tellier_1953"]["transcription"]
+      and "HK 1284" in A["a_icem_charles_tellier_1953"]["transcription"] and "Nikolaus SCHILLER" in A["a_icem_charles_tellier_1953"]["transcription"],
+      "ICEM artifact transcription carries dates, passports and sponsor")
+check("52484" in A["a_buchenwald_jeno_prisoner_card"]["transcription"]
+      and "Buchenwald-Wille" in A["a_buchenwald_jeno_deceased_list_its"]["transcription"]
+      and "Luftangriff" in A["a_buchenwald_jeno_deceased_list_its"]["transcription"],
+      "Buchenwald artifacts carry prisoner number, Buchenwald-Wille and air raid")
+check("12 July 2013" in A["a_tjsp_itu_alvara_2017"]["title"] + A["a_tjsp_itu_alvara_2017"]["transcription"]
+      and "names withheld" in A["a_tjsp_itu_alvara_2017"]["transcription"].lower()
+      and "not a screenshot" in A["a_tjsp_itu_alvara_2017"]["context"].lower()
+      and "12 de julho de 2013" in A["a_tjsp_itu_alvara_2017"]["transcription"],
+      "TJSP sentence transcript plate carries 12 July 2013, redaction and not-a-screenshot caveat")
+check("0017693-56.2001.8.14.0301" in A["a_tjpa_eivor_inventory_2011_2014"]["transcription"]
+      and "Dina Claire" in A["a_tjpa_eivor_inventory_2011_2014"]["transcription"]
+      and "28/04/2014" in A["a_tjpa_eivor_inventory_2011_2014"]["transcription"],
+      "TJPA inventory transcript plate carries process, apartment 91 and 2014 homologation")
+check("Largo do Paissandu" in A["a_dosp_1969_1972_paissandu_merck"]["transcription"]
+      and "ARTESANATO MERK" in A["a_dosp_1969_1972_paissandu_merck"]["transcription"]
+      and "1.816.159" in A["a_dosp_1969_1972_paissandu_merck"]["transcription"],
+      "DOSP transcript plate carries Largo do Paissandu, Artesanato Merk and R.E.")
+check("Gabor Bano" in A["a_gabor_bano_draft_1942"]["transcription"]
+      and "Braun Katalin" in A["a_braun_katalin_1902_marriage_entry344"]["transcription"]
+      and "Samuel Friedenthal" in A["a_sidney_friedenthal_marriage_1922"]["transcription"]
+      and "Freidenthal, Samuel" in A["a_samuel_friedenthal_census_1905"]["transcription"],
+      "Justus/Friedenthal image artifacts carry key names")
+# privacy: living children of Fredi/Alfred are never named in public products
+for blob_name, blob in [("family.json", json.dumps(data, ensure_ascii=False)), ("story_chapters.json", json.dumps(json.load(open(os.path.join(ROOT, "research", "story_chapters.json"), encoding="utf-8")), ensure_ascii=False))]:
+    for bad in ["Krister Eugenio", "Krister", "Curt Olov", "Curt Olof", "Suzanne Margareta"]:
+        check(bad not in blob, f"living child name '{bad}' absent from {blob_name}")
+check("Krister" not in open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+      and "Curt Olov" not in open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+      and "Suzanne Margareta" not in open(os.path.join(ROOT, "README.md"), encoding="utf-8").read(),
+      "living children of Fredi/Alfred are not named in README")
+for gone in ["alive in the 2000s", "death and burial not found", "no death or burial record has been found", "Natália"]:
+    check(gone not in json.dumps(data, ensure_ascii=False), "stale phrase absent from archive data: " + gone)
+    check(gone not in chap_text, "stale phrase absent from chapters: " + gone)
+
 # --- built HTML checks ---
 for fn in ("index.html", "book.html"):
     html = open(os.path.join(SITE, fn), encoding="utf-8").read()
@@ -1301,7 +1543,7 @@ try:
     import fitz  # type: ignore
     doc = fitz.open(PDF)
     text = "\n".join(page.get_text() for page in doc)
-    check(len(doc) == 88, f"PDF page count 88 (got {len(doc)})")
+    check(len(doc) == 98, f"PDF page count 98 (got {len(doc)})")
     check("Hancocks" in text and "Mortons" in text, "PDF contains cover title")
     check("Madeleine" in text and "Sidney" in text and "Boyer" in text, "PDF contains core family names")
     check("Częstochowa" in text and "Goldie Jakubowitz Morton" in text and "Clara B. Steinbock" in text, "PDF contains the 25 Dec Goldstein/Ahnfeldt additions")
@@ -1400,10 +1642,19 @@ for need in ["README.md", "family.ged", "site/index.html", "site/book.html",
              "research/boyer/browse_dec25.md", "research/boyer/browse_dec25_findings.json",
              "research/deep-ancestry/browse_dec25.md", "research/deep-ancestry/browse_dec25_findings.json",
              "research/morton/browse_dec25.md", "research/morton/browse_dec25_findings.json",
+             "research/schonberger/strat_dec26_fredi_brazil.md", "research/schonberger/strat_dec26_fredi_brazil_findings.json",
+             "research/schonberger/strat_dec26_fredi_europe.md", "research/schonberger/strat_dec26_fredi_europe_findings.json",
+             "research/justus/strat_dec26_justus.md", "research/justus/strat_dec26_justus_findings.json",
              "research/story_chapters.json", "site/assets/docs/justus_1950_census_seattle_household.jpg"]:
     check(prefix + need in names, "zip contains " + need)
 check(not any("/evidence_browse/" in n or "/evidence_browse2/" in n for n in names),
       "zip excludes the raw browser evidence folders (report pairs only are packaged)")
+check(not any("/strat_dec26_" in n and "_evidence/" in n for n in names),
+      "zip excludes the strategy-pass raw evidence folders")
+check(not any(any(x in n for x in ("/strat_dec26_hancock", "/strat_dec26_boyer", "/strat_dec26_morton")) for n in names),
+      "zip excludes C2 (Hancock/Boyer/Morton) strategy reports")
+check(not any("/genealogy-agent-skills" in n or "/skills/" in n for n in names),
+      "zip does not redistribute genealogy-agent-skills files")
 for _pass2_rel in ("research/schonberger/fredi_europe_pass2.md", "research/schonberger/fredi_europe_pass2_findings.json"):
     if os.path.exists(os.path.join(ROOT, _pass2_rel)):
         check(prefix + _pass2_rel in names, "zip contains present Europe pass-2 file " + _pass2_rel)
@@ -1471,6 +1722,12 @@ for _stem in ["hancock_1950_census_ed40-59_household", "lipscombe_charles_sarah_
               "mi_death_1943_israel_goldstein", "djn_1943-09-24_p15_israel_goldstein_obituary", "djn_1948-08-27_p14_abraham_jakubowitz_obituary"]:
     check(prefix + "site/assets/docs/" + _stem + ".jpg" in names and prefix + "site/assets/thumbs/" + _stem + ".jpg" in names,
           "zip contains Pass B artifact image and thumb: " + _stem)
+for _stem in ["icem_charles_tellier_1953_alfred_eivor", "buchenwald_jeno_prisoner_card", "buchenwald_jeno_deceased_list_its",
+              "tjsp_itu_alvara_2017_transcript_plate", "tjpa_eivor_inventory_2011_2014_transcript_plate",
+              "dosp_1969_1972_paissandu_merck_transcript_plate", "gabor_bano_draft_1942", "gabor_bano_queen_elizabeth_1956",
+              "samuel_friedenthal_census_1905", "sidney_friedenthal_marriage_1922", "braun_katalin_1902_entry344"]:
+    check(prefix + "site/assets/docs/" + _stem + ".jpg" in names and prefix + "site/assets/thumbs/" + _stem + ".jpg" in names,
+          "zip contains strategy-pass artifact image and thumb: " + _stem)
 check(prefix + "site/assets/docs/schonberger_magdolna_1916_entry431.jpg" not in names
       and prefix + "site/assets/thumbs/schonberger_magdolna_1916_entry431.jpg" not in names,
       "zip excludes the removed wrong entry-431 artifact image")

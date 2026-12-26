@@ -114,7 +114,7 @@
 1 DEAT
 2 DATE 2009-12-01
 2 PLAC Washington, USA
-1 NOTE Daughter of Madeleine Justus; hidden as a child during the Holocaust; mother of Gregory and Christopher Hancock; later an opera singer’s wife and Montessori community relations director.
+1 NOTE Daughter of Madeleine Justus; hidden as a child during the Holocaust; arrived at New York with her mother on 31 January 1948 from Rome; mother of Gregory and Christopher Hancock; later an opera singer’s wife and Director of Community Relations at Spring Valley Montessori School; died on 1 December 2009 and is buried at Washington Memorial Park, SeaTac.
 1 FAMS @F2@
 1 FAMS @F2@
 1 FAMS @F2@
@@ -126,19 +126,19 @@
 1 SOUR X162
 1 SOUR X168
 1 SOUR X22
-1 SOUR X24
+1 SOUR X225
 0 @12@ INDI
 1 NAME Peter George /Justus/
 1 SEX M
-1 NOTE Son of Madeleine and George Justus, born in New York; physician and gastroenterologist; author of The Pursuit of the Personal Renaissance Experience.
+1 NOTE Son of Madeleine and George Justus, born in Manhattan, New York City, on 6 March 1948 (New York City birth index certificate 8621); physician and gastroenterologist; author of The Pursuit of the Personal Renaissance Experience.
 1 SOUR X05
 1 SOUR X08
-1 SOUR X16
-1 SOUR X89
-1 SOUR X90
 1 SOUR X104
 1 SOUR X105
 1 SOUR X106
+1 SOUR X16
+1 SOUR X225
+1 SOUR X226
 0 @13@ INDI
 1 NAME Robert /Justus/
 1 SEX M
@@ -155,6 +155,7 @@
 1 SOUR X101
 1 SOUR X176
 1 SOUR X177
+1 SOUR X229
 1 SOUR X99
 0 @15@ INDI
 1 NAME Hannah /Morton/
@@ -348,7 +349,7 @@
 1 SOUR X15
 1 SOUR X176
 1 SOUR X177
-1 SOUR X96
+1 SOUR X229
 0 @28@ INDI
 1 NAME József /Justus/
 1 SEX M
@@ -377,11 +378,13 @@
 1 NOTE Born at Eger on 17 May 1920; wife of János “Jano” Justus; mother of Roberto Justus per public press and books; died at São Paulo on 27 May 2005; submitted Yad Vashem Pages of Testimony for her father Gyula Weisz and her aunt Iren Stern.
 1 FAMS @F8@
 1 FAMS @F8@
-1 SOUR X99
-1 SOUR X96
 1 SOUR X100
 1 SOUR X101
 1 SOUR X123
+1 SOUR X229
+1 SOUR X230
+1 SOUR X96
+1 SOUR X99
 0 @30@ INDI
 1 NAME Madeleine Joan /Justus/
 1 SEX F
@@ -957,13 +960,16 @@
 1 DEAT
 2 DATE 2001-03-20
 2 PLAC Belém, Pará, Brazil
-1 NOTE Swedish-born wife of Alfredo (Fredi) Schönberger; married at Belém, Brazil, in 1953; mother of three living children (details withheld); her São Paulo foreigner-registration rows 1953–1977 match her parents; said to have died at Belém on 20 March 2001.
+1 NOTE Swedish-born wife of Alfredo (Fredi) Schönberger; born 29 October 1929 at Stockholm (ICEM nominal roll original; Segerstedt gives her parents Rudolf Nilsson and Sigrid Margareta Renström); sailed with Alfred on the MS Charles Tellier from Hamburg on 25 July 1953 for Santos, the roll already calling her his wife; mother of three living children (details withheld); named in the Belém inventory (TJPA 0017693-56.2001.8.14.0301) that passed her estate to Alfred except apartment 91, Ed. Dina Claire; partner in Artesanato Merk S/A and Camexim; said to have died at Belém on 20 March 2001 (Segerstedt only; no civil death record read).
 1 FAMS @F99@
 1 SOUR X134
 1 SOUR X137
 1 SOUR X156
 1 SOUR X157
 1 SOUR X159
+1 SOUR X209
+1 SOUR X214
+1 SOUR X215
 0 @68@ INDI
 1 NAME Erzsébet (Beila) /Weiss/
 1 SEX F
@@ -1008,7 +1014,9 @@
 1 BIRT
 2 DATE 1920-03-31
 2 PLAC Oradea (Nagyvárad), Romania
-1 NOTE Madeleine’s brother, remembered in the family as Fredi in Brazil and probably the same man as Alfredo (Alfred) Schönberger, born 31 March 1920 at Oradea to Jenő/Eugen Schonberger and Janka/Hanna née Berger; married Eivor Nilsson at Belém in 1953; father of three living children (details withheld); a São Paulo numismatist in 2002–2004; death and burial not found. Identity is probable, not proved by one record naming Fredi.
+1 DEAT
+2 DATE 2013-07-12
+1 NOTE Madeleine’s brother, remembered in the family as Fredi in Brazil; documented with high probability as Alfredo (Alfred) Schönberger / Alfred Schoenberger, born 31 March 1920 at Oradea, furrier, Romanian citizen living in Stockholm when he sailed with his wife Eivor on the MS Charles Tellier from Hamburg for Santos on 25 July 1953; lived in Belém and São Paulo, partner in Artesanato Merk S/A and Camexim; died 12 July 2013 (TJSP Itu alvará sentence reciting the death certificate); place of death and burial not stated; father of three children (details withheld). Identity is probable-high, not proved by one record naming Fredi or naming Jenő as his father.
 1 FAMS @F99@
 1 SOUR X07
 1 SOUR X132
@@ -1050,10 +1058,11 @@
 1 DEAT
 2 DATE 1964-02-10
 2 PLAC Zürich, Switzerland
-1 NOTE Son of Rafael Friedenthal and Verona Goitein per the Milan CDEC archive and the FamilySearch tree; alternative name Gabor Bano; married Alice Gruner; probably the “Bano Gabor” who arrived at New York in 1956; died at Zürich on 10 February 1964.
-1 SOUR X182
-1 SOUR X116
+1 NOTE Son of Rafael Friedenthal and Verona Goitein per the Milan CDEC archive and the FamilySearch tree; alternative name Gabor Bano; married Alice Gruner; the same man is probably the Gabor Bano of the 1942 Old Man’s Draft card at 540 Park Avenue, New York (born 22 August 1887 at Bátaszék, wife Alice Bano) and the 25 September 1956 Queen Elizabeth passenger with wife Alice; died at Zürich on 10 February 1964.
 1 SOUR X110
+1 SOUR X116
+1 SOUR X182
+1 SOUR X231
 0 @74@ INDI
 1 NAME Gabriella Ela /Schonberger/
 1 SEX F
@@ -1090,9 +1099,10 @@
 1 BIRT
 2 DATE 1875-07-25
 2 PLAC Bátaszék, Tolna, Hungary
-1 NOTE Grocer (szatócs) at Kecskemét; born at Bátaszék in 1875 to Rafael Friedenthal and Natália Braun; probably Friderika Friedenthal’s paternal half-brother.
-1 SOUR X113
+1 NOTE Grocer (szatócs) at Kecskemét; born at Bátaszék in 1875 to Rafael Friedenthal and Katalin Braun; probably Friderika Friedenthal’s paternal half-brother.
 1 SOUR X112
+1 SOUR X113
+1 SOUR X234
 1 SOUR X94
 1 SOUR X98
 0 @77@ INDI
@@ -1137,8 +1147,8 @@
 2 PLAC Nagyvárad (Oradea), Romania
 1 DEAT
 2 DATE 1945-02-09
-2 PLAC Wille
-1 NOTE Oradea shop assistant (kereskedősegéd), born 18 May 1891 to Sámuel Schönberger and Johanna Bleier; married Hani (Hanni) Berger on 29 March 1914; father of Magdolna (1916), Gabriella (1918) and probably Madeleine and Fredi if Hani is the Janka/Johanna of the testimony and 1961 Rio card; deported 1944 and said by Yad Vashem testimony to have died at Wille on 9 February 1945.
+2 PLAC Buchenwald-Wille
+1 NOTE Oradea shop assistant (kereskedősegéd), born 18 May 1891 to Sámuel Schönberger and Johanna Bleier; married Hani (Hanni) Berger on 29 March 1914; father of Magdolna (1916), Gabriella (1918) and probably Madeleine and Fredi if Hani is the Janka/Johanna of the testimony and 1961 Rio card; deported in 1944, arrived at Buchenwald on 17 June 1944 as prisoner 52484 and died on 9 February 1945 at KL Buchenwald-Wille in an air raid (Tod durch Luftangriff), per the Buchenwald deceased list, prisoner card and ITS certified extract, corroborated by Yad Vashem 17492892.
 1 FAMS @F15@
 1 FAMS @F15@
 1 FAMS @F15@
@@ -1179,8 +1189,9 @@
 1 SEX M
 1 NOTE First husband of Madeleine (Magdolna) Schönberger, named in the first Romanian marginal annotation on her Oradea birth entry 931: married at Oradea on 7 May 1935 (act 254-1935, entered 9 May 1935) and divorced on 9 January 1946 (Tribunal Oradea Mare, Sec. II, judgment 1445). No dates, parents or occupation are stated in any record read.
 1 FAMS @F98@
-1 SOUR X168
 1 SOUR X162
+1 SOUR X168
+1 SOUR X236
 0 @83@ INDI
 1 NAME Lajos /Justus/
 1 SEX M
@@ -1725,18 +1736,21 @@
 1 SOUR X96
 1 SOUR X97
 0 @116@ INDI
-1 NAME Natália /Braun/
+1 NAME Katalin /Braun/
 1 SEX F
 1 DEAT
 2 DATE Before 1902
 2 PLAC Unknown
-1 NOTE First wife of Rafael Friedenthal and mother of Ignác Friedenthal; deceased before Ignác’s marriage at Kecskemét in 1902.
+1 NOTE First wife of Rafael Friedenthal and mother of Ignác Friedenthal; named in Ignác’s 1902 Kecskemét marriage entry (no. 344) as the late wife of Rafael Friedenthal, née Braun Katalin; deceased before 1902.
 1 FAMS @F29@
 1 FAMS @F29@
-1 SOUR X113
-1 SOUR X112
-1 SOUR X98
 1 SOUR X110
+1 SOUR X112
+1 SOUR X113
+1 SOUR X232
+1 SOUR X233
+1 SOUR X234
+1 SOUR X98
 0 @117@ INDI
 1 NAME Nina /Guthmann/
 1 SEX F
@@ -1776,7 +1790,7 @@
 1 DEAT
 2 DATE 1913-11-15
 2 PLAC Kecskemét, Bács-Kiskun, Hungary
-1 NOTE Grocer at Mucsi and retired merchant at Kecskemét; father of Friderika Friedenthal and (probably) of Ignác Friedenthal; husband of Natália Braun and then of Verona Goitein; died at Kecskemét on 15 November 1913.
+1 NOTE Grocer at Mucsi and retired merchant at Kecskemét; father of Friderika Friedenthal and (probably) of Ignác Friedenthal; husband of Katalin Braun and then of Verona Goitein; died at Kecskemét on 15 November 1913.
 1 FAMS @F28@
 1 FAMS @F29@
 1 FAMS @F28@

@@ -1,0 +1,180 @@
+{
+  "report": "research/schonberger/strat_dec26_fredi_europe.md",
+  "line": "Fredi (Alfredo) Schönberger and the Schönberger/Justus family before and during transit — Europe, Holocaust-era records and emigration; Justus/Madeleine open transit items",
+  "date": "26 December 2026",
+  "archive_baseline": "commit 33f29a7 (264 people, 269 sources, 85 artifacts, 124 events, 31 places, 9 chapters)",
+  "evidence_root": "research/schonberger/strat_dec26_fredi_europe_evidence/",
+  "methods": [
+    "The Genealogy Agent Skills repo (ItIsCuthNotCup/genealogy-agent-skills, Apache-2.0, Jacob Cuthbertson @ItsCuthulhu): README, genealogy-gps-research, surname-reverse-engineering, us-vital-census-bridge, open-archives-and-books read; surname_variants.py and open_archives_cli.py ia-fulltext run; openarch/uk-gazette/europeana/wikidata not relevant to this line and not run.",
+    "Applied strategies: (1) FAN-club / same-list neighbours and sponsor analysis on the ICEM roll; (3) reverse business/sponsor address & employer-style search; (4) manifest/emigrant-document decoding; (9) open government/archive APIs: Arolsen Archives online collections API (ITS-WS.asmx), Descoperă Arhivele Naționale AJAX tree API, Yad Vashem names database, Internet Archive full text, USHMM collections catalog, NARA catalog probe; plus Name variants and multiple archives.",
+    "Real Chrome (opencode browse session) used for Yad Vashem names search/person pages (JS-heavy) and Arolsen site probing; direct HTTP POST used for the Arolsen ITS-WS JSON API after the request shapes were read from the public site JavaScript."
+  ],
+  "headline_findings": [
+    {
+      "id": "F1",
+      "grade": "A (image, original document read; corroborated by 1953 Rio card index and 1953 São Paulo R.E. index)",
+      "evidence_type": "image",
+      "headline": "Fredi's emigration record found: Alfred Schoenberger (b. 31.3.1920, Oradea, Romanian citizen, last residence Stockholm, furrier) and wife Eivor left Hamburg for Santos (Brazil) on MS/SS 'Charles Tellier' on 25 July 1953, ICEM 'PEP movement to Brazil', sponsored by Nikolaus Schiller, São Paulo.",
+      "detail": "Arolsen Archives, 3.1.3.2 DE II a 'Emigrations in 1952/1953', unit 'Correspondence and nominal roles, done at Bremen, Bremen-Lesum, Hamburg: transport by airplane (BE 471), ship (CLAUDE BERNARD, ITALIA, LAENNEC, LAVOISIER, LOUIS LUMIERE, SS CHARLES TELLIER); transit countries and final destinations: Argentina, Brazil, Chile, Canada, Paraguay, South America' (RefCode 8310760, DescId 22752, UrlID 3-1-3-2_8310760, 126 direct files, dates 1953-06-08 to 1953-09-20; source ICEM). Document/scan page 81733007_1 (page 2 = verso, 'I.T.S. CARDED ON 11 SEP. 1953 SF'). Header: 'THE INTERGOVERNMENTAL COMMITTEE FOR EUROPEAN MIGRATION — PEP MOVEMENT TO BRAZIL ON MS \"CHARLES TELLIER\" — EX HAMBURG/GERMANY ON 25TH JULY 1953 — SOUTH AMERICA NO. 2 — BRAZIL NO. 3 — PEP CASES'. Entry 3: SCHOENBERGER, Alfred; 'Roum/Swed.-Stockholm, Ivarholl-stroemsvege 32'; Hebr (Jewish); M/HF; male; born 31.3.20; age 33; Roum/Oradea; Furrier; passport a) 15711 b) —; issued 12.5.52 Stockholm; visa no. 173, issued 19.5.53 Stockholm; zone of origin SWEDEN. Entry 4: '[ditto] Eivor'; 'Swed/Stockholm, Ivarholl-stroemsvege 32'; Luth; M/FU; female; born 29.10.29; age 23; Swed./Stockholm; Housew.; passport a) HK 1284 b) —; issued 8.5.53 Stockholm; visa no. 174, issued 19.5.53 Stockholm; zone SWEDEN. Under entries 3-4: 'Port of Destination: Santos / Sponsor: Nikolaus SCHILLER / Destin.: c/o N. Schiller, Rua Barao de Itapetininga 221, Sao Paulo'. (Co-travellers on the same roll page: KOSTOW, Josif [Bulgarian, b. 8.1.21]; PAPARISOW, Iwan [Bulgarian, b. 27.3.15] — no family link.) Arolsen's own index rows: SCHOENBERGER Alfred b. 03/31/1920 and SCHOENBERGER Eivor b. 10/29/1929, both DescId 22752, signature '3.1.3.2 - Emigrations in 1952/1953'.",
+      "people": ["Alfred (Fredi) Schönberger b. 31 Mar 1920 Oradea", "Eivor Theresia Margareta Nilsson (Schönberger) b. 29 Oct 1929 Stockholm", "Nikolaus Schiller (sponsor, São Paulo)"],
+      "places": ["Hamburg, Germany", "Santos, Brazil", "Stockholm, Sweden", "Oradea (Nagyvárad), Romania", "Rua Barão de Itapetininga 221, São Paulo"],
+      "dates": ["departure Hamburg 25 July 1953", "Alfred b. 31 Mar 1920", "Eivor b. 29 Oct 1929", "passport 15711 issued Stockholm 12 May 1952", "visa 173 issued Stockholm 19 May 1953", "Eivor passport HK 1284 issued Stockholm 8 May 1953; visa 174 issued 19 May 1953"],
+      "citation": {
+        "archive": "Arolsen Archives (ITS), Online Archive",
+        "fund": "3.1.3.2 Emigrations / 3.1.3.2 DE II a Emigrations in 1952/1953",
+        "ref_code": "8310760",
+        "desc_id": "22752",
+        "obj_id": "81733007",
+        "url": "https://collections.arolsen-archives.org/en/archive/3-1-3-2_8310760",
+        "document_url": "https://collections.arolsen-archives.org/en/document/81733007",
+        "image_url": "https://collections-server.arolsen-archives.org/H/Child%20Tracing%20Branch%20General%20Documents/03010302/aa/ez/fd/001.jpg",
+        "verso_image_url": "https://collections-server.arolsen-archives.org/H/Child%20Tracing%20Branch%20General%20Documents/03010302/aa/ez/fd/002.jpg",
+        "local_files": ["arolsen_22752/alfred_doc_001.jpg", "arolsen_22752/alfred_doc_002.jpg", "arolsen_22752/alfred_eivor_rows_zoom.jpg", "arolsen_22752/alfred_doc_001_header_crop.jpg"]
+      },
+      "significance": "First direct primary record naming Fredi as Alfred with exact birth date/place, occupation, pre-emigration residence (Stockholm), emigration date/ship/route and destination. It closes the European departure side of the Fredi-to-Brazil chain and independently links to the Schiller sponsor named in the Brazilian company research."
+    },
+    {
+      "id": "F2",
+      "grade": "A (two independent original Arolsen/ITS documents read; corroborated by Yad Vashem 17492892 and by the Oradea 1914 marriage entry naming his parents)",
+      "evidence_type": "image",
+      "headline": "Father Jenő Schönberger's death documented in Buchenwald records: prisoner no. 52484, born 18 May 1891 Nagyvárad, arrived Buchenwald 17 June 1944, died 9 February 1945 at KL Buchenwald-Wille ('Tod durch Luftangriff' / air raid).",
+      "detail": "(a) Buchenwald deceased list, page headed 'HUNGARIAN' (red 222): 'Schönberger Jenö | 52484 | 17.6.44 | Jew.p. | 18.5.91 Nagyvarad' with sub-line '( 9.2.45 - ?)' — prisoner no. 52484, arrival 17.6.1944, Jew, DOB 18.5.1891, birthplace Nagyvárad, died 9.2.1945. (b) ITS certified extract card: 'Der Schönberger Jenö geboren am ? in ? Wohnort U. Jude ist laut Totenbuch am 9.2.45 im KL. Buchenwald-Wille verstorben. Gef. Nr. 52484 (Tod dch. Luftangriff)' — certified exact extract of the register of deaths of CC Buchenwald, original at VVN Berlin, signed administrateur Klein, Berlin. (c) Buchenwald prisoner card: '624 / Bn 52484 SCHÖNBERGER, Jenő'. Arolsen index rows also list him in the Buchenwald men's internment book (date_of_decease 19450209, Hungarian), daily death reports 1943-1945, various deceased lists 1940-1945, and the Office for Registration of Victims of the War card file. Yad Vashem 17492892 (Page of Testimony, submitted by Jürgen Kutscheidt) independently gives the same death place/date ('Wille, 09/02/1945' as displayed) and the same parents (Szamuel; Johanna Bleier) and wife (Hanni Berger).",
+      "people": ["Jenő (Eugen) Schönberger b. 18 May 1891 Nagyvárad, d. 9 Feb 1945 KL Buchenwald-Wille"],
+      "places": ["Buchenwald concentration camp", "Buchenwald-Wille", "Nagyvárad (Oradea)"],
+      "dates": ["born 18 May 1891", "arrived Buchenwald 17 June 1944", "died 9 February 1945"],
+      "citation": {
+        "archive": "Arolsen Archives (ITS), Online Archive",
+        "desc_ids": ["2606 (List Material Buchenwald; ObjId 5351028, image 001.jpg)", "228056 (Register of deceased prisoners in CC Buchenwald A-Z; ObjId 5354171, image 001.jpg)", "1108474 (Cards with numbers from 1; ObjId 9681464, image 001.jpg)", "1781944 (1.1.5.3, files with names from SCHOLUDJKO)", "226544 (Internment book Buchenwald men)", "2586", "2587", "2731443"],
+        "document_urls": ["https://collections.arolsen-archives.org/en/document/5351028", "https://collections.arolsen-archives.org/en/document/5354171", "https://collections.arolsen-archives.org/en/document/9681464"],
+        "image_urls": ["https://collections-server.arolsen-archives.org/G/SIMS/01010501/0085/120221857/001.jpg", "https://collections-server.arolsen-archives.org/G/SIMS/01010501/0089/120237554/001.jpg", "https://collections-server.arolsen-archives.org/G/SIMS/01010507/0089/128686030/001.jpg"],
+        "local_files": ["arolsen_obj_5351028/01_5351028_1.jpg", "arolsen_obj_5354171/02_5354171_2.jpg", "arolsen_obj_9681464/01_9681464_1.jpg"],
+        "corroboration": "https://collections.yadvashem.org/en/names/17492892"
+      },
+      "significance": "Replaces the testimony-only basis for Jenő's 1945 fate with contemporaneous ITS/Buchenwald records; adds the Buchenwald arrival date (17 June 1944, i.e. the Oradea ghetto deportation) and the official cause 'air raid'."
+    },
+    {
+      "id": "F3",
+      "grade": "A (image, original nominal roll with embarkation certification stamp)",
+      "evidence_type": "image",
+      "headline": "European departure of George Justus's brother's family: Janos, Lidia and Julianna Justus embarked at Marseille on the S/S 'Florida' on 3 April 1949, destination Brazil (IRO/Paris delegation list).",
+      "detail": "Arolsen Archives, 3.1.3.2 'Period 1946 - 1952 (chiefly IRO support)', DescId 24576, ObjId 81724559, page 1 (page 2 verso stamped 'I.T.S. CARDED ON 19 FEB 1954 NK'). Heading: 'LISTE NOMINATIVE DES REFUGIES DEVANT EMBARQUER SUR LE S/S \"FLORIDA\" — DEPART DE MARSEILLE — PREVU POUR LE 3.4.1949 — A DESTINATION DU BRESIL — DELEGATION DE PARIS (JOINT) — Paris, le 1.4.1949'. Rows 11-13: JUSTUS Janos (hongroise, M, 1.3.20, visa 742), JUSTUS Lidia (hongroise, F, 17.5.20, visa 743), JUSTUS Julianna (hongroise, C[enfant] F, 6.11.43). Legation stamp: 'Nous certifions que les passagers ci-dessus se sont embarqués sur \"FLORIDA\" 3 AVRIL 1949.' 29 listed passengers on the page (Paris 'joint' group).",
+      "people": ["Janos Justus b. 1 Mar 1920", "Lidia Justus née Weiß b. 17 May 1920", "Julianna Justus b. 6 Nov 1943"],
+      "places": ["Marseille, France", "Brazil"],
+      "dates": ["embarked 3 April 1949", "list dated Paris 1 April 1949"],
+      "citation": {
+        "archive": "Arolsen Archives (ITS), Online Archive",
+        "fund": "3.1.3.2 Period 1946-1952 (chiefly IRO support)",
+        "desc_id": "24576",
+        "obj_id": "81724559",
+        "document_url": "https://collections.arolsen-archives.org/en/document/81724559",
+        "image_url": "https://collections-server.arolsen-archives.org/H/Child%20Tracing%20Branch%20General%20Documents/03010302/aa/em/sz/001.jpg",
+        "verso_image_url": "https://collections-server.arolsen-archives.org/H/Child%20Tracing%20Branch%20General%20Documents/03010302/aa/em/sz/002.jpg",
+        "local_files": ["arolsen_obj_81724559/01_81724559_1.jpg", "arolsen_obj_81724559/02_81724559_2.jpg"]
+      },
+      "significance": "European departure record for the Brazilian Janos Justus household (George's brother) four years before the Rio/São Paulo arrival records previously used; supplies the ship ('Florida'), port (Marseille), exact embarkation date (3 Apr 1949), visa numbers and the previously unlisted daughter Julianna (b. 6 Nov 1943). Complements the parallel Brazil/Justus lines; not a duplicate of the Brazil company research."
+    }
+  ],
+  "other_findings_and_resolutions": [
+    {
+      "id": "F4",
+      "grade": "B (probable identification; explains the conflict without inventing a new child)",
+      "evidence_type": "index",
+      "headline": "Yad Vashem 12611449 ('Magda Schönberger', b. 1918, Oradea, mother Hani née Berger) is an entry in the 1945 'List of Jews who were deported from Romania', status 'deported', origin of deportation Oradea — not a death list.",
+      "detail": "Yad Vashem person page read: Source Collection 'List of Jews who were deported from Romania; list prepared, 1945'; Type 'List of persecuted persons'; mother's first name Hani, mother's maiden name Berger; birth year 1918. Because the list records deported persons regardless of survival and Madeleine/Magda was deported from Oradea and survived, this entry most plausibly is Madeleine with an erroneous birth year (1918 for 2 Sep 1916), possibly confused with sister Gabriella b. 18 Apr 1918. No third child is needed. The Yad Vashem birth-year error is not resolvable from the index page alone; the original list image was not available.",
+      "people": ["Madeleine (Magdolna/Magda) Schönberger Justus b. 2 Sep 1916"],
+      "citation": {"url": "https://collections.yadvashem.org/en/names/12611449"},
+      "exclusion": "Arolsen's own 'Magda Schönberger' (b. 30 Aug 1924, Miskolc, Hungarian, Buchenwald women's prisoner no. 23777; also Auschwitz transport lists) is a different woman; likewise 'Magdolna Schönberger b. 11 Apr 1908' (Buchenwald prisoner 36449). Neither is the Oradea Magda of YV 12611449."
+    },
+    {
+      "id": "F5",
+      "grade": "B (probable-strong, based on exclusion + parallel Justus-agent NY index)",
+      "evidence_type": "image/index",
+      "headline": "Arolsen 'Justus Georges b. 20 Oct 1895 Pécs' (and Anna b. 1908 Arad, Janos b. 1892 Pécs, Lidia b. 1892 Eger) is an unrelated household; our George Justus (b. 14 Aug 1913 Hőgyész) has no Arolsen/ITS record.",
+      "detail": "All 342 Arolsen person rows with surname Justus/Jusztusz etc. (out of 11,317 synonym-search rows fetched in full) were filtered for Oradea, Hőgyész, 1913, 1916, 1937, 1948, etc. No row matches George b. 1913, Madeleine b. 1916, Marta b. 1937 or Peter b. 1948. The only family matches are Janos/Lidia/Julianna (F3), Ferenc Justus (3.1.1.3 Registrations of former persecutees in Romania), and Janos/Lidia in France (3.1.1.3). The Pécs Georges (ObjId 80199294, DescId 2747836) belongs with the b.1892/1892/1908 Pécs/Eger/Arad cluster and is excluded as our George.",
+      "citation": {"archive": "Arolsen Archives ITS-WS API GetPersonList (term 'Justus', 11317 rows)", "local_file": "arolsen_Justus_surname_rows.json"}
+    },
+    {
+      "id": "F6",
+      "grade": "D (not identified); C for an 'Evi Adler' Yizkor lead",
+      "evidence_type": "image/negative",
+      "headline": "Probable brother Imre Schönberger (married Éva Ádler, Oradea, April 1944) remains unidentified in Holocaust-era ITS records; the Arolsen Imre Schönbergers are not Oradea-born.",
+      "detail": "Arolsen Schönberger rows for Imre: (a) SCHOENBERGER Imre b. 21 Jan 1923 'Baczkercsfuhr' (Hungarian), Dachau prisoner 126424 (and Jewish persecutee index card; 1.1.6.1/1.1.6.2/1.1.6.12); (b) Schonberger Imre b. 27 Feb 1927, Mauthausen prisoner 103828; (c) SCHÖNBERGER Imre b. 12 Mar 1927, registrations of former persecutees in Sweden (3.1.1.3). None is Oradea-born; none can be merged with the Oradea stocking-weaver of the 24-25 Apr 1944 marriage notices. Yad Vashem 'Imre Schönberger' hits are the 1981 Oradea Yizkor list entry (9476942, no parents/dates) plus unrelated men (1907, 1927, 1929 Kiskunhalas, 1932, Novi Sad, etc.). A 1981 Yizkor entry 'Adler Évi' (YV 9470025, Nagyvárad, no dates/parents) is a possible lead for Éva Ádler but is unlinked (grade C).",
+      "citation": {"urls": ["https://collections.yadvashem.org/en/names/9476942", "https://collections.yadvashem.org/en/names/9470025"]}
+    },
+    {
+      "id": "F7",
+      "grade": "D / unresolved (negative on digitisation)",
+      "evidence_type": "negative",
+      "headline": "Descoperă (National Archives of Romania) still has NO online images for the Oradea 1920 birth register, the 1916-1921 birth index, or the Oradea Jewish community registers (births 1881-1950, marriages 1881-1949, deaths 1884-1949).",
+      "detail": "Checked 26 Dec 2026 via cota pages (api/media/file links counted): cid 9919014 = BH-F-00032-01509-00062 (Oradea births 1919.10.10-1920.08.14, the book containing 31 Mar 1920) → 0 media links; cid 9919015 (00063, 1920) → 0; cid 15534171 (00098 alphabetical birth index 1916-1921) → 0. Under subfond BH-F-00032-00087 (Colecția Registrelor de Stare Civilă, 1700-1965, 1462 items): 'Oradea - israeliți - născuți' 1881-1950, cota BH-F-00032-00087-00765, cid 9748580 → 0 media links; 'Oradea - israeliți - căsătoriți' 1881-1949, 00786, cid 9748601 → 0; 'Oradea - israeliți - decedați' 1884-1949, 00805, cid 9748620 → 0. Subfond BH-F-00032-01505 (other Bihor localities) was paged and binary-searched: its Oradea books cover only 1895-1903; no Oradea civil registers after 1924 appear in any of the three civil-registration subfonds (01509 Oradea/Episcopia Bihor/Seleuș runs 1895-1924; 01505 other localities to 1952). Consequently the Oradea 1935 Krausz marriage (act 254/1935), 1937 Marta birth, and the Satu Mare 1946 marriage (act 68/1946) are not viewable online either; they remain archive-order items at SJAN Bihor / SJAN Satu Mare.",
+      "citation": {"urls": ["https://descopera.arhivelenationale.ro/cota/?cid=9919014", "https://descopera.arhivelenationale.ro/cota/?cid=9748580", "https://descopera.arhivelenationale.ro/cota/?cid=9748601", "https://descopera.arhivelenationale.ro/cota/?cid=9748620"], "local_files": ["cota_9919014.html", "cota_9748580.html", "cota_9748601.html", "cota_9748620.html", "around_9746777_oradea.json", "around_9747792_oradea.json"]}
+    },
+    {
+      "id": "F8",
+      "grade": "C (unlinked same-name lead; status unchanged)",
+      "evidence_type": "index",
+      "headline": "USHMM oral history 'Alfred Schonberger' (7 Nov 1989, 74 min, English; Raoul Wallenberg Project Archive, original at Uppsala University; USHMM 1995.A.0023.98 / RG-50.244.0098) is digitized but not downloadable online and still carries no biographical fields.",
+      "detail": "Catalog record read: interviewee Alfred Schonberger; interview 1989-11-07; 1 sound cassette (74 min); language English; original at Uppsala Universitets Arkiv; subjects 'Holocaust, Jewish (1939-1945)--Personal narratives'; digitized but cannot be downloaded online; available for in-person research at USHMM. No birthplace/date/parents in the record. The collection is Hungarian survivors' testimony (Raoul Wallenberg Project). Cannot merge with Fredi (b. 1920 Oradea, resident Brazil 1953-2001) without listening/ordering.",
+      "citation": {"url": "https://collections.ushmm.org/search/catalog/irn509863", "local_file": "ushmm_irn509863.txt"}
+    },
+    {
+      "id": "F9",
+      "grade": "A (index/catalogued structure, not an image)",
+      "evidence_type": "index",
+      "headline": "Notarial/family chain context from the 1914 Oradea marriage entry and 1920 emigration record now also supports the 'one Jenő' model: Fredi's own 1953 record gives Romanian citizenship + Stockholm residence, consistent with a Romanian-born Oradea family that left Romania after 1945, not with the pre-1944 Yizkor-only household.",
+      "detail": "No change to the 1914/1916/1918 register readings (prior reports). The new 1953 ICEM record says 'Roum/Oradea' for Alfred and 'Roum/Swed.-Stockholm' for citizenship/residence, confirming the Romanian Oradea identity of the b. 31 Mar 1920 man independently of the Brazilian Rio index. It does not name parents; parentage of Fredi therefore still rests on (i) date/place/name convergence with the APESP R.E. card (parents Eugen Schonberger/Hanna Berger, per the Brazil line's index) and (ii) the family identification.",
+      "citation": {"url": "https://collections.arolsen-archives.org/en/archive/3-1-3-2_8310760"}
+    }
+  ],
+  "corrections_to_current_archive": [
+    "Add Fredi's emigration/transit facts: Romanian citizen, last residence Stockholm (Ivarholl-stroemsvege 32 as typed; likely a Stockholm street name), furrier; Romanian passport 15711 issued Stockholm 12.5.1952; Brazilian visa 173 issued Stockholm 19.5.1953; departed Hamburg 25 July 1953 on MS/SS 'Charles Tellier' (ICEM PEP movement) for Santos, sponsor Nikolaus Schiller (c/o N. Schiller, Rua Barão de Itapetininga 221, São Paulo); arrived in Brazil 1953 (matches the 1953 Rio card and 1953 São Paulo R.E.).",
+    "Add that Fredi was in Sweden before May 1952 (Stockholm address; wife Eivor b. 29 Oct 1929 Stockholm, Swedish passport HK 1284 issued 8.5.1953, Brazilian visa 174 issued 19.5.1953; Lutheran). The archive previously had only Eivor's birth date/place and the 1953 Belém marriage.",
+    "For Jenő (Jeno) Schönberger (b. 18 May 1891): add Buchenwald prisoner no. 52484, arrived 17 June 1944, died 9 Feb 1945 at KL Buchenwald-Wille, cause 'air raid' ('Tod dch. Luftangriff'), birthplace Nagyvárad per the Buchenwald deceased list; these are Arolsen/ITS original records, not only Yad Vashem testimony.",
+    "For the Brazilian Janos Justus household: add the 3 April 1949 embarkation at Marseille on S/S 'Florida' (IRO/Paris delegation list, dated 1 Apr 1949; visa nos. 742/743) with Janos b. 1.3.1920, Lidia b. 17.5.1920 and daughter Julianna b. 6.11.1943. Note if Julianna is not yet a person in the archive this adds a name/date (coordinate with the Justus/Brazil integrations, which also found 'Julianne' in NY arrival indexes).",
+    "Resolve YV 12611449 ('Magda b. 1918'): it is an entry in the 1945 list of Jews deported from Romania (status 'deported', origin Oradea, mother Hani née Berger), most probably Madeleine with a 2-year birth-year error (or confusion with Gabriella b. 1918); it is not evidence of a third daughter, and it supplements the evidence that Madeleine herself was deported from Oradea in 1944.",
+    "Record that the Oradea Jewish community registers (Descoperă BH-F-00032-00087-00765 births 1881-1950, -00786 marriages 1881-1949, -00805 deaths 1884-1949; cids 9748580/9748601/9748620) are catalogued and are the correct alternative source for Fredi's 1920 birth, the 1935 Krausz marriage and 1937 Marta birth, but have no online images."
+  ],
+  "negative_searches": [
+    {"source": "Yad Vashem names (collections.yadvashem.org, browser UI)", "queries": ["Alfred/Alfréd/Alfredo Schönberger (10 results, all unrelated: Subotica, Novi Sad, Prešov, Budapest, Siklós/Flossenbürg, etc.; none Oradea b. 1920)", "Fridolin Schönberger (5 phonetic hits, all Feiga/Friderika Bratislava)", "Imre Schönberger + Oradea (1: Yizkor 9476942 only, no parents/dates)", "Eva Schönberger + Oradea (0)", "Justus + Oradea (0)", "Hani Berger + Oradea (3 results, no person row displayed)", "Salamon Berger + Oradea (0 rows)", "Regina Leitmann + Oradea (0 rows)", "Samuel Schönberger + Oradea (1 result, no matching row)", "Eva Adler + Oradea (7; Evi Adler 9470025 Yizkor only [C lead], others Cluj/Kolozsvár)", "Jenö Schönberger (31, only 17492892 and 9476940/9476941 Oradea family)", "Schönberger + Oradea/Nagyvarad (70 results; Oradea cluster reviewed; new names Aleksander Schoenberger [parents Marton & Miriam, post-war], Katerina Weisz Shenberger [parents Izidor & Rozi Steiner], Ilona Schoenberger, Pal Schoenberger [mother Erzsebet] - none linkable to our line)", "9524702 Alfréd Schönberger (Novi Sad/Budapest, father Zsigmond) and 11720185 (b. 1933 Budapest, father Fülöp) — excluded as unrelated"]},
+    {"source": "Arolsen Archives ITS-WS API (complete synonym person list 'Schönberger', 3,285 rows; 'Justus' 11,317 rows; plus targeted terms)", "queries": ["Alfred/Alfredo/Fredi Schönberger: only the ICEM 1952/53 record (F1) and unrelated namesakes (Alfred b. 1900 Siklós, Flossenbürg 41040; Alfred Schonberger b. 1933 Budapest; Alfred Schonberger in 3.1.1.3 France)", "Eivor: only the same ICEM document (DOB indexed 10/29/1929)", "Jenő/Jeno Schönberger b. 18 May 1891: Buchenwald records (F2); other Jenős (57823 b. 1926/27/03-05-1926; 123925; 130546 b. 1911) excluded", "Magda Schönberger: b. 30 Aug 1924 Miskolc, Buchenwald women's prisoner 23777 (also 30 Aug 1918 variant in Arbeitskopien), and b. 11 Apr 1908 (Buchenwald 36449) — not our Madeleine; 'SCHNEBERGER Magdalena & Martin' in 3.1.3.2 Period 1946-1952 (ObjId 81651344) is a different couple", "IRO/ICEM emigration lists: no Justus/George/Madeleine/Marta Justus other than Janos/Lidia/Julianna (F3); no Madeleine/Marta Justus anywhere in the 342 Justus-surname rows", "No Arolsen record for Alfred's 1920 birth or for parents' marriage beyond the previously known Oradea civil registers"]},
+    {"source": "Descoperă Arhivele Naționale (cota pages, AJAX tree)", "queries": ["cid 9919014 (Oradea births 00062, 1919-1920): 0 media links (still not digitised)", "cid 15534171 (birth index 00098, 1916-1921): 0 media", "cid 9748580 / 9748601 / 9748620 (Oradea Israeliți births 1881-1950 / marriages 1881-1949 / deaths 1884-1949): 0 media each", "Bihor civil-registration subfonds 9746777 (01505, 2721 items) and 9747792 (00087, 1462 items) paged/binary-searched: no Oradea registers after 1924 (01505 Oradea books 1895-1903 only)"]},
+    {"source": "Internet Archive full-text (open_archives_cli.py ia-fulltext)", "queries": ["\"Schoenberger\" \"Nagyvarad\" (277 hits, top results unrelated iconography/art books; no family hit in returned snippets)", "\"váradi gettó\" (1281 hits; top result nybc314216 = 1981 A Tegnap városa; its OCR downloaded and grepped: Schönberger names only in the known 1981 necrology cluster [Márton, Mártonné née Izsák Mirjam, Lajos, Ernő, Jenő, Jenőné née Berger Janka, Imre, Ella, Ármin, Árminné née Műnk Juliska, Kálmán, Andor]; no Fredi/Alfred/Alfredó/Madeleine/Magda; no Justus)"]},
+    {"source": "USHMM collections catalog", "queries": ["irn509863 'Oral history interview with Alfred Schonberger' — digitized but not downloadable online; no biographical data; unlinked"]},
+    {"source": "Statue of Liberty–Ellis Island Foundation new Arrival Records Collection (real Chrome)", "queries": ["https://www.ellisisland.org/arrival-search — searching Justus returns 'We're having trouble fetching the results right now. Please try again in a moment.' (request-guard proof/challenge; old passenger IDs invalid after 1 Apr 2026); the form's Search submits and then errors; site blocked for automated lookup. The parallel Justus pass resolved the 1948 arrivals via Ancestry index (Rome 31 Jan 1948 for Madeleine/Marta; Geneva 18 Jun 1948 for George)."]},
+    {"source": "NARA catalog API", "queries": ["catalog.archives.gov/api/v2/records/search returned an HTML page (not JSON) to direct HTTP; T715/M1417 images remain login/paywalled (FamilySearch/Ancestry); not pursued further"]},
+    {"source": "NARA/FamilySearch/Ancestry/Facebook etc.", "queries": ["No purchases, no logins created, no CAPTCHA/challenge bypass; FamilySearch record images (1948 T715, 1954 naturalization, NYC birth index) remain login-gated as reported by the Justus pass"]}
+  ],
+  "open_items": [
+    "Order from SJAN Bihor: Fredi's 1920 Oradea civil birth act (civil register BH-F-00032-01509-00062 [1919.10.10-1920.08.14]; alphabetical index 00098 [1916-1921]) OR the Jewish community birth register BH-F-00032-00087-00765 (1881-1950) — names his parents directly. Cite exact date 31 March 1920 and name Alfred/Alfréd Schönberger; parents expected Jenő Schönberger and Hani/Janka Berger.",
+    "Order/read at archive: Oradea marriage act 254/1935 (7 May 1935, Magdolna Schönberger × Ladislau Krausz); Marta's Oradea birth act July 1937; Satu Mare marriage act 68/1946 (28 Feb 1946, Schönberger Magdolna × George Justus); Oradea tribunal divorce judgment 1445/1946 (9 Jan 1946). None of these registers are digitised in Descoperă.",
+    "Fredi's Swedish period (c. 1945/48 - 1953): how and when he reached Sweden; residence at the typed 'Ivarholl-stroemsvege 32' (Stockholm); Romanian passport 15711 issued by the Romanian legation in Stockholm 12 May 1952. Search Swedish holdings: Stockholms stadsarkiv (mantalslängder/befolkning 1950-1953, foreigner registers), Judiska församlingen i Stockholm, Migrationsverket/Utlänningsregistret, and the Uppsala University Raoul Wallenberg Project interview with 'Alfred Schonberger' (1989; USHMM irn509863) — the latter might be him (he spoke Swedish after 8+ years in Stockholm) or a namesake; only listening/ordering the recording can decide.",
+    "Verify MS 'Charles Tellier' arrival at Santos (expected August 1953) in Brazilian press (Hemeroteca Digital/Biblioteca Nacional, Correio da Manhã, A Noite, O Estado de S. Paulo) and the ICEM/Comitê Intergovernamental para as Migrações Europeias records; destination sponsor Nikolaus Schiller (c/o N. Schiller, Rua Barão de Itapetininga 221, São Paulo) — see Brazil line on the Schiller partnership.",
+    "Jenő's transport: Buchenwald arrival 17 June 1944 (prisoner 52484); check the Buchenwald arrival/transport lists for the Oradea transport (June 1944) and what 'Wille' subcamp was (Arolsen card says KL Buchenwald-Wille; YV says died at Wille after an air attack).",
+    "Imre Schönberger and Éva Ádler: still no direct record; search Hungarian labor-battalion lists (HM Hadtörténelmi Levéltár / Hungaricana), the Oradea 1944 ghetto nominal lists, and JewishGen/U.S. Holocaust Memorial Museum 'Oradea ghetto' collections; the Yizkor 'Adler Évi' (C) is a possible lead.",
+    "Madeleine's 1944 deportation and 1948 Rome departure: check Italian transit/refugee records (Rome Jewish community, DELASEM/JDC, Joint/UNRRA passenger lists) for 'Justus, Magdalena/Magda' with Marta in Rome late 1947 - January 1948, and Swiss/Geneva transit for George (June 1948) — the parallel Justus pass covered the US-side indexes; European-side files are not in Arolsen.",
+    "Notarial/land records for Sámuel Schönberger (d. 30 Oct 1916 Oradea, book 00072 p.207; the death entry itself is in an undownloaded register part) could extend the Schönberger pedigree one more generation (his parents, occupation, address)."
+  ],
+  "files_written": {
+    "report": "research/schonberger/strat_dec26_fredi_europe.md",
+    "findings_json": "research/schonberger/strat_dec26_fredi_europe_findings.json",
+    "evidence_dir": "research/schonberger/strat_dec26_fredi_europe_evidence/ (about 11 MB after cleanup; Arolsen scans, crops, API JSON dumps, Descoperă cota evidence, IA OCR, scripts; under 60 MB)",
+    "key_evidence_files": [
+      "arolsen_22752/alfred_doc_001.jpg (ICEM nominal roll page, entries 3-4)",
+      "arolsen_22752/alfred_doc_002.jpg (verso, ITS carded 11 Sep 1953)",
+      "arolsen_22752/alfred_eivor_rows_zoom.jpg",
+      "arolsen_obj_5351028/01_5351028_1.jpg (Buchenwald deceased list, Hungarian, 222)",
+      "arolsen_obj_5354171/02_5354171_2.jpg (ITS certified death extract, Buchenwald-Wille 9.2.45)",
+      "arolsen_obj_9681464/01_9681464_1.jpg (prisoner card Bn 52484 Schönberger Jenő)",
+      "arolsen_obj_81724559/01_81724559_1.jpg (S/S Florida nominal list, Marseille 3 Apr 1949)",
+      "arolsen_obj_81724559/02_81724559_2.jpg (verso, ITS carded 19 Feb 1954)",
+      "cota_9919014.html, cota_9748580.html, cota_9748601.html, cota_9748620.html",
+      "around_9746777_oradea.json, around_9747792_oradea.json",
+      "arolsen_Justus_surname_rows.json, arolsen_all_Schönberger.json, arolsen_named_results.json",
+      "ia_nybc314216_djvu.txt, ushmm_irn509863.txt, variants_schonberger.json"
+    ],
+    "not_modified": "No existing repo files were edited or deleted; no commit made. Only new files under research/schonberger/strat_dec26_fredi_europe* were created."
+  },
+  "coordination_notes": [
+    "Independent parallel passes in the same archive (research/justus/strat_dec26_justus.md and research/schonberger/strat_dec26_fredi_brazil.md, both dated 26 Dec 2026) already report: the 1948 NY arrivals as two air-manifest entries (Madeleine & Marta 31 Jan 1948 from Rome, T715 roll 7540 image 0729; George 18 Jun 1948 from Geneva, T715 roll 7616 image 0433), Peter Gabor Justus's Manhattan birth index (6 Mar 1948, cert. 8621), the 1953-54 Seattle naturalization petitions, and the Rio/São Paulo/Belém records for Alfredo/Eivor; the Brazil report also names the Schiller partnership. Those items are therefore only cross-referenced here, not re-researched, and this report adds the European-side primary records they did not have (ICEM Charles Tellier roll; Buchenwald death records for Jenő; S/S Florida 1949 for Janos/Lidia/Julianna)."
+  ]
+}

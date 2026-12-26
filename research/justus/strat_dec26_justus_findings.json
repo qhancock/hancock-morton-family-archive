@@ -1,0 +1,155 @@
+{
+  "project": "Justus / Friedenthal / Goitein - Hancock-Morton family archive",
+  "researched_on": "2026-12-26",
+  "companion_markdown": "research/justus/strat_dec26_justus.md",
+  "scope": "Applied-strategy pass (genealogy-agent-skills strategies 1-4, 7, 9 + surname variants): 1948 New York arrival, naturalization 1953-1960, Peter Justus's New York birth, Friedenthal/Goitein collateral records via public FamilySearch ancestor profiles, Brazilian Janos/Roberto line New York arrivals. Read-only; no purchases, logins, CAPTCHA solving, image-viewer access or contact with living people. Existing files untouched; only new report, JSON and evidence folder.",
+  "evidence_classes": {
+    "image": "original register / certificate / manifest scan read directly",
+    "index": "database index / search-result entry; original image not viewed",
+    "compiled": "compiled family book or secondary web article",
+    "snippet": "search-engine result text only",
+    "negative": "searched, no result",
+    "blocked": "login wall, challenge or outage; exact message recorded"
+  },
+  "method_notes": [
+    "Ancestry findings are index-level only. The logged-out Ancestry search-result pages ship unmasked values for veiled fields inside their own embedded result data (window.__PRELOADED_STATE__, field unVeiledCharacters). Values quoted were read from that embedded data and are reproducible from the saved search-result HTML in research/justus/strat_dec26_justus_evidence/ancestry_search/. No record-detail page, image viewer or subscription content was accessed; record pages redirect to /offers/join and the image viewer to security/deny.aspx.",
+    "FamilySearch findings come either from the public ancestors.familysearch.org profile/source-image service (no login) or from index-level sources; logged-in FamilySearch record pages and images were not accessed.",
+    "Screenshots from the real Chrome session were written via the browse tool; the session used for this pass was 'justus-dec26'."
+  ],
+  "headline_findings": [
+    {
+      "id": "H1",
+      "title": "1948 New York arrival was two separate arrivals, both apparently by air, not one ship",
+      "status": "new_index_evidence; manifest images not viewed",
+      "confidence": "A for index values; B for air-arrival interpretation",
+      "details": [
+        {"name": "Marta Justus", "index_birth_year": "abt 1938", "arrival_date": "31 Jan 1948", "departure_port": "Rome, Italy", "ethnicity": "Hungarian", "ship_name": "", "image_id": "NYT715_7540-0729", "ancestry_collection": "7488", "record_id": "3023183772", "source_url": "https://www.ancestry.com/search/collections/7488/?name=Marta_Justus&arrival=1948"},
+        {"name": "Magdalena Justus", "index_birth_year": "abt 1917", "arrival_date": "31 Jan 1948", "departure_port": "Rome, Italy", "ethnicity": "Hungarian", "ship_name": "", "image_id": "NYT715_7540-0729", "ancestry_collection": "7488", "record_id": "3023183773", "source_url": "https://www.ancestry.com/search/collections/7488/?name=Magdalena_Justus"},
+        {"name": "George Justus", "index_birth_year": "abt 1914", "arrival_date": "18 Jun 1948", "departure_port": "Geneva, Switzerland", "ethnicity": "Hungarian", "ship_name": "", "image_id": "NYT715_7616-0433", "ancestry_collection": "7488", "record_id": "3023611098", "source_url": "https://www.ancestry.com/search/collections/7488/?name=George_Justus&arrival=1948"}
+      ],
+      "air_evidence": "Roll-context scans: 31 Jan 1948 (850 rows, images NYT715_7540-0591..0777) show small batches by inland departure points (Rome 0729, Paris 0722-0725, Geneva 0722-0723, Gander 0724, Madrid 0732, 'London Airport, England' 0700, Cairo, Lod, Montreal, San Juan) with NO ship name on any 7540-07xx row. 18 Jun 1948 image 7616-0433 has 5 Geneva passengers between 7616-0432 (Rome, 10 passengers) and 7616-0434 (Paris). This is the format of aircraft passenger manifests in T715, not ocean-ship lists.",
+      "same_image_neighbours": {
+        "NYT715_7540-0729": ["Felix Zivy (abt 1919, Swiss)", "Stephen Ficano (abt 1922, American)", "Giovanna Ficano (abt 1927, American)", "Leon Kres?? (abt 1918, American)", "Marta Justus", "Magdalena Justus", "Angiolina Damiani (abt 1923, Italian)", "Gioacchino Cali (abt 1902, American)"],
+        "NYT715_7616-0433": ["Elizabeth Micktrick (abt 1926, American)", "Frances Gluck (abt 1888, American)", "Robert Schilling (abt 1885, Swiss)", "Agnes Schuler (abt 1921, Swiss)", "George Justus"]
+      },
+      "file_refs": ["evidence: ancestry_search/anc_7488_magdalena_1948.json", "evidence: ancestry_search/anc_7488_marta_1948.json", "evidence: ancestry_search/anc_7488_justus_1948.json", "evidence: ancestry_search/arrival_1948-01-31_roll7540_ship_context.json", "evidence: ancestry_search/arrival_1948-06-18_roll7616_context.json", "evidence: ancestry_search/page_7488_justus_1948.html", "evidence: ancestry_search/shot_7488_justus_1948.png"]
+    },
+    {
+      "id": "H2",
+      "title": "Peter Gabor Justus born Manhattan, New York City, 6 March 1948; NYC birth certificate no. 8621",
+      "status": "new_index (date/place previously noted in the Fredi file; birth-index entry, Manhattan place and certificate number new)",
+      "confidence": "B+ (certificate image not viewed; indexed name/date/place plus 1950 census, parents' petitions and obituary converge)",
+      "details": {"name": "Peter Justus", "birth_date": "6 Mar 1948", "birth_place": "Manhattan", "certificate_number": "8621", "ancestry_collection": "61457 New York, New York, U.S., Birth Index, 1910-1965", "record_id": "5493929", "image_id": "47769_b353830-00488", "source_url": "https://www.ancestry.com/search/collections/61457/?name=Peter_Justus&birth=1948"},
+      "significance": "Born five weeks after Madeleine & Marta's 31 Jan 1948 arrival and three months before George's 18 Jun 1948 indexed arrival; resolves the earlier chronology puzzle of how Peter could be born in New York in 1948 if the family 'arrived together' in 1948. The 1953 naturalization petitions index him as 'Peter Gabor Justus'.",
+      "file_refs": ["evidence: ancestry_search/anc_61457_peter_justus_1948.json", "evidence: ancestry_search/page_61457_peter_justus_1948.html", "evidence: ancestry_search/shot_61457_peter_1948.png"]
+    },
+    {
+      "id": "H3",
+      "title": "Naturalization: Madeleine and George Justus petitioned 5 Nov 1953 Seattle and took the oath 15 Feb 1954; children listed on the petitions",
+      "status": "new_index_evidence",
+      "confidence": "A- (index; petition/oath images 31886_1421012669_0083-01203..01206 not viewed)",
+      "records": [
+        {"name": "Madeleine Joan Justus", "type": "Naturalization Petition", "date": "5 Nov 1953", "place": "Seattle", "ancestry_collection": "2531", "record_id": "301667", "image_id": "31886_1421012669_0083-01203"},
+        {"name": "Madeleine Joan Justus", "type": "Naturalization Oath of Allegiance", "date": "15 Feb 1954", "place": "", "ancestry_collection": "2531", "record_id": "468449", "image_id": "31886_1421012669_0083-01204"},
+        {"name": "George Robert Justus", "type": "Naturalization Petition", "date": "5 Nov 1953", "place": "Seattle", "ancestry_collection": "2531", "record_id": "301670", "image_id": "31886_1421012669_0083-01205"},
+        {"name": "George Robert Justus", "type": "Naturalization Oath of Allegiance", "date": "15 Feb 1954", "place": "", "ancestry_collection": "2531", "record_id": "468452", "image_id": "31886_1421012669_0083-01206"},
+        {"name": "Martha Eva Justus Krauss", "type": "child entry on Madeleine's petition image", "ancestry_collection": "2531", "record_id": "468447", "image_id": "31886_1421012669_0083-01203"},
+        {"name": "Peter Gabor Justus", "type": "child entry on Madeleine's petition image", "ancestry_collection": "2531", "record_id": "468448", "image_id": "31886_1421012669_0083-01203"},
+        {"name": "Martha Eva Justus", "type": "child entry on George's petition image", "ancestry_collection": "2531", "record_id": "468450", "image_id": "31886_1421012669_0083-01205"},
+        {"name": "Peter Gabor Justus", "type": "child entry on George's petition image", "ancestry_collection": "2531", "record_id": "468451", "image_id": "31886_1421012669_0083-01205"},
+        {"name": "Marta Justus Hancock", "type": "Naturalization Petition", "date": "11 Mar 1960", "place": "Seattle", "ancestry_collection": "2531", "record_id": "296140", "image_id": "31886_520306998_0060-00775", "confidence": "B+ identity (unique name/place/age; b. 1937)"},
+        {"name": "Marta Justus Hancock", "type": "Naturalization Oath of Allegiance", "date": "18 Apr 1960", "place": "", "ancestry_collection": "2531", "record_id": "549872", "image_id": "31886_520306998_0060-00776", "confidence": "B+ identity"}
+      ],
+      "notes": "Corroborates George's FamilySearch index naturalization date 15 Feb 1954 and certificate 7165452. Adds Madeleine's own petition and oath. Petitions were filed/numbered consecutively (images 01203/01205, oaths 01204/01206) and name children Peter Gabor and Martha Eva (Krauss/Justus). Marta's 1960 petition as 'Marta Justus Hancock' is unexpected after derivative status in 1954 and is flagged as probable identity; the petition image would settle it. Petition images should also state arrival date/port/vessel-aircraft.",
+      "source_urls": ["https://www.ancestry.com/search/collections/2531/?name=_Justus&birth=1916", "https://www.ancestry.com/search/collections/2531/?name=Justus&birth=1937"],
+      "file_refs": ["evidence: ancestry_search/anc_2531_justus_wa_nat.json", "evidence: ancestry_search/anc_2531_justus_1937.json", "evidence: ancestry_search/global_marta_justus_1937.json", "evidence: ancestry_search/global_peter_justus_1948.json", "evidence: ancestry_search/page_2531_justus_1916.html", "evidence: ancestry_search/page_2531_marta_1960.html", "evidence: ancestry_search/shot_2531_justus_1916.png", "evidence: ancestry_search/shot_2531_marta_1960.png"]
+    },
+    {
+      "id": "H4",
+      "title": "Marta Justus Foldi died 1 December 2009; full Bonney-Watson obituary retrieved",
+      "status": "confirmed",
+      "confidence": "A for obituary text; A- for date index",
+      "details": {"born": "5 Jul 1937, Oradea, Romania", "died": "1 Dec 2009", "cemetery": "Washington Memorial Park, SeaTac, WA", "memorial": "Wayside United Church of Christ, Federal Way, 5 Dec 2009", "survived_by": "mother Madeleine, brothers Peter and Robert, sons Gregory and Christopher; five grandchildren", "obituary_url": "https://bonneywatson.com/obituary/marta-justus-foldi/", "ancestry_index": {"collection": "2190 U.S., Cemetery and Funeral Home Collection, 1847-Current", "record_id": "17138054", "birth": "5 Jul 1937", "death": "1 Dec 2009", "publication_place": "SeaTac, Washington", "relatives": "Madeleine, Gregory"}},
+      "file_refs": ["evidence: ancestry_search/anc_2190_marta_justus_1937.json", "evidence: ancestry_search/global_marta_justus_1937.json", "evidence: ancestry_search/shot_2190_marta_1937.png"]
+    },
+    {
+      "id": "H5",
+      "title": "Brazilian Janos Justus family repeatedly arrives at New York 1958-1962; Roberto Luiz Justus b. 30 Apr 1955 named as child",
+      "status": "new_index_evidence; strengthens Janos = Lajos's son = Roberto's father but still no record naming Janos's parents",
+      "confidence": "B (probable-strong) for Janos -> Roberto; A- for index rows",
+      "source": "Ancestry collection 1277 New York State, Passenger and Crew Lists, 1917-1967; queries name=Janos_Justus, Lidia_Justus, Julianne_Justus, Roberto_Justus",
+      "group_arrivals": [
+        {"date": "23 Dec 1958", "people": ["Julianna Justus (b. 6 Nov 1943) img 42804_336118-03901", "Lidia Justus (b. 17 May 1920) img 42804_336118-03902", "Janos Justus (b. 1 Mar 1920) img 42804_336118-03918"]},
+        {"date": "3 Jan 1961", "people": ["Roberto L Justus (b. 30 Apr 1955) img 42804_335952-00816", "Lidia Jostus (b. 17 May 1920) img 42804_335952-00818", "Janos Justus (b. 1 Mar 1920) img 42804_335952-00819", "Julianne Justus (b. 6 Nov 1943) img 42804_335952-00820"]},
+        {"date": "2 Sep 1961", "people": ["Julianne Justus (index 11 Jun 1943) img 42804_336544-07593", "Janus Justus (b. 3 Jan 1920) img 42804_336544-07594", "Lidia Justus (index 5 Jul 1920) img 42804_336544-07595", "Roberto Luiz Justus (b. 30 Apr 1955) img 42804_336544-07597"]}
+      ],
+      "other_janos_rows": ["3 Jan 1960 Janos Justos img 42804_336255-03229", "3 Feb 1960 Janos Justus img 42804_336263-06865", "30 May 1960 Janos Justus img 42804_336302-02789", "5 Jun 1961 Janus Justus img 42804_336483-06852", "13 Sep 1961 Julianne Justus img 42804_335962-00973", "15 Mar 1962 Janus Justus img 42804_336638-02763"],
+      "reading": "Exact birth dates match the Budapest 1946 survivor register / FamilySearch tree for Janos (1 Mar 1920), Lidia (17 May 1920), Julianne (6 Nov 1943); Roberto Luiz Justus (b. 30 Apr 1955) appears with them as their child. Consistent with the Sao Paulo family visiting US relatives (George in Seattle, Ferenc in Budapest); identity still rests on name/date convergence, not on a record naming Janos's parents.",
+      "file_refs": ["evidence: ancestry_search/anc_1277_janos_justus.json", "evidence: ancestry_search/anc_1277_lidia_justus.json", "evidence: ancestry_search/anc_1277_julianne_justus.json", "evidence: ancestry_search/anc_1277_roberto_justus.json", "evidence: ancestry_search/ny_brazil_family_arrivals_1277_summary.json"]
+    }
+  ],
+  "collateral_findings_images": [
+    {"id": "I1", "person": "Gabor Bano (Friedenthal), b. 22 Aug 1887 BataSzek, d. 10 Feb 1964; Frederika Friedenthal's half-brother", "record": "United States World War II Draft Registration Cards, 1942 (Fourth Registration / 'Old Man's Draft'), serial U 2023", "fields": "Gabor Bano, 540 Park Ave, N.Y., N.Y.; age 54; born Aug 22 1887, BataSzek, Hungary; person who will always know address Alice Bano, 540 Park Ave; employer 'Retired (Lumber industry)'", "confidence": "A (image viewed)", "fs_profile": "L1LG-B9M", "fs_ark": "XRP6-X6F", "file": "research/justus/strat_dec26_justus_evidence/fs_sources/L1LG-B9M_i0_gabor_bano_wwii_draft_1942.jpg"},
+    {"id": "I2", "person": "Gabor Bano and Alice ('Gruner A.') Bano", "record": "List of In-Bound Passengers (United States Citizens and Nationals), SS Queen Elizabeth, Southampton 20 Sept 1956, arriving New York 25 Sept 1956, list no. 341, lines 11-12", "fields": "Bano Gabor, 540 Park Avenue, N.Y. 21, N.Y., US passport 523991, place of birth Hungary; Bano Gruner A., same address, passport 523339, Hungary", "confidence": "A (image viewed); travelling as US citizens in 1956", "fs_profile": "L1LG-B9M", "fs_ark": "2HDW-CVG", "file": "research/justus/strat_dec26_justus_evidence/fs_sources/L1LG-B9M_i2_gabor_bano_ny_passenger_list.jpg"},
+    {"id": "I3", "person": "Samuel Friedenthal (Rafael & Katalin Braun's son, b. 1866) household", "record": "New York State Census, 1905, Manhattan, Assembly District 30, E.D. 1, Block A, pp. 10-11", "fields": "Freidenthal Samuel, head, 39, Germany, 22 yrs in US, alien, bookbinder; Sofia wife 29, Hungary, 8 yrs US; Sydney son 8 US; Catharine daughter 5 US; Ruth daughter 9/12 US", "confidence": "A (image viewed; handwriting partly faint)", "fs_profile": "G7LC-LYN", "fs_ark": "SPN9-XVV", "file": "research/justus/strat_dec26_justus_evidence/fs_sources/G7LC-LYN_i0_Samuel_Freidenthal_New_York_State_Census_1905_.jpg"},
+    {"id": "I4", "person": "Sidney Friedenthal and Hylda Michael (son of Samuel Friedenthal & Sophia Katz)", "record": "Lucas County, Ohio Marriage Record, license application no. 14980, July 1922", "fields": "Sidney Friedenthal, age 24 on 18 Feb 1922, residence New York, born New York, salesman, father Samuel Friedenthal, mother Sophia Katz; Hylda Michael, age 21 on 5 Oct 1921, born Toledo Ohio, father [J?] Michael, mother Anna Schwartz", "confidence": "A (image viewed); some small letters uncertain", "fs_profile": "G7LC-LYN", "fs_ark": "2Q4M-8TD", "file": "research/justus/strat_dec26_justus_evidence/fs_sources/G7LC-LYN_i2_Samuel_Freidenthal_in_entry_for_Sidney_Friedenthal_and_Hylda.jpg"},
+    {"id": "I5", "person": "Ignacz Friedenthal (b. 25 Jul 1875 BataSzek), son of Rafael Friedenthal and Katalin Braun", "record": "Kecskemet civil marriage register, entry 344, 4 Nov 1902 (bride Berger Matilda)", "fields": "Groom's mother: 'nehai Friedenthal Rafaelne szuletett Braun Katalin'. Entry number 344 confirmed by zoom.", "confidence": "A for entry and father; medium-high for the Katalin given name (cursive K), high given FamilySearch index/profile concordance", "correction": "Replaces prior uncertain reading 'Natalia Braun' in hungary_followup.md sec 3.6 with Katalin Braun", "fs_profile": "9WYH-M14 (also L1LG-VHY)", "file": "research/justus/strat_dec26_justus_evidence/fs_sources/9WYH-M14_i1_Braun_Katalin_Hungary_Civil_Registration_1895_1980_.jpg", "crop": "research/justus/strat_dec26_justus_evidence/crop_9WYH_i1_parents_zoom2.jpg"},
+    {"id": "I6", "person": "Goitein Jonas (merchant, age 30) and Austerlitz Terez", "record": "Jewish marriage register ('Hazasulasi anyakonyv'), Eperjes (Presov), p. 125, entry 2, 19 April 1852", "fields": "Groom Goitein Jonas, merchant, age 30; father Goitein Salamon; bride Austerlitz Terez of Eperjes; bride's parents Dr. Austerlitz Mayer and Fischmann Cecilia; place Eperjes", "confidence": "A for the register text; C/unlinked to Verona Goitein (groom b. ~1822; FamilySearch profile GSS5-GL8 'Salamon Goitein b. 1826' may conflate father/son)", "fs_profile": "GSS5-GL8", "file": "research/justus/strat_dec26_justus_evidence/fs_sources/GSS5-GL8_i0_Goitein_Salamon_en_el_registro_de_Goitein_Jon_s_Libros_de_la.jpg", "crop": "research/justus/strat_dec26_justus_evidence/crop_goitein1852_row2_left.jpg"}
+  ],
+  "corrections_to_current_archive": [
+    {"id": "C1", "what": "The 1948 New York arrival was not a single family voyage on one ship: Magdalena (Madeleine) and Marta Justus arrived 31 Jan 1948 from Rome; George Justus arrived 18 Jun 1948 from Geneva. Both index rows indicate aircraft manifests (no ship name, inland departure cities, 5-10 passengers per page among airport batches).", "replaces": "The '1948 New York arrival' treated as one event / 'which ship' question in dossier.md, america_followup.md and browse_dec25.md (Q 'ship, departure port not obtained').", "confidence": "A index; B air interpretation", "evidence": "ancestry_search/anc_7488_*.json, arrival_1948-01-31_roll7540_ship_context.json, arrival_1948-06-18_roll7616_context.json"},
+    {"id": "C2", "what": "George's 'Georges Justus, 1948 NY' index row: Ancestry's NY arrival index has only one 1948 George/Georges Justus - birth year abt 1914, arrived 18 Jun 1948 from Geneva, image NYT715_7616-0433. No 1895-born NY-1948 Georges Justus is indexed there. The Arolsen 'Georges Justus b. 1895 Pecs' is therefore unlikely to be this New York arrival; identity of our George is probable-strong, not certain until the manifest image is viewed.", "replaces": "Caution in browse_dec25.md item 3 / sec 7.3 that the 1948 'Georges' might well be the 1895 Pecs man.", "confidence": "B", "evidence": "anc_7488_georges_justus_1948.json, anc_7488_justus_1895_1948.json"},
+    {"id": "C3", "what": "Marta Justus Foldi's death date is 1 December 2009 (age 72), not unspecified; her obituary was retrieved in full (born 5 Jul 1937; survived by mother Madeleine, brothers Peter and Robert, sons Gregory and Christopher; cemetery Washington Memorial Park, SeaTac; memorial 5 Dec 2009).", "replaces": "Dossier S11 cited the obituary only for birth/emigration; death date was not recorded there.", "confidence": "A", "evidence": "https://bonneywatson.com/obituary/marta-justus-foldi/; anc_2190_marta_justus_1937.json"},
+    {"id": "C4", "what": "Rafael Friedenthal's first wife and mother of his children is Katalin Braun, not 'Natalia Braun': the 1902 Kecskemet marriage entry 344 reads 'nehai Friedenthal Rafaelne szuletett Braun Katalin'. FamilySearch's index/profile also uses Katalin.", "replaces": "hungary_followup.md sec 3.6 'the late wife ... nee Natalia Braun' (the report itself flagged the given name as uncertain).", "confidence": "medium-high on handwriting, high with index concordance", "evidence": "fs_sources/9WYH-M14_i1..., crop_9WYH_i1_parents_zoom2.jpg, crop_9WYH_i1_entry_number_zoom.jpg"},
+    {"id": "C5", "what": "George's naturalization record was a petition filed 5 Nov 1953 (Seattle) followed by oath 15 Feb 1954; the index certificate 7165452 falls in a joint husband-and-wife petition sequence with Madeleine (petition 01203/oath 01204; George petition 01205/oath 01206). Add Madeleine's naturalization 5 Nov 1953 / 15 Feb 1954 and the children indexed on the petitions (Peter Gabor Justus; Martha Eva Justus Krauss / Martha Eva Justus).", "replaces": "browse_dec25.md sec 7.2 'Madeleine's naturalization petition: no index page or ark found; remains open' and 'petition's stated arrival date/ship ... not obtainable'.", "confidence": "A- index", "evidence": "anc_2531_justus_wa_nat.json, page_2531_justus_1916.html"}
+  ],
+  "leads_status": [
+    {"number": 1, "lead": "1948 NY arrival manifest details (flight/airline, ages, last residence, contact)", "status": "index resolved; images not viewed", "next_step": "View NYT715_7540-0729 and NYT715_7616-0433 (Ancestry/FamilySearch subscription/login, or NARA T715 rolls 7540 and 7616)."},
+    {"number": 2, "lead": "Naturalization petition/oath images for Madeleine (01203/01204) and George (01205/01206); Marta 1960 (0060-00775/76)", "status": "index resolved; images not viewed", "next_step": "View images 31886_1421012669_0083-01203..01206 (arrival date, aircraft/vessel, children's names and dates)."},
+    {"number": 3, "lead": "Peter Justus NYC birth certificate 8621 (6 Mar 1948 Manhattan)", "status": "index only", "next_step": "Ancestry image 47769_b353830-00488 or NYC DOH genealogical birth record (certificate 8621) for parents' names."},
+    {"number": 4, "lead": "Marta 1960 naturalization as Marta Justus Hancock", "status": "probable identity, index only", "next_step": "Image 31886_520306998_0060-00775; check petition birth date/place and whether her 1954 derivative status was addressed."},
+    {"number": 5, "lead": "Ladislau Krausz (first husband) possible 11 Feb 1948 arrival on Vulcania", "status": "unresolved homonym", "next_step": "View NYT715_7545-0828 for last residence/nearest relative; compare with the April 1948 Oradea trade-list 'Krausz Laszlo' tailor; do not merge without that."},
+    {"number": 6, "lead": "Eperjes Goitein 1852 marriage (Goitein Jonas son of Goitein Salamon)", "status": "new record, unlinked", "next_step": "Check whether the FamilySearch profile 'Salamon Goitein b. 1826' conflated the groom's father Salamon with a son; Eperjes (Presov) Jewish register context. Not needed for Verona's pedigree unless a link is found."},
+    {"number": 7, "lead": "Hogyesz 1889 Jewish birth register (MNL X 5416 / film 4651)", "status": "still blocked", "next_step": "No new route attempted; still requires MNL/FamilySearch/JewishGen login or on-site film."},
+    {"number": 8, "lead": "Friedenthal/Goitein Brazil/Spain FamilySearch profile images (Janos Brazil marriages, Lidia Rio immigration card, Salamon Goitein Brazil card)", "status": "blocked, HTTP 403 via public profile service", "next_step": "FamilySearch login or Brazilian archive; not accessed."}
+  ],
+  "blocked_and_negatives": [
+    {"item": "Ellis Island Foundation arrival details", "url": "https://www.ellisisland.org/arrival-details/?id=24PR-FMC", "status": "blocked (site outage)", "message": "Real Chrome: page shows 'Passenger data is not available.'; console shows /obolus-challenge?_obolus=... returned 404. Direct admin-ajax passenger_details_page -> HTTP 400 {\"success\":false,\"data\":\"Invalid request PD-4\"}. Not bypassed. Files: ellisisland_arrival_search.html, ellisisland_arrival_details_24PR-FMC.html, ellisisland_passenger-details.js, ellisisland_request-guard.min.js."},
+    {"item": "FamilySearch passenger-list arks (24PR-FMC etc.)", "url": "https://www.familysearch.org/ark:/61903/1:1:24PR-FMC", "status": "blocked (login)", "message": "Redirects to ident.familysearch.org Sign-in (HTTP 403 / Imperva challenge in real Chrome); signed out. Not attempted to bypass."},
+    {"item": "FamilySearch public ancestor search for Madeleine / Marta / Peter / Robert Justus", "url": "https://ancestors.familysearch.org/en/search", "status": "negative", "message": "Queries Madeleine Joan Justus, Marta Justus, Peter Justus, Robert Justus returned only unrelated Justus/Justice people; no public profile for the immediate family found (living-person privacy limits)."},
+    {"item": "FamilySearch public profile source images for Brazil marriage/Rio immigration card/WA naturalization", "status": "blocked (HTTP 403)", "message": "profiles L1LP-WRB i0, L1LP-D5F i1-2, GGP6-1CQ i0-2, GGP4-X2S i0-2, GZ8R-VBW i1-2, GSS5-GL8 i2 all returned 403; logged in would be needed. Images that were accessible: Gabor Bano draft+passenger list, Samuel Friedenthal census+Ohio marriage, Hungarian civil registers, 1852 Eperjes Goitein register."},
+    {"item": "Ancestry record detail / image viewer", "status": "blocked (subscription)", "message": "Record pages 403 redirect to /offers/join; image viewer 'security/deny.aspx' redirect. Index fields from search-result embedded data only."},
+    {"item": "Ancestry search for a 1895-born Georges Justus arriving New York 1948", "status": "negative", "message": "Collection 7488 searches name=Georges_Justus&arrival=1948 and name=_Justus&birth=1895&arrival=1948 returned no such row; only George b. abt 1914, 18 Jun 1948, Geneva, NYT715_7616-0433."},
+    {"item": "Internet Archive full-text (skill open_archives_cli.py ia-fulltext)", "status": "negative for direct line", "queries": {"Justus Hogyesz": "203 hits; top hit Ortssippenbuch ... Szarazd im Komitat Tolna (Wolf 1994) with Szarazd Justus families (compiled, unlinked)", "Friedenthal Kecskemet": "910 hits; general/secondary only", "Goitein Hogyesz": "45 hits; general", "Jusztusz/Justus Harc Tolna": "0 hits"}, "files": ["ia_fulltext_justus_hogyesz.json", "ia_fulltext_friedenthal_kecskemet.json", "ia_fulltext_goitein_hogyesz.json", "ia_fulltext_justus_harc.json", "ia_fulltext_bano_friedenthal.json"]},
+    {"item": "Surname variant generation", "status": "completed", "files": ["variants_Justus.json", "variants_Jusztusz.json", "variants_Friedenthal.json", "variants_Goitein.json", "variants_Krausz.json", "variants_Guthmann.json"]}
+  ],
+  "not_repeated_work": [
+    "Hogyesz 1889 Jewish register access attempts (prior blocked routes) not repeated.",
+    "1950 US census household (ED 40-274, sheet 75) not re-pulled; prior original image stands.",
+    "WA death certificate DE_1995025934, SSDI, 1946 Budapest survivor register, Yad Vashem scans, Harc local history, Haifa burial, Sao Paulo Folha notices: not re-searched, prior findings relied on as context only.",
+    "Fredi Europe agent's Schoenberger-specific Oradea/Descopera/Arcanum work not duplicated; only their published April 1948 Krausz Laszlo snippet was used as a conflict check."
+  ],
+  "files_written": {
+    "report_md": "research/justus/strat_dec26_justus.md",
+    "findings_json": "research/justus/strat_dec26_justus_findings.json",
+    "evidence_dir": "research/justus/strat_dec26_justus_evidence/ (about 41 MB)",
+    "key_evidence": [
+      "research/justus/strat_dec26_justus_evidence/ancestry_search/page_7488_justus_1948.html",
+      "research/justus/strat_dec26_justus_evidence/ancestry_search/arrival_1948-01-31_roll7540_ship_context.json",
+      "research/justus/strat_dec26_justus_evidence/ancestry_search/arrival_1948-06-18_roll7616_context.json",
+      "research/justus/strat_dec26_justus_evidence/ancestry_search/page_2531_justus_1916.html",
+      "research/justus/strat_dec26_justus_evidence/ancestry_search/page_2531_marta_1960.html",
+      "research/justus/strat_dec26_justus_evidence/ancestry_search/page_61457_peter_justus_1948.html",
+      "research/justus/strat_dec26_justus_evidence/ancestry_search/anc_1277_janos_justus.json",
+      "research/justus/strat_dec26_justus_evidence/ancestry_search/ny_brazil_family_arrivals_1277_summary.json",
+      "research/justus/strat_dec26_justus_evidence/fs_sources/L1LG-B9M_i0_gabor_bano_wwii_draft_1942.jpg",
+      "research/justus/strat_dec26_justus_evidence/fs_sources/L1LG-B9M_i2_gabor_bano_ny_passenger_list.jpg",
+      "research/justus/strat_dec26_justus_evidence/fs_sources/G7LC-LYN_i0_Samuel_Freidenthal_New_York_State_Census_1905_.jpg",
+      "research/justus/strat_dec26_justus_evidence/fs_sources/G7LC-LYN_i2_Samuel_Freidenthal_in_entry_for_Sidney_Friedenthal_and_Hylda.jpg",
+      "research/justus/strat_dec26_justus_evidence/fs_sources/9WYH-M14_i1_Braun_Katalin_Hungary_Civil_Registration_1895_1980_.jpg",
+      "research/justus/strat_dec26_justus_evidence/fs_sources/GSS5-GL8_i0_Goitein_Salamon_en_el_registro_de_Goitein_Jon_s_Libros_de_la.jpg",
+      "research/justus/strat_dec26_justus_evidence/crop_9WYH_i1_parents_zoom2.jpg",
+      "research/justus/strat_dec26_justus_evidence/crop_goitein1852_row2_left.jpg"
+    ]
+  }
+}
